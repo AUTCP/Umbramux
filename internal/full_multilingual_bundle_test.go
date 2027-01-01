@@ -225,8 +225,8 @@ func TestFullMultilingualPacksBinaryIsolationAndCompleteDocsRefresh(t *testing.T
 			t.Fatalf("read %s: %v", rel, rErr)
 		}
 		txt := string(raw)
-		if !strings.Contains(txt, "v0.6.4") {
-			t.Fatalf("docs/i18n/README.%s.md not synced to v0.6.4", code)
+		if !strings.Contains(txt, "v0.6.4") && !strings.Contains(txt, "v"+contract.Master) {
+			t.Fatalf("docs/i18n/README.%s.md not synced to v0.6.4 or v%s", code, contract.Master)
 		}
 		if strings.Contains(txt, "README.hbo.md") {
 			t.Fatalf("public docs/i18n/README.%s.md must NEVER link to hidden README.hbo.md", code)

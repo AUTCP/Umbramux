@@ -2,50 +2,22 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="docs/assets/brand/umbramux-readme-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="docs/assets/brand/umbramux-readme-light.svg">
-    <img alt="Umbramux" src="docs/assets/brand/umbramux-readme-dark.svg" width="460">
+    <img alt="Umbramux" src="docs/assets/brand/umbramux-readme-dark.svg" width="420">
   </picture>
 </p>
 
 # Umbramux (`v0.9.7` · `20270101`)
 
-> **Languages**: **English** · [简体中文](docs/i18n/README.zh-CN.md) · [繁體中文](docs/i18n/README.zh-TW.md) · [Русский](docs/i18n/README.ru-RU.md) · [فارسی](docs/i18n/README.fa-IR.md) · [العربية](docs/i18n/README.ar-SA.md) · [Türkçe](docs/i18n/README.tr-TR.md) · [日本語](docs/i18n/README.ja-JP.md) · [한국어](docs/i18n/README.ko-KR.md) · [Tiếng Việt](docs/i18n/README.vi-VN.md) · [ภาษาไทย](docs/i18n/README.th-TH.md) · [Bahasa Indonesia](docs/i18n/README.id-ID.md) · [Bahasa Melayu](docs/i18n/README.ms-MY.md) · [हिन्दी](docs/i18n/README.hi-IN.md) · [Español (LatAm)](docs/i18n/README.es-419.md) · [Português (BR)](docs/i18n/README.pt-BR.md) · [Deutsch](docs/i18n/README.de-DE.md) · [Français](docs/i18n/README.fr-FR.md)
->
-> **Modular Host L4 Port Router, Proxy Orchestrator, App & Runtime Center, and Monochrome Control Deck**  
-> Built strictly on the Go standard library (zero third-party runtime dependencies) and decomposed into three independent component blocks — **`umbramux-ui`** (root), **`umbramux-core/`** (system core), and **`umbramux-features/`** (optional companion toolkit) — bound by the shared **`pkg/contract`** layer over authenticated Unix Socket IPC, child-process JSON RPC, and SHA-256 release manifests.
+> **Docs**: **English (Cover)** · [**Full English Guide**](docs/GUIDE.md) · [**繁體中文完整版**](docs/i18n/README.zh-TW.md)  
+> **Other Languages**: [简体中文](docs/i18n/README.zh-CN.md) · [Русский](docs/i18n/README.ru-RU.md) · [فارسی](docs/i18n/README.fa-IR.md) · [العربية](docs/i18n/README.ar-SA.md) · [Türkçe](docs/i18n/README.tr-TR.md) · [日本語](docs/i18n/README.ja-JP.md) · [한국어](docs/i18n/README.ko-KR.md) · [Tiếng Việt](docs/i18n/README.vi-VN.md) · [ภาษาไทย](docs/i18n/README.th-TH.md) · [Bahasa Indonesia](docs/i18n/README.id-ID.md) · [Bahasa Melayu](docs/i18n/README.ms-MY.md) · [हिन्दी](docs/i18n/README.hi-IN.md) · [Español (LatAm)](docs/i18n/README.es-419.md) · [Português (BR)](docs/i18n/README.pt-BR.md) · [Deutsch](docs/i18n/README.de-DE.md) · [Français](docs/i18n/README.fr-FR.md)
 
----
+**Umbramux** is a modular host L4 port router, multi-core proxy orchestrator, app & runtime center, and monochrome Web UI control deck — built strictly on the **Go standard library** (zero third-party Go runtime dependencies).
 
-## 1. Three-Block Architecture & Repository Layout
+> **Looking for the full reference?** This front page stays concise for GitHub's narrow viewport. See the [**Full English Guide (`docs/GUIDE.md`)**](docs/GUIDE.md) for the complete CLI manual, 5-level localization engine, Multi-VPS fleet setup, dual-repo build injection, and security architecture.
 
-| Component ID | Repo Path | VPS Install Path | License | Binaries & Responsibilities |
-|---|---|---|---|---|
-| **`umbramux-ui`** | Root `/` (`webui/`, `locales/`, `cli/`, `i18n/`, `cmd/`) | `/opt/umbramux/components/umbramux-ui` + `/opt/umbramux/bin/umbramux` | **MPL-2.0** ([`LICENSE`](LICENSE)) | Modular Web UI deck (per-tab assets, 5-level fault-isolated localization engine with `src_hash` drift protection, and Appearance & Theme Studio with 9 presets, dual-GPU Aether backdrop, mutually exclusive custom gradient/wallpaper modes, and `?safe_ui=1`), interactive 9-category SSH console (`um-ui`), zero-dependency disaster rescue, unified core CLI launcher (`umbramux`), and one-line installer (`install.sh`). |
-| **`umbramux-core`** | `umbramux-core/` ([`README.md`](umbramux-core/README.md), [`OPERATIONS.md`](umbramux-core/OPERATIONS.md)) | `/opt/umbramux/components/umbramux-core` | **MPL-2.0** ([`umbramux-core/LICENSE`](umbramux-core/LICENSE)) | Host-native Go L4 outer port router `umbramux-portd` (`direct`/`mux`/`raw`, 1-to-1 domain locks, `*.`/`**.` wildcards) + control-plane daemon `umbramux-core` (Docker orchestration, 31 modules with independent Proxy vs. App/Runtime Standard/Full editions, domain-scoped kernel supplement & image mirror engine, `umbramux-app/v1` app store templates/fetcher/static Compose scanner, pure-Go Linux `/dev/ptmx` live PTY console, Core Studio schema-driven multi-core proxy builder across 5 Standard primary kernels [Xray, Sing-box, Hysteria 2, WireGuard, NaiveProxy], 5 single-protocol quick templates, puzzle web stacks, blank zero-`sshd` Linux sandboxes, standalone `umbramux-mid-nginx`, shared SAN/wildcard TLS center, RFC 6238 TOTP 2FA, per-identity monthly quotas, SSRF-safe on-demand locale downloader, `core/v1` declarative spec engine, and core API). |
-| **`umbramux-features`** | `umbramux-features/` | `/opt/umbramux/components/umbramux-features` | **GPL-3.0** ([`umbramux-features/LICENSE`](umbramux-features/LICENSE)) | Optional companion toolkit `umbramux-features` (6-dimension exposure risk scorer & hardening inspired by RPRX & the XTLS community, TCP BBR tuning, Config Doctor, VPS Network Diagnostics `[80]`). `umbramux-core` runs 100% independently when this block is absent. |
-| **Shared Contract** | `pkg/contract/` | `/opt/umbramux/manifest.json` | **MPL-2.0** ([`pkg/contract/LICENSE`](pkg/contract/LICENSE)) | Pure 3-part SemVer (`0.9.7`), separate 8-digit display build date (`20270101`), canonical path layout, 5-level fault-isolated locale engine (`18` scope versions + FNV-1a `src_hash`), two-tier 18-language + Level-2 99-slot custom library contract, SHA-256 verification, IPC, and component loader. |
+## Quick Installation (Linux VPS)
 
-> **Layered Licensing**: `umbramux-ui` (root), `umbramux-core/`, and `pkg/contract/` are licensed under **MPL-2.0** (without Exhibit B, compatible with GPL-3.0 Larger Works under MPL-2.0 §3.3). The optional companion toolkit `umbramux-features/` (and combined bundles that link it, such as `umbramux-aio`) remain licensed under **GPL-3.0**.
-
----
-
-## 2. Five-Level Fault-Isolated Multilingual System (`18` Official + Level-2 Custom Library)
-
-Umbramux keeps compiled binaries lean by embedding Track 1 (**`en-US`**, **`zh-CN`**, and **`zh-TW`**) inside the binary while bundling Track 2 external JSON packs inside `umbramux-ui/locales/` (installed safely to `/opt/umbramux/locales/` without overwriting user `custom/` packs) and publishing standalone `umbramux-locale-<code>.json` + `umbramux-locales-all.tar.gz` release assets. Selectors annotate every language with compact English version tags (e.g. `(Renew : v0.9.7 · Root Language)`, `(Renew : v0.9.7 · Plugin Follow · Latest)`, vs. `(Renew : v0.9.6 · Stagnate · compatible)`):
-
-- **18 Standard Languages**: `en-US`, `zh-CN` (`-> en-US`), `zh-TW` (`-> zh-CN -> en-US`), `ru-RU`, `fa-IR` (RTL), `ar-SA` (RTL), `tr-TR`, `ja-JP`, `ko-KR`, `vi-VN`, `th-TH`, `id-ID`, `ms-MY` (`-> id-ID -> en-US`), `hi-IN`, `es-419`, `pt-BR`, `de-DE`, and `fr-FR`, with independent `ui_language` and `cli_language` selection plus full RTL layout and `.ltr-tech` isolation for IPs, ports, URLs, paths, UUIDs, and shell commands.
-- **5-Level Fault Isolation**:
-  1. **File Guard**: 2 MiB ceiling and root JSON validation with safe fallback chain.
-  2. **Surface Guard**: Independent `cli` vs. `webui` parsing so a broken surface never impacts the other.
-  3. **18 Independent Module Scopes (`scope_versions`)**: Upgrading a single subsystem (e.g. `tab_proxy` or `cli_5x`) trips only that module back to `en-US`, keeping the other 17 scopes translated.
-  4. **Per-Key & Per-Regex Guard**: Missing keys, empty strings, placeholder mismatches, or broken regexes skip only that single item.
-  5. **Anti-Semantic-Drift `src_hash`**: Synchronous FNV-1a 32-bit digest of the English source text blocks stale translations per-key whenever an English label changes meaning in a later release.
-- **Level-2 Custom Language Library (Slot `20`, up to 99 A–Z packs)**: Slot `01` ships an `en-US` structural reference template at `/opt/umbramux/locales/custom.json`; Slots `02`–`99` automatically scan `/opt/umbramux/locales/custom/*.json` sorted A–Z with overflow warnings and an emergency reset back to `en-US`.
-
----
-
-## 3. One-Line Linux VPS Installation
-
-Run inside a root SSH session on Ubuntu, Debian, CentOS, Rocky, or Alpine Linux. The installer verifies Docker Engine + Compose v2, downloads architecture-matched component archives (or falls back to building from source), fetches the selected external locale pack on demand (or loads `UMBRAMUX_LOCALE_BUNDLE` offline), verifies SHA-256 checksums, starts `umbramux-portd.service` + `umbramux-core.service`, launches the interactive setup wizard, and prints a compact login card:
+Run in a root SSH session on Ubuntu, Debian, CentOS, Rocky, or Alpine Linux. The installer verifies Docker Engine + Compose v2, fetches architecture-matched component archives (or builds from source), checks SHA-256 manifests, starts `umbramux-portd` + `umbramux-core`, and prints a compact login card.
 
 **Public Repository:**
 ```bash
@@ -60,108 +32,66 @@ curl -fsSL -H "Authorization: Bearer $GITHUB_TOKEN" \
 unset GITHUB_TOKEN
 ```
 
-Common installation environment variables:
-- `UMBRAMUX_LANG=ja-JP` (or any of the 18 standard locale codes): Preselect installation language and download its external JSON pack on demand.
-- `UMBRAMUX_LOCALE_BUNDLE=/path/to/umbramux-locales-all.tar.gz`: Install all 18 official locale packs offline on air-gapped servers.
-- `UMBRAMUX_INSTALL_FEATURES=0`: Skip optional `umbramux-features` (install `umbramux-ui` + `umbramux-core` only).
-- `UMBRAMUX_ROLE=standalone|master|agent` and `UMBRAMUX_MASTER_ENDPOINT=https://...`: Preconfigure cluster role.
-- `UMBRAMUX_SPEC_FILE=/path/to/core.json`: Automatically apply a `core/v1` declarative spec after installation.
+**Common Installer Flags & Daily Shortcuts:**
+- `UMBRAMUX_LANG=zh-TW` (or any of the 18 standard locale codes): Preselect installation language.
+- `UMBRAMUX_INSTALL_FEATURES=0`: Install `umbramux-ui` + `umbramux-core` only (skip optional GPL-3.0 toolkit).
+- `UMBRAMUX_REPO=owner/repo`: Bind a custom GitHub repository slug during install or source build.
+- `um-ui` / `umbramux info`: Open the 9-category SSH console or print the Web UI login card.
+- `bash install.sh uninstall`: Uninstall services while preserving `/opt/umbramux` configs, certs, and container data.
 
-Uninstall (preserves `/opt/umbramux` configs, certificates, locales, and container data):
-```bash
-bash install.sh uninstall
-```
+## Architecture & Key Paths
 
----
+Umbramux splits into three independent blocks bound by `pkg/contract` over authenticated Unix Socket IPC:
 
-## 4. Two-Block CLI Reference (`umbramux` + `um-ui`)
+| Block | Repo Path | License |
+|---|---|---|
+| **`umbramux-ui`** | Root `/` (`webui/`, `locales/`, `cli/`, `cmd/`) | **MPL-2.0** |
+| **`umbramux-core`** | `umbramux-core/` (`portd`, Docker, TLS, API) | **MPL-2.0** |
+| **`umbramux-features`** | `umbramux-features/` (optional BBR & diagnostics) | **GPL-3.0** |
+| **`pkg/contract`** | `pkg/contract/` (shared SemVer, IPC, i18n schema) | **MPL-2.0** |
 
-- **`um-ui`**: UI product console — launches the interactive 9-category SSH TUI (`um-ui`), prints the quick login card (`um-ui info`), or manages panel settings (`um-ui panel ...`).
-- **`umbramux`**: Unified core CLI — runs all operational commands, direct component subcommands (`umbramux core ...`, `umbramux portd ...`, `umbramux features ...`), and zero-dependency rescue tools.
+**VPS Install Layout**: `/opt/umbramux/bin/umbramux` · `/opt/umbramux/components/{umbramux-ui,umbramux-core,umbramux-features}` · `/opt/umbramux/manifest.json`
 
-```bash
-# Quick shortcuts & component verification
-um-ui                        # Open interactive 9-category SSH TUI console
-umbramux info                # Print compact Web UI login card (URL / user / 2FA / RootKey mask)
-umbramux version             # Show unified v0.9.7 (20270101) 3-block manifest table
-umbramux verify              # Verify manifest.json and SHA-256 hashes of all 3 blocks
+**Advanced & Developer Docs:**
+- [**Full English Guide**](docs/GUIDE.md) — Complete CLI manual, 5-level i18n, Multi-VPS, dual-repo builds, security model
+- [**Core Package Map**](umbramux-core/README.md) · [**Production Operations**](umbramux-core/OPERATIONS.md)
+- [**Ports & TLS**](umbramux-core/docs/ports-and-tls.md) · [**Security & IPC**](umbramux-core/docs/security-and-ipc.md) · [**Declarative Spec (`core/v1`)**](umbramux-core/docs/spec-v1.md)
+- [**Repository Map**](REPO_MAP.md) · [**Governance**](GOVERNANCE.md) · [**Changelog**](CHANGELOG.md)
 
-# 1. umbramux app — Instances, blank Linux sandboxes, zero-sshd shell, App Store templates & Compose scan
-umbramux app ls
-umbramux app sandboxes
-umbramux app sandbox --name ops-box --distro debian --port 8080 --start
-umbramux app shell ops-box
-umbramux app add-image ghcr.io/org/app:latest --name my-app --internal-port 8080
-umbramux app add-compose my-blog ./docker-compose.yml --internal-port 2368
-umbramux app templates
-umbramux app scan ./docker-compose.yml
+## Upstream Dependencies & Kernel Sources
 
-# 2. umbramux site — App & Runtime Center, puzzle stacks & on-demand kernel supplement
-umbramux site catalog
-umbramux site supplement
-umbramux site supplement --pull mariadb,postgres
-umbramux site preview --name portal --ingress nginx --runtimes python --addons redis --domain app.example.com --bind-443
-umbramux site build --name portal --ingress nginx --runtimes python --addons redis --domain app.example.com --bind-443 --start
-umbramux site list
-umbramux site delete portal --purge
+Umbramux itself compiles with **zero external Go dependencies** (`go.mod` uses the Go standard library only) and orchestrates upstream open-source containers via **Docker Engine + Compose v2**, **Linux systemd/OpenRC**, and **ACME TLS**.
 
-# 3. umbramux port — Host outer L4 router v3 (direct/mux/raw + 1-to-1 locks + debugger + NAT hopping)
-umbramux port matrix
-umbramux port debug
-umbramux port promote 443 tcp
-umbramux port apply --arbitrate --reload
+**Proxy Cores — Standard Edition (5 Primary Cores):**
+- **Xray-core** (`ghcr.io/xtls/xray-core`) — [github.com/XTLS/Xray-core](https://github.com/XTLS/Xray-core)
+- **Sing-box** (`ghcr.io/sagernet/sing-box`) — [github.com/SagerNet/sing-box](https://github.com/SagerNet/sing-box)
+- **Hysteria 2** (`tobyxdd/hysteria`) — [github.com/apernet/hysteria](https://github.com/apernet/hysteria)
+- **NaiveProxy** (`tinyserve/naiveproxy`) — [github.com/klzgrad/naiveproxy](https://github.com/klzgrad/naiveproxy)
+- **WireGuard** (`lscr.io/linuxserver/wireguard`) — [wireguard.com](https://www.wireguard.com/)
 
-# 4. umbramux node — Core Studio multi-core proxy builder (5 Standard primary cores), 5 quick templates & client exports
-umbramux node kernels
-umbramux node build --kernel xray --protocol vless-reality --port 443 --sni www.microsoft.com --start
-umbramux node deploy hy2-hop --hop-start 20000 --hop-end 50000 --start
-umbramux node list
-umbramux node qr
+**Proxy & Legacy Cores — Full Edition Additions:**
+- **Mihomo / Clash Meta** (`metacubex/mihomo`) — [github.com/MetaCubeX/mihomo](https://github.com/MetaCubeX/mihomo)
+- **TUIC v5** (`itsusinn/tuic-server`) — [github.com/EAimTY/tuic](https://github.com/EAimTY/tuic)
+- **Shadowsocks-Rust** (`ghcr.io/shadowsocks/ssserver-rust`) — [github.com/shadowsocks/shadowsocks-rust](https://github.com/shadowsocks/shadowsocks-rust)
+- **OpenVPN Server** (`hwdsl2/openvpn-server`) — [openvpn.net](https://openvpn.net/)
+- **V2Ray-core v4 / v5** (`v2fly/v2fly-core`) — [github.com/v2fly/v2ray-core](https://github.com/v2fly/v2ray-core)
+- **Xray-core Legacy Tracks** (`ghcr.io/xtls/xray-core:26.3.27`, `teddysun/xray:1.8.24`) — [github.com/XTLS/Xray-core](https://github.com/XTLS/Xray-core)
 
-# 5. umbramux cert — Shared TLS store (ACME SAN/wildcard, custom/IP upload, live resolution)
-umbramux cert list
-umbramux cert acme example.com --alt '*.example.com' --challenge dns --dns dns_cf --env CF_Token=xxx
-umbramux cert resolve api.example.com
+**Web, Runtimes, Databases & Built-in App Store:**
+- **Standard**: [Nginx](https://nginx.org/), [Caddy](https://caddyserver.com/), [Python](https://www.python.org/), [Go](https://go.dev/), [Node.js](https://nodejs.org/), [GNU Bash](https://www.gnu.org/software/bash/), [Redis](https://redis.io/), plus built-in templates for [OpenSpeedTest](https://openspeedtest.com), [FileBrowser](https://filebrowser.org), [Uptime Kuma](https://uptime.kuma.pet), [vlmcsd](https://github.com/Wind4/vlmcsd), and [Halo CMS](https://www.halo.run).
+- **Full Additions**: [HAProxy](https://www.haproxy.org/), [Apache HTTP Server](https://httpd.apache.org/), [GCC / C++](https://gcc.gnu.org/), [PHP](https://www.php.net/), [Rust](https://www.rust-lang.org/), [MySQL](https://www.mysql.com/), [MariaDB](https://mariadb.org/), [PostgreSQL](https://www.postgresql.org/), [WordPress](https://wordpress.org/), and [Alpine Linux](https://www.alpinelinux.org/).
 
-# 6. umbramux config — Declarative core/v1 spec engine
-umbramux config export > core.json
-umbramux config check core.json --strict
-umbramux config diff core.json
-umbramux config apply core.json --dry-run
-umbramux config history
-umbramux config rollback <snapshot-id>
+> See [`docs/GUIDE.md`](docs/GUIDE.md#6-upstream-dependencies--kernel-sources) for the full image-tag matrix.
 
-# 7. umbramux diag — Optional umbramux-features (exposure risk scorer inspired by RPRX/XTLS, BBR, diagnostics)
-umbramux diag score
-umbramux diag harden ban-cn
-umbramux diag bbr enable
-umbramux diag wall-check 198.51.100.10 --port 443
+## Donations & Open-Source Commitment
 
-# 8. umbramux sys / rescue / raw — Credentials, 2FA, stealth paths, locales, backups & zero-dep recovery
-umbramux sys setting show
-umbramux sys setting lang en-US
-umbramux sys setting theme reset
-umbramux sys setting username [new-user]
-umbramux sys setting password [new-pass]
-umbramux sys setting token
-umbramux sys setting 2fa status|enable|disable|recovery
-umbramux sys setting unlock-login
-umbramux sys setting panel-path /p-custom
-umbramux sys setting role agent https://master.example.com:56034
-umbramux sys backup export ./umbramux-backup.tar.gz
-umbramux rescue
-umbramux raw edit config
-```
+Every project under **Project AU** will remain **free and open source**, with no paid tiers or paywalled features.
 
----
+To be completely candid, it is not that funding is never needed — as an independent developer on a tight budget, keeping momentum going (including test servers and AI token costs) takes real resources, and voluntary donations would be the only natural way to sustain an open-source project like this. Even so, setting up and managing donations right now is more hassle than it is worth, so **we will not open any donation channels at least until this repository reaches 1,000 stars**.
 
-## 5. Documentation Index & Automated Releases
+If you find Umbramux useful and want to give back, please consider donating directly to the upstream core and dependency projects listed above — or simply treat yourself to an AI subscription.
 
-- **Repository Navigation & Changelog**: [`REPO_MAP.md`](REPO_MAP.md) · [`CHANGELOG.md`](CHANGELOG.md)
-- **Multilingual Overview Guides** *(all 17 public non-English languages, refreshed on major releases)*: [`docs/i18n/`](docs/i18n/)
-- **Core Guide & Package Map**: [`umbramux-core/README.md`](umbramux-core/README.md)
-- **Production Operations & Maintenance Manual**: [`umbramux-core/OPERATIONS.md`](umbramux-core/OPERATIONS.md)
-- **Core Technical Deep-Dives**: [`umbramux-core/docs/ports-and-tls.md`](umbramux-core/docs/ports-and-tls.md) · [`umbramux-core/docs/security-and-ipc.md`](umbramux-core/docs/security-and-ipc.md) · [`umbramux-core/docs/spec-v1.md`](umbramux-core/docs/spec-v1.md)
-- **Governance & Versioning**: [`GOVERNANCE.md`](GOVERNANCE.md)
+## License
 
-Pushing a pure 3-part SemVer tag (e.g. `v0.9.7`, never date-suffixed) triggers `.github/workflows/release.yml`, which runs `go vet ./...`, `go test -race ./...`, and `scripts/package.sh` to publish stripped component archives (`umbramux-launcher`, `umbramux-ui`, `umbramux-core`, `umbramux-features`, `umbramux-aio`), standalone `umbramux-locale-<code>.json` packs, the offline `umbramux-locales-all.tar.gz` bundle, and `checksums.txt` across `linux/amd64`, `linux/arm64`, `linux/armv7`, `darwin/arm64`, and `windows/amd64`.
+- **`umbramux-ui` (root), `umbramux-core/`, `pkg/contract/`**: Licensed under [**MPL-2.0**](LICENSE) (compatible with GPL-3.0 Larger Works under MPL-2.0 §3.3).
+- **`umbramux-features/` & `umbramux-aio`**: Licensed under [**GPL-3.0**](umbramux-features/LICENSE). `umbramux-core` runs 100% independently when `umbramux-features` is not installed.
