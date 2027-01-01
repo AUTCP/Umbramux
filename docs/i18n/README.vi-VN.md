@@ -1,81 +1,109 @@
-# Umbramux (`v0.6.4` · `20261229`)
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="../assets/brand/umbramux-readme-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="../assets/brand/umbramux-readme-light.svg">
+    <img alt="Umbramux" src="../assets/brand/umbramux-readme-dark.svg" width="420">
+  </picture>
+</p>
 
-> **Ngôn ngữ**: [English](../../README.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-TW.md) · [Русский](README.ru-RU.md) · [فارسی](README.fa-IR.md) · [العربية](README.ar-SA.md) · [Türkçe](README.tr-TR.md) · [日本語](README.ja-JP.md) · [한국어](README.ko-KR.md) · **Tiếng Việt** · [ภาษาไทย](README.th-TH.md) · [Bahasa Indonesia](README.id-ID.md) · [Bahasa Melayu](README.ms-MY.md) · [हिन्दी](README.hi-IN.md) · [Español (LatAm)](README.es-419.md) · [Português (BR)](README.pt-BR.md) · [Deutsch](README.de-DE.md) · [Français](README.fr-FR.md)
->
-> **Ghi chú bảo trì**: Tài liệu này được đồng bộ tại phiên bản `v0.6.4` (`20261229`). Tài liệu gốc chính thức bằng tiếng Anh tại [`README.md`](../../README.md) là nguồn chuẩn duy nhất; các bản dịch hướng dẫn được cập nhật định kỳ theo các bản phát hành lớn (major).
+# Umbramux (`v1.0.0` · `20270101`)
 
-**Umbramux** là nền tảng mô-đun viết thuần bằng thư viện chuẩn Go (không phụ thuộc thư viện bên thứ ba khi chạy), kết hợp bộ định tuyến cổng L4 trên máy chủ, trình điều phối proxy Docker, trình dựng web stack và bảng điều khiển đơn sắc.
+> **Tài liệu chính**: [English (Cài đặt nhanh)](../../README.md) · [**English (Hướng dẫn đầy đủ)**](../GUIDE.md) · [**简体中文（完整技术指南）**](../GUIDE.zh-CN.md) · [**Xem giao diện UI & SSH**](../SHOWCASE.md)  
+> **Trang bìa đa ngôn ngữ**: [**简体中文**](README.zh-CN.md) · [**繁體中文**](README.zh-TW.md) · [Русский](README.ru-RU.md) · [فارسی](README.fa-IR.md) · [العربية](README.ar-SA.md) · [Türkçe](README.tr-TR.md) · [日本語](README.ja-JP.md) · [한국어](README.ko-KR.md) · **Tiếng Việt** · [ภาษาไทย](README.th-TH.md) · [Bahasa Indonesia](README.id-ID.md) · [Bahasa Melayu](README.ms-MY.md) · [हिन्दी](README.hi-IN.md) · [Español (LatAm)](README.es-419.md) · [Português (BR)](README.pt-BR.md) · [Deutsch](README.de-DE.md) · [Français](README.fr-FR.md)  
+> *Lưu ý: Hướng dẫn kỹ thuật đầy đủ chỉ có bản tiếng Anh và tiếng Trung giản thể. Trang này là bản tóm tắt dựa trên `README.md`; nếu cần đọc toàn bộ tài liệu bằng tiếng Việt, vui lòng dùng tính năng dịch trang tích hợp của trình duyệt tại [`docs/GUIDE.md`](../GUIDE.md).*
 
----
+> [!IMPORTANT]
+> **Đọc trước khi cài đặt — Trạng thái phát triển & Thông báo:** Umbramux vẫn đang được hoàn thiện liên tục. Vui lòng xem [**Thông báo chính thức (`notices/announcement.md`)**](../../notices/announcement.md) và [**Trạng thái phát triển hiện tại (`notices/dev-status.md`)**](../../notices/dev-status.md) trước khi triển khai để nắm các giới hạn và cập nhật mới nhất.
 
-## 1. Kiến trúc 3 khối (Three-Block Architecture)
+**Umbramux** là bộ định tuyến cổng L4 trên máy chủ dạng mô-đun, trình điều phối proxy đa nhân, trung tâm ứng dụng & runtime và bảng điều khiển Web UI đơn sắc — xây dựng hoàn toàn bằng **thư viện chuẩn Go** (không phụ thuộc thư viện Go bên thứ ba).
 
-| Thành phần | Đường dẫn | Giấy phép | Nhiệm vụ cốt lõi |
-|---|---|---|---|
-| **`umbramux-ui`** | Gốc `/` (`webui/`, `locales/`, `cli/`, `i18n/`, `cmd/`) | **MPL-2.0** | Bảng điều khiển Web UI đơn sắc (sáng/tối), giao diện SSH tương tác 9 danh mục (`um-ui`), bộ cứu hộ không phụ thuộc, CLI hợp nhất (`umbramux`) và trình cài đặt một dòng (`install.sh`). |
-| **`umbramux-core`** | `umbramux-core/` | **MPL-2.0** | Bộ định tuyến cổng L4 gốc máy chủ `umbramux-portd` (`direct`/`mux`/`raw`, khóa tên miền 1-1) và tiến trình lõi `umbramux-core`: 31 mô-đun (**Standard 13 / Full 18**), Kho ứng dụng & trình quét bảo mật tĩnh CasaOS Compose, Linux sandbox trống không `sshd` kèm bảng điều khiển PTY thuần Go, trình dựng proxy PassWall, trung tâm chứng chỉ TLS/ACME dùng chung, xác thực 2FA TOTP, quản lý Multi-VPS và đặc tả khai báo `core/v1`. |
-| **`umbramux-features`** | `umbramux-features/` | **GPL-3.0** *(Tùy chọn)* | Bộ công cụ bổ trợ (đánh giá rủi ro RPRX 6 chiều & gia cố, tinh chỉnh TCP BBR, Config Doctor, Chẩn đoán VPS `[80]`). `umbramux-core` vận hành độc lập 100% mà không cần khối này. |
-| **`pkg/contract`** | `pkg/contract/` | **MPL-2.0** | Lớp giao ước dùng chung: quản lý phiên bản SemVer, xác minh SHA-256 (`manifest.json`), giao tiếp IPC và động cơ đa ngôn ngữ cách ly lỗi 5 cấp. |
+<p align="center">
+  <a href="../SHOWCASE.md">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="../assets/screenshots/overview-en-dark.jpg">
+      <source media="(prefers-color-scheme: light)" srcset="../assets/screenshots/overview-en-light.jpg">
+      <img alt="Umbramux Web UI Overview" src="../assets/screenshots/overview-en-dark.jpg" width="100%">
+    </picture>
+  </a>
+</p>
 
----
+> *Khó hình dung qua chữ? Hãy xem trực tiếp thành phẩm:* [**Trình diễn đầy đủ Web UI & Console SSH 9 danh mục (EN)**](../SHOWCASE.md) · [**简体中文图览**](../SHOWCASE.zh-CN.md) · [**繁體中文圖覽**](../SHOWCASE.zh-TW.md)
 
-## 2. Hệ thống đa ngôn ngữ cách ly lỗi 5 cấp
+## Cài đặt nhanh (Linux VPS)
 
-- **18 ngôn ngữ tiêu chuẩn công khai**: Tích hợp sẵn `en-US` và `zh-TW` ngay trong nhị phân; 16 gói ngôn ngữ JSON bên ngoài (`locales/*.json`) được tải xuống theo yêu cầu ngay từ Web UI hoặc CLI.
-- **Chống lệch bản dịch (`scope_versions` + `src_hash`)**: Kiểm soát độc lập 18 phạm vi `scope_versions` kết hợp băm FNV-1a `src_hash` cho từng chuỗi nguồn — nếu một khóa cũ hoặc sai lệch, hệ thống tự quay về ngôn ngữ dự phòng cục bộ mà không làm hỏng giao diện.
-- **Thư viện ngôn ngữ tùy chỉnh cấp 2**: Hỗ trợ tối đa **99 gói tùy chỉnh** sắp xếp theo thứ tự A–Z, xuất mẫu tham chiếu `custom.json` và quét lại thư mục trực tiếp.
-- **Cài đặt ngoại tuyến (Air-gapped)**: Hỗ trợ nạp toàn bộ gói ngôn ngữ không cần mạng thông qua biến môi trường `UMBRAMUX_LOCALE_BUNDLE`.
+Chạy trong phiên SSH `root` trên Ubuntu, Debian, CentOS, Rocky hoặc Alpine Linux. Trình cài đặt tự kiểm tra Docker Engine + Compose v2, tải gói đúng kiến trúc (hoặc biên dịch từ mã nguồn), kiểm tra SHA-256, khởi động `umbramux-portd` + `umbramux-core` và in thẻ đăng nhập.
 
----
-
-## 3. Cài đặt một dòng trên Linux VPS
-
-Chạy dưới quyền `root` trên Ubuntu, Debian, CentOS, Rocky hoặc Alpine Linux (tự kiểm tra Docker Engine + Compose v2 và xác minh SHA-256):
-
-**Kho công khai (Public):**
+**Bản phát hành chuẩn mới nhất (Khuyến nghị — Đủ 3 thành phần):**
 ```bash
 bash <(curl -Ls https://raw.githubusercontent.com/AUTCP/Umbramux/main/install.sh)
 ```
 
-**Kho riêng tư (Private với `GITHUB_TOKEN`):**
+**Cài phiên bản cụ thể, tùy chọn thành phần hoặc gỡ cài đặt:**
 ```bash
-export GITHUB_TOKEN="github_pat_YOUR_TOKEN"
-curl -fsSL -H "Authorization: Bearer $GITHUB_TOKEN" \
-  https://raw.githubusercontent.com/AUTCP/Umbramux/main/install.sh | bash
-unset GITHUB_TOKEN
+# Cài thẻ phiên bản chỉ định (vd: v1.0.0)
+UMBRAMUX_VERSION=v1.0.0 bash <(curl -Ls https://raw.githubusercontent.com/AUTCP/Umbramux/main/install.sh)
+
+# Chỉ cài phần MPL-2.0 thuần túy (umbramux-ui + umbramux-core, bỏ qua gói GPL-3.0 tùy chọn)
+UMBRAMUX_INSTALL_FEATURES=0 bash <(curl -Ls https://raw.githubusercontent.com/AUTCP/Umbramux/main/install.sh)
+
+# Chọn trước ngôn ngữ cài đặt & giao diện (vd: vi-VN)
+UMBRAMUX_LANG=vi-VN bash <(curl -Ls https://raw.githubusercontent.com/AUTCP/Umbramux/main/install.sh)
+
+# Gỡ dịch vụ (giữ lại cấu hình, chứng chỉ và dữ liệu container trong /opt/umbramux)
+bash <(curl -Ls https://raw.githubusercontent.com/AUTCP/Umbramux/main/install.sh) uninstall
 ```
 
-**Cài đặt gói ngôn ngữ ngoại tuyến (`UMBRAMUX_LOCALE_BUNDLE`):**
-```bash
-UMBRAMUX_LOCALE_BUNDLE=/path/to/umbramux-locales-all.tar.gz \
-  bash <(curl -Ls https://raw.githubusercontent.com/AUTCP/Umbramux/main/install.sh)
-```
+**Lệnh tắt hằng ngày:** `um-ui` (console SSH tương tác) · `umbramux info` (thẻ đăng nhập) · `umbramux verify` (kiểm tra SHA-256) · `umbramux rescue` (cứu hộ không phụ thuộc).
 
-> Có thể thêm `UMBRAMUX_INSTALL_FEATURES=0` để bỏ qua khối tùy chọn `umbramux-features`.
+## Kiến trúc & Đường dẫn chính
 
----
+Umbramux chia thành ba khối độc lập kết nối qua `pkg/contract` trên Unix Socket IPC có xác thực:
 
-## 4. Tra cứu nhanh CLI & Danh mục tài liệu tiếng Anh chính thức
+| Khối | Đường dẫn kho mã | Giấy phép |
+|---|---|---|
+| **`umbramux-ui`** | Thư mục gốc `/` (`webui/`, `locales/`, `cli/`, `cmd/`) | **MPL-2.0** |
+| **`umbramux-core`** | `umbramux-core/` (`portd`, Docker, TLS, API) | **MPL-2.0** |
+| **`umbramux-features`** | `umbramux-features/` (BBR & chẩn đoán tùy chọn) | **GPL-3.0** |
+| **`pkg/contract`** | `pkg/contract/` (SemVer, IPC, lược đồ i18n dùng chung) | **MPL-2.0** |
 
-```bash
-um-ui                        # Mở bảng điều khiển SSH tương tác 9 danh mục
-umbramux info                # In thẻ đăng nhập nhanh Web UI (URL / User / 2FA)
-umbramux version             # Xem bảng phiên bản & manifest v0.6.4 (20261229)
-umbramux verify              # Kiểm tra manifest.json và mã băm SHA-256 của cả 3 khối
-umbramux app ls              # Liệt kê container, ứng dụng & Linux sandbox không sshd
-umbramux site catalog        # Xem danh mục 31 mô-đun & công cụ bổ sung nhân
-umbramux port matrix         # Xem ma trận cổng L4 (direct/mux/raw) & quy tắc SNI
-umbramux node kernels        # Liệt kê nhân proxy & trình dựng PassWall
-umbramux cert list           # Xem kho chứng chỉ TLS/ACME dùng chung
-umbramux config export       # Xuất cấu hình khai báo chuẩn core/v1
-umbramux diag score          # Chấm điểm rủi ro RPRX (nếu cài umbramux-features)
-umbramux rescue              # Bản đồ đường dẫn trên đĩa & hướng dẫn cứu hộ thủ công
-```
+**Bố cục trên VPS**: `/opt/umbramux/bin/umbramux` · `/opt/umbramux/components/{umbramux-ui,umbramux-core,umbramux-features}` · `/opt/umbramux/manifest.json`
 
-### Tài liệu tiếng Anh chính thức
-- **Tổng quan & Hướng dẫn chính**: [`README.md`](../../README.md)
-- **Bản đồ kho mã & Mô-đun**: [`REPO_MAP.md`](../../REPO_MAP.md)
-- **Hướng dẫn lõi `umbramux-core`**: [`umbramux-core/README.md`](../../umbramux-core/README.md)
-- **Sổ tay vận hành & Bảo trì sản xuất**: [`umbramux-core/OPERATIONS.md`](../../umbramux-core/OPERATIONS.md)
-- **Quản trị & Quy tắc phiên bản**: [`GOVERNANCE.md`](../../GOVERNANCE.md)
-- **Lịch sử phát hành**: [`CHANGELOG.md`](../../CHANGELOG.md)
+## Phụ thuộc thượng nguồn & Nguồn nhân
+
+Umbramux biên dịch với **không có phụ thuộc Go bên ngoài** và điều phối các container mã nguồn mở qua **Docker Engine + Compose v2**, **Linux systemd/OpenRC** và **ACME TLS**.
+
+**Nhân Proxy — Bản Standard (5 nhân chính):**
+- **Xray-core** (`ghcr.io/xtls/xray-core`) — [github.com/XTLS/Xray-core](https://github.com/XTLS/Xray-core)
+- **Sing-box** (`ghcr.io/sagernet/sing-box`) — [github.com/SagerNet/sing-box](https://github.com/SagerNet/sing-box)
+- **Hysteria 2** (`tobyxdd/hysteria`) — [github.com/apernet/hysteria](https://github.com/apernet/hysteria)
+- **NaiveProxy** (`tinyserve/naiveproxy`) — [github.com/klzgrad/naiveproxy](https://github.com/klzgrad/naiveproxy)
+- **WireGuard** (`lscr.io/linuxserver/wireguard`) — [wireguard.com](https://www.wireguard.com/)
+
+**Nhân Proxy & Tương thích — Bản Full mở rộng:**
+- **Mihomo / Clash Meta** (`metacubex/mihomo`) — [github.com/MetaCubeX/mihomo](https://github.com/MetaCubeX/mihomo)
+- **TUIC v5** (`itsusinn/tuic-server`) — [github.com/EAimTY/tuic](https://github.com/EAimTY/tuic)
+- **Shadowsocks-Rust** (`ghcr.io/shadowsocks/ssserver-rust`) — [github.com/shadowsocks/shadowsocks-rust](https://github.com/shadowsocks/shadowsocks-rust)
+- **OpenVPN Server** (`hwdsl2/openvpn-server`) — [openvpn.net](https://openvpn.net/)
+- **V2Ray-core v4 / v5** (`v2fly/v2fly-core`) — [github.com/v2fly/v2ray-core](https://github.com/v2fly/v2ray-core)
+- **Nhánh cũ Xray-core** (`ghcr.io/xtls/xray-core:26.3.27`, `teddysun/xray:1.8.24`) — [github.com/XTLS/Xray-core](https://github.com/XTLS/Xray-core)
+
+**Web, Runtime, Cơ sở dữ liệu & Kho ứng dụng tích hợp:**
+- **Standard**: [Nginx](https://nginx.org/), [Caddy](https://caddyserver.com/), [Python](https://www.python.org/), [Go](https://go.dev/), [Node.js](https://nodejs.org/), [GNU Bash](https://www.gnu.org/software/bash/), [Redis](https://redis.io/), cùng các mẫu [OpenSpeedTest](https://openspeedtest.com), [FileBrowser](https://filebrowser.org), [Uptime Kuma](https://uptime.kuma.pet), [vlmcsd](https://github.com/Wind4/vlmcsd) và [Halo CMS](https://www.halo.run).
+- **Full**: [HAProxy](https://www.haproxy.org/), [Apache HTTP Server](https://httpd.apache.org/), [GCC / C++](https://gcc.gnu.org/), [PHP](https://www.php.net/), [Rust](https://www.rust-lang.org/), [MySQL](https://www.mysql.com/), [MariaDB](https://mariadb.org/), [PostgreSQL](https://www.postgresql.org/), [WordPress](https://wordpress.org/) và [Alpine Linux](https://www.alpinelinux.org/).
+
+## Ủng hộ & Cam kết Mã nguồn mở
+
+Mọi dự án thuộc **Project AU** sẽ luôn **miễn phí và mã nguồn mở**, không có gói trả phí hay tường thu phí.
+
+Thẳng thắn mà nói, duy trì máy chủ thử nghiệm và chi phí token AI đều tốn nguồn lực thực tế đối với một nhà phát triển độc lập. Dù vậy, việc mở và quản lý kênh quyên góp lúc này khá phiền phức, nên **chúng tôi sẽ không mở bất kỳ kênh quyên góp nào trước khi kho mã đạt ít nhất 1.000 sao**.
+
+Nếu Umbramux hữu ích với bạn, hãy ủng hộ trực tiếp cho các dự án mã nguồn mở thượng nguồn kể trên — hoặc tự thưởng cho mình một gói đăng ký AI.
+
+## Giấy phép
+
+- **`umbramux-ui` (gốc), `umbramux-core/`, `pkg/contract/`**: [**MPL-2.0**](../../LICENSE) (tương thích GPL-3.0 Larger Works theo MPL-2.0 §3.3).
+- **`umbramux-features/` & `umbramux-aio`**: [**GPL-3.0**](../../umbramux-features/LICENSE). Khi không cài `umbramux-features`, `umbramux-core` vẫn hoạt động độc lập 100%.
+
+## Tài liệu chuyên sâu & Tham khảo
+
+[English Full Guide](../GUIDE.md) · [简体中文完整技术指南](../GUIDE.zh-CN.md) · [UI & SSH Showcase](../SHOWCASE.md) · [Origin Story](../ORIGIN_STORY.md) · [Dev Logs](../dev-logs/README.md) · [Core Package Map](../../umbramux-core/README.md) · [Production Operations](../../umbramux-core/OPERATIONS.md) · [Ports & TLS](../../umbramux-core/docs/ports-and-tls.md) · [Security & IPC](../../umbramux-core/docs/security-and-ipc.md) · [Declarative Spec (`core/v1`)](../../umbramux-core/docs/spec-v1.md) · [Repository Map](../../REPO_MAP.md) · [Governance](../../GOVERNANCE.md) · [Changelog](../../CHANGELOG.md)

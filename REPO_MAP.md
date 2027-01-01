@@ -1,4 +1,4 @@
-# Umbramux Repository Map (`v0.9.7`)
+# Umbramux Repository Map (`v1.0.0`)
 
 Concise architectural navigation map for contributors and automation. Keep under 150 lines; update only when top-level modules, boundaries, or invariants change.
 
@@ -46,7 +46,7 @@ Concise architectural navigation map for contributors and automation. Keep under
 - `security/` (6-dimension exposure risk scorer & hardening inspired by RPRX & the XTLS community, BBR, Config Doctor), `probe/` (IP quality, unlocks, Globalping, speedtest, NextTrace, wall-check), `router/` (child-process JSON RPC).
 
 ### Documentation & Developer Tools
-- `.cursorignore` (cold-path exclusions), `README.md` (authoritative English entry), `CHANGELOG.md` (clean `v0.9.7` baseline release log), `AI_GUIDE.md` (concise pure-English AI control manual), `notices/` (maintainer-owned `dev-status.md` & `announcement.md` + `embed.go`), `docs/assets/brand/` (Umbra Cutout SVG/PNG/ICO brand kit), `docs/i18n/` (17 public non-English overviews + unlisted `README.hbo.md`), `umbramux-core/README.md`, `umbramux-core/OPERATIONS.md`, `umbramux-core/docs/{ports-and-tls,security-and-ipc,spec-v1}.md`, `GOVERNANCE.md`.
+- `.cursorignore` (cold-path exclusions), `README.md` (authoritative English entry), `CHANGELOG.md` (clean `v1.0.0+` release log), `docs/ORIGIN_STORY.md` (condensed pre-1.0 origin & evolution), `docs/dev-logs/` (active `v1.0+` technical dev logs), `AI_GUIDE.md` (concise pure-English AI control manual), `notices/` (maintainer-owned `dev-status.md` & `announcement.md` + `embed.go`), `docs/assets/brand/` (Umbra Cutout SVG/PNG/ICO brand kit), `docs/i18n/` (17 public non-English overviews + unlisted `README.hbo.md`), `umbramux-core/README.md`, `umbramux-core/OPERATIONS.md`, `umbramux-core/docs/{ports-and-tls,security-and-ipc,spec-v1}.md`, `GOVERNANCE.md`.
 - `install.sh`, `scripts/package.sh`, `scripts/i18n-patch/` (pure-Go JSON patcher, `zh-TW -> zh-CN` glossary/character converter, + FNV-1a `src_hash` stamper), `scripts/bump-version/` (pure-Go release version synchronizer), `.github/workflows/release.yml`.
 
 ---

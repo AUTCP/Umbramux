@@ -604,7 +604,7 @@
           await window.UMX_I18N.ensureLocale(data.ui_language || data.language);
         }
         UMX.applyLocaleMeta(data.ui_language || data.language, data.dir);
-        document.getElementById("sidebar-version").textContent = "v" + (data.version || "0.9.7");
+        document.getElementById("sidebar-version").textContent = "v" + (data.version || "1.0.0");
         await UMX.showApp();
         if (UMX.checkAnnouncementOnBoot) UMX.checkAnnouncementOnBoot();
         if (data.recovery_code_used) {
@@ -694,7 +694,7 @@
         await window.UMX_I18N.ensureLocale(targetLang);
       }
       UMX.applyLocaleMeta(targetLang, me.dir);
-      document.getElementById("sidebar-version").textContent = "v" + (me.version || "0.9.7");
+      document.getElementById("sidebar-version").textContent = "v" + (me.version || "1.0.0");
       await UMX.showApp();
       if (UMX.checkAnnouncementOnBoot) UMX.checkAnnouncementOnBoot();
     } catch {

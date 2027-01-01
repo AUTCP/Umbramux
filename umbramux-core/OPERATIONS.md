@@ -1,4 +1,4 @@
-# `umbramux-core` — Production Operations & Maintenance Manual (`v0.9.7`)
+# `umbramux-core` — Production Operations & Maintenance Manual (`v1.0.0`)
 
 Return to Core Overview: [`README.md`](README.md)
 

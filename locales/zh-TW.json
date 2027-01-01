@@ -4,7 +4,7 @@
     "name": "繁體中文（台灣）",
     "dir": "ltr",
     "fallback": "zh-CN",
-    "pack_version": "0.9.7"
+    "pack_version": "1.0.0"
   },
   "scope_versions": {
     "cli_1x": 1,

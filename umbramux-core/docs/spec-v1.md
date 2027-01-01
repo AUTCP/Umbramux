@@ -1,4 +1,4 @@
-# Declarative `core/v1` Configuration Spec & Transactional Apply Guide (`v0.9.7`)
+# Declarative `core/v1` Configuration Spec & Transactional Apply Guide (`v1.0.0`)
 
 Return to Core Overview: [`../README.md`](../README.md)
 

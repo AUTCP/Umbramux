@@ -6,7 +6,7 @@
   </picture>
 </p>
 
-# Umbramux 繁體中文封面（`v0.9.7` · `20270101`）
+# Umbramux 繁體中文封面（`v1.0.0` · `20270101`）
 
 > **核心文件**：[English 快速安裝封面](../../README.md) · [English 完整技術指南](../GUIDE.md) · [**简体中文（完整技术指南）**](../GUIDE.zh-CN.md) · [**成品圖覽與 SSH 預覽**](../SHOWCASE.zh-TW.md)  
 > **多語言精簡封面**：[**简体中文**](README.zh-CN.md) · **繁體中文** · [Русский](README.ru-RU.md) · [فارسی](README.fa-IR.md) · [العربية](README.ar-SA.md) · [Türkçe](README.tr-TR.md) · [日本語](README.ja-JP.md) · [한국어](README.ko-KR.md) · [Tiếng Việt](README.vi-VN.md) · [ภาษาไทย](README.th-TH.md) · [Bahasa Indonesia](README.id-ID.md) · [Bahasa Melayu](README.ms-MY.md) · [हिन्दी](README.hi-IN.md) · [Español (LatAm)](README.es-419.md) · [Português (BR)](README.pt-BR.md) · [Deutsch](README.de-DE.md) · [Français](README.fr-FR.md)  
@@ -40,8 +40,8 @@ bash <(curl -Ls https://raw.githubusercontent.com/AUTCP/Umbramux/main/install.sh
 
 **安裝不同版本、組件組合或移除：**
 ```bash
-# 安裝指定發行版本標籤（例如 v0.9.7）
-UMBRAMUX_VERSION=v0.9.7 bash <(curl -Ls https://raw.githubusercontent.com/AUTCP/Umbramux/main/install.sh)
+# 安裝指定發行版本標籤（例如 v1.0.0）
+UMBRAMUX_VERSION=v1.0.0 bash <(curl -Ls https://raw.githubusercontent.com/AUTCP/Umbramux/main/install.sh)
 
 # 僅安裝純 MPL-2.0 組件（umbramux-ui + umbramux-core，跳過選配 GPL-3.0 診斷工具包）
 UMBRAMUX_INSTALL_FEATURES=0 bash <(curl -Ls https://raw.githubusercontent.com/AUTCP/Umbramux/main/install.sh)
@@ -60,7 +60,7 @@ bash <(curl -Ls https://raw.githubusercontent.com/AUTCP/Umbramux/main/install.sh
 | **`umbramux-ui`** | 根目錄 `/`（`webui/`、`locales/`、`cli/`、`i18n/`、`cmd/`） | `/opt/umbramux/components/umbramux-ui` + `/opt/umbramux/bin/umbramux` | **MPL-2.0**（[`LICENSE`](../../LICENSE)） | 模組化 Web UI 面板（分頁靜態資產、5 級容錯與 `src_hash` 防漂移多語系引擎、9 套主題與雙 GPU Aether 背景、`?safe_ui=1` 安全模式）、9 大類互動式 SSH 控制台（`um-ui`）、零依賴災難救援、統一核心啟動器（`umbramux`）及一鍵安裝腳本（`install.sh`）。 |
 | **`umbramux-core`** | `umbramux-core/`（[`README.md`](../../umbramux-core/README.md)、[`OPERATIONS.md`](../../umbramux-core/OPERATIONS.md)） | `/opt/umbramux/components/umbramux-core` | **MPL-2.0**（[`umbramux-core/LICENSE`](../../umbramux-core/LICENSE)） | 宿主機原生 Go L4 表層埠口路由器 `umbramux-portd`（`direct`/`mux`/`raw`、1 對 1 網域鎖、`*.`/`**.` 萬用字元比對）＋核心守護進程 `umbramux-core`：純 Docker 編排、31 個標準／完整雙版本模組、內核按需補強與映像鏡像引擎、`umbramux-app/v1` App Store 範本與 Compose 靜態安全掃描器、免 `sshd` 空白 Linux 沙盒與純 Go `/dev/ptmx` 網頁終端、Core Studio 五大標準主力代理建構器、獨立 `umbramux-mid-nginx`、共享 SAN／萬用字元 TLS 中心、RFC 6238 TOTP 2FA、多 VPS 納管及 `core/v1` 宣告式引擎。 |
 | **`umbramux-features`** | `umbramux-features/` | `/opt/umbramux/components/umbramux-features` | **GPL-3.0**（[`umbramux-features/LICENSE`](../../umbramux-features/LICENSE)） | 選配增強工具包（受 RPRX 與 XTLS 社群啟發之六維曝險評分與加固、TCP BBR 調優、Config Doctor、VPS 網路體檢 `[80]`）。未安裝此組件時，`umbramux-core` 仍可 100% 獨立運作。 |
-| **共享契約層** | `pkg/contract/` | `/opt/umbramux/manifest.json` | **MPL-2.0**（[`pkg/contract/LICENSE`](../../pkg/contract/LICENSE)） | 純三段式 SemVer（`0.9.7`）、獨立 8 位編譯日期（`20270101`）、標準路徑規範、5 級容錯語系契約（18 個模組作用域＋FNV-1a `src_hash`）、SHA-256 驗證、IPC 與組件載入器。 |
+| **共享契約層** | `pkg/contract/` | `/opt/umbramux/manifest.json` | **MPL-2.0**（[`pkg/contract/LICENSE`](../../pkg/contract/LICENSE)） | 純三段式 SemVer（`1.0.0`）、獨立 8 位編譯日期（`20270101`）、標準路徑規範、5 級容錯語系契約（18 個模組作用域＋FNV-1a `src_hash`）、SHA-256 驗證、IPC 與組件載入器。 |
 
 ## 3. 五級容錯多語系系統
 
@@ -79,7 +79,7 @@ bash <(curl -Ls https://raw.githubusercontent.com/AUTCP/Umbramux/main/install.sh
 # 快速進入與組件驗證
 um-ui                        # 開啟 9 大類互動式 SSH TUI 控制台
 umbramux info                # 印出 Web UI 登入卡片（網址 / 帳號 / 2FA / RootKey 遮罩）
-umbramux version             # 顯示 v0.9.7 (20270101) 三組件清單
+umbramux version             # 顯示 v1.0.0 (20270101) 三組件清單
 umbramux verify              # 驗證 manifest.json 與三組件 SHA-256
 
 # 常用運維指令
@@ -170,3 +170,7 @@ umbramux rescue
 
 - **`umbramux-ui`（根目錄）、`umbramux-core/`、`pkg/contract/`**：採用 [**MPL-2.0**](../../LICENSE) 授權（與 GPL-3.0 Larger Works 相容，見 MPL-2.0 §3.3）。
 - **`umbramux-features/` 與 `umbramux-aio`**：採用 [**GPL-3.0**](../../umbramux-features/LICENSE) 授權；未安裝 `umbramux-features` 時，`umbramux-core` 仍可 100% 獨立運作。
+
+## 8. 深層指令與進階文件導覽
+
+[English 完整技術指南](../GUIDE.md) · [简体中文完整技术指南](../GUIDE.zh-CN.md) · [成品圖覽與 SSH 預覽](../SHOWCASE.zh-TW.md) · [專案緣起與演進](../ORIGIN_STORY.md) · [開發日誌](../dev-logs/README.md) · [核心模組套件結構](../../umbramux-core/README.md) · [生產運維手冊](../../umbramux-core/OPERATIONS.md) · [443 埠口複用與 TLS 詳解](../../umbramux-core/docs/ports-and-tls.md) · [安全模型與 IPC 隔離](../../umbramux-core/docs/security-and-ipc.md) · [宣告式規範 (`core/v1`)](../../umbramux-core/docs/spec-v1.md) · [倉庫索引](../../REPO_MAP.md) · [治理規範](../../GOVERNANCE.md) · [更新日誌](../../CHANGELOG.md)

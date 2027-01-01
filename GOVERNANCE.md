@@ -1,4 +1,4 @@
-# Umbramux Governance, Versioning & Modular Boundaries (`v0.9.7`)
+# Umbramux Governance, Versioning & Modular Boundaries (`v1.0.0`)
 
 Umbramux separates its architecture into **three independent component packages** within a unified monorepo for atomic integration testing and coordinated releases.
 
@@ -37,7 +37,7 @@ Umbramux separates its architecture into **three independent component packages*
 Authoritative definitions live in `pkg/contract/version.go`:
 
 1. **Operational SemVer (`MAJOR.MINOR.PATCH`, zero date suffix)**:
-   - Git tags and GitHub releases strictly use `vX.Y.Z` (or pre-release `vX.Y.Z-pre.N`, never date-suffixed; e.g. `v0.9.7`).
+   - Git tags and GitHub releases strictly use `vX.Y.Z` (or pre-release `vX.Y.Z-pre.N`, never date-suffixed; e.g. `v1.0.0`).
    - Programmatic identifiers (`contract.Master`, `config.Version`, `component.json`, `manifest.json`, Doctor schema checks) strictly use `X.Y.Z`.
 2. **Display Build Date (`YYYYMMDD`, 8 digits, no separators)**:
    - Stored separately in `contract.BuildDate` / `build_date` (e.g. `20270101`).

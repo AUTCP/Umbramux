@@ -6,7 +6,7 @@
   </picture>
 </p>
 
-# Umbramux — Full Technical & Operations Guide (`v0.9.7` · `20270101`)
+# Umbramux — Full Technical & Operations Guide (`v1.0.0` · `20270101`)
 
 > **Primary Docs**: [English (Quick Install)](../README.md) · **English (Full Guide)** · [**简体中文（完整技术指南）**](GUIDE.zh-CN.md) · [**UI & SSH Showcase**](SHOWCASE.md)  
 > **Localized Covers**: [简体中文](i18n/README.zh-CN.md) · [繁體中文](i18n/README.zh-TW.md) · [Other Languages](../README.md)  
@@ -28,8 +28,8 @@ bash <(curl -Ls https://raw.githubusercontent.com/AUTCP/Umbramux/main/install.sh
 
 **Install Different Versions, Editions, or Uninstall:**
 ```bash
-# Install a specific release version tag (e.g. v0.9.7)
-UMBRAMUX_VERSION=v0.9.7 bash <(curl -Ls https://raw.githubusercontent.com/AUTCP/Umbramux/main/install.sh)
+# Install a specific release version tag (e.g. v1.0.0)
+UMBRAMUX_VERSION=v1.0.0 bash <(curl -Ls https://raw.githubusercontent.com/AUTCP/Umbramux/main/install.sh)
 
 # Pure MPL-2.0 install (umbramux-ui + umbramux-core only, skip optional GPL-3.0 umbramux-features)
 UMBRAMUX_INSTALL_FEATURES=0 bash <(curl -Ls https://raw.githubusercontent.com/AUTCP/Umbramux/main/install.sh)
@@ -56,7 +56,7 @@ bash <(curl -Ls https://raw.githubusercontent.com/AUTCP/Umbramux/main/install.sh
 | **`umbramux-ui`** | Root `/` (`webui/`, `locales/`, `cli/`, `i18n/`, `cmd/`) | `/opt/umbramux/components/umbramux-ui` + `/opt/umbramux/bin/umbramux` | **MPL-2.0** ([`LICENSE`](../LICENSE)) | Modular Web UI deck (per-tab assets, 5-level fault-isolated localization engine with `src_hash` drift protection, Appearance & Theme Studio with 9 presets, dual-GPU Aether backdrop, custom gradient/wallpaper modes, and `?safe_ui=1`), interactive 9-category SSH console (`um-ui`), zero-dependency disaster rescue, unified CLI launcher (`umbramux`), and one-line installer (`install.sh`). |
 | **`umbramux-core`** | `umbramux-core/` ([`README.md`](../umbramux-core/README.md), [`OPERATIONS.md`](../umbramux-core/OPERATIONS.md)) | `/opt/umbramux/components/umbramux-core` | **MPL-2.0** ([`umbramux-core/LICENSE`](../umbramux-core/LICENSE)) | Host-native Go L4 outer port router `umbramux-portd` (`direct`/`mux`/`raw`, 1-to-1 domain locks, `*.`/`**.` wildcards) + control-plane daemon `umbramux-core` (Docker orchestration, 31 modules with independent Proxy vs. App/Runtime Standard/Full editions, kernel supplement & image mirror engine, `umbramux-app/v1` app store templates/fetcher/static Compose scanner, pure-Go Linux `/dev/ptmx` live PTY console, Core Studio schema-driven multi-core proxy builder across 5 Standard primary kernels, 5 single-protocol quick templates, puzzle web stacks, blank zero-`sshd` Linux sandboxes, standalone `umbramux-mid-nginx`, shared SAN/wildcard TLS center, RFC 6238 TOTP 2FA, per-identity monthly quotas, SSRF-safe on-demand locale downloader, `core/v1` declarative spec engine, and core API). |
 | **`umbramux-features`** | `umbramux-features/` | `/opt/umbramux/components/umbramux-features` | **GPL-3.0** ([`umbramux-features/LICENSE`](../umbramux-features/LICENSE)) | Optional companion toolkit `umbramux-features` (6-dimension exposure risk scorer & hardening inspired by RPRX & the XTLS community, TCP BBR tuning, Config Doctor, VPS Network Diagnostics `[80]`). `umbramux-core` runs 100% independently when this block is absent. |
-| **Shared Contract** | `pkg/contract/` | `/opt/umbramux/manifest.json` | **MPL-2.0** ([`pkg/contract/LICENSE`](../pkg/contract/LICENSE)) | Pure 3-part SemVer (`0.9.7`), separate 8-digit display build date (`20270101`), canonical path layout, 5-level fault-isolated locale engine (`18` scope versions + FNV-1a `src_hash`), two-tier 18-language + Level-2 99-slot custom library contract, SHA-256 verification, IPC, and component loader. |
+| **Shared Contract** | `pkg/contract/` | `/opt/umbramux/manifest.json` | **MPL-2.0** ([`pkg/contract/LICENSE`](../pkg/contract/LICENSE)) | Pure 3-part SemVer (`1.0.0`), separate 8-digit display build date (`20270101`), canonical path layout, 5-level fault-isolated locale engine (`18` scope versions + FNV-1a `src_hash`), two-tier 18-language + Level-2 99-slot custom library contract, SHA-256 verification, IPC, and component loader. |
 
 ## 3. Five-Level Fault-Isolated Multilingual System
 
@@ -80,7 +80,7 @@ Umbramux keeps compiled binaries lean by embedding Track 1 (**`en-US`**, **`zh-C
 # Quick shortcuts & component verification
 um-ui                        # Open interactive 9-category SSH TUI console
 umbramux info                # Print compact Web UI login card (URL / user / 2FA / RootKey mask)
-umbramux version             # Show unified v0.9.7 (20270101) 3-block manifest table
+umbramux version             # Show unified v1.0.0 (20270101) 3-block manifest table
 umbramux verify              # Verify manifest.json and SHA-256 hashes of all 3 blocks
 
 # 1. umbramux app — Instances, blank Linux sandboxes, zero-sshd shell, App Store templates & Compose scan
@@ -159,7 +159,7 @@ Umbramux maintains a single source tree whose public default `DefaultRepoSlug` i
 
 - **Build-Time Injection (`-ldflags`)**: `.github/workflows/release.yml`, `scripts/package.sh`, `scripts/build.ps1`, and `install.sh` automatically inject `${GITHUB_REPOSITORY}` or `UMBRAMUX_REPO` into `umbramux-core/config.DefaultRepoSlug`, compiled with `-trimpath -buildvcs=false -ldflags="-s -w"`.
 - **Runtime Switching (CLI + Web UI)**: Administrators can inspect or switch the active GitHub `owner/repo` slug via `umbramux sys setting repo <owner/repo|reset>` or Web UI **Settings → Panel Configuration** (`PUT /api/admin/panel-config`). Strict `owner/repo` validation and GitHub host pinning (`github.com` / `raw.githubusercontent.com`) remain enforced across announcements, locale downloads, and AI kickoff helpers.
-- **Automated Releases**: Pushing a pure 3-part SemVer tag (e.g. `v0.9.7`) triggers `.github/workflows/release.yml`, which runs `go vet ./...`, `go test -race ./...`, and `scripts/package.sh` to publish stripped archives across `linux/amd64`, `linux/arm64`, `linux/armv7`, `darwin/arm64`, and `windows/amd64`, along with standalone locale packs and `checksums.txt`.
+- **Automated Releases**: Pushing a pure 3-part SemVer tag (e.g. `v1.0.0`) triggers `.github/workflows/release.yml`, which runs `go vet ./...`, `go test -race ./...`, and `scripts/package.sh` to publish stripped archives across `linux/amd64`, `linux/arm64`, `linux/armv7`, `darwin/arm64`, and `windows/amd64`, along with standalone locale packs and `checksums.txt`.
 
 ## 6. Upstream Dependencies & Kernel Sources
 

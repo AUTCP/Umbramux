@@ -2,7 +2,7 @@ package contract
 
 import "fmt"
 
-const Master = "0.9.7"
+const Master = "1.0.0"
 
 const BuildDate = "20270101"
 

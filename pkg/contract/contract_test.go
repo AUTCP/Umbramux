@@ -13,8 +13,8 @@ import (
 )
 
 func TestVersionAndDatePolicy(t *testing.T) {
-	if Master != "0.9.7" {
-		t.Fatalf("expected Master=0.9.7, got %q", Master)
+	if Master != "1.0.0" {
+		t.Fatalf("expected Master=1.0.0, got %q", Master)
 	}
 	if !IsValidSemVer(Master) {
 		t.Fatalf("Master %q must be pure 3-part SemVer", Master)
@@ -22,7 +22,7 @@ func TestVersionAndDatePolicy(t *testing.T) {
 	if !IsValidBuildDate(BuildDate) || BuildDate != "20270101" {
 		t.Fatalf("BuildDate %q must be 8-digit YYYYMMDD", BuildDate)
 	}
-	if DisplayVersion() != "v0.9.7 (20270101)" {
+	if DisplayVersion() != "v1.0.0 (20270101)" {
 		t.Fatalf("unexpected DisplayVersion: %q", DisplayVersion())
 	}
 

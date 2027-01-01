@@ -4,7 +4,7 @@
     "name": "English (United States)",
     "dir": "ltr",
     "fallback": "en-US",
-    "pack_version": "0.9.7"
+    "pack_version": "1.0.0"
   },
   "scope_versions": {
     "cli_1x": 1,

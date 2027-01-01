@@ -1,6 +1,6 @@
-# `umbramux-core` — System Core Guide & Package Reference (`v0.9.7`)
+# `umbramux-core` — System Core Guide & Package Reference (`v1.0.0`)
 
-`umbramux-core` is the standalone, pure Go standard-library (zero third-party runtime dependencies) system core of the **Umbramux** modular platform (`v0.9.7` · `20270101`). It operates headlessly without `umbramux-ui` or `umbramux-features`, providing a host-native L4 port multiplexer, Docker orchestrator, Core Studio multi-core proxy builder, App & Runtime Center backend, TLS certificate store, SSRF-safe external locale downloader, local theme & wallpaper persistence, and authenticated control API daemon.
+`umbramux-core` is the standalone, pure Go standard-library (zero third-party runtime dependencies) system core of the **Umbramux** modular platform (`v1.0.0` · `20270101`). It operates headlessly without `umbramux-ui` or `umbramux-features`, providing a host-native L4 port multiplexer, Docker orchestrator, Core Studio multi-core proxy builder, App & Runtime Center backend, TLS certificate store, SSRF-safe external locale downloader, local theme & wallpaper persistence, and authenticated control API daemon.
 
 > **Documentation Policy**: Source files inside `umbramux-core/` intentionally contain zero narrative comments (only compiler/build directives). All architectural references, package boundaries, and operational procedures live in this guide, [`OPERATIONS.md`](OPERATIONS.md), and [`docs/`](docs/).
 

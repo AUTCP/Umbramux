@@ -1,81 +1,109 @@
-# Umbramux (`v0.6.4` · `20261229`)
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="../assets/brand/umbramux-readme-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="../assets/brand/umbramux-readme-light.svg">
+    <img alt="Umbramux" src="../assets/brand/umbramux-readme-dark.svg" width="420">
+  </picture>
+</p>
 
-> **Bahasa**: [English](../../README.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-TW.md) · [Русский](README.ru-RU.md) · [فارسی](README.fa-IR.md) · [العربية](README.ar-SA.md) · [Türkçe](README.tr-TR.md) · [日本語](README.ja-JP.md) · [한국어](README.ko-KR.md) · [Tiếng Việt](README.vi-VN.md) · [ภาษาไทย](README.th-TH.md) · [Bahasa Indonesia](README.id-ID.md) · **Bahasa Melayu** · [हिन्दी](README.hi-IN.md) · [Español (LatAm)](README.es-419.md) · [Português (BR)](README.pt-BR.md) · [Deutsch](README.de-DE.md) · [Français](README.fr-FR.md)
->
-> **Nota penyelenggaraan**: Dokumen ini disegerakkan pada versi `v0.6.4` (`20261229`). Sumber rujukan berwibawa ialah [`README.md`](../../README.md) dalam bahasa Inggeris; panduan terjemahan dikemas kini semasa keluaran utama (major release).
+# Umbramux (`v1.0.0` · `20270101`)
 
-**Umbramux** ialah platform modular yang dibina sepenuhnya menggunakan pustaka piawai Go (tanpa kebergantungan runtime pihak ketiga), menggabungkan penghala port L4 peringkat hos, pengorkestra proksi Docker, penyusun web stack dan dek kawalan monokrom.
+> **Dokumen Utama**: [English (Pemasangan Pantas)](../../README.md) · [**English (Panduan Penuh)**](../GUIDE.md) · [**简体中文（完整技术指南）**](../GUIDE.zh-CN.md) · [**Galeri UI & SSH**](../SHOWCASE.md)  
+> **Halaman Pelbagai Bahasa**: [**简体中文**](README.zh-CN.md) · [**繁體中文**](README.zh-TW.md) · [Русский](README.ru-RU.md) · [فارسی](README.fa-IR.md) · [العربية](README.ar-SA.md) · [Türkçe](README.tr-TR.md) · [日本語](README.ja-JP.md) · [한국어](README.ko-KR.md) · [Tiếng Việt](README.vi-VN.md) · [ภาษาไทย](README.th-TH.md) · [Bahasa Indonesia](README.id-ID.md) · **Bahasa Melayu** · [हिन्दी](README.hi-IN.md) · [Español (LatAm)](README.es-419.md) · [Português (BR)](README.pt-BR.md) · [Deutsch](README.de-DE.md) · [Français](README.fr-FR.md)  
+> *Nota: Panduan Teknikal Penuh hanya disediakan dalam bahasa Inggeris dan Cina Ringkas. Halaman ini ialah ringkasan berdasarkan `README.md`; untuk membaca dokumentasi penuh dalam Bahasa Melayu, sila gunakan ciri terjemahan pelayar anda pada [`docs/GUIDE.md`](../GUIDE.md).*
 
----
+> [!IMPORTANT]
+> **Baca Sebelum Memasang — Status Pembangunan & Pengumuman:** Umbramux masih aktif dipertingkatkan. Sila semak [**Pengumuman Rasmi (`notices/announcement.md`)**](../../notices/announcement.md) dan [**Status Pembangunan Semasa (`notices/dev-status.md`)**](../../notices/dev-status.md) sebelum pemasangan untuk menyemak perkembangan serta had yang diketahui.
 
-## 1. Seni Bina Tiga Blok (Three-Block Architecture)
+**Umbramux** ialah penghala port L4 hos modular, pengorkestra proksi berbilang teras, pusat aplikasi & masa jalan, serta papan pemuka Web UI monokrom — dibina sepenuhnya menggunakan **pustaka piawai Go** (sifar kebergantungan masa jalan Go pihak ketiga).
 
-| Komponen | Laluan | Lesen | Tanggungjawab Utama |
-|---|---|---|---|
-| **`umbramux-ui`** | Akar `/` (`webui/`, `locales/`, `cli/`, `i18n/`, `cmd/`) | **MPL-2.0** | Dek Web UI monokrom dwi-tema, konsol SSH interaktif 9 kategori (`um-ui`), alat pemulihan tanpa kebergantungan, CLI bersepadu (`umbramux`) dan skrip pemasangan satu baris (`install.sh`). |
-| **`umbramux-core`** | `umbramux-core/` | **MPL-2.0** | Penghala port L4 hos `umbramux-portd` (`direct`/`mux`/`raw`, kunci domain 1-ke-1) dan daemon teras `umbramux-core`: 31 modul (**Standard 13 / Full 18**), Gedung Aplikasi & pengimbas keselamatan statik CasaOS Compose, Linux sandbox kosong tanpa `sshd` dengan konsol PTY Go tulen, pembina proksi PassWall, pusat sijil TLS/ACME kongsi, 2FA TOTP, pengurusan Multi-VPS dan enjin spesifikasi pengisytiharan `core/v1`. |
-| **`umbramux-features`** | `umbramux-features/` | **GPL-3.0** *(Pilihan)* | Kit alat tambahan pilihan (penilai risiko RPRX 6 dimensi & pengukuhan, penalaan TCP BBR, Config Doctor, Diagnostik VPS `[80]`). `umbramux-core` beroperasi 100% secara kendiri tanpanya. |
-| **`pkg/contract`** | `pkg/contract/` | **MPL-2.0** | Lapisan kontrak kongsi: SemVer, pengesahan SHA-256 (`manifest.json`), protokol IPC dan enjin berbilang bahasa terasing 5 tahap. |
+<p align="center">
+  <a href="../SHOWCASE.md">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="../assets/screenshots/overview-en-dark.jpg">
+      <source media="(prefers-color-scheme: light)" srcset="../assets/screenshots/overview-en-light.jpg">
+      <img alt="Umbramux Web UI Overview" src="../assets/screenshots/overview-en-dark.jpg" width="100%">
+    </picture>
+  </a>
+</p>
 
----
+> *Lebih senang lihat terus hasil sebenar?* [**Galeri Penuh Web UI & Konsol SSH 9 Kategori (EN)**](../SHOWCASE.md) · [**简体中文图览**](../SHOWCASE.zh-CN.md) · [**繁體中文圖覽**](../SHOWCASE.zh-TW.md)
 
-## 2. Sistem Berbilang Bahasa Terasing Kerosakan 5 Tahap
+## Pemasangan Pantas (Linux VPS)
 
-- **18 bahasa piawai awam**: Bahasa `en-US` dan `zh-TW` terbina dalam binari, manakala 16 pek bahasa JSON luaran (`locales/*.json`) boleh dimuat turun atas permintaan terus dari Web UI atau CLI.
-- **Kawalan anti-hanyutan (`scope_versions` + `src_hash`)**: Menjejaki 18 skop `scope_versions` bersama cincangan FNV-1a `src_hash` bagi setiap kunci sumber — kunci lapuk atau tidak padan akan berundur secara selamat ke bahasa sandaran tanpa merosakkan antara muka.
-- **Pustaka Bahasa Tersuai Tahap 2**: Menyokong sehingga **99 pek bahasa tersuai** mengikut turutan A–Z, lengkap dengan templat rujukan `custom.json` dan imbasan semula folder secara langsung.
-- **Pemasangan luar talian**: Pelayan tanpa akses internet boleh memuatkan himpunan pek bahasa menerusi pemboleh ubah persekitaran `UMBRAMUX_LOCALE_BUNDLE`.
+Jalankan dalam sesi SSH `root` pada Ubuntu, Debian, CentOS, Rocky atau Alpine Linux. Pemasang akan mengesahkan Docker Engine + Compose v2, memuat turun arkib mengikut seni bina (atau menyusun daripada sumber), mengesahkan SHA-256, memulakan `umbramux-portd` + `umbramux-core` dan memaparkan kad log masuk.
 
----
-
-## 3. Pemasangan Satu Baris pada Linux VPS
-
-Jalankan sebagai `root` pada Ubuntu, Debian, CentOS, Rocky atau Alpine Linux (menyemak Docker Engine + Compose v2 dan hasil tambah semak SHA-256 secara automatik):
-
-**Repositori Awam (Public):**
+**Keluaran Piawai Terkini (Disyorkan — Semua 3 Komponen):**
 ```bash
 bash <(curl -Ls https://raw.githubusercontent.com/AUTCP/Umbramux/main/install.sh)
 ```
 
-**Repositori Peribadi (Private dengan `GITHUB_TOKEN`):**
+**Pasang Versi Tertentu, Edisi atau Nyahpasang:**
 ```bash
-export GITHUB_TOKEN="github_pat_YOUR_TOKEN"
-curl -fsSL -H "Authorization: Bearer $GITHUB_TOKEN" \
-  https://raw.githubusercontent.com/AUTCP/Umbramux/main/install.sh | bash
-unset GITHUB_TOKEN
+# Pasang tag keluaran tertentu (cth. v1.0.0)
+UMBRAMUX_VERSION=v1.0.0 bash <(curl -Ls https://raw.githubusercontent.com/AUTCP/Umbramux/main/install.sh)
+
+# Pemasangan MPL-2.0 tulen (hanya umbramux-ui + umbramux-core, langkau pakej GPL-3.0 pilihan)
+UMBRAMUX_INSTALL_FEATURES=0 bash <(curl -Ls https://raw.githubusercontent.com/AUTCP/Umbramux/main/install.sh)
+
+# Prapilih bahasa pemasang & UI (cth. ms-MY)
+UMBRAMUX_LANG=ms-MY bash <(curl -Ls https://raw.githubusercontent.com/AUTCP/Umbramux/main/install.sh)
+
+# Nyahpasang perkhidmatan (mengekalkan konfigurasi, sijil dan data kontena di /opt/umbramux)
+bash <(curl -Ls https://raw.githubusercontent.com/AUTCP/Umbramux/main/install.sh) uninstall
 ```
 
-**Pemasangan Pek Bahasa Luar Talian (`UMBRAMUX_LOCALE_BUNDLE`):**
-```bash
-UMBRAMUX_LOCALE_BUNDLE=/path/to/umbramux-locales-all.tar.gz \
-  bash <(curl -Ls https://raw.githubusercontent.com/AUTCP/Umbramux/main/install.sh)
-```
+**Pintasan Harian:** `um-ui` (konsol SSH interaktif) · `umbramux info` (kad log masuk) · `umbramux verify` (semakan SHA-256) · `umbramux rescue` (pemulihan tanpa kebergantungan).
 
-> Tetapkan `UMBRAMUX_INSTALL_FEATURES=0` jika anda ingin melangkau pemasangan komponen pilihan `umbramux-features`.
+## Seni Bina & Laluan Utama
 
----
+Umbramux dibahagikan kepada tiga blok bebas yang dihubungkan oleh `pkg/contract` melalui Unix Socket IPC yang disahkan:
 
-## 4. Rujukan Pantas CLI Teras & Indeks Dokumentasi Rasmi (Inggeris)
+| Blok | Laluan Repositori | Lesen |
+|---|---|---|
+| **`umbramux-ui`** | Akar `/` (`webui/`, `locales/`, `cli/`, `cmd/`) | **MPL-2.0** |
+| **`umbramux-core`** | `umbramux-core/` (`portd`, Docker, TLS, API) | **MPL-2.0** |
+| **`umbramux-features`** | `umbramux-features/` (BBR & diagnostik pilihan) | **GPL-3.0** |
+| **`pkg/contract`** | `pkg/contract/` (SemVer, IPC, skema i18n dikongsi) | **MPL-2.0** |
 
-```bash
-um-ui                        # Buka konsol SSH TUI interaktif 9 kategori
-umbramux info                # Papar kad log masuk ringkas Web UI (URL / User / 2FA)
-umbramux version             # Papar jadual versi & manifest v0.6.4 (20261229)
-umbramux verify              # Sahkan manifest.json dan cincangan SHA-256 ketiga-tiga blok
-umbramux app ls              # Senaraikan kontena, aplikasi & Linux sandbox tanpa sshd
-umbramux site catalog        # Lihat katalog 31 modul & pembantu tambahan kernel
-umbramux port matrix         # Papar matriks port L4 (direct/mux/raw) & peraturan SNI
-umbramux node kernels        # Senaraikan kernel proksi & pembina PassWall
-umbramux cert list           # Senaraikan sijil dalam gedung TLS/ACME kongsi
-umbramux config export       # Eksport spesifikasi pengisytiharan core/v1
-umbramux diag score          # Nilai skor risiko RPRX (jika umbramux-features dipasang)
-umbramux rescue              # Peta laluan fail cakera & panduan pemulihan manual
-```
+**Susun Atur VPS**: `/opt/umbramux/bin/umbramux` · `/opt/umbramux/components/{umbramux-ui,umbramux-core,umbramux-features}` · `/opt/umbramux/manifest.json`
 
-### Indeks Dokumentasi Rasmi Bahasa Inggeris
-- **Panduan Utama & Gambaran Keseluruhan**: [`README.md`](../../README.md)
-- **Peta Repositori & Modul**: [`REPO_MAP.md`](../../REPO_MAP.md)
-- **Panduan Teras `umbramux-core`**: [`umbramux-core/README.md`](../../umbramux-core/README.md)
-- **Manual Operasi & Penyelenggaraan Pengeluaran**: [`umbramux-core/OPERATIONS.md`](../../umbramux-core/OPERATIONS.md)
-- **Tadbir Urus & Dasar Versi**: [`GOVERNANCE.md`](../../GOVERNANCE.md)
-- **Sejarah Keluaran**: [`CHANGELOG.md`](../../CHANGELOG.md)
+## Kebergantungan Hulu & Sumber Kernel
+
+Umbramux disusun dengan **sifar kebergantungan Go luaran** dan mengurus kontena sumber terbuka melalui **Docker Engine + Compose v2**, **Linux systemd/OpenRC** dan **ACME TLS**.
+
+**Kernel Proksi — Edisi Standard (5 Teras Utama):**
+- **Xray-core** (`ghcr.io/xtls/xray-core`) — [github.com/XTLS/Xray-core](https://github.com/XTLS/Xray-core)
+- **Sing-box** (`ghcr.io/sagernet/sing-box`) — [github.com/SagerNet/sing-box](https://github.com/SagerNet/sing-box)
+- **Hysteria 2** (`tobyxdd/hysteria`) — [github.com/apernet/hysteria](https://github.com/apernet/hysteria)
+- **NaiveProxy** (`tinyserve/naiveproxy`) — [github.com/klzgrad/naiveproxy](https://github.com/klzgrad/naiveproxy)
+- **WireGuard** (`lscr.io/linuxserver/wireguard`) — [wireguard.com](https://www.wireguard.com/)
+
+**Kernel Proksi & Legasi — Tambahan Edisi Full:**
+- **Mihomo / Clash Meta** (`metacubex/mihomo`) — [github.com/MetaCubeX/mihomo](https://github.com/MetaCubeX/mihomo)
+- **TUIC v5** (`itsusinn/tuic-server`) — [github.com/EAimTY/tuic](https://github.com/EAimTY/tuic)
+- **Shadowsocks-Rust** (`ghcr.io/shadowsocks/ssserver-rust`) — [github.com/shadowsocks/shadowsocks-rust](https://github.com/shadowsocks/shadowsocks-rust)
+- **OpenVPN Server** (`hwdsl2/openvpn-server`) — [openvpn.net](https://openvpn.net/)
+- **V2Ray-core v4 / v5** (`v2fly/v2fly-core`) — [github.com/v2fly/v2ray-core](https://github.com/v2fly/v2ray-core)
+- **Cabang Legasi Xray-core** (`ghcr.io/xtls/xray-core:26.3.27`, `teddysun/xray:1.8.24`) — [github.com/XTLS/Xray-core](https://github.com/XTLS/Xray-core)
+
+**Web, Masa Jalan, Pangkalan Data & App Store Terbina Dalam:**
+- **Standard**: [Nginx](https://nginx.org/), [Caddy](https://caddyserver.com/), [Python](https://www.python.org/), [Go](https://go.dev/), [Node.js](https://nodejs.org/), [GNU Bash](https://www.gnu.org/software/bash/), [Redis](https://redis.io/), serta templat [OpenSpeedTest](https://openspeedtest.com), [FileBrowser](https://filebrowser.org), [Uptime Kuma](https://uptime.kuma.pet), [vlmcsd](https://github.com/Wind4/vlmcsd) dan [Halo CMS](https://www.halo.run).
+- **Full**: [HAProxy](https://www.haproxy.org/), [Apache HTTP Server](https://httpd.apache.org/), [GCC / C++](https://gcc.gnu.org/), [PHP](https://www.php.net/), [Rust](https://www.rust-lang.org/), [MySQL](https://www.mysql.com/), [MariaDB](https://mariadb.org/), [PostgreSQL](https://www.postgresql.org/), [WordPress](https://wordpress.org/) dan [Alpine Linux](https://www.alpinelinux.org/).
+
+## Derma & Komitmen Sumber Terbuka
+
+Setiap projek di bawah **Project AU** akan kekal **percuma dan sumber terbuka**, tanpa pelan berbayar atau sekatan bayaran.
+
+Secara jujurnya, mengekalkan pelayan ujian dan kos token AI memerlukan sumber sebenar bagi pembangun bebas. Namun mengurus saluran derma buat masa ini lebih menyusahkan, jadi **kami tidak akan membuka sebarang saluran derma sekurang-kurangnya sehingga repositori ini mencapai 1,000 bintang**.
+
+Jika Umbramux membantu anda, sila pertimbangkan untuk menderma terus kepada projek sumber terbuka hulu di atas — atau langgan perkhidmatan AI yang baik untuk diri sendiri.
+
+## Lesen
+
+- **`umbramux-ui` (akar), `umbramux-core/`, `pkg/contract/`**: [**MPL-2.0**](../../LICENSE) (serasi dengan GPL-3.0 Larger Works di bawah MPL-2.0 §3.3).
+- **`umbramux-features/` & `umbramux-aio`**: [**GPL-3.0**](../../umbramux-features/LICENSE). Tanpa `umbramux-features`, `umbramux-core` tetap beroperasi 100% secara berasingan.
+
+## Dokumentasi Lanjutan & Rujukan
+
+[English Full Guide](../GUIDE.md) · [简体中文完整技术指南](../GUIDE.zh-CN.md) · [UI & SSH Showcase](../SHOWCASE.md) · [Origin Story](../ORIGIN_STORY.md) · [Dev Logs](../dev-logs/README.md) · [Core Package Map](../../umbramux-core/README.md) · [Production Operations](../../umbramux-core/OPERATIONS.md) · [Ports & TLS](../../umbramux-core/docs/ports-and-tls.md) · [Security & IPC](../../umbramux-core/docs/security-and-ipc.md) · [Declarative Spec (`core/v1`)](../../umbramux-core/docs/spec-v1.md) · [Repository Map](../../REPO_MAP.md) · [Governance](../../GOVERNANCE.md) · [Changelog](../../CHANGELOG.md)

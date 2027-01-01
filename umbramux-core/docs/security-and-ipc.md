@@ -1,4 +1,4 @@
-# Security Isolation, Stealth Paths, SSRF Guards & Local IPC Guide (`v0.9.7`)
+# Security Isolation, Stealth Paths, SSRF Guards & Local IPC Guide (`v1.0.0`)
 
 Return to Core Overview: [`../README.md`](../README.md)
 

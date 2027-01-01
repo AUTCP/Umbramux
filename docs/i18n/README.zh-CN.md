@@ -6,7 +6,7 @@
   </picture>
 </p>
 
-# Umbramux（`v0.9.7` · `20270101`）
+# Umbramux（`v1.0.0` · `20270101`）
 
 > **核心文档**：[English 快速安装封面](../../README.md) · [English 完整技术指南](../GUIDE.md) · [**简体中文（完整技术指南）**](../GUIDE.zh-CN.md) · [**成品图览与 SSH 预览**](../SHOWCASE.zh-CN.md)  
 > **多语言精简封面**：**简体中文** · [**繁體中文**](README.zh-TW.md) · [Русский](README.ru-RU.md) · [فارسی](README.fa-IR.md) · [العربية](README.ar-SA.md) · [Türkçe](README.tr-TR.md) · [日本語](README.ja-JP.md) · [한국어](README.ko-KR.md) · [Tiếng Việt](README.vi-VN.md) · [ภาษาไทย](README.th-TH.md) · [Bahasa Indonesia](README.id-ID.md) · [Bahasa Melayu](README.ms-MY.md) · [हिन्दी](README.hi-IN.md) · [Español (LatAm)](README.es-419.md) · [Português (BR)](README.pt-BR.md) · [Deutsch](README.de-DE.md) · [Français](README.fr-FR.md)  
@@ -40,8 +40,8 @@ bash <(curl -Ls https://raw.githubusercontent.com/AUTCP/Umbramux/main/install.sh
 
 **安装不同版本、组件组合或卸载：**
 ```bash
-# 安装指定版本标签（例如 v0.9.7）
-UMBRAMUX_VERSION=v0.9.7 bash <(curl -Ls https://raw.githubusercontent.com/AUTCP/Umbramux/main/install.sh)
+# 安装指定版本标签（例如 v1.0.0）
+UMBRAMUX_VERSION=v1.0.0 bash <(curl -Ls https://raw.githubusercontent.com/AUTCP/Umbramux/main/install.sh)
 
 # 仅安装纯 MPL-2.0 组件（umbramux-ui + umbramux-core，跳过可选 GPL-3.0 诊断工具包）
 UMBRAMUX_INSTALL_FEATURES=0 bash <(curl -Ls https://raw.githubusercontent.com/AUTCP/Umbramux/main/install.sh)
@@ -106,4 +106,4 @@ Umbramux 本体编译**零第三方 Go 依赖**（纯 Go 标准库），通过 *
 
 ## 深层命令与进阶文档导航
 
-[简体中文完整技术指南](../GUIDE.zh-CN.md) · [English 完整技术指南](../GUIDE.md) · [核心模块包结构](../../umbramux-core/README.md) · [生产运维手册](../../umbramux-core/OPERATIONS.md) · [443 端口复用与 TLS 详解](../../umbramux-core/docs/ports-and-tls.md) · [安全模型与 IPC 隔离](../../umbramux-core/docs/security-and-ipc.md) · [声明式规范 (`core/v1`)](../../umbramux-core/docs/spec-v1.md) · [仓库索引](../../REPO_MAP.md) · [治理规范](../../GOVERNANCE.md) · [更新日志](../../CHANGELOG.md)
+[简体中文完整技术指南](../GUIDE.zh-CN.md) · [English 完整技术指南](../GUIDE.md) · [核心模块包结构](../../umbramux-core/README.md) · [生产运维手册](../../umbramux-core/OPERATIONS.md) · [443 端口复用与 TLS 详解](../../umbramux-core/docs/ports-and-tls.md) · [安全模型与 IPC 隔离](../../umbramux-core/docs/security-and-ipc.md) · [声明式规范 (`core/v1`)](../../umbramux-core/docs/spec-v1.md) · [仓库索引](../../REPO_MAP.md) · [治理规范](../../GOVERNANCE.md) · [项目缘起与演进](../ORIGIN_STORY.md) · [开发日志](../dev-logs/README.md) · [更新日志](../../CHANGELOG.md)

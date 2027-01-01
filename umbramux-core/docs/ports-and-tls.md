@@ -1,4 +1,4 @@
-# Outer Port Manager, Multi-Level Domain Routing & Shared TLS Guide (`v0.9.7`)
+# Outer Port Manager, Multi-Level Domain Routing & Shared TLS Guide (`v1.0.0`)
 
 Return to Core Overview: [`../README.md`](../README.md)
 

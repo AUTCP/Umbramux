@@ -6,7 +6,7 @@
   </picture>
 </p>
 
-# Umbramux 简体中文完整技术与运维指南（`v0.9.7` · `20270101`）
+# Umbramux 简体中文完整技术与运维指南（`v1.0.0` · `20270101`）
 
 > **核心文档**：[English 快速安装封面](../README.md) · [English 完整技术指南](GUIDE.md) · **简体中文（完整技术指南）** · [**成品图览与 SSH 预览**](SHOWCASE.zh-CN.md)  
 > **多语言精简封面**：[简体中文封面](i18n/README.zh-CN.md) · [繁體中文](i18n/README.zh-TW.md) · [其他语言列表](../README.md)  
@@ -28,8 +28,8 @@ bash <(curl -Ls https://raw.githubusercontent.com/AUTCP/Umbramux/main/install.sh
 
 **安装不同版本、组件组合或卸载：**
 ```bash
-# 安装指定发行版本标签（例如 v0.9.7）
-UMBRAMUX_VERSION=v0.9.7 bash <(curl -Ls https://raw.githubusercontent.com/AUTCP/Umbramux/main/install.sh)
+# 安装指定发行版本标签（例如 v1.0.0）
+UMBRAMUX_VERSION=v1.0.0 bash <(curl -Ls https://raw.githubusercontent.com/AUTCP/Umbramux/main/install.sh)
 
 # 仅安装纯 MPL-2.0 组件（umbramux-ui + umbramux-core，跳过可选 GPL-3.0 诊断工具包）
 UMBRAMUX_INSTALL_FEATURES=0 bash <(curl -Ls https://raw.githubusercontent.com/AUTCP/Umbramux/main/install.sh)
@@ -56,7 +56,7 @@ bash <(curl -Ls https://raw.githubusercontent.com/AUTCP/Umbramux/main/install.sh
 | **`umbramux-ui`** | 根目录 `/`（`webui/`、`locales/`、`cli/`、`i18n/`、`cmd/`） | `/opt/umbramux/components/umbramux-ui` + `/opt/umbramux/bin/umbramux` | **MPL-2.0**（[`LICENSE`](../LICENSE)） | 模块化 Web UI 面板（按分页拆分静态资源、5 级容错与 `src_hash` 防漂移多语言引擎、9 套主题与双 GPU Aether 背景、`?safe_ui=1` 安全模式）、9 大类交互式 SSH 控制台（`um-ui`）、零依赖灾难救援、统一核心启动器（`umbramux`）及一键安装脚本（`install.sh`）。 |
 | **`umbramux-core`** | `umbramux-core/`（[`README.md`](../umbramux-core/README.md)、[`OPERATIONS.md`](../umbramux-core/OPERATIONS.md)） | `/opt/umbramux/components/umbramux-core` | **MPL-2.0**（[`umbramux-core/LICENSE`](../umbramux-core/LICENSE)） | 宿主机原生 Go L4 表层端口路由器 `umbramux-portd`（`direct`/`mux`/`raw`、1 对 1 域名锁、`*.`/`**.` 通配符匹配）＋核心控制守护进程 `umbramux-core`：纯 Docker 编排、31 个模块（代理与运行环境独立区分标准版／全内核版）、内核按需补齐与镜像源引擎、`umbramux-app/v1` 应用商店模板与 Compose 静态安全扫描器、免 `sshd` 空白 Linux 沙盒与纯 Go `/dev/ptmx` 网页终端、Core Studio 五大标准主力代理内核构建器、独立 `umbramux-mid-nginx`、共享 SAN／通配符 TLS 证书中心、RFC 6238 TOTP 双因素认证、多 VPS 纳管及 `core/v1` 声明式配置引擎。 |
 | **`umbramux-features`** | `umbramux-features/` | `/opt/umbramux/components/umbramux-features` | **GPL-3.0**（[`umbramux-features/LICENSE`](../umbramux-features/LICENSE)） | 可选增强工具套件（受 RPRX 与 XTLS 社区启发的六维暴露风险评分与加固、TCP BBR 调优、Config Doctor、VPS 网络体检 `[80]`）。未安装本组件时，`umbramux-core` 仍可 100% 独立运行。 |
-| **共享契约层** | `pkg/contract/` | `/opt/umbramux/manifest.json` | **MPL-2.0**（[`pkg/contract/LICENSE`](../pkg/contract/LICENSE)） | 纯三段式语义化版本（`0.9.7`）、独立 8 位编译日期（`20270101`）、标准目录规范、5 级容错语言引擎（18 个模块作用域＋FNV-1a `src_hash`）、两层 18 语言＋99 槽位自定义语言库、SHA-256 校验、IPC 与组件加载器。 |
+| **共享契约层** | `pkg/contract/` | `/opt/umbramux/manifest.json` | **MPL-2.0**（[`pkg/contract/LICENSE`](../pkg/contract/LICENSE)） | 纯三段式语义化版本（`1.0.0`）、独立 8 位编译日期（`20270101`）、标准目录规范、5 级容错语言引擎（18 个模块作用域＋FNV-1a `src_hash`）、两层 18 语言＋99 槽位自定义语言库、SHA-256 校验、IPC 与组件加载器。 |
 
 ## 3. 五级容错多语言系统
 
@@ -80,7 +80,7 @@ bash <(curl -Ls https://raw.githubusercontent.com/AUTCP/Umbramux/main/install.sh
 # 日常快捷指令与组件完整性校验
 um-ui                        # 打开 9 大类交互式 SSH 终端菜单
 umbramux info                # 打印 Web UI 登录信息卡片（入口地址 / 账号 / 2FA / RootKey 掩码）
-umbramux version             # 查看 v0.9.7 (20270101) 三组件版本清单
+umbramux version             # 查看 v1.0.0 (20270101) 三组件版本清单
 umbramux verify              # 校验 manifest.json 与三大组件 SHA-256 哈希
 
 # 1. umbramux app — 容器实例、空白 Linux 沙盒、免 sshd 终端、应用商店与 Compose 安全扫描
@@ -159,7 +159,7 @@ Umbramux 采用单一源码树，公开默认仓库标识为 `AUTCP/Umbramux`，
 
 - **构建期 `-ldflags` 注入**：`.github/workflows/release.yml`、`scripts/package.sh`、`scripts/build.ps1` 与 `install.sh` 会自动将 `${GITHUB_REPOSITORY}` 或 `UMBRAMUX_REPO` 注入 `umbramux-core/config.DefaultRepoSlug`，并统一启用 `-trimpath -buildvcs=false -ldflags="-s -w"`。
 - **运行期热切换（CLI + Web UI）**：管理员可通过 `umbramux sys setting repo <owner/repo|reset>` 或 Web UI「设置 → 面板配置」切换生效的 GitHub 仓库标识；公告拉取、按需语言包下载与 AI 辅助提示词均统一受严格的 `owner/repo` 格式与 GitHub 域名白名单保护。
-- **自动化发布**：推送纯三段式 SemVer 标签（如 `v0.9.7`）会触发 `.github/workflows/release.yml`，自动执行 `go vet`、`go test -race` 并打包 `linux/amd64`、`linux/arm64`、`linux/armv7`、`darwin/arm64`、`windows/amd64` 五平台组件归档、独立语言包及 `checksums.txt`。
+- **自动化发布**：推送纯三段式 SemVer 标签（如 `v1.0.0`）会触发 `.github/workflows/release.yml`，自动执行 `go vet`、`go test -race` 并打包 `linux/amd64`、`linux/arm64`、`linux/armv7`、`darwin/arm64`、`windows/amd64` 五平台组件归档、独立语言包及 `checksums.txt`。
 
 ## 6. 上游软件依赖与标准／全内核版软件来源
 

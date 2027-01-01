@@ -1,88 +1,76 @@
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="../assets/brand/umbramux-readme-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="../assets/brand/umbramux-readme-light.svg">
+    <img alt="Umbramux" src="../assets/brand/umbramux-readme-dark.svg" width="420">
+  </picture>
+</p>
+
 <div dir="rtl">
 
-# Umbramux (`v0.6.4`)
+# Umbramux (`v1.0.0` · `20270101`)
 
-> **הערת תחזוקה**: מסמך זה מסונכרן לגרסה `v0.6.4` ושמור כמגילה פעילה ונסתרת (אינו מופיע בסרגל הלשונות הגלוי בחזית). הסמכות הרשמית והמעודכנת ביותר של מיזם Umbramux היא המסמך האנגלי הראשי [`README.md`](../../README.md).
+> **סִפְרֵי הַיְּסוֹד**: [English (Quick Install)](../../README.md) · [**English (Full Guide)**](../GUIDE.md) · [**简体中文（完整技术指南）**](../GUIDE.zh-CN.md) · [**UI & SSH Showcase**](../SHOWCASE.md)  
+> *הערת תחזוקה (נוסד ב-v0.6.4): הַמַּדְרִיךְ הַמָּלֵא נִכְתַּב בְּאַנְגְּלִית וּבְסִינִית פְּשׁוּטָה בִּלְבַד. עַמּוּד זֶה הוּא מְבוֹא מְקֻצָּר עַל פִּי `README.md`; לִקְרִיאַת הַסֵּפֶר הַמָּלֵא הִשְׁתַּמֵּשׁ בְּתַרְגּוּם הַדַּפְדְּפָן עַל [`docs/GUIDE.md`](../GUIDE.md).*
 
-**Umbramux** היא מערכת מודולרית הכתובה כולה בספרייה התקנית של שפת Go (ללא תלות חיצונית בזמן ריצה), המאחדת נתב שערים L4 ברמת המארח, מנהל שליחי פרוקסי וכלי Docker, מרכיב מערכות רשת ולוח משמרת מונוכרומטי בשלוש חטיבות עצמאיות.
+> [!IMPORTANT]
+> **קְרָא טֶרֶם הַתְקָנָה — מַצַּב הַמְּלָאכָה וְהוֹדָעוֹת:** מְלֶאכֶת Umbramux עוֹדֶנָּה מִתְקַדֶּמֶת. עַיֵּן נָא בְּ[**הוֹדָעוֹת רִשְׁמִיּוֹת (`notices/announcement.md`)**](../../notices/announcement.md) וּבְ[**מַצַּב הַפִּתּוּחַ (`notices/dev-status.md`)**](../../notices/dev-status.md) טֶרֶם הַתְקָנָה.
 
----
+**Umbramux** הוּא מְנַתֵּב שַׁעֲרֵי L4 מוֹדוּלָרִי, מְנַהֵל שְׁלִיחוּת רַב-לִבּוֹת, מֶרְכַּז יִשּׂוּמִים וְלוּחַ בַּקָּרָה שָׁחוֹר-לָבָן — בָּנוּי אַךְ וְרַק עַל **סִפְרִיַּת הַיְּסוֹד שֶׁל Go** (לְלֹא תְּלוּת חִיצוֹנִית).
 
-## א. מתכונת שלוש החטיבות ומבנה המאגר
+</div>
 
-| מזהה חטיבה | נתיב במאגר | נתיב התקנה ב-VPS | רישיון | רכיבים ותפקידים |
-|---|---|---|---|---|
-| **`umbramux-ui`** | שורש `/` (`webui/`, `locales/`, `cli/`, `i18n/`, `cmd/`) | `/opt/umbramux/components/umbramux-ui` + `/opt/umbramux/bin/umbramux` | **MPL-2.0** | לוח Web UI מונוכרומטי דו-מראה בתמיכת RTL מלאה, חבילות לשון חיצוניות `locales/*.json` עם משמר חמש מדרגות ו-`src_hash`, מסוף SSH אינטראקטיבי בעל תשע מחלקות (`um-ui`), כלי הצלה עצמאי ללא תלות (`umbramux rescue`) וסקריפט התקנה בשורה אחת (`install.sh`). |
-| **`umbramux-core`** | `umbramux-core/` | `/opt/umbramux/components/umbramux-core` | **MPL-2.0** | נתב השערים החיצוניים L4 המקומי `umbramux-portd` (`direct`/`mux`/`raw`, נעילת תחום 1-ל-1, תחומים כלליים `*.`/`**.`) ושירות הליבה `umbramux-core` (תזמור Docker, 31 יחידות [Standard 13 / Full 18], השלמת גרעין ומראת צלמים, אוצר `umbramux-app/v1` עם סורק אבטחה סטטי ל-CasaOS Compose, מסוף PTY טהור ב-Go, בונה שליח PassWall, 5 תבניות מהירות, ערי מקלט Linux ללא `sshd`, שרת `mid-nginx`, בית תעודות TLS/ACME, קצבות חודשיות, מפרט הצהרתי `core/v1` ו-API). |
-| **`umbramux-features`** | `umbramux-features/` | `/opt/umbramux/components/umbramux-features` | **GPL-3.0** | חטיבת עזר רשות הכוללת ניקוד חשיפה RPRX בשישה ממדים וכלי חיזוק, כוונון TCP BBR, רופא תכונות Config Doctor ובחינת רשת VPS `[80]`. הליבה `umbramux-core` פועלת בעצמאות מלאה גם בלעדיה. |
-| **חוזה משותף (`pkg/contract`)** | `pkg/contract/` | `/opt/umbramux/manifest.json` | **MPL-2.0** | גרסת SemVer משולשת (`0.6.4`), מפת נתיבים תקנית, מנוע לשונות בעל חמש מדרגות בידוד תקלות, אימות SHA-256, תקשורת Unix Socket IPC וטוען חטיבות. |
+<p align="center">
+  <a href="../SHOWCASE.md">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="../assets/screenshots/overview-en-dark.jpg">
+      <source media="(prefers-color-scheme: light)" srcset="../assets/screenshots/overview-en-light.jpg">
+      <img alt="Umbramux Web UI Overview" src="../assets/screenshots/overview-en-dark.jpg" width="100%">
+    </picture>
+  </a>
+</p>
 
----
+<div dir="rtl">
 
-## ב. מערכת הלשונות בחמש מדרגות בידוד תקלות (RTL + בידוד טכני LTR)
+> *רְאֵה אֶת מַעֲשֵׂה הַיָּדַיִם בְּעֵינֶיךָ:* [**תַּצּוּגַת Web UI וְלוּחַ SSH בְּתֵשַׁע מַחְלָקוֹת (EN)**](../SHOWCASE.md) · [**简体中文图览**](../SHOWCASE.zh-CN.md) · [**繁體中文圖覽**](../SHOWCASE.zh-TW.md)
 
-- **משמר לשונות בעל חמש מדרגות (`5-Level Locale Guard`)**: כל ערך תרגום נבחן בגיבוב FNV-1a (`src_hash`), בהתאמה קפדנית של שומרי מקום (`%s`, `%d`, `{var}`, `$1`) ובטבלת 18 גרסאות תחום (`scope_versions`), כך שכל סטייה בחבילה חיצונית או מותאמת מחזירה אך ורק את המפתח או התחום הפגום אל `en-US` בלא להפיל את הלוח או את ה-CLI.
-- **ממשק RTL ובידוד מונחים טכניים ב-LTR**: במצב ימין-לשמאל (`hbo`, `fa-IR`, `ar-SA`) כיוון הקריאה והפריסה הם RTL מלא, ואילו נתיבים, פקודות מעטפת, כתובות IP, שמות SNI, קטעי JSON ומונחי ליבה (`VLESS`, `REALITY`, `Hysteria 2`, `WireGuard`, `PassWall`, `mid-nginx`, `core/v1`) נשמרים בבידוד LTR נקי; ובמסוף SSH מוצגים קווים פתוחים בלא מסגרת סגורה מימין.
-- **אוצר לשונות מותאם מדרגה 2 (`Custom Language Library [Level 2]`)**: מתוך תפריט `[20]` או חקות הלשון בלוח הרשת ניתן לכתוב את תבנית הייחוס `en-US` אל `custom.json` ולהניח קובצי לשון אישיים תחת `custom/*.json` לטעינה מחדש תחת הגנת המשמר בלא לגעת בליבה.
+## הַתְקָנָה מְהִירָה (Linux VPS)
 
----
-
-## ג. התקנה בשורה אחת על שרת Linux VPS
-
-הרץ פקודה זו בישיבת SSH של משתמש `root` (Ubuntu, Debian, CentOS, Rocky או Alpine Linux):
+הָרֵץ בְּשִׂיחַ SSH כְּ-`root` בְּ-Ubuntu, Debian, CentOS, Rocky אוֹ Alpine Linux:
 
 </div>
 
 ```bash
-# Public Repository
+# Standard latest release (all 3 components)
 bash <(curl -Ls https://raw.githubusercontent.com/AUTCP/Umbramux/main/install.sh)
 
-# Private Repository (with GITHUB_TOKEN)
-export GITHUB_TOKEN="github_pat_YOUR_TOKEN"
-curl -fsSL -H "Authorization: Bearer $GITHUB_TOKEN" \
-  https://raw.githubusercontent.com/AUTCP/Umbramux/main/install.sh | bash
-unset GITHUB_TOKEN
-
-# Offline locale packs bundle (air-gapped hosts)
-export UMBRAMUX_LOCALE_BUNDLE="/path/to/umbramux-locales-all.tar.gz"
-bash <(curl -Ls https://raw.githubusercontent.com/AUTCP/Umbramux/main/install.sh)
+# Pinned version / Pure MPL-2.0 / Preselect language / Uninstall
+UMBRAMUX_VERSION=v1.0.0 bash <(curl -Ls https://raw.githubusercontent.com/AUTCP/Umbramux/main/install.sh)
+UMBRAMUX_INSTALL_FEATURES=0 bash <(curl -Ls https://raw.githubusercontent.com/AUTCP/Umbramux/main/install.sh)
+UMBRAMUX_LANG=hbo bash <(curl -Ls https://raw.githubusercontent.com/AUTCP/Umbramux/main/install.sh)
+bash <(curl -Ls https://raw.githubusercontent.com/AUTCP/Umbramux/main/install.sh) uninstall
 ```
 
 <div dir="rtl">
 
-משתני סביבה שימושיים בעת ההתקנה:
-- `UMBRAMUX_INSTALL_FEATURES=0`: דלג על החטיבה הרשות `umbramux-features` (התקן רק `umbramux-ui` ו-`umbramux-core`).
-- `UMBRAMUX_ROLE=standalone|master|agent` ו-`UMBRAMUX_MASTER_ENDPOINT=https://...`: קביעת תפקיד Multi-VPS מראש.
-- `UMBRAMUX_SPEC_FILE=/path/to/core.json`: קיום אוטומטי של מפרט הצהרתי `core/v1` מיד לאחר ההתקנה.
-- `UMBRAMUX_LOCALE_BUNDLE=/path/to/umbramux-locales-all.tar.gz`: פריסת חבילות לשון חיצוניות בלא גישה מקוונת.
+## מִבְנֶה וּמַסְלוּלִים
 
----
+| חֵלֶק | מַסְלוּל | רִשָּׁיוֹן |
+|---|---|---|
+| **`umbramux-ui`** | שׁוֹרֶשׁ `/` (`webui/`, `locales/`, `cli/`, `cmd/`) | **MPL-2.0** |
+| **`umbramux-core`** | `umbramux-core/` (`portd`, Docker, TLS, API) | **MPL-2.0** |
+| **`umbramux-features`** | `umbramux-features/` (BBR וּבְדִיקוֹת רְשׁוּת) | **GPL-3.0** |
+| **`pkg/contract`** | `pkg/contract/` (SemVer, IPC, i18n) | **MPL-2.0** |
 
-## ד. תקציר פקודות CLI ומפתח המסמכים הרשמיים
+## תְּרוּמוֹת וְרִשָּׁיוֹן
 
-</div>
+כָּל מִפְעֲלֵי **Project AU** חִנָּם וּפְתוּחֵי-מָקוֹר לְעוֹלָם. לֹא יִפָּתַח שַׁעַר תְּרוּמוֹת טֶרֶם יַגִּיעַ הַמַּאֲגָר לְ-**1,000 כּוֹכָבִים**.
 
-```bash
-um-ui                        # Open interactive 9-category SSH TUI console
-umbramux info                # Print Web UI login card (URL / user / 2FA / RootKey mask)
-umbramux version             # Show unified v0.6.4 component manifest table
-umbramux verify              # Verify manifest.json and SHA-256 checksums of all 3 blocks
-umbramux port matrix         # Inspect outer L4 port router v3 (direct / mux / raw)
-umbramux node kernels        # List proxy kernels & PassWall builder targets
-umbramux cert list           # Inspect shared TLS / ACME certificate store
-umbramux config export       # Export declarative core/v1 specification
-umbramux diag score          # Run RPRX 6-dimension exposure assessment
-umbramux rescue              # Zero-dependency disk path map and manual recovery guide
-```
+- **`umbramux-ui`, `umbramux-core/`, `pkg/contract/`**: [**MPL-2.0**](../../LICENSE)
+- **`umbramux-features/` & `umbramux-aio`**: [**GPL-3.0**](../../umbramux-features/LICENSE)
 
-<div dir="rtl">
-
-### מסמכים רשמיים (אנגלית)
-- תיעוד ראשי: [`README.md`](../../README.md)
-- מפת המאגר: [`REPO_MAP.md`](../../REPO_MAP.md)
-- מדריך הליבה: [`umbramux-core/README.md`](../../umbramux-core/README.md)
-- ספר התפעול והתחזוקה: [`umbramux-core/OPERATIONS.md`](../../umbramux-core/OPERATIONS.md)
-- ממשל וגרסאות: [`GOVERNANCE.md`](../../GOVERNANCE.md)
-- יומן שינויים: [`CHANGELOG.md`](../../CHANGELOG.md)
+## מִסְמָכִים נוֹסָפִים
 
 </div>
+
+[English Full Guide](../GUIDE.md) · [简体中文完整技术指南](../GUIDE.zh-CN.md) · [UI & SSH Showcase](../SHOWCASE.md) · [Origin Story](../ORIGIN_STORY.md) · [Dev Logs](../dev-logs/README.md) · [Core Package Map](../../umbramux-core/README.md) · [Production Operations](../../umbramux-core/OPERATIONS.md) · [Ports & TLS](../../umbramux-core/docs/ports-and-tls.md) · [Security & IPC](../../umbramux-core/docs/security-and-ipc.md) · [Declarative Spec (`core/v1`)](../../umbramux-core/docs/spec-v1.md) · [Repository Map](../../REPO_MAP.md) · [Governance](../../GOVERNANCE.md) · [Changelog](../../CHANGELOG.md)

@@ -95,9 +95,9 @@ prompt_fresh_install_preflight() {
             echo -e "  * Stagnate · compatible : External Track 2 pack frozen between major syncs, safely guarded. / 外置冻结语系，大版本重构时同步，平由防护机制兼容运行。" >/dev/tty
             echo -e "  * 5-Level Safety Guard  : File -> Surface -> 18 Scopes -> Per-Key -> FNV-1a src_hash drift check; zh-TW -> zh-CN -> en-US (ms-MY -> id-ID -> en-US). / 5 级防崩溃退格与原文哈希校验，缺包或漂移自动回退不白屏。" >/dev/tty
             echo -e "${CYAN}------------------------------------------------------------${PLAIN}" >/dev/tty
-            echo -e "   1. English (United States) (Renew : v0.9.7 · Root Language)" >/dev/tty
-            echo -e "   2. 简体中文（中国） (Renew : v0.9.7 · Plugin Follow · Latest)" >/dev/tty
-            echo -e "   3. 繁體中文（台灣） (Renew : v0.9.7 · Plugin Follow · Latest)" >/dev/tty
+            echo -e "   1. English (United States) (Renew : v1.0.0 · Root Language)" >/dev/tty
+            echo -e "   2. 简体中文（中国） (Renew : v1.0.0 · Plugin Follow · Latest)" >/dev/tty
+            echo -e "   3. 繁體中文（台灣） (Renew : v1.0.0 · Plugin Follow · Latest)" >/dev/tty
             echo -e "   4. Русский (Россия) (Renew : v0.9.6 · Stagnate · compatible)" >/dev/tty
             echo -e "   5. فارسی (ایران) [RTL] (Renew : v0.9.6 · Stagnate · compatible)" >/dev/tty
             echo -e "   6. العربية (السعودية) [RTL] (Renew : v0.9.6 · Stagnate · compatible)" >/dev/tty
@@ -283,7 +283,7 @@ resolve_version() {
     tag="$(gh_api_get "https://api.github.com/repos/${UMBRAMUX_REPO}/releases/latest" \
         | grep -oE '"tag_name":[[:space:]]*"[^"]+"' | head -n1 | cut -d'"' -f4 || true)"
     if [[ -z "${tag}" ]]; then
-        echo "v0.9.7"
+        echo "v1.0.0"
     else
         echo "${tag}"
     fi
@@ -434,7 +434,7 @@ ensure_custom_locale_slot() {
     "name": "Custom Template (en-US Reference)",
     "dir": "ltr",
     "fallback": "en-US",
-    "pack_version": "0.9.7"
+    "pack_version": "1.0.0"
   },
   "scope_versions": {
     "cli_core": 1,

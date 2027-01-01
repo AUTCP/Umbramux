@@ -1,81 +1,109 @@
-# Umbramux (`v0.6.4` · `20261229`)
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="../assets/brand/umbramux-readme-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="../assets/brand/umbramux-readme-light.svg">
+    <img alt="Umbramux" src="../assets/brand/umbramux-readme-dark.svg" width="420">
+  </picture>
+</p>
 
-> **भाषाएं**: [English](../../README.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-TW.md) · [Русский](README.ru-RU.md) · [فارسی](README.fa-IR.md) · [العربية](README.ar-SA.md) · [Türkçe](README.tr-TR.md) · [日本語](README.ja-JP.md) · [한국어](README.ko-KR.md) · [Tiếng Việt](README.vi-VN.md) · [ภาษาไทย](README.th-TH.md) · [Bahasa Indonesia](README.id-ID.md) · [Bahasa Melayu](README.ms-MY.md) · **हिन्दी** · [Español (LatAm)](README.es-419.md) · [Português (BR)](README.pt-BR.md) · [Deutsch](README.de-DE.md) · [Français](README.fr-FR.md)
->
-> **रखरखाव सूचना**: यह मार्गदर्शिका `v0.6.4` (`20261229`) पर सिंक की गई है। आधिकारिक और प्रामाणिक स्रोत अंग्रेज़ी [`README.md`](../../README.md) है; अनुवादित मार्गदर्शिकाएं मुख्य (major) रिलीज़ पर सिंक की जाती हैं।
+# Umbramux (`v1.0.0` · `20270101`)
 
-**Umbramux** पूरी तरह Go मानक लाइब्रेरी पर निर्मित (शून्य तृतीय-पक्ष रनटाइम निर्भरता वाला) एक मॉड्यूलर प्लेटफ़ॉर्म है, जो होस्ट-स्तरीय L4 Port राउटर, Docker Proxy ऑर्केस्ट्रेटर, Web Stack कंपोज़र और मोनोक्रोम नियंत्रण डेक को एक साथ जोड़ता है।
+> **मुख्य दस्तावेज़**: [English (त्वरित इंस्टॉलेशन)](../../README.md) · [**English (संपूर्ण गाइड)**](../GUIDE.md) · [**简体中文（完整技术指南）**](../GUIDE.zh-CN.md) · [**UI और SSH शोकेस**](../SHOWCASE.md)  
+> **बहुभाषी कवर**: [**简体中文**](README.zh-CN.md) · [**繁體中文**](README.zh-TW.md) · [Русский](README.ru-RU.md) · [فارسی](README.fa-IR.md) · [العربية](README.ar-SA.md) · [Türkçe](README.tr-TR.md) · [日本語](README.ja-JP.md) · [한국어](README.ko-KR.md) · [Tiếng Việt](README.vi-VN.md) · [ภาษาไทย](README.th-TH.md) · [Bahasa Indonesia](README.id-ID.md) · [Bahasa Melayu](README.ms-MY.md) · **हिन्दी** · [Español (LatAm)](README.es-419.md) · [Português (BR)](README.pt-BR.md) · [Deutsch](README.de-DE.md) · [Français](README.fr-FR.md)  
+> *नोट: संपूर्ण तकनीकी गाइड केवल अंग्रेज़ी और सरलीकृत चीनी में उपलब्ध है। यह पृष्ठ `README.md` पर आधारित संक्षिप्त कवर है; हिंदी में संपूर्ण तकनीकी दस्तावेज़ पढ़ने के लिए अपने ब्राउज़र के अंतर्निहित अनुवाद फ़ीचर का उपयोग [`docs/GUIDE.md`](../GUIDE.md) पर करें।*
 
----
+> [!IMPORTANT]
+> **इंस्टॉल करने से पहले पढ़ें — विकास स्थिति और घोषणाएँ:** Umbramux निरंतर विकसित हो रहा है। इंस्टॉल करने से पहले कृपया [**आधिकारिक घोषणाएँ (`notices/announcement.md`)**](../../notices/announcement.md) और [**वर्तमान विकास स्थिति (`notices/dev-status.md`)**](../../notices/dev-status.md) अवश्य देखें ताकि नवीनतम अपडेट और ज्ञात सीमाएँ स्पष्ट रहें।
 
-## 1. त्रि-ब्लॉक आर्किटेक्चर (Three-Block Architecture)
+**Umbramux** एक मॉड्यूलर होस्ट L4 पोर्ट राउटर, मल्टी-कोर प्रॉक्सी ऑर्केस्ट्रेटर, ऐप व रनटाइम सेंटर और मोनोक्रोम Web UI कंट्रोल पैनल है — जो पूरी तरह **Go स्टैंडर्ड लाइब्रेरी** पर बना है (शून्य बाहरी Go रनटाइम निर्भरताएँ)।
 
-| घटक | पथ | लाइसेंस | मुख्य जिम्मेदारियां |
-|---|---|---|---|
-| **`umbramux-ui`** | रूट `/` (`webui/`, `locales/`, `cli/`, `i18n/`, `cmd/`) | **MPL-2.0** | मोनोक्रोम दो-थीम Web UI डेक, 9-श्रेणी इंटरैक्टिव SSH कंसोल (`um-ui`), शून्य-निर्भरता रिकवरी टूल, एकीकृत CLI (`umbramux`) और एक-पंक्ति इंस्टॉलर (`install.sh`)। |
-| **`umbramux-core`** | `umbramux-core/` | **MPL-2.0** | होस्ट-नेटिव Go L4 राउटर `umbramux-portd` (`direct`/`mux`/`raw`, 1-से-1 डोमेन लॉक) और कोर डेमॉन `umbramux-core`: 31 मॉड्यूल (**Standard 13 / Full 18**), ऐप स्टोर व CasaOS स्टैटिक सुरक्षा स्कैनर, बिना `sshd` वाले खाली Linux Sandbox व प्योर-Go PTY कंसोल, PassWall Proxy बिल्डर, साझा TLS/ACME प्रमाणपत्र केंद्र, 2FA TOTP, मल्टी-VPS प्रबंधन और घोषणात्मक `core/v1` स्पेक इंजन। |
-| **`umbramux-features`** | `umbramux-features/` | **GPL-3.0** *(वैकल्पिक)* | वैकल्पिक सहायक टूलकिट (RPRX 6-आयामी जोखिम स्कोरर व सुदृढ़ीकरण, TCP BBR ट्यूनिंग, Config Doctor, VPS डायग्नोस्टिक्स `[80]`)। इसके बिना भी `umbramux-core` 100% स्वतंत्र रूप से चलता है। |
-| **`pkg/contract`** | `pkg/contract/` | **MPL-2.0** | साझा कॉन्ट्रैक्ट परत: SemVer संस्करण, SHA-256 सत्यापन (`manifest.json`), IPC प्रोटोकॉल और 5-स्तरीय त्रुटि-पृथक बहुभाषी इंजन। |
+<p align="center">
+  <a href="../SHOWCASE.md">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="../assets/screenshots/overview-en-dark.jpg">
+      <source media="(prefers-color-scheme: light)" srcset="../assets/screenshots/overview-en-light.jpg">
+      <img alt="Umbramux Web UI Overview" src="../assets/screenshots/overview-en-dark.jpg" width="100%">
+    </picture>
+  </a>
+</p>
 
----
+> *टेक्स्ट से अंदाज़ा नहीं लग रहा? तैयार उत्पाद सीधे देखें:* [**संपूर्ण Web UI और 9-श्रेणी SSH कंसोल शोकेस (EN)**](../SHOWCASE.md) · [**简体中文图览**](../SHOWCASE.zh-CN.md) · [**繁體中文圖覽**](../SHOWCASE.zh-TW.md)
 
-## 2. 5-स्तरीय त्रुटि-पृथक बहुभाषी प्रणाली
+## त्वरित इंस्टॉलेशन (Linux VPS)
 
-- **18 मानक सार्वजनिक भाषाएं**: बाइनरी में `en-US` और `zh-TW` अंतर्निहित हैं, जबकि 16 बाहरी JSON भाषा पैक (`locales/*.json`) Web UI या CLI से आवश्यकतानुसार डाउनलोड किए जा सकते हैं।
-- **एंटी-ड्रिफ्ट सुरक्षा (`scope_versions` + `src_hash`)**: 18 स्वतंत्र `scope_versions` स्कोप और प्रति-कुंजी FNV-1a `src_hash` जांच सुनिश्चित करती है कि पुरानी या असंगत कुंजियां UI को तोड़े बिना सुरक्षित फ़ॉलबैक पर लौट आएं।
-- **स्तर-2 कस्टम भाषा लाइब्रेरी**: A–Z क्रम में **99 तक कस्टम भाषा पैक** समर्थित हैं, जिनमें `custom.json` संदर्भ टेम्प्लेट निर्यात और लाइव फ़ोल्डर रीस्कैन शामिल हैं।
-- **ऑफ़लाइन परिनियोजन**: इंटरनेट-रहित (air-gapped) सर्वर पर `UMBRAMUX_LOCALE_BUNDLE` वेरिएबल द्वारा सभी भाषा पैक ऑफ़लाइन इंस्टॉल किए जा सकते हैं।
+Ubuntu, Debian, CentOS, Rocky या Alpine Linux के `root` SSH सत्र में चलाएँ। इंस्टॉलर Docker Engine + Compose v2 की जाँच, आर्किटेक्चर-मिलान पैकेज डाउनलोड (या सोर्स बिल्ड), SHA-256 सत्यापन, `umbramux-portd` + `umbramux-core` प्रारंभ और लॉगिन कार्ड प्रिंट करना स्वचालित करता है।
 
----
-
-## 3. Linux VPS पर एक-पंक्ति इंस्टॉलेशन
-
-Ubuntu, Debian, CentOS, Rocky या Alpine Linux पर `root` SSH सत्र में चलाएं (Docker Engine + Compose v2 और SHA-256 चेकसम स्वतः सत्यापित होते हैं):
-
-**सार्वजनिक रिपॉज़िटरी (Public):**
+**मानक नवीनतम रिलीज़ (अनुशंसित — सभी 3 घटक):**
 ```bash
 bash <(curl -Ls https://raw.githubusercontent.com/AUTCP/Umbramux/main/install.sh)
 ```
 
-**निजी रिपॉज़िटरी (`GITHUB_TOKEN` के साथ):**
+**विशेष संस्करण, एडिशन या अनइंस्टॉल:**
 ```bash
-export GITHUB_TOKEN="github_pat_YOUR_TOKEN"
-curl -fsSL -H "Authorization: Bearer $GITHUB_TOKEN" \
-  https://raw.githubusercontent.com/AUTCP/Umbramux/main/install.sh | bash
-unset GITHUB_TOKEN
+# विशिष्ट रिलीज़ टैग इंस्टॉल करें (उदा. v1.0.0)
+UMBRAMUX_VERSION=v1.0.0 bash <(curl -Ls https://raw.githubusercontent.com/AUTCP/Umbramux/main/install.sh)
+
+# शुद्ध MPL-2.0 इंस्टॉल (केवल umbramux-ui + umbramux-core, वैकल्पिक GPL-3.0 पैक छोड़कर)
+UMBRAMUX_INSTALL_FEATURES=0 bash <(curl -Ls https://raw.githubusercontent.com/AUTCP/Umbramux/main/install.sh)
+
+# भाषा पहले से चुनें (उदा. hi-IN)
+UMBRAMUX_LANG=hi-IN bash <(curl -Ls https://raw.githubusercontent.com/AUTCP/Umbramux/main/install.sh)
+
+# सेवाएँ हटाएँ (/opt/umbramux में कॉन्फ़िग, प्रमाणपत्र और कंटेनर डेटा सुरक्षित रहते हैं)
+bash <(curl -Ls https://raw.githubusercontent.com/AUTCP/Umbramux/main/install.sh) uninstall
 ```
 
-**ऑफ़लाइन भाषा पैक इंस्टॉलेशन (`UMBRAMUX_LOCALE_BUNDLE`):**
-```bash
-UMBRAMUX_LOCALE_BUNDLE=/path/to/umbramux-locales-all.tar.gz \
-  bash <(curl -Ls https://raw.githubusercontent.com/AUTCP/Umbramux/main/install.sh)
-```
+**दैनिक शॉर्टकट:** `um-ui` (इंटरैक्टिव SSH कंसोल) · `umbramux info` (लॉगिन कार्ड) · `umbramux verify` (SHA-256 जाँच) · `umbramux rescue` (बिना निर्भरता आपातकालीन रिकवरी)।
 
-> वैकल्पिक `umbramux-features` घटक को छोड़ने के लिए `UMBRAMUX_INSTALL_FEATURES=0` सेट किया जा सकता है।
+## आर्किटेक्चर और मुख्य पथ
 
----
+Umbramux प्रमाणित Unix Socket IPC पर `pkg/contract` द्वारा जुड़े तीन स्वतंत्र ब्लॉकों में विभाजित है:
 
-## 4. कोर CLI त्वरित संदर्भ और आधिकारिक अंग्रेज़ी दस्तावेज़ सूची
+| ब्लॉक | रिपॉज़िटरी पथ | लाइसेंस |
+|---|---|---|
+| **`umbramux-ui`** | रूट `/` (`webui/`, `locales/`, `cli/`, `cmd/`) | **MPL-2.0** |
+| **`umbramux-core`** | `umbramux-core/` (`portd`, Docker, TLS, API) | **MPL-2.0** |
+| **`umbramux-features`** | `umbramux-features/` (वैकल्पिक BBR और निदान) | **GPL-3.0** |
+| **`pkg/contract`** | `pkg/contract/` (साझा SemVer, IPC, i18n स्कीमा) | **MPL-2.0** |
 
-```bash
-um-ui                        # 9-श्रेणी इंटरैक्टिव SSH TUI कंसोल खोलें
-umbramux info                # संक्षिप्त Web UI लॉगिन कार्ड प्रिंट करें (URL / User / 2FA)
-umbramux version             # एकीकृत v0.6.4 (20261229) manifest तालिका देखें
-umbramux verify              # तीनों ब्लॉक के manifest.json व SHA-256 हैश सत्यापित करें
-umbramux app ls              # Container, ऐप्स और बिना sshd वाले Linux Sandbox सूचीबद्ध करें
-umbramux site catalog        # 31 मॉड्यूल कैटलॉग और Kernel पूरक टूल देखें
-umbramux port matrix         # L4 Port मैट्रिक्स (direct/mux/raw) व SNI नियम देखें
-umbramux node kernels        # Proxy Kernel और PassWall बिल्डर विकल्प देखें
-umbramux cert list           # साझा TLS/ACME प्रमाणपत्र स्टोर की सूची देखें
-umbramux config export       # घोषणात्मक core/v1 स्पेक एक्सपोर्ट करें
-umbramux diag score          # RPRX जोखिम स्कोर जांचें (यदि umbramux-features इंस्टॉल हो)
-umbramux rescue              # डिस्क फ़ाइल पथ मानचित्र और मैनुअल रिकवरी गाइड
-```
+**VPS इंस्टॉल लेआउट**: `/opt/umbramux/bin/umbramux` · `/opt/umbramux/components/{umbramux-ui,umbramux-core,umbramux-features}` · `/opt/umbramux/manifest.json`
 
-### आधिकारिक अंग्रेज़ी दस्तावेज़ सूची
-- **मुख्य दस्तावेज़ और ओवरव्यू**: [`README.md`](../../README.md)
-- **रिपॉज़िटरी और मॉड्यूल मानचित्र**: [`REPO_MAP.md`](../../REPO_MAP.md)
-- **कोर मार्गदर्शिका `umbramux-core`**: [`umbramux-core/README.md`](../../umbramux-core/README.md)
-- **प्रोडक्शन संचालन और रखरखाव मैनुअल**: [`umbramux-core/OPERATIONS.md`](../../umbramux-core/OPERATIONS.md)
-- **गवर्नेंस और वर्ज़निंग नीति**: [`GOVERNANCE.md`](../../GOVERNANCE.md)
-- **रिलीज़ इतिहास**: [`CHANGELOG.md`](../../CHANGELOG.md)
+## अपस्ट्रीम निर्भरताएँ और कर्नेल स्रोत
+
+Umbramux स्वयं **शून्य बाहरी Go निर्भरताओं** के साथ कंपाइल होता है और **Docker Engine + Compose v2**, **Linux systemd/OpenRC**, तथा **ACME TLS** के माध्यम से ओपन-सोर्स कंटेनरों को संचालित करता है।
+
+**प्रॉक्सी कर्नेल — Standard संस्करण (5 प्रमुख कोर):**
+- **Xray-core** (`ghcr.io/xtls/xray-core`) — [github.com/XTLS/Xray-core](https://github.com/XTLS/Xray-core)
+- **Sing-box** (`ghcr.io/sagernet/sing-box`) — [github.com/SagerNet/sing-box](https://github.com/SagerNet/sing-box)
+- **Hysteria 2** (`tobyxdd/hysteria`) — [github.com/apernet/hysteria](https://github.com/apernet/hysteria)
+- **NaiveProxy** (`tinyserve/naiveproxy`) — [github.com/klzgrad/naiveproxy](https://github.com/klzgrad/naiveproxy)
+- **WireGuard** (`lscr.io/linuxserver/wireguard`) — [wireguard.com](https://www.wireguard.com/)
+
+**प्रॉक्सी और लिगेसी कर्नेल — Full संस्करण अतिरिक्त:**
+- **Mihomo / Clash Meta** (`metacubex/mihomo`) — [github.com/MetaCubeX/mihomo](https://github.com/MetaCubeX/mihomo)
+- **TUIC v5** (`itsusinn/tuic-server`) — [github.com/EAimTY/tuic](https://github.com/EAimTY/tuic)
+- **Shadowsocks-Rust** (`ghcr.io/shadowsocks/ssserver-rust`) — [github.com/shadowsocks/shadowsocks-rust](https://github.com/shadowsocks/shadowsocks-rust)
+- **OpenVPN Server** (`hwdsl2/openvpn-server`) — [openvpn.net](https://openvpn.net/)
+- **V2Ray-core v4 / v5** (`v2fly/v2fly-core`) — [github.com/v2fly/v2ray-core](https://github.com/v2fly/v2ray-core)
+- **Xray-core पुराने ट्रैक** (`ghcr.io/xtls/xray-core:26.3.27`, `teddysun/xray:1.8.24`) — [github.com/XTLS/Xray-core](https://github.com/XTLS/Xray-core)
+
+**वेब, रनटाइम, डेटाबेस और बिल्ट-इन ऐप स्टोर:**
+- **Standard**: [Nginx](https://nginx.org/), [Caddy](https://caddyserver.com/), [Python](https://www.python.org/), [Go](https://go.dev/), [Node.js](https://nodejs.org/), [GNU Bash](https://www.gnu.org/software/bash/), [Redis](https://redis.io/), साथ ही [OpenSpeedTest](https://openspeedtest.com), [FileBrowser](https://filebrowser.org), [Uptime Kuma](https://uptime.kuma.pet), [vlmcsd](https://github.com/Wind4/vlmcsd) और [Halo CMS](https://www.halo.run) टेम्पलेट।
+- **Full**: [HAProxy](https://www.haproxy.org/), [Apache HTTP Server](https://httpd.apache.org/), [GCC / C++](https://gcc.gnu.org/), [PHP](https://www.php.net/), [Rust](https://www.rust-lang.org/), [MySQL](https://www.mysql.com/), [MariaDB](https://mariadb.org/), [PostgreSQL](https://www.postgresql.org/), [WordPress](https://wordpress.org/) और [Alpine Linux](https://www.alpinelinux.org/)।
+
+## दान (Donations) और ओपन-सोर्स प्रतिबद्धता
+
+**Project AU** के अंतर्गत हर प्रोजेक्ट **निःशुल्क और ओपन-सोर्स** रहेगा, बिना किसी पेड टियर या पेवॉल के।
+
+ईमानदारी से कहें तो स्वतंत्र डेवलपर के लिए टेस्ट सर्वर और AI टोकन लागत में वास्तविक संसाधन लगते हैं। फिर भी इस समय दान चैनल चलाना लाभ से अधिक झंझट है, इसलिए **कम से कम 1,000 स्टार्स तक पहुँचने से पहले हम कोई दान चैनल नहीं खोलेंगे**।
+
+यदि Umbramux आपके लिए उपयोगी है, तो कृपया ऊपर सूचीबद्ध अपस्ट्रीम ओपन-सोर्स प्रोजेक्ट्स को सीधे समर्थन दें — या अपने लिए एक अच्छा AI सब्सक्रिप्शन लें।
+
+## लाइसेंस
+
+- **`umbramux-ui` (रूट), `umbramux-core/`, `pkg/contract/`**: [**MPL-2.0**](../../LICENSE) (MPL-2.0 §3.3 के तहत GPL-3.0 Larger Works के संगत)।
+- **`umbramux-features/` और `umbramux-aio`**: [**GPL-3.0**](../../umbramux-features/LICENSE)। `umbramux-features` के बिना भी `umbramux-core` 100% स्वतंत्र रूप से चलता है।
+
+## विस्तृत दस्तावेज़ और संदर्भ
+
+[English Full Guide](../GUIDE.md) · [简体中文完整技术指南](../GUIDE.zh-CN.md) · [UI & SSH Showcase](../SHOWCASE.md) · [Origin Story](../ORIGIN_STORY.md) · [Dev Logs](../dev-logs/README.md) · [Core Package Map](../../umbramux-core/README.md) · [Production Operations](../../umbramux-core/OPERATIONS.md) · [Ports & TLS](../../umbramux-core/docs/ports-and-tls.md) · [Security & IPC](../../umbramux-core/docs/security-and-ipc.md) · [Declarative Spec (`core/v1`)](../../umbramux-core/docs/spec-v1.md) · [Repository Map](../../REPO_MAP.md) · [Governance](../../GOVERNANCE.md) · [Changelog](../../CHANGELOG.md)

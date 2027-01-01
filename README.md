@@ -6,7 +6,7 @@
   </picture>
 </p>
 
-# Umbramux (`v0.9.7` · `20270101`)
+# Umbramux (`v1.0.0` · `20270101`)
 
 > **Primary Docs**: **English (Quick Install)** · [**English (Full Guide)**](docs/GUIDE.md) · [**简体中文（完整技术指南）**](docs/GUIDE.zh-CN.md) · [**UI & SSH Showcase**](docs/SHOWCASE.md)  
 > **Localized Covers**: [**简体中文**](docs/i18n/README.zh-CN.md) · [**繁體中文**](docs/i18n/README.zh-TW.md) · [Русский](docs/i18n/README.ru-RU.md) · [فارسی](docs/i18n/README.fa-IR.md) · [العربية](docs/i18n/README.ar-SA.md) · [Türkçe](docs/i18n/README.tr-TR.md) · [日本語](docs/i18n/README.ja-JP.md) · [한국어](docs/i18n/README.ko-KR.md) · [Tiếng Việt](docs/i18n/README.vi-VN.md) · [ภาษาไทย](docs/i18n/README.th-TH.md) · [Bahasa Indonesia](docs/i18n/README.id-ID.md) · [Bahasa Melayu](docs/i18n/README.ms-MY.md) · [हिन्दी](docs/i18n/README.hi-IN.md) · [Español (LatAm)](docs/i18n/README.es-419.md) · [Português (BR)](docs/i18n/README.pt-BR.md) · [Deutsch](docs/i18n/README.de-DE.md) · [Français](docs/i18n/README.fr-FR.md)  
@@ -40,8 +40,8 @@ bash <(curl -Ls https://raw.githubusercontent.com/AUTCP/Umbramux/main/install.sh
 
 **Install Different Versions, Editions, or Uninstall:**
 ```bash
-# Install a pinned release tag (e.g. v0.9.7)
-UMBRAMUX_VERSION=v0.9.7 bash <(curl -Ls https://raw.githubusercontent.com/AUTCP/Umbramux/main/install.sh)
+# Install a pinned release tag (e.g. v1.0.0)
+UMBRAMUX_VERSION=v1.0.0 bash <(curl -Ls https://raw.githubusercontent.com/AUTCP/Umbramux/main/install.sh)
 
 # Pure MPL-2.0 install (umbramux-ui + umbramux-core only, skip optional GPL-3.0 toolkit)
 UMBRAMUX_INSTALL_FEATURES=0 bash <(curl -Ls https://raw.githubusercontent.com/AUTCP/Umbramux/main/install.sh)
@@ -106,4 +106,4 @@ If you find Umbramux useful and want to give back, please consider donating dire
 
 ## Deep-Dive Docs & Advanced Reference
 
-[Full English Guide](docs/GUIDE.md) · [简体中文完整技术指南](docs/GUIDE.zh-CN.md) · [Core Package Map](umbramux-core/README.md) · [Production Operations](umbramux-core/OPERATIONS.md) · [Ports & TLS](umbramux-core/docs/ports-and-tls.md) · [Security & IPC](umbramux-core/docs/security-and-ipc.md) · [Declarative Spec (`core/v1`)](umbramux-core/docs/spec-v1.md) · [Repository Map](REPO_MAP.md) · [Governance](GOVERNANCE.md) · [Changelog](CHANGELOG.md)
+[Full English Guide](docs/GUIDE.md) · [简体中文完整技术指南](docs/GUIDE.zh-CN.md) · [Core Package Map](umbramux-core/README.md) · [Production Operations](umbramux-core/OPERATIONS.md) · [Ports & TLS](umbramux-core/docs/ports-and-tls.md) · [Security & IPC](umbramux-core/docs/security-and-ipc.md) · [Declarative Spec (`core/v1`)](umbramux-core/docs/spec-v1.md) · [Repository Map](REPO_MAP.md) · [Governance](GOVERNANCE.md) · [Origin Story](docs/ORIGIN_STORY.md) · [Dev Logs](docs/dev-logs/README.md) · [Changelog](CHANGELOG.md)
