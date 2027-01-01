@@ -1,75 +1,109 @@
-# Umbramux (`v0.6.4` · `20261229`)
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="../assets/brand/umbramux-readme-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="../assets/brand/umbramux-readme-light.svg">
+    <img alt="Umbramux" src="../assets/brand/umbramux-readme-dark.svg" width="420">
+  </picture>
+</p>
 
-> **语言导航**：[English](../../README.md) · **简体中文** · [繁體中文](README.zh-TW.md) · [Русский](README.ru-RU.md) · [فارسی](README.fa-IR.md) · [العربية](README.ar-SA.md) · [Türkçe](README.tr-TR.md) · [日本語](README.ja-JP.md) · [한국어](README.ko-KR.md) · [Tiếng Việt](README.vi-VN.md) · [ภาษาไทย](README.th-TH.md) · [Bahasa Indonesia](README.id-ID.md) · [Bahasa Melayu](README.ms-MY.md) · [हिन्दी](README.hi-IN.md) · [Español (LatAm)](README.es-419.md) · [Português (BR)](README.pt-BR.md) · [Deutsch](README.de-DE.md) · [Français](README.fr-FR.md)
->
-> **维护说明**：本文档基于 `v0.6.4`（`20261229`）同步。英文主文档 [`README.md`](../../README.md) 为唯一权威基准，多语言概览导读将在大版本发布时统一同步更新。
+# Umbramux（`v0.9.7` · `20270101`）
 
-**Umbramux** 是一款完全基于 Go 标准库构建（零第三方运行时依赖）的模块化宿主机 L4 端口路由、代理编排、Web 堆栈组合与极简黑白控制面板平台，通过 `pkg/contract` 契约层拆分为三大独立组件块运行。
+> **核心文档**：[English 快速安装封面](../../README.md) · [English 完整技术指南](../GUIDE.md) · [**简体中文（完整技术指南）**](../GUIDE.zh-CN.md) · [**成品图览与 SSH 预览**](../SHOWCASE.zh-CN.md)  
+> **多语言精简封面**：**简体中文** · [**繁體中文**](README.zh-TW.md) · [Русский](README.ru-RU.md) · [فارسی](README.fa-IR.md) · [العربية](README.ar-SA.md) · [Türkçe](README.tr-TR.md) · [日本語](README.ja-JP.md) · [한국어](README.ko-KR.md) · [Tiếng Việt](README.vi-VN.md) · [ภาษาไทย](README.th-TH.md) · [Bahasa Indonesia](README.id-ID.md) · [Bahasa Melayu](README.ms-MY.md) · [हिन्दी](README.hi-IN.md) · [Español (LatAm)](README.es-419.md) · [Português (BR)](README.pt-BR.md) · [Deutsch](README.de-DE.md) · [Français](README.fr-FR.md)  
+> *说明：本页为与英文首页一致的精简快速安装封面；如需查阅完整架构、全部 CLI 命令与镜像对照表，请直接进入 [**简体中文完整技术指南（`docs/GUIDE.zh-CN.md`）**](../GUIDE.zh-CN.md)。其他非中英语言不单独维护完整版，建议使用浏览器自带网页翻译功能阅读。*
 
----
+> [!IMPORTANT]
+> **安装前必读 — 开发阶段与公告入口：** 本项目仍处于持续打磨阶段，尚未达到最终完成态。安装或部署前，请务必先查看 [**官方公告（`notices/announcement.md`）**](../../notices/announcement.md) 与 [**当前开发状态与进度（`notices/dev-status.md`）**](../../notices/dev-status.md)，了解最新动态、已知限制与注意事项。
 
-## 1. 三区块架构
+**Umbramux** 是一款完全基于 **Go 标准库**打造（零第三方 Go 运行期依赖）的模块化宿主机 L4 端口路由、多核心代理编排、应用与运行环境中心及纯黑白 Web UI 控制面板。
 
-| 组件 | 仓库路径 | 开源协议 | 核心职责 |
-|---|---|---|---|
-| **`umbramux-ui`** | 根目录 `/`（`webui/`, `locales/`, `cli/`, `i18n/`, `cmd/`） | **MPL-2.0** | 极简黑白双主题 Web UI 控制台（外置 `locales/*.json` 共享语言包）、9 大类交互式 SSH 控制台（`um-ui`）、零依赖灾难救援、统一 CLI 启动器（`umbramux`）及一键安装脚本（`install.sh`）。 |
-| **`umbramux-core`** | `umbramux-core/` | **MPL-2.0** | 宿主机原生 Go L4 表层端口路由器 `umbramux-portd`（`direct`/`mux`/`raw`、一对一域名锁与 `*.`/`**.` 泛域名匹配）与核心控制守护进程 `umbramux-core`：涵盖纯 Docker 编排、31 个模块（标准版 13 / 完整版 18）、App Store 与 CasaOS Compose 静态安全扫描器、免 `sshd` 空白 Linux 沙盒与纯 Go PTY 网页终端、PassWall 风格主力代理构建器与 5 项单协议模板、共享 TLS 证书中心（ACME/SAN/通配符/IP 证书）、RFC 6238 TOTP 2FA、多 VPS 纳管及 `core/v1` 声明式配置引擎。 |
-| **`umbramux-features`** | `umbramux-features/` | **GPL-3.0** | 可选增强工具集（RPRX 六维风险评估与加固、TCP BBR 调优、Config Doctor、VPS 网络体检 `[80]`）。未安装本组件时，`umbramux-core` 仍可 100% 独立运行。 |
+<p align="center">
+  <a href="../SHOWCASE.zh-CN.md">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="../assets/screenshots/overview-zh-dark.jpg">
+      <source media="(prefers-color-scheme: light)" srcset="../assets/screenshots/overview-en-light.jpg">
+      <img alt="Umbramux Web UI 系统总览" src="../assets/screenshots/overview-zh-dark.jpg" width="100%">
+    </picture>
+  </a>
+</p>
 
----
+> *如果看不懂文字介绍，不如直接看看成品样子：* [**查看完整 Web UI 成品图览与 9 大类 SSH 控制台（简体中文）**](../SHOWCASE.zh-CN.md) · [**English Showcase**](../SHOWCASE.md) · [**繁體中文圖覽**](../SHOWCASE.zh-TW.md)
 
-## 2. 五级故障隔离多语言系统
+## 一键快速安装（Linux VPS）
 
-- **18 种标准公共语言**：Web UI 与 SSH 终端共享同一套结构化 JSON 语言包；二进制内置 `en-US` 与 `zh-TW` 作为零网络兜底基线，其余 16 种标准语言支持按需在线拉取外置 JSON 包。
-- **反漂移保护（防崩坏机制）**：通过 18 个独立模块的 `scope_versions` 版本号与 FNV-1a `src_hash` 原文摘要校验，任何翻译缺失、版本不匹配或字段损坏均按词条或作用域自动回退至基准语言，不会导致面板白屏或 CLI 异常。
-- **二级自定义语言库**：支持在 `/opt/umbramux/locales/custom/` 目录放入最多 **99** 份按 A–Z 排序的自定义语言包（可直接导出 `custom.json` 英文参考模板进行翻译并热重载）。
-- **离线部署支持**：面向内网或受限环境，安装时可通过 `UMBRAMUX_LOCALE_BUNDLE` 一次性导入离线完整语言包归档。
+请在 Ubuntu、Debian、CentOS、Rocky 或 Alpine Linux 的 `root` SSH 会话中执行。脚本会自动校验 Docker Engine + Compose v2、下载对应架构的组件包（或回退源码编译）、核对 SHA-256、启动 `umbramux-portd` 与 `umbramux-core`，并打印登录卡片。
 
----
-
-## 3. 一键 Linux VPS 安装
-
-在运行 Ubuntu、Debian、CentOS、Rocky 或 Alpine Linux 的 VPS 上，以 root 身份执行安装（自动检测 Docker Engine 与 Compose v2、校验 SHA-256 并启动服务）：
-
-**公开仓库安装：**
+**安装最新正式版（推荐，包含全部三大组件）：**
 ```bash
 bash <(curl -Ls https://raw.githubusercontent.com/AUTCP/Umbramux/main/install.sh)
 ```
 
-**私有仓库安装（需具备 `Contents: Read` 权限的 GitHub PAT）：**
+**安装不同版本、组件组合或卸载：**
 ```bash
-export GITHUB_TOKEN="github_pat_YOUR_TOKEN"
-curl -fsSL -H "Authorization: Bearer $GITHUB_TOKEN" \
-  https://raw.githubusercontent.com/AUTCP/Umbramux/main/install.sh | bash
-unset GITHUB_TOKEN
+# 安装指定版本标签（例如 v0.9.7）
+UMBRAMUX_VERSION=v0.9.7 bash <(curl -Ls https://raw.githubusercontent.com/AUTCP/Umbramux/main/install.sh)
+
+# 仅安装纯 MPL-2.0 组件（umbramux-ui + umbramux-core，跳过可选 GPL-3.0 诊断工具包）
+UMBRAMUX_INSTALL_FEATURES=0 bash <(curl -Ls https://raw.githubusercontent.com/AUTCP/Umbramux/main/install.sh)
+
+# 预选安装与界面语言（例如简体中文 zh-CN）
+UMBRAMUX_LANG=zh-CN bash <(curl -Ls https://raw.githubusercontent.com/AUTCP/Umbramux/main/install.sh)
+
+# 卸载服务（保留 /opt/umbramux 配置、证书与容器数据）
+bash <(curl -Ls https://raw.githubusercontent.com/AUTCP/Umbramux/main/install.sh) uninstall
 ```
 
-**离线语言包安装（可选环境变量）：**
-```bash
-export UMBRAMUX_LOCALE_BUNDLE="/path/to/umbramux-locales-all.tar.gz"
-bash <(curl -Ls https://raw.githubusercontent.com/AUTCP/Umbramux/main/install.sh)
-```
+**日常快捷命令**：`um-ui`（9 大类交互式 SSH 菜单） · `umbramux info`（查看面板登录卡片） · `umbramux verify`（校验组件 SHA-256） · `umbramux rescue`（零依赖故障急救）。
 
----
+## 架构与核心路径速览
 
-## 4. 核心 CLI 速查与官方文档索引
+Umbramux 划分为三大独立组件，通过 `pkg/contract` 鉴权 Unix Socket IPC 协作：
 
-```bash
-um-ui                            # 启动 9 大类交互式 SSH 控制台
-umbramux info                    # 打印 Web UI 快捷登录卡片
-umbramux verify                  # 校验 manifest.json 与三组件 SHA-256 哈希
-umbramux rescue                  # 零依赖磁盘路径地图与手动救援指南
-umbramux app ls                  # 管理容器实例、空白 Linux 沙盒、模板与安全扫描
-umbramux site catalog            # 应用与运行中心、堆栈构建及内核按需补全
-umbramux port matrix             # 查看与管理 L4 表层端口矩阵 (direct/mux/raw)
-umbramux node kernels            # PassWall 代理构建器、快捷模板与节点导出
-umbramux cert list               # 共享 TLS 证书中心 (ACME / SAN / 通配符)
-umbramux config export           # 导出、校验、比对或回滚 core/v1 声明式配置
-```
+| 组件 | 仓库路径 | 开源协议 |
+|---|---|---|
+| **`umbramux-ui`** | 根目录 `/`（`webui/`、`locales/`、`cli/`、`cmd/`） | **MPL-2.0** |
+| **`umbramux-core`** | `umbramux-core/`（`portd`、Docker、TLS、核心 API） | **MPL-2.0** |
+| **`umbramux-features`** | `umbramux-features/`（可选 BBR 调优与网络体检） | **GPL-3.0** |
+| **`pkg/contract`** | `pkg/contract/`（共享版本号、IPC、多语言契约） | **MPL-2.0** |
 
-- **英文权威主文档**：[`README.md`](../../README.md)
-- **仓库与模块导航图**：[`REPO_MAP.md`](../../REPO_MAP.md)
-- **核心架构说明**：[`umbramux-core/README.md`](../../umbramux-core/README.md)
-- **生产运维手册**：[`umbramux-core/OPERATIONS.md`](../../umbramux-core/OPERATIONS.md)
-- **治理与版本规范**：[`GOVERNANCE.md`](../../GOVERNANCE.md)
-- **完整更新日志**：[`CHANGELOG.md`](../../CHANGELOG.md)
+**VPS 安装路径**：`/opt/umbramux/bin/umbramux` · `/opt/umbramux/components/{umbramux-ui,umbramux-core,umbramux-features}` · `/opt/umbramux/manifest.json`
+
+## 上游软件依赖与内核来源
+
+Umbramux 本体编译**零第三方 Go 依赖**（纯 Go 标准库），通过 **Docker Engine + Compose v2**、**Linux systemd/OpenRC** 与 **ACME TLS** 编排上游开源容器：
+
+**代理内核 — 标准版（5 大主力内核）：**
+- **Xray-core**（`ghcr.io/xtls/xray-core`）— [github.com/XTLS/Xray-core](https://github.com/XTLS/Xray-core)
+- **Sing-box**（`ghcr.io/sagernet/sing-box`）— [github.com/SagerNet/sing-box](https://github.com/SagerNet/sing-box)
+- **Hysteria 2**（`tobyxdd/hysteria`）— [github.com/apernet/hysteria](https://github.com/apernet/hysteria)
+- **NaiveProxy**（`tinyserve/naiveproxy`）— [github.com/klzgrad/naiveproxy](https://github.com/klzgrad/naiveproxy)
+- **WireGuard**（`lscr.io/linuxserver/wireguard`）— [wireguard.com](https://www.wireguard.com/)
+
+**代理与兼容内核 — 全内核版扩展：**
+- **Mihomo / Clash Meta**（`metacubex/mihomo`）— [github.com/MetaCubeX/mihomo](https://github.com/MetaCubeX/mihomo)
+- **TUIC v5**（`itsusinn/tuic-server`）— [github.com/EAimTY/tuic](https://github.com/EAimTY/tuic)
+- **Shadowsocks-Rust**（`ghcr.io/shadowsocks/ssserver-rust`）— [github.com/shadowsocks/shadowsocks-rust](https://github.com/shadowsocks/shadowsocks-rust)
+- **OpenVPN Server**（`hwdsl2/openvpn-server`）— [openvpn.net](https://openvpn.net/)
+- **V2Ray-core v4 / v5**（`v2fly/v2fly-core`）— [github.com/v2fly/v2ray-core](https://github.com/v2fly/v2ray-core)
+- **Xray-core 旧版分支**（`ghcr.io/xtls/xray-core:26.3.27`、`teddysun/xray:1.8.24`）— [github.com/XTLS/Xray-core](https://github.com/XTLS/Xray-core)
+
+**网站入口、运行环境、数据库与内置应用商店：**
+- **标准版**：[Nginx](https://nginx.org/)、[Caddy](https://caddyserver.com/)、[Python](https://www.python.org/)、[Go](https://go.dev/)、[Node.js](https://nodejs.org/)、[GNU Bash](https://www.gnu.org/software/bash/)、[Redis](https://redis.io/)，以及内置模板 [OpenSpeedTest](https://openspeedtest.com)、[FileBrowser](https://filebrowser.org)、[Uptime Kuma](https://uptime.kuma.pet)、[vlmcsd](https://github.com/Wind4/vlmcsd)、[Halo CMS](https://www.halo.run)。
+- **全内核版扩展**：[HAProxy](https://www.haproxy.org/)、[Apache HTTP Server](https://httpd.apache.org/)、[GCC / C++](https://gcc.gnu.org/)、[PHP](https://www.php.net/)、[Rust](https://www.rust-lang.org/)、[MySQL](https://www.mysql.com/)、[MariaDB](https://mariadb.org/)、[PostgreSQL](https://www.postgresql.org/)、[WordPress](https://wordpress.org/)、[Alpine Linux](https://www.alpinelinux.org/)。
+
+## 关于赞助（Donation）与开源承诺
+
+**Project AU** 旗下所有项目都将保持**免费开源、无付费版、无商业付费墙**。
+
+说实话，并不是不缺钱——作为资源有限的独立开发者，维持开发热情、测试环境与 AI Token 开销都需要真实成本，而自愿赞助大概也是这类开源项目唯一合理的支持方式，我们也不搞虚的高大上。不过现阶段即便开放赞助，收款与管理也相对麻烦，因此在项目达到 **1,000 Stars 之前，我们不会开放任何个人或团队赞助通道**。
+
+如果你觉得 Umbramux 对你有帮助，不妨直接把这份支持赞助给上方列表中的上游开源内核与依赖项目作者——或者，干脆给自己开一个好用的 AI 会员。
+
+## 开源协议
+
+- **`umbramux-ui`（根目录）、`umbramux-core/`、`pkg/contract/`**：采用 [**MPL-2.0**](../../LICENSE) 协议（兼容 GPL-3.0 组合作品，见 MPL-2.0 §3.3）。
+- **`umbramux-features/` 与 `umbramux-aio`**：采用 [**GPL-3.0**](../../umbramux-features/LICENSE) 协议；未安装 `umbramux-features` 时，`umbramux-core` 仍可 100% 独立运行。
+
+## 深层命令与进阶文档导航
+
+[简体中文完整技术指南](../GUIDE.zh-CN.md) · [English 完整技术指南](../GUIDE.md) · [核心模块包结构](../../umbramux-core/README.md) · [生产运维手册](../../umbramux-core/OPERATIONS.md) · [443 端口复用与 TLS 详解](../../umbramux-core/docs/ports-and-tls.md) · [安全模型与 IPC 隔离](../../umbramux-core/docs/security-and-ipc.md) · [声明式规范 (`core/v1`)](../../umbramux-core/docs/spec-v1.md) · [仓库索引](../../REPO_MAP.md) · [治理规范](../../GOVERNANCE.md) · [更新日志](../../CHANGELOG.md)

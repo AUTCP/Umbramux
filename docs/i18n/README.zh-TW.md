@@ -6,40 +6,51 @@
   </picture>
 </p>
 
-# Umbramux 繁體中文完整指南（`v0.9.7` · `20270101`）
+# Umbramux 繁體中文封面（`v0.9.7` · `20270101`）
 
-> **導覽**：[English 封面](../../README.md) · [English 完整技術指南](../GUIDE.md) · **繁體中文** · [简体中文](README.zh-CN.md) · [Русский](README.ru-RU.md) · [فارسی](README.fa-IR.md) · [العربية](README.ar-SA.md) · [Türkçe](README.tr-TR.md) · [日本語](README.ja-JP.md) · [한국어](README.ko-KR.md) · [Tiếng Việt](README.vi-VN.md) · [ภาษาไทย](README.th-TH.md) · [Bahasa Indonesia](README.id-ID.md) · [Bahasa Melayu](README.ms-MY.md) · [हिन्दी](README.hi-IN.md) · [Español (LatAm)](README.es-419.md) · [Português (BR)](README.pt-BR.md) · [Deutsch](README.de-DE.md) · [Français](README.fr-FR.md)
+> **核心文件**：[English 快速安裝封面](../../README.md) · [English 完整技術指南](../GUIDE.md) · [**简体中文（完整技术指南）**](../GUIDE.zh-CN.md) · [**成品圖覽與 SSH 預覽**](../SHOWCASE.zh-TW.md)  
+> **多語言精簡封面**：[**简体中文**](README.zh-CN.md) · **繁體中文** · [Русский](README.ru-RU.md) · [فارسی](README.fa-IR.md) · [العربية](README.ar-SA.md) · [Türkçe](README.tr-TR.md) · [日本語](README.ja-JP.md) · [한국어](README.ko-KR.md) · [Tiếng Việt](README.vi-VN.md) · [ภาษาไทย](README.th-TH.md) · [Bahasa Indonesia](README.id-ID.md) · [Bahasa Melayu](README.ms-MY.md) · [हिन्दी](README.hi-IN.md) · [Español (LatAm)](README.es-419.md) · [Português (BR)](README.pt-BR.md) · [Deutsch](README.de-DE.md) · [Français](README.fr-FR.md)  
+> *說明：完整技術指南僅提供英文與簡體中文版本；其餘語言頁面皆基於精簡封面版製作，如需以其他語言閱讀完整技術文件，請使用瀏覽器內建網頁翻譯功能。*
+
+> [!IMPORTANT]
+> **安裝前必讀 — 開發階段與公告入口：** 本專案仍處於持續打磨階段，尚未達到最終完成態。安裝或部署前，請務必先查看 [**官方公告（`notices/announcement.md`）**](../../notices/announcement.md) 與 [**目前開發狀態與進度（`notices/dev-status.md`）**](../../notices/dev-status.md)，掌握最新動態、已知限制與注意事項。
 
 **Umbramux** 是一款完全基於 **Go 標準函式庫**打造（零第三方 Go 執行期依賴）的模組化宿主機 L4 埠口路由、多核心代理編排、應用與執行環境中心及純黑白 Web UI 控制面板，透過 **`pkg/contract`** 契約層以驗證 Unix Socket IPC、子進程 JSON RPC 與 SHA-256 校驗清單嚴格切分為三大獨立組件運作。
+
+<p align="center">
+  <a href="../SHOWCASE.zh-TW.md">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="../assets/screenshots/overview-en-dark.jpg">
+      <source media="(prefers-color-scheme: light)" srcset="../assets/screenshots/overview-en-light.jpg">
+      <img alt="Umbramux Web UI 系統總覽" src="../assets/screenshots/overview-en-dark.jpg" width="100%">
+    </picture>
+  </a>
+</p>
+
+> *如果看不懂文字介紹，不如直接看看成品樣子：* [**檢視完整 Web UI 成品圖覽與 9 大類 SSH 控制台（繁體中文）**](../SHOWCASE.zh-TW.md) · [**English Showcase**](../SHOWCASE.md) · [**简体中文图览**](../SHOWCASE.zh-CN.md)
 
 ## 1. 一鍵快速安裝（Linux VPS）
 
 請於 Ubuntu、Debian、CentOS、Rocky 或 Alpine Linux 的 `root` SSH 階段執行。安裝腳本會自動檢查 Docker Engine 與 Compose v2、下載對應架構的組件壓縮包（或自動回退源碼編譯）、驗證 SHA-256、啟動 `umbramux-portd.service` 與 `umbramux-core.service`，並印出精簡登入卡片。
 
-**公開倉庫安裝：**
+**安裝最新正式版（推薦，包含全部三大組件）：**
 ```bash
 bash <(curl -Ls https://raw.githubusercontent.com/AUTCP/Umbramux/main/install.sh)
 ```
 
-**私有倉庫安裝（使用具備 `Contents: Read` 權限的 GitHub PAT）：**
+**安裝不同版本、組件組合或移除：**
 ```bash
-export GITHUB_TOKEN="github_pat_YOUR_TOKEN"
-curl -fsSL -H "Authorization: Bearer $GITHUB_TOKEN" \
-  https://raw.githubusercontent.com/AUTCP/Umbramux/main/install.sh | bash
-unset GITHUB_TOKEN
-```
+# 安裝指定發行版本標籤（例如 v0.9.7）
+UMBRAMUX_VERSION=v0.9.7 bash <(curl -Ls https://raw.githubusercontent.com/AUTCP/Umbramux/main/install.sh)
 
-**常用安裝環境變數：**
-- `UMBRAMUX_LANG=zh-TW`（或任一 18 種標準語系代碼）：預選安裝語系並按需載入語系包。
-- `UMBRAMUX_LOCALE_BUNDLE=/path/to/umbramux-locales-all.tar.gz`：於離線環境一次安裝全部 18 個官方語系包。
-- `UMBRAMUX_INSTALL_FEATURES=0`：跳過選配 GPL-3.0 工具包，僅安裝 `umbramux-ui` 與 `umbramux-core`。
-- `UMBRAMUX_REPO=owner/repo`：安裝或源碼編譯時指定來源 GitHub 倉庫 slug。
-- `UMBRAMUX_ROLE=standalone|master|agent` 與 `UMBRAMUX_MASTER_ENDPOINT=https://...`：預先設定多機叢集角色。
-- `UMBRAMUX_SPEC_FILE=/path/to/core.json`：安裝完成後自動套用 `core/v1` 宣告式設定檔。
+# 僅安裝純 MPL-2.0 組件（umbramux-ui + umbramux-core，跳過選配 GPL-3.0 診斷工具包）
+UMBRAMUX_INSTALL_FEATURES=0 bash <(curl -Ls https://raw.githubusercontent.com/AUTCP/Umbramux/main/install.sh)
 
-**移除服務**（保留 `/opt/umbramux` 設定檔、TLS 憑證、自訂語系與容器資料）：
-```bash
-bash install.sh uninstall
+# 預選安裝與介面語系（例如繁體中文 zh-TW）
+UMBRAMUX_LANG=zh-TW bash <(curl -Ls https://raw.githubusercontent.com/AUTCP/Umbramux/main/install.sh)
+
+# 移除服務（保留 /opt/umbramux 設定檔、TLS 憑證與容器資料）
+bash <(curl -Ls https://raw.githubusercontent.com/AUTCP/Umbramux/main/install.sh) uninstall
 ```
 
 ## 2. 三區塊架構與檔案位址

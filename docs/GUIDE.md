@@ -8,7 +8,12 @@
 
 # Umbramux — Full Technical & Operations Guide (`v0.9.7` · `20270101`)
 
-> **Navigation**: [Cover README](../README.md) · **Full English Guide** · [繁體中文完整版](i18n/README.zh-TW.md) · [Core Package Map](../umbramux-core/README.md) · [Production Operations](../umbramux-core/OPERATIONS.md)
+> **Primary Docs**: [English (Quick Install)](../README.md) · **English (Full Guide)** · [**简体中文（完整技术指南）**](GUIDE.zh-CN.md) · [**UI & SSH Showcase**](SHOWCASE.md)  
+> **Localized Covers**: [简体中文](i18n/README.zh-CN.md) · [繁體中文](i18n/README.zh-TW.md) · [Other Languages](../README.md)  
+> *Note: Only English and Simplified Chinese provide the Full Technical Guide. All other language pages follow the simplified cover layout; please use your browser's built-in translation if you need this guide in another language.*
+
+> [!IMPORTANT]
+> **Read Before Installing — Active Development Notice:** Umbramux is still actively evolving and not yet a finalized 1.0 release. Please check [**Official Announcements (`notices/announcement.md`)**](../notices/announcement.md) and [**Current Development Status (`notices/dev-status.md`)**](../notices/dev-status.md) before deploying to review active progress, known limitations, and release notices.
 
 Umbramux is a modular host L4 port router, multi-core proxy orchestrator, app & runtime center, and monochrome control deck built strictly on the **Go standard library** (zero third-party Go runtime dependencies). It is decomposed into three independent component blocks — **`umbramux-ui`**, **`umbramux-core/`**, and **`umbramux-features/`** — bound by **`pkg/contract`** over authenticated Unix Socket IPC, child-process JSON RPC, and SHA-256 release manifests.
 
@@ -16,31 +21,33 @@ Umbramux is a modular host L4 port router, multi-core proxy orchestrator, app & 
 
 Run inside a root SSH session on Ubuntu, Debian, CentOS, Rocky, or Alpine Linux. The installer verifies Docker Engine + Compose v2, downloads architecture-matched component archives (or falls back to building from source), fetches the selected external locale pack on demand (or loads `UMBRAMUX_LOCALE_BUNDLE` offline), verifies SHA-256 checksums, starts `umbramux-portd.service` + `umbramux-core.service`, launches the interactive setup wizard, and prints a compact login card.
 
-**Public Repository:**
+**Standard Latest Release (Recommended — All 3 Components):**
 ```bash
 bash <(curl -Ls https://raw.githubusercontent.com/AUTCP/Umbramux/main/install.sh)
 ```
 
-**Private Repository (with `Contents: Read` GitHub PAT):**
+**Install Different Versions, Editions, or Uninstall:**
 ```bash
-export GITHUB_TOKEN="github_pat_YOUR_TOKEN"
-curl -fsSL -H "Authorization: Bearer $GITHUB_TOKEN" \
-  https://raw.githubusercontent.com/AUTCP/Umbramux/main/install.sh | bash
-unset GITHUB_TOKEN
+# Install a specific release version tag (e.g. v0.9.7)
+UMBRAMUX_VERSION=v0.9.7 bash <(curl -Ls https://raw.githubusercontent.com/AUTCP/Umbramux/main/install.sh)
+
+# Pure MPL-2.0 install (umbramux-ui + umbramux-core only, skip optional GPL-3.0 umbramux-features)
+UMBRAMUX_INSTALL_FEATURES=0 bash <(curl -Ls https://raw.githubusercontent.com/AUTCP/Umbramux/main/install.sh)
+
+# Preselect installer & UI language (e.g. zh-CN / zh-TW / ja-JP)
+UMBRAMUX_LANG=zh-CN bash <(curl -Ls https://raw.githubusercontent.com/AUTCP/Umbramux/main/install.sh)
+
+# Offline air-gapped install with bundled locale archive
+UMBRAMUX_LOCALE_BUNDLE=/path/to/umbramux-locales-all.tar.gz bash <(curl -Ls https://raw.githubusercontent.com/AUTCP/Umbramux/main/install.sh)
+
+# Uninstall services (preserves /opt/umbramux configs, certificates, locales, and container data)
+bash <(curl -Ls https://raw.githubusercontent.com/AUTCP/Umbramux/main/install.sh) uninstall
 ```
 
-**Installer Environment Variables:**
-- `UMBRAMUX_LANG=ja-JP` (or any of the 18 standard locale codes): Preselect installation language and download its external JSON pack on demand.
-- `UMBRAMUX_LOCALE_BUNDLE=/path/to/umbramux-locales-all.tar.gz`: Install all 18 official locale packs offline on air-gapped servers.
-- `UMBRAMUX_INSTALL_FEATURES=0`: Skip optional `umbramux-features` (install `umbramux-ui` + `umbramux-core` only).
+**Additional Installer Environment Variables:**
 - `UMBRAMUX_REPO=owner/repo`: Bind a custom GitHub repository slug during install or source build.
-- `UMBRAMUX_ROLE=standalone|master|agent` and `UMBRAMUX_MASTER_ENDPOINT=https://...`: Preconfigure cluster role.
+- `UMBRAMUX_ROLE=standalone|master|agent` and `UMBRAMUX_MASTER_ENDPOINT=https://...`: Preconfigure Multi-VPS cluster role.
 - `UMBRAMUX_SPEC_FILE=/path/to/core.json`: Automatically apply a `core/v1` declarative spec after installation.
-
-**Uninstall** (preserves `/opt/umbramux` configs, certificates, locales, and container data):
-```bash
-bash install.sh uninstall
-```
 
 ## 2. Three-Block Architecture & Repository Layout
 
@@ -217,12 +224,9 @@ To be completely candid, it is not that funding is never needed — as an indepe
 
 If you find Umbramux useful and want to give back, please consider donating directly to the upstream core and dependency projects listed above — or simply treat yourself to an AI subscription.
 
-## 8. Layered Licensing & Further Documentation
+## 8. Layered Licensing & Deep-Dive Documentation
 
 - **`umbramux-ui` (root), `umbramux-core/`, `pkg/contract/`**: Licensed under [**MPL-2.0**](../LICENSE) (without Exhibit B, compatible with GPL-3.0 Larger Works under MPL-2.0 §3.3).
 - **`umbramux-features/` & `umbramux-aio`**: Licensed under [**GPL-3.0**](../umbramux-features/LICENSE). `umbramux-core` runs 100% independently when `umbramux-features` is absent.
 
-**Technical Deep-Dives:**
-- [`umbramux-core/README.md`](../umbramux-core/README.md) · [`umbramux-core/OPERATIONS.md`](../umbramux-core/OPERATIONS.md)
-- [`umbramux-core/docs/ports-and-tls.md`](../umbramux-core/docs/ports-and-tls.md) · [`umbramux-core/docs/security-and-ipc.md`](../umbramux-core/docs/security-and-ipc.md) · [`umbramux-core/docs/spec-v1.md`](../umbramux-core/docs/spec-v1.md)
-- [`REPO_MAP.md`](../REPO_MAP.md) · [`GOVERNANCE.md`](../GOVERNANCE.md) · [`CHANGELOG.md`](../CHANGELOG.md)
+[Core Package Map](../umbramux-core/README.md) · [Production Operations](../umbramux-core/OPERATIONS.md) · [Ports & TLS](../umbramux-core/docs/ports-and-tls.md) · [Security & IPC](../umbramux-core/docs/security-and-ipc.md) · [Declarative Spec (`core/v1`)](../umbramux-core/docs/spec-v1.md) · [Repository Map](../REPO_MAP.md) · [Governance](../GOVERNANCE.md) · [Changelog](../CHANGELOG.md)
