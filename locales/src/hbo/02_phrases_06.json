@@ -1,0 +1,96 @@
+{
+  "phrases": {
+    "XHTTP Mode": {
+      "t": "ארח XHTTP",
+      "h": "dc4fdaf2"
+    },
+    "XHTTP Path / gRPC ServiceName": {
+      "t": "נתיב XHTTP / ServiceName gRPC",
+      "h": "3ddf41d9"
+    },
+    "XTLS Flow Control": {
+      "t": "משטר זרימת XTLS",
+      "h": "03255351"
+    },
+    "You must confirm the HIGH/CRITICAL risk acknowledgement checkbox": {
+      "t": "עליך לאשר את תיבת ההודאה בסיכון גבוה/מכריע (HIGH/CRITICAL)",
+      "h": "22c5d88e"
+    },
+    "Your browser default language differs from the current panel language. Switch now?": {
+      "t": "לשון הדפדפן שלך שונה מלשון הלוח הזה. להמיר כעת?",
+      "h": "768b9c2f"
+    },
+    "Zero-Dep File Path Map (umbramux rescue)": {
+      "t": "מפת נתיבי קבצים ללא תלות (umbramux rescue)",
+      "h": "d83a5d9d"
+    },
+    "chrome (recommended)": {
+      "t": "chrome (מומלץ)",
+      "h": "4f28bcc5"
+    },
+    "dns (DNS API challenge - required for wildcards)": {
+      "t": "dns (אימות DNS API — חובה לתחומים כלליים)",
+      "h": "97ae2945"
+    },
+    "drop — Silent drop": {
+      "t": "drop — השמטה שקטה",
+      "h": "0284e740"
+    },
+    "host containers": {
+      "t": "כלי המארח",
+      "h": "f5a78129"
+    },
+    "hybrid — GUI rules + custom snippets": {
+      "t": "hybrid — חוקי ממשק + קטעים מותאמים",
+      "h": "8817caf3"
+    },
+    "managed — Compiled from ordered GUI rules": {
+      "t": "managed — מעובד מחוקי ממשק סדורים",
+      "h": "643b3c9c"
+    },
+    "mid-nginx.conf Preview": {
+      "t": "תצוגת mid-nginx.conf",
+      "h": "c4d6d830"
+    },
+    "online probe needed": {
+      "t": "נדרש גישוש מקוון",
+      "h": "1b34ac55"
+    },
+    "raw_override — Full manual nginx.conf": {
+      "t": "raw_override — קובץ nginx.conf ידני מלא",
+      "h": "c616c80b"
+    },
+    "standalone (temporary port 80 listener)": {
+      "t": "standalone (מאזין זמני בשער 80)",
+      "h": "3ee5bc4b"
+    },
+    "uTLS Fingerprint": {
+      "t": "טביעת אצבע uTLS",
+      "h": "0551499d"
+    },
+    "umbramux-features Execution Error": {
+      "t": "שגגת הרצת umbramux-features",
+      "h": "87bb20bc"
+    },
+    "webroot (port 80 static directory)": {
+      "t": "webroot (תיקייה קבועה בשער 80)",
+      "h": "9b5265be"
+    },
+    "← Active Ports": {
+      "t": "→ שערים פעילים",
+      "h": "b0fe2b5b"
+    },
+    "← Back to 5 Templates": {
+      "t": "→ שוב אל 5 התבניות",
+      "h": "81a33fe3"
+    },
+    "↑ Higher Priority": {
+      "t": "↑ קדימות עליונה",
+      "h": "6733d20d"
+    },
+    "▾ Hide More & Legacy Kernels": {
+      "t": "▾ הסתר עוד לבבות ולבבות ישנים",
+      "h": "b35aea47"
+    }
+  }
+}

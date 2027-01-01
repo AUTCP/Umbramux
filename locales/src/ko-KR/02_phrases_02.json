@@ -1,0 +1,1080 @@
+{
+  "phrases": {
+    "Copy CLI": {
+      "t": "CLI 복사",
+      "h": "8531923e"
+    },
+    "Copy Cmd": {
+      "t": "명령 복사",
+      "h": "bc7f5c1c"
+    },
+    "Copy Docker": {
+      "t": "Docker 복사",
+      "h": "05468508"
+    },
+    "Copy JSON": {
+      "t": "JSON 복사",
+      "h": "e595bc8e"
+    },
+    "Copy Manual": {
+      "t": "매뉴얼 복사",
+      "h": "6cb9259a"
+    },
+    "Copy Output": {
+      "t": "출력 복사",
+      "h": "aa881981"
+    },
+    "Copy Raw JSON": {
+      "t": "원본 JSON 복사",
+      "h": "b4914620"
+    },
+    "Copy Root API Key": {
+      "t": "Root API Key 복사",
+      "h": "5a84ec03"
+    },
+    "Copy Secret": {
+      "t": "시크릿 복사",
+      "h": "effb6090"
+    },
+    "Copy Share URI": {
+      "t": "공유 링크 복사",
+      "h": "3fccdcfd"
+    },
+    "Copy Token Now (Shown Once):": {
+      "t": "지금 토큰 복사 (한 번만 표시됨):",
+      "h": "fb2f2c70"
+    },
+    "Copy and store this Root API Key now. It will never be displayed again after closing this window.": {
+      "t": "지금 이 Root API Key를 복사해 안전하게 보관하세요. 창을 닫으면 다시 표시되지 않습니다.",
+      "h": "46f07e21"
+    },
+    "Copy for AI (Last 2 Turns)": {
+      "t": "AI용 복사 (최근 2턴)",
+      "h": "14abd7e8"
+    },
+    "Copy otpauth URI": {
+      "t": "otpauth URI 복사",
+      "h": "68339c95"
+    },
+    "Core CLI & HTTPS": {
+      "t": "코어 CLI 및 HTTPS",
+      "h": "9117c823"
+    },
+    "Core Spec Snapshots (core/v1)": {
+      "t": "코어 스펙 스냅샷 (core/v1)",
+      "h": "e1a7682c"
+    },
+    "Core Studio": {
+      "t": "Core Studio",
+      "h": "5676b808"
+    },
+    "Core Studio (Multi-Core Proxy Configurator)": {
+      "t": "Core Studio (멀티 코어 프록시 구성 도구)",
+      "h": "a892bc77"
+    },
+    "Core Studio multi-core proxy builder + 5 single-protocol quick templates": {
+      "t": "Core Studio 멀티 코어 프록시 빌더 + 5개 단일 프로토콜 빠른 템플릿",
+      "h": "24daf811"
+    },
+    "Core Studio — Multi-Core Proxy Builder": {
+      "t": "Core Studio — 멀티 코어 프록시 빌더",
+      "h": "5f1d805e"
+    },
+    "Create": {
+      "t": "생성",
+      "h": "990de47d"
+    },
+    "Create & Sync Kernel Config": {
+      "t": "생성 및 커널 설정 동기화",
+      "h": "5491d093"
+    },
+    "Create Advanced Slot": {
+      "t": "고급 슬롯 생성",
+      "h": "6bb8f1c7"
+    },
+    "Create Blank Linux Sandbox (Zero-sshd Script Container)": {
+      "t": "빈 Linux 샌드박스 생성 (Zero-sshd 스크립트 컨테이너)",
+      "h": "905267fa"
+    },
+    "Create Blank Sandbox": {
+      "t": "빈 샌드박스 생성",
+      "h": "9d302ad0"
+    },
+    "Create Client Identity": {
+      "t": "클라이언트 ID 생성",
+      "h": "4b1806fa"
+    },
+    "Create External App": {
+      "t": "외부 앱 생성",
+      "h": "ec1968c7"
+    },
+    "Create Slot": {
+      "t": "슬롯 생성",
+      "h": "3530ebdb"
+    },
+    "Create Snapshot": {
+      "t": "스냅샷 생성",
+      "h": "d76cad1f"
+    },
+    "Create Standalone": {
+      "t": "독립 인스턴스 생성",
+      "h": "b61069c8"
+    },
+    "Created": {
+      "t": "생성일시",
+      "h": "09de135b"
+    },
+    "Critical Risk (Red - Immediate Hardening Required)": {
+      "t": "치명적 위험 (빨간색 - 즉시 보안 강화 필요)",
+      "h": "a3d24f02"
+    },
+    "Curated official-image templates & deployed app cards": {
+      "t": "엄선된 공식 이미지 템플릿 및 배포된 앱 카드",
+      "h": "aa8443c7"
+    },
+    "Curated zero-bloat official upstream images with automatic umbramux-net isolation, mirror support, and one-click Tab 04 443 HTTPS subdomain or high-port publishing.": {
+      "t": "자동 umbramux-net 격리, 미러 지원 및 원클릭 탭 04 443 HTTPS 서브도메인 또는 상위 포트 게시를 갖춘 군더더기 없는 공식 업스트림 이미지입니다.",
+      "h": "864ee895"
+    },
+    "Current 6-Digit Code or Recovery Code": {
+      "t": "현재 6자리 코드 또는 복구 코드",
+      "h": "1cd43a3e"
+    },
+    "Current Administrator Password": {
+      "t": "현재 관리자 비밀번호",
+      "h": "1c77fa04"
+    },
+    "Current Edition & Docker Cache": {
+      "t": "현재 에디션 및 Docker 캐시",
+      "h": "7936d270"
+    },
+    "Current password": {
+      "t": "현재 비밀번호",
+      "h": "8eedf1f3"
+    },
+    "Currently self-signed. For public websites or VVT nodes, upgrade to an ACME CA certificate.": {
+      "t": "현재 자체 서명 인증서입니다. 공개 웹사이트나 VVT 노드의 경우 ACME CA 인증서로 업그레이드하세요.",
+      "h": "a01a1de1"
+    },
+    "Custom": {
+      "t": "사용자 지정",
+      "h": "9525b78e"
+    },
+    "Custom Command (optional, space-separated)": {
+      "t": "사용자 지정 명령어 (선택, 공백 구분)",
+      "h": "a4430e80"
+    },
+    "Custom Docker Image Ref or HTTPS URL": {
+      "t": "사용자 지정 Docker 이미지 참조 또는 HTTPS URL",
+      "h": "b1e38003"
+    },
+    "Custom Image Ref / URL": {
+      "t": "사용자 지정 이미지 참조 / URL",
+      "h": "4277c7ba"
+    },
+    "Custom Language Library [20]": {
+      "t": "사용자 지정 언어 라이브러리 [20]",
+      "h": "32d11dfb"
+    },
+    "Custom Language Library [Level 2]": {
+      "t": "사용자 지정 언어 라이브러리 [2단계]",
+      "h": "2e217b55"
+    },
+    "Custom Mode B: Background Wallpaper (Mutually Exclusive w/ Gradient)": {
+      "t": "사용자 지정 모드 B: 배경화면 (그라디언트와 동시 사용 불가)",
+      "h": "9af0a035"
+    },
+    "Custom Password / PSK (blank = auto)": {
+      "t": "사용자 지정 비밀번호 / PSK (비우면 자동)",
+      "h": "c576879b"
+    },
+    "Custom Stack Composer (Upgraded Puzzle Selector)": {
+      "t": "사용자 지정 스택 컴포저 (업그레이드 퍼즐 선택기)",
+      "h": "f61a2214"
+    },
+    "Custom UUID (blank = auto)": {
+      "t": "사용자 지정 UUID (비우면 자동)",
+      "h": "a460b378"
+    },
+    "Custom UUID / Password (blank = auto)": {
+      "t": "사용자 지정 UUID / 비밀번호 (비우면 자동)",
+      "h": "e609d9c4"
+    },
+    "Customize in Mode B": {
+      "t": "모드 B에서 사용자 지정",
+      "h": "c9fd9a3c"
+    },
+    "DNS API Env Vars (KEY=VALUE per line, dns mode only)": {
+      "t": "DNS API 환경 변수 (줄당 KEY=VALUE, dns 모드 전용)",
+      "h": "0b3a4afe"
+    },
+    "DNS Provider Code (dns mode only, e.g. dns_cf)": {
+      "t": "DNS 공급자 코드 (dns 모드 전용, 예: dns_cf)",
+      "h": "3e298714"
+    },
+    "DRIFT": {
+      "t": "드리프트",
+      "h": "03893944"
+    },
+    "Dark": {
+      "t": "다크",
+      "h": "45570065"
+    },
+    "Dark (Monochrome)": {
+      "t": "다크 (모노크롬)",
+      "h": "4caa9aab"
+    },
+    "Dark Base": {
+      "t": "다크 베이스",
+      "h": "2e9141c2"
+    },
+    "Dark Text": {
+      "t": "다크 텍스트",
+      "h": "74df6dc8"
+    },
+    "Database CLI Clients": {
+      "t": "데이터베이스 CLI 클라이언트",
+      "h": "6b25bd4a"
+    },
+    "Databases & Addons (Internal Only)": {
+      "t": "데이터베이스 및 애드온 (내부 전용)",
+      "h": "c4b554ba"
+    },
+    "Days Left": {
+      "t": "남은 일수",
+      "h": "718d8b4b"
+    },
+    "Declarative Core Spec (core/v1)": {
+      "t": "선언적 코어 스펙 엔진 (core/v1)",
+      "h": "e4d1c7e5"
+    },
+    "Default Fallback Rule": {
+      "t": "기본 폴백 규칙",
+      "h": "5fc80d46"
+    },
+    "Default Server IP (optional)": {
+      "t": "기본 서버 IP (선택)",
+      "h": "7cc9ccdd"
+    },
+    "Default backend passthrough (default_backend)": {
+      "t": "기본 백엔드 패스스루 (default_backend)",
+      "h": "ed695859"
+    },
+    "Delete": {
+      "t": "삭제",
+      "h": "5797ea6a"
+    },
+    "Delete Port": {
+      "t": "포트 삭제",
+      "h": "6da35019"
+    },
+    "Delete Stack": {
+      "t": "스택 삭제",
+      "h": "362db04e"
+    },
+    "Delete this Mid-Nginx site and release its 443 domain lock?": {
+      "t": "이 Mid-Nginx 사이트를 삭제하고 443 도메인 잠금을 해제하시겠습니까?",
+      "h": "989b44f9"
+    },
+    "Delete this identity and remove it from the proxy kernel?": {
+      "t": "이 ID를 삭제하고 프록시 커널에서 제거하시겠습니까?",
+      "h": "e7136f4d"
+    },
+    "Delete this node record?": {
+      "t": "이 노드 레코드를 삭제하시겠습니까?",
+      "h": "5fede700"
+    },
+    "Delete this remote server registration?": {
+      "t": "이 원격 서버 등록을 삭제하시겠습니까?",
+      "h": "ebae75d9"
+    },
+    "Demo Only": {
+      "t": "데모 전용",
+      "h": "d5a6e604"
+    },
+    "Deny Source CIDRs (comma-separated)": {
+      "t": "차단 출발지 CIDR (쉼표 구분)",
+      "h": "eee0677f"
+    },
+    "Deploy Scanned Compose →": {
+      "t": "스캔 통과 Compose 배포 →",
+      "h": "6a045960"
+    },
+    "Deploy Template": {
+      "t": "템플릿 배포",
+      "h": "d780a11c"
+    },
+    "Deploy Third-Party App": {
+      "t": "서드파티 앱 배포",
+      "h": "061fa579"
+    },
+    "Deployment complete": {
+      "t": "배포가 완료되었습니다",
+      "h": "e3265111"
+    },
+    "Description (optional)": {
+      "t": "설명 (선택)",
+      "h": "31e71764"
+    },
+    "Detail": {
+      "t": "세부 정보",
+      "h": "344473b4"
+    },
+    "Detailed Tests (Individual Probes)": {
+      "t": "세부 테스트 (개별 프로브)",
+      "h": "4b6d7251"
+    },
+    "Detected ASNs / Key Hops": {
+      "t": "감지된 ASN / 주요 홉",
+      "h": "61ba6d34"
+    },
+    "Dev Status": {
+      "t": "개발 상태",
+      "h": "ca1dbbbe"
+    },
+    "Diagnostics Component Error": {
+      "t": "진단 컴포넌트 오류",
+      "h": "85f749d6"
+    },
+    "Dimension": {
+      "t": "평가 항목",
+      "h": "4254dc83"
+    },
+    "Direct Compose URL (compose-url)": {
+      "t": "직접 Compose URL (compose-url)",
+      "h": "f175c6ca"
+    },
+    "Direct Host TCP Port (0 = internal only)": {
+      "t": "호스트 직결 TCP 포트 (0 = 내부 전용)",
+      "h": "6aaa9645"
+    },
+    "Direct Mainland CN SSH Exposure": {
+      "t": "중국 본토 직접 SSH 노출",
+      "h": "5de44bc0"
+    },
+    "Direct Remote Compose URL (HTTPS / GitHub)": {
+      "t": "원격 Compose URL 직접 입력 (HTTPS / GitHub)",
+      "h": "d6af887f"
+    },
+    "Direct TCP": {
+      "t": "Direct TCP",
+      "h": "1ec2cacb"
+    },
+    "Direct Target Instance (Mode 1 only)": {
+      "t": "직결 대상 인스턴스 (모드 1 전용)",
+      "h": "8b9f9acd"
+    },
+    "Directory": {
+      "t": "디렉터리",
+      "h": "94226a28"
+    },
+    "Disable": {
+      "t": "비활성화",
+      "h": "fe508d03"
+    },
+    "Disable 2FA": {
+      "t": "2FA 비활성화",
+      "h": "77fea9fc"
+    },
+    "Disable QUIC Path MTU Discovery": {
+      "t": "QUIC 경로 MTU 검색 비활성화",
+      "h": "ad923794"
+    },
+    "Disable automatically (disable)": {
+      "t": "자동 비활성화 (disable)",
+      "h": "4be08d4d"
+    },
+    "Disabled": {
+      "t": "비활성",
+      "h": "bfce9925"
+    },
+    "Disclaimer Accepted": {
+      "t": "면책 조항 동의됨",
+      "h": "61368bc7"
+    },
+    "Disclaimer Not Accepted": {
+      "t": "면책 조항 미동의",
+      "h": "35f16284"
+    },
+    "Disclaimer revoked and all external sources disabled": {
+      "t": "면책 동의를 철회하고 모든 외부 소스를 비활성화했습니다",
+      "h": "23dd0aad"
+    },
+    "Disclosure Level": {
+      "t": "공개 수준",
+      "h": "4bef5e1e"
+    },
+    "Disclosure to Peer": {
+      "t": "피어에 공개",
+      "h": "d79215a3"
+    },
+    "Disk Usage (system df)": {
+      "t": "디스크 사용량 (system df)",
+      "h": "6fb4d703"
+    },
+    "Display Name": {
+      "t": "표시 이름",
+      "h": "ce42c7ac"
+    },
+    "Distribute Shared / Wildcard TLS Certificate": {
+      "t": "공유 / 와일드카드 TLS 인증서 배포",
+      "h": "785d7f1a"
+    },
+    "Docker & Sandbox": {
+      "t": "Docker 및 샌드박스",
+      "h": "6d8c4bd8"
+    },
+    "Docker Disk Usage (system df)": {
+      "t": "Docker 디스크 사용량 (system df)",
+      "h": "4ffda789"
+    },
+    "Docker Image (image:tag)": {
+      "t": "Docker 이미지 (image:tag)",
+      "h": "9542a5ea"
+    },
+    "Docker Image Registry Mirror (blank = direct upstream)": {
+      "t": "Docker 이미지 레지스트리 미러 (비우면 공식 직결)",
+      "h": "8450ee8c"
+    },
+    "Domain (443 SNI Lock)": {
+      "t": "도메인 (443 SNI 잠금)",
+      "h": "ba7544b0"
+    },
+    "Domain / Edition": {
+      "t": "도메인 / 에디션",
+      "h": "2d340dde"
+    },
+    "Domain / SAN / Wildcard": {
+      "t": "도메인 / SAN / 와일드카드",
+      "h": "fbda50e7"
+    },
+    "Domain or Public IP": {
+      "t": "도메인 또는 공용 IP",
+      "h": "27870dc4"
+    },
+    "Don't Ask Again": {
+      "t": "다시 묻지 않기",
+      "h": "01086f44"
+    },
+    "Done": {
+      "t": "완료",
+      "h": "8dd31791"
+    },
+    "Download External Pack": {
+      "t": "외부 언어 팩 다운로드",
+      "h": "ab5adc59"
+    },
+    "Download File": {
+      "t": "파일 다운로드",
+      "h": "42becb35"
+    },
+    "Download Full .tar.gz Backup": {
+      "t": "전체 .tar.gz 백업 다운로드",
+      "h": "f8596a7c"
+    },
+    "Download en-US Reference Template": {
+      "t": "en-US 참조 템플릿 다운로드 (custom.json)",
+      "h": "433d6d04"
+    },
+    "Downloading external language pack...": {
+      "t": "외부 언어 팩 다운로드 중...",
+      "h": "c7422e09"
+    },
+    "Dry-run complete (no changes written)": {
+      "t": "드라이런 완료 (변경 사항 기록 안 됨)",
+      "h": "1f0e9fbb"
+    },
+    "Edit": {
+      "t": "편집",
+      "h": "c2c76cb1"
+    },
+    "Edit /srv/webroot File": {
+      "t": "/srv/webroot 파일 편집",
+      "h": "d045b5aa"
+    },
+    "Edit Camouflage Webroot File": {
+      "t": "위장 웹루트 파일 편집",
+      "h": "e3d2347d"
+    },
+    "Edit Config": {
+      "t": "구성 편집",
+      "h": "bf5eff61"
+    },
+    "Edit Rule": {
+      "t": "규칙 편집",
+      "h": "794b5bdd"
+    },
+    "Edit Target": {
+      "t": "대상 편집",
+      "h": "64ca2166"
+    },
+    "Edition Specification & Docker Image Mirror": {
+      "t": "에디션 사양 및 Docker 이미지 미러",
+      "h": "ba339ea2"
+    },
+    "Edition tier, image mirror, custom core URLs & store URLs": {
+      "t": "에디션 등급, 이미지 미러, 사용자 지정 코어 URL 및 스토어 URL",
+      "h": "29a0488a"
+    },
+    "Edition updated with no images requested.": {
+      "t": "이미지 요청 없이 에디션이 업데이트되었습니다.",
+      "h": "188d478d"
+    },
+    "Egress filter injected; restart affected proxy containers to apply": {
+      "t": "이그레스 필터가 주입되었습니다. 적용하려면 해당 프록시 컨테이너를 재시작하세요",
+      "h": "26ca21b7"
+    },
+    "Elapsed 0s": {
+      "t": "경과 0초",
+      "h": "22bbd570"
+    },
+    "Empty": {
+      "t": "비어 있음",
+      "h": "d1571f8e"
+    },
+    "Empty result (0 items).": {
+      "t": "빈 결과 (0개 항목).",
+      "h": "d764f316"
+    },
+    "Enable": {
+      "t": "활성화",
+      "h": "8614a9ee"
+    },
+    "Enable 0-RTT QUIC Handshake": {
+      "t": "0-RTT QUIC 핸드셰이크 활성화",
+      "h": "4f0462cc"
+    },
+    "Enable 2FA": {
+      "t": "2FA 활성화",
+      "h": "fe751131"
+    },
+    "Enable HTTP/3 (UDP alongside direct TCP)": {
+      "t": "HTTP/3 활성화 (직접 TCP와 함께 UDP 사용)",
+      "h": "93a2e85c"
+    },
+    "Enable Padding in Client URI": {
+      "t": "클라이언트 URI에서 패딩 활성화",
+      "h": "ffa3807f"
+    },
+    "Enable Self-Signed HTTPS (-50)": {
+      "t": "자체 서명 HTTPS 활성화 (-50)",
+      "h": "14afee63"
+    },
+    "Enable Source": {
+      "t": "소스 활성화",
+      "h": "4d191857"
+    },
+    "Enable TCP Fast Open (sockopt)": {
+      "t": "TCP Fast Open 활성화 (sockopt)",
+      "h": "a66f939b"
+    },
+    "Enable Traffic Sniffing": {
+      "t": "트래픽 스니핑 활성화",
+      "h": "e0b3efe9"
+    },
+    "Enable Traffic Sniffing (HTTP/TLS/QUIC)": {
+      "t": "트래픽 스니핑 활성화 (HTTP/TLS/QUIC)",
+      "h": "7e2d6f29"
+    },
+    "Enabled": {
+      "t": "활성",
+      "h": "9c86e43e"
+    },
+    "End Port": {
+      "t": "종료 포트",
+      "h": "2b6365b9"
+    },
+    "Enter 6-Digit Code from App": {
+      "t": "인증 앱의 6자리 코드 입력",
+      "h": "c44fe51f"
+    },
+    "Enter a 443 HTTPS subdomain or uncheck 443 auto-bind": {
+      "t": "443 HTTPS 서브도메인을 입력하거나 443 자동 바인딩을 해제하세요",
+      "h": "64b7c870"
+    },
+    "Enter a command first.": {
+      "t": "먼저 명령을 입력하세요.",
+      "h": "800f46fd"
+    },
+    "Enter an HTTPS docker-compose.yml URL first": {
+      "t": "먼저 HTTPS docker-compose.yml URL을 입력하세요",
+      "h": "76f32c11"
+    },
+    "Enter current administrator password": {
+      "t": "현재 관리자 비밀번호를 입력하세요",
+      "h": "e0b899c6"
+    },
+    "Enter current password": {
+      "t": "현재 비밀번호를 입력하세요",
+      "h": "677b9851"
+    },
+    "Enter current password and a new password of at least 6 characters": {
+      "t": "현재 비밀번호와 6자 이상의 새 비밀번호를 입력하세요",
+      "h": "ff0d37d9"
+    },
+    "Enter current password and a new username of at least 3 characters": {
+      "t": "현재 비밀번호와 3자 이상의 새 사용자 이름을 입력하세요",
+      "h": "ac4dc007"
+    },
+    "Enter current web login password": {
+      "t": "현재 웹 로그인 비밀번호를 입력하세요",
+      "h": "6e37be00"
+    },
+    "Enter panel password": {
+      "t": "패널 비밀번호를 입력하세요",
+      "h": "10d895c0"
+    },
+    "Enter password and current 6-digit code": {
+      "t": "비밀번호와 현재 6자리 코드를 입력하세요",
+      "h": "9134d0a9"
+    },
+    "Enter password and verification code": {
+      "t": "비밀번호와 인증 코드를 입력하세요",
+      "h": "9ff40343"
+    },
+    "Enter the 6-digit code": {
+      "t": "6자리 코드를 입력하세요",
+      "h": "fdf4a3a5"
+    },
+    "Enter the 6-digit code from your authenticator app or a one-time recovery code.": {
+      "t": "인증 앱의 6자리 코드 또는 일회용 복구 코드를 입력하세요.",
+      "h": "7fad9b04"
+    },
+    "Entry Port": {
+      "t": "진입 포트",
+      "h": "36bf121a"
+    },
+    "Environment Variables": {
+      "t": "환경 변수",
+      "h": "41f1822b"
+    },
+    "Environment Variables (KEY=VALUE per line)": {
+      "t": "환경 변수 (줄당 KEY=VALUE)",
+      "h": "e4a44f5c"
+    },
+    "Environment Variables (KEY=VALUE per line, optional)": {
+      "t": "환경 변수 (줄당 KEY=VALUE, 선택)",
+      "h": "ec5c2d04"
+    },
+    "Error": {
+      "t": "오류",
+      "h": "f38d9cf1"
+    },
+    "Escape Hatch": {
+      "t": "이스케이프 해치",
+      "h": "d01ebd10"
+    },
+    "Execute": {
+      "t": "실행",
+      "h": "26c0a538"
+    },
+    "Executing": {
+      "t": "실행 중",
+      "h": "b08f21d3"
+    },
+    "Expert Nginx Snippet (Mode 3 raw only)": {
+      "t": "전문가 Nginx 스니펫 (모드 3 raw 전용)",
+      "h": "93c32309"
+    },
+    "Expert gateway settings saved": {
+      "t": "전문가 게이트웨이 설정이 저장되었습니다",
+      "h": "c1a21a37"
+    },
+    "Expires": {
+      "t": "만료일",
+      "h": "c7aa0523"
+    },
+    "Expiry Date (blank keeps/clear)": {
+      "t": "만료일 (비워두면 유지/해제)",
+      "h": "13bca6eb"
+    },
+    "Expiry Date (optional)": {
+      "t": "만료일 (선택)",
+      "h": "53c1aabd"
+    },
+    "Explanation & Remediation": {
+      "t": "설명 및 조치 방법",
+      "h": "9ccfc33f"
+    },
+    "Export": {
+      "t": "내보내기",
+      "h": "e86349d3"
+    },
+    "Export Current": {
+      "t": "현재 설정 내보내기",
+      "h": "39a61706"
+    },
+    "Exported core/v1 spec": {
+      "t": "core/v1 스펙을 내보냈습니다",
+      "h": "6712ba3e"
+    },
+    "Exposure Risk Score (Offline Baseline)": {
+      "t": "노출 위험 점수 (오프라인 기준)",
+      "h": "d0306426"
+    },
+    "Extended Cores (Proxy Full Edition)": {
+      "t": "확장 코어 (프록시 전체 에디션)",
+      "h": "42d7cf8e"
+    },
+    "External Port": {
+      "t": "외부 포트",
+      "h": "942f45d9"
+    },
+    "External Port (blank = default)": {
+      "t": "외부 포트 (비우면 기본값)",
+      "h": "4cd599ca"
+    },
+    "External Sync ID": {
+      "t": "외부 동기화 ID",
+      "h": "824ffeaa"
+    },
+    "External Sync ID (optional)": {
+      "t": "외부 동기화 ID (선택 사항)",
+      "h": "14bc59b9"
+    },
+    "External app entry not found": {
+      "t": "외부 앱 항목을 찾을 수 없음",
+      "h": "52e6a178"
+    },
+    "External language pack downloaded": {
+      "t": "외부 언어 팩이 다운로드 및 적용되었습니다",
+      "h": "7f56a57a"
+    },
+    "External panel disabled (headless_cli mode); zero web attack surface": {
+      "t": "외부 패널 비활성화됨 (headless_cli 모드); 웹 공격 표면 제로",
+      "h": "8c9c1546"
+    },
+    "External site fallback (external_site)": {
+      "t": "외부 사이트 폴백 (external_site)",
+      "h": "f91bba77"
+    },
+    "External store catalog updated": {
+      "t": "외부 스토어 카탈로그가 업데이트되었습니다",
+      "h": "1aef3a9f"
+    },
+    "External store sources, disclaimer gate & Compose scanner": {
+      "t": "외부 스토어 소스, 면책 게이트 및 Compose 스캐너",
+      "h": "2e83bc01"
+    },
+    "Extract Commands": {
+      "t": "명령어 추출",
+      "h": "d6b2af68"
+    },
+    "Fallback": {
+      "t": "폴백",
+      "h": "5e8479db"
+    },
+    "Fallback Destination": {
+      "t": "폴백 대상",
+      "h": "20fed0db"
+    },
+    "Fallback Target": {
+      "t": "폴백 대상",
+      "h": "c6355d54"
+    },
+    "Fallback Target (for non-proxy probes)": {
+      "t": "폴백 대상 (비프록시 프로브용)",
+      "h": "90381a8f"
+    },
+    "Fallback Target (instance ID / host:port / sock)": {
+      "t": "폴백 대상 (인스턴스 ID / host:port / sock)",
+      "h": "640882f0"
+    },
+    "Fastest Region": {
+      "t": "최속 지역",
+      "h": "11c95633"
+    },
+    "Fetch, Scan & Deploy": {
+      "t": "가져오기, 스캔 및 배포",
+      "h": "e6234e6f"
+    },
+    "Fetching remote Compose via SSRF-safe client...": {
+      "t": "SSRF 안전 클라이언트를 통해 원격 Compose를 가져오는 중...",
+      "h": "6d4524f6"
+    },
+    "Field": {
+      "t": "필드",
+      "h": "0fb83d07"
+    },
+    "File Content": {
+      "t": "파일 내용",
+      "h": "09d716be"
+    },
+    "File path is required": {
+      "t": "파일 경로는 필수입니다",
+      "h": "13a34197"
+    },
+    "File server / blog": {
+      "t": "파일 서버 / 블로그",
+      "h": "cafee6e9"
+    },
+    "Files": {
+      "t": "파일",
+      "h": "e71d1b30"
+    },
+    "Files / Logs": {
+      "t": "파일 / 로그",
+      "h": "bd810e4c"
+    },
+    "Fill": {
+      "t": "채우기",
+      "h": "32184168"
+    },
+    "First-Boot Init Script /workspace/init.sh (optional, runs once)": {
+      "t": "최초 부팅 초기화 스크립트 /workspace/init.sh (선택, 1회 실행)",
+      "h": "d4712e37"
+    },
+    "Flag alert only (alert)": {
+      "t": "알림 표시만 (alert)",
+      "h": "ef5c7f20"
+    },
+    "Fleet Batch core/v1 Provisioning (Auto-Rollback on Partial Failure)": {
+      "t": "플릿 일괄 core/v1 프로비저닝 (부분 실패 시 자동 롤백)",
+      "h": "4ff98d72"
+    },
+    "Fleet Dry-Run": {
+      "t": "플릿 드라이런",
+      "h": "b4d0f26e"
+    },
+    "Fleet Subscriptions": {
+      "t": "플릿 구독",
+      "h": "a2452c4d"
+    },
+    "Force (-f)": {
+      "t": "강제 (-f)",
+      "h": "71f8c032"
+    },
+    "Force Refresh": {
+      "t": "강제 새로고침",
+      "h": "d6e98cf7"
+    },
+    "Force Remove": {
+      "t": "강제 삭제",
+      "h": "05210e3c"
+    },
+    "Full": {
+      "t": "전체",
+      "h": "7fa5ff5c"
+    },
+    "Full Custom Mode": {
+      "t": "전체 사용자 지정 모드",
+      "h": "b00d8cea"
+    },
+    "Full Edition Active": {
+      "t": "풀 확장 에디션 활성",
+      "h": "26a61304"
+    },
+    "Full Enhanced Edition": {
+      "t": "풀 확장 에디션",
+      "h": "f17040a0"
+    },
+    "Full Enhanced Edition (C++/Rust/PHP, MariaDB/PostgreSQL/MySQL & Legacy)": {
+      "t": "Full 확장 에디션 (C++/Rust/PHP, MariaDB/PostgreSQL/MySQL 및 레거시)",
+      "h": "16e2033b"
+    },
+    "Full Interactive PTY via SSH (zero sshd; ideal for apt / nano / interactive scripts)": {
+      "t": "SSH 기반 완전 대화형 PTY (Zero-sshd, apt / nano / 대화형 스크립트에 적합)",
+      "h": "bdeb5ed6"
+    },
+    "Full Kernel Edition": {
+      "t": "풀 확장 에디션",
+      "h": "5f5ac843"
+    },
+    "Full raw nginx.conf (raw_override mode; validated with nginx -t on apply)": {
+      "t": "전체 원본 nginx.conf (raw_override 모드; 적용 시 nginx -t로 검증)",
+      "h": "08f081ba"
+    },
+    "Generate / Reset Server Template": {
+      "t": "서버 템플릿 생성 / 초기화",
+      "h": "5b3d580b"
+    },
+    "Generate QR Code & Secret": {
+      "t": "QR Code 및 시크릿 생성",
+      "h": "11085bc0"
+    },
+    "Generated Ingress Config": {
+      "t": "생성된 인그레스 구성",
+      "h": "a4467735"
+    },
+    "Generated Reverse-Proxy Routes": {
+      "t": "생성된 리버스 프록시 라우트",
+      "h": "334b0fc1"
+    },
+    "Git & Diagnostics": {
+      "t": "Git 및 진단",
+      "h": "4fee0805"
+    },
+    "GitHub Repository": {
+      "t": "GitHub 저장소",
+      "h": "dd0fcee6"
+    },
+    "Global Config Mode": {
+      "t": "전역 설정 모드",
+      "h": "4a766c6f"
+    },
+    "Global Proxy Identities (Scale-Ready Repository)": {
+      "t": "전역 프록시 자격증명 (확장 가능 저장소)",
+      "h": "186b7f47"
+    },
+    "Global restart completed": {
+      "t": "전체 재시작이 완료되었습니다",
+      "h": "f3c31c20"
+    },
+    "Go to Proxy Configurator": {
+      "t": "프록시 설정기로 이동",
+      "h": "c0d90359"
+    },
+    "Gradient": {
+      "t": "그라데이션",
+      "h": "993c73c5"
+    },
+    "Guarded": {
+      "t": "보호됨",
+      "h": "230c6f0f"
+    },
+    "HTTP Path Prefix": {
+      "t": "HTTP 경로 접두사",
+      "h": "60f8a144"
+    },
+    "HTTP Path Prefix (optional)": {
+      "t": "HTTP 경로 접두사 (선택 사항)",
+      "h": "76bb193b"
+    },
+    "HTTPS Catalog URL": {
+      "t": "HTTPS 카탈로그 URL",
+      "h": "c536a330"
+    },
+    "Headless CLI (Web UI disabled)": {
+      "t": "헤드리스 CLI (Web UI 비활성)",
+      "h": "16c34783"
+    },
+    "Hidden Easter Egg (7-Tap Version Trigger)": {
+      "t": "숨겨진 이스터 에그 (버전 7회 탭 트리거)",
+      "h": "08f536a4"
+    },
+    "Hide": {
+      "t": "숨기기",
+      "h": "e10c7bcd"
+    },
+    "Hide Advanced Settings": {
+      "t": "고급 설정 숨기기",
+      "h": "422c2616"
+    },
+    "Hide Client IP (hide_ip)": {
+      "t": "클라이언트 IP 숨기기 (hide_ip)",
+      "h": "a3fbc4b6"
+    },
+    "Hide Preview": {
+      "t": "미리보기 숨기기",
+      "h": "254746e1"
+    },
+    "Hide Proxy Via Header (hide_via)": {
+      "t": "프록시 Via 헤더 숨기기 (hide_via)",
+      "h": "8f772dac"
+    },
+    "Hierarchy Role": {
+      "t": "계층 역할",
+      "h": "99020da8"
+    },
+    "High GPU": {
+      "t": "고성능 GPU",
+      "h": "4e96b87f"
+    },
+    "High Risk (Orange - Hardening Recommended)": {
+      "t": "높은 위험 (주황 - 보안 강화 권장)",
+      "h": "7ec4acbb"
+    },
+    "High-Scrutiny Datacenter ASN Reputation": {
+      "t": "고위험 감시 데이터센터 ASN 평판",
+      "h": "128f5c2f"
+    },
+    "History": {
+      "t": "기록",
+      "h": "7d96597f"
+    },
+    "Hits": {
+      "t": "횟수",
+      "h": "cae549bb"
+    },
+    "Hop End Port": {
+      "t": "호핑 종료 포트",
+      "h": "42aa3d60"
+    },
+    "Hop Range": {
+      "t": "호핑 범위",
+      "h": "a825842d"
+    },
+    "Hop Start Port": {
+      "t": "호핑 시작 포트",
+      "h": "56de5a47"
+    },
+    "Hopping rule added": {
+      "t": "호핑 규칙이 추가되었습니다",
+      "h": "c1b67c98"
+    },
+    "Hopping rule deleted": {
+      "t": "호핑 규칙이 삭제되었습니다",
+      "h": "7569b273"
+    },
+    "Hops / RTT": {
+      "t": "홉 수 / RTT",
+      "h": "594a70ea"
+    },
+    "Host .db Path": {
+      "t": "호스트 .db 경로",
+      "h": "e70d6b5e"
+    },
+    "How to Run the AI Text-Relay Loop (No API Key Required)": {
+      "t": "AI 텍스트 릴레이 루프 실행 방법 (API 키 불필요)",
+      "h": "e03fbc35"
+    },
+    "Human View": {
+      "t": "일반 보기",
+      "h": "9396cb4f"
+    },
+    "Hybrid (/ static + /api/<lang>/ proxy)": {
+      "t": "하이브리드 (/ 정적 + /api/\u003clang\u003e/ 프록시)",
+      "h": "e03c9435"
+    },
+    "Hysteria 2 Password (blank = auto)": {
+      "t": "Hysteria 2 비밀번호 (비우면 자동)",
+      "h": "e7a22362"
+    },
+    "I understand that third-party app store templates are unreviewed external code and accept full responsibility.": {
+      "t": "서드파티 앱 스토어 템플릿은 검토되지 않은 외부 코드임을 이해하며, 이에 대한 모든 책임을 감수합니다.",
+      "h": "8091d8ee"
+    },
+    "ICMP Ping (RTT + Loss)": {
+      "t": "ICMP 핑 (RTT + 손실률)",
+      "h": "a174c305"
+    },
+    "ISP / Hosting Type": {
+      "t": "ISP / 호스팅 유형",
+      "h": "ab2892fc"
+    },
+    "Identity / Credential": {
+      "t": "ID / 자격 증명",
+      "h": "45e8f59b"
+    },
+    "Identity created and synced": {
+      "t": "클라이언트 ID가 생성 및 동기화되었습니다",
+      "h": "4126cba8"
+    },
+    "Identity deleted": {
+      "t": "클라이언트 ID가 삭제되었습니다",
+      "h": "9bb09cb6"
+    },
+    "Identity updated": {
+      "t": "자격증명이 업데이트되었습니다",
+      "h": "ca8817ec"
+    },
+    "Idle": {
+      "t": "유휴",
+      "h": "45aa17b3"
+    },
+    "Ignore Client Bandwidth (force BBR)": {
+      "t": "클라이언트 대역폭 무시 (BBR 강제)",
+      "h": "53e7c613"
+    }
+  }
+}

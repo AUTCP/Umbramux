@@ -1,0 +1,8 @@
+{
+  "port": 443,
+  "protocol": "tcp",
+  "mode": "direct",
+  "default_action": "mid_nginx",
+  "default_target": "",
+  "rules": []
+}

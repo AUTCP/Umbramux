@@ -1,0 +1,515 @@
+{
+  "meta": {
+    "code": "tr-TR",
+    "name": "Türkçe (Türkiye)",
+    "dir": "ltr",
+    "fallback": "en-US",
+    "pack_version": "0.9.6"
+  },
+  "scope_versions": {
+    "cli_1x": 1,
+    "cli_2x": 1,
+    "cli_3x": 1,
+    "cli_4x": 1,
+    "cli_5x": 1,
+    "cli_6x": 1,
+    "cli_7x": 1,
+    "cli_8x": 1,
+    "cli_9x": 1,
+    "cli_core": 1,
+    "console": 1,
+    "tab_apps": 1,
+    "tab_docker": 1,
+    "tab_overview": 1,
+    "tab_ports": 1,
+    "tab_proxy": 1,
+    "tab_settings": 1,
+    "ui_chrome": 1
+  },
+  "cli": {
+    "invalid_choice": {
+      "t": "Geçersiz seçim. Listelenen iki basamaklı bir kod veya uzman tuşu (c / p / e) girin.",
+      "h": "0a775ccb"
+    },
+    "m_00": {
+      "t": "00. Konsoldan Çık (00 / 0 / q girin)",
+      "h": "4701eaf6"
+    },
+    "m_10": {
+      "t": "10. Sistem Durum Özeti ve Ana Makine Eski Yol Taraması",
+      "h": "54f0b565"
+    },
+    "m_11": {
+      "t": "11. Yapılandırma Sağlık Doktoru ve Sürüm Uyumsuzluğu Onarımı",
+      "h": "b6510641"
+    },
+    "m_12": {
+      "t": "12. Kurulum Sihirbazını Yeniden Çalıştır (Sürüm / Panel / Başlatma)",
+      "h": "05b9939e"
+    },
+    "m_13": {
+      "t": "13. Arayüz Dilini Değiştir (en-US / zh-TW / Özel Paket)",
+      "h": "9c07acf7"
+    },
+    "m_20": {
+      "t": "20. Çekirdek Modüllerini Gözat ve Kur (Standard / Full İsteğe Bağlı)",
+      "h": "e73b7cd8"
+    },
+    "m_21": {
+      "t": "21. Çekirdek Sürümleri (Canlı Sorgu / Güncel veya Eski Etiket Sabitle)",
+      "h": "0afb9923"
+    },
+    "m_22": {
+      "t": "22. Çekirdek Örneklerini Yönet, Başlat/Durdur veya Kaldır",
+      "h": "d422b86b"
+    },
+    "m_23": {
+      "t": "23. Docker Yöneticisi v2 (Linux Korumalı Alan / sshd'siz Kabuk / Özel Uygulamalar)",
+      "h": "c88ab43d"
+    },
+    "m_30": {
+      "t": "30. Panel Ayarları ve HTTPS Katmanı (Yüksek Port/443/Yerel/CLI)",
+      "h": "66e2004b"
+    },
+    "m_31": {
+      "t": "31. Kimlik Bilgileri, 2FA (TOTP), Root API Key ve Giriş Kilidi Açma",
+      "h": "fe00c6e0"
+    },
+    "m_32": {
+      "t": "32. Sertifika Merkezi (Çevrimiçi ACME / Yükleme ve IP Sert. / Kendinden İmzalı / Yenileme)",
+      "h": "826c7f79"
+    },
+    "m_40": {
+      "t": "40. Dış Port Matrisi (TCP/UDP Modları, Çakışmalar ve Canlı Durum)",
+      "h": "99338064"
+    },
+    "m_41": {
+      "t": "41. Port Ekle/Sil veya 3 Modu Ayarla (direct / mux / raw)",
+      "h": "067e9a4a"
+    },
+    "m_42": {
+      "t": "42. Kurallar, Öncelik, mid-nginx Siteleri, Uzman Yapılandırma ve Uygula",
+      "h": "7b738dfc"
+    },
+    "m_43": {
+      "t": "43. Etkin Tarama Değerlendirme Aracı (443/80 Tarama Yoğunluğu ve IP'ler)",
+      "h": "6d719a7d"
+    },
+    "m_44": {
+      "t": "44. Statik Kamuflaj Şablonları ve Webroot Yöneticisi",
+      "h": "817f0c5f"
+    },
+    "m_45": {
+      "t": "45. Çekirdek NAT Port Atlama (UDP Aralığı örn. 20000-50000 -\u003e 443)",
+      "h": "e6205787"
+    },
+    "m_50": {
+      "t": "50. Proxy Oluşturucu ve 7 Tek Protokollü Şablon (VVR/VVT/H2/H2-Hop/WG/Naive/AnyTLS)",
+      "h": "72ed01fd"
+    },
+    "m_51": {
+      "t": "51. Kurulmuş Düğümleri ve Örnekleri Temizle veya Kaldır",
+      "h": "c703079d"
+    },
+    "m_52": {
+      "t": "52. Paylaşım Bağlantıları, Terminal QR Code ve Abonelikleri Dışa Aktar",
+      "h": "da00fd10"
+    },
+    "m_53": {
+      "t": "53. Eski Sistemden Geçiş (3x-ui SQLite İçe Aktar / Çekirdekler Arası Dönüştür)",
+      "h": "a3afe982"
+    },
+    "m_60": {
+      "t": "60. Acil Çıkış Kapısı (Kilitle/Aç / .env / Anlık Görüntüler / Geri Al)",
+      "h": "5685a74c"
+    },
+    "m_61": {
+      "t": "61. Dil Çalışma Zamanı Derlemesi ve Cron Görev Zamanlayıcı",
+      "h": "a4f19b10"
+    },
+    "m_70": {
+      "t": "70. Canlı Konteyner Günlükleri ve Sistem Telemetri Ayrıntıları",
+      "h": "4d53dc46"
+    },
+    "m_71": {
+      "t": "71. Taşınabilir Arşiv Yedekleme ve Geri Yükleme (.tar.gz)",
+      "h": "210145d5"
+    },
+    "m_80": {
+      "t": "80. VPS Tanılama Merkezi (IP Kalitesi/Erişim/Küresel Ping/Hız Testi [Yardımcı])",
+      "h": "8706a0cf"
+    },
+    "m_81": {
+      "t": "81. 6 Boyutlu Maruz Kalma Risk Skoru Değerlendirmesi",
+      "h": "7120c659"
+    },
+    "m_82": {
+      "t": "82. Maruz Kalma Riski Sıkılaştırma Araç Kutusu ve REALITY SNI Yoklaması",
+      "h": "f1ffdbae"
+    },
+    "m_83": {
+      "t": "83. Çekirdek Ağ İnce Ayarı ve TCP BBR Durumu / Etkinleştirme",
+      "h": "2125b8f7"
+    },
+    "m_90": {
+      "t": "90. Tümünü veya Tek Bir Docker Konteynerini Hızlı Yeniden Başlat",
+      "h": "352c1ed1"
+    },
+    "m_91": {
+      "t": "91. Umbramux Çekirdek Servislerini Yeniden Başlat (systemctl restart umbramux-portd umbramux-core)",
+      "h": "6efe4f1b"
+    },
+    "m_c": {
+      "t": "c.  CLI Hızlı Başvuru (10 Alanda Sadeleştirilmiş 'umbramux' Komutları)",
+      "h": "989128a9"
+    },
+    "m_e": {
+      "t": "e.  Uzman Ham Mod (nano/vi ile Dosya Düzenle / Yerel docker compose)",
+      "h": "3913c838"
+    },
+    "m_p": {
+      "t": "p.  Disk Dosya Yolu Haritası ve Manuel Kurtarma Kılavuzu (umbramux rescue)",
+      "h": "084dbf0f"
+    },
+    "press_enter": {
+      "t": "Ana menüye dönmek için Enter'a basın...",
+      "h": "b1ea3fb6"
+    },
+    "press_enter_stay": {
+      "t": "Bu menüde kalmak için Enter'a basın...",
+      "h": "e6288346"
+    },
+    "prompt_choice": {
+      "t": "Seçenek girin [10-91 / c,p,e / 00]: ",
+      "h": "64fb340c"
+    },
+    "sec_1x": {
+      "t": "-- [1x] Sistem Özeti, Yapılandırma Doktoru ve Kurulum --------",
+      "h": "c896354d"
+    },
+    "sec_2x": {
+      "t": "-- [2x] Çekirdek Uygulama Mağazası ve Docker Yöneticisi v2 ---",
+      "h": "501e5866"
+    },
+    "sec_3x": {
+      "t": "-- [3x] Panel Erişim Modu, TLS Sertifikaları ve Kimlik -------",
+      "h": "b0b28e8a"
+    },
+    "sec_4x": {
+      "t": "-- [4x] Dış Port Yöneticisi v3 (direct/mux/raw/NAT/Probe) ----",
+      "h": "4e83bcab"
+    },
+    "sec_5x": {
+      "t": "-- [5x] Proxy Oluşturucu, Şablonlar, Dışa Aktarma ve Geçiş ---",
+      "h": "ca68d9c0"
+    },
+    "sec_6x": {
+      "t": "-- [6x] Acil Çıkış Kapısı ve Çalışma Zamanı Alanları ---------",
+      "h": "1081adc7"
+    },
+    "sec_7x": {
+      "t": "-- [7x] Konteyner Günlükleri, Telemetri ve Yedekleme ---------",
+      "h": "ffcc91f3"
+    },
+    "sec_8x": {
+      "t": "-- [8x] VPS Tanılama, GFW Risk Skoru ve BBR İnce Ayarı -------",
+      "h": "7eca7bb9"
+    },
+    "sec_9x": {
+      "t": "-- [9x] Hızlı Yeniden Başlatma ve Servis Güç Kontrolü --------",
+      "h": "2e288ab9"
+    },
+    "sec_exp": {
+      "t": "-- [Uzman ve Düşük Düzey Tuşlar (2 Basamaklı Slot Dışı)] -----",
+      "h": "69dd9c3c"
+    }
+  },
+  "ui": {
+    "brand.sub": {
+      "t": "Modüler Proxy, Port ve Konteyner Kontrol Paneli",
+      "h": "4ef42373"
+    },
+    "login.2fa_back": {
+      "t": "← Giriş bilgilerine dön",
+      "h": "a83e3119"
+    },
+    "login.2fa_desc": {
+      "t": "Kimlik doğrulayıcı uygulamanızdaki 6 haneli kodu veya tek kullanımlık kurtarma kodunu girin.",
+      "h": "7fad9b04"
+    },
+    "login.2fa_hint": {
+      "t": "30 sn TOTP veya kurtarma kodu",
+      "h": "c13a6b79"
+    },
+    "login.2fa_label": {
+      "t": "6 Haneli Kod / Kurtarma Kodu",
+      "h": "7948e663"
+    },
+    "login.2fa_title": {
+      "t": "İki Faktörlü Kimlik Doğrulama (2FA)",
+      "h": "9fea67c7"
+    },
+    "login.hide": {
+      "t": "Gizle",
+      "h": "e10c7bcd"
+    },
+    "login.password": {
+      "t": "Web Giriş Parolası",
+      "h": "708f46b9"
+    },
+    "login.password_hint": {
+      "t": "Web giriş parolanızı kullanın (48 karakterli Root API Key veya abonelik belirteci değil)",
+      "h": "e827da41"
+    },
+    "login.password_ph": {
+      "t": "Panel parolasını girin",
+      "h": "10d895c0"
+    },
+    "login.show": {
+      "t": "Göster",
+      "h": "29742e5c"
+    },
+    "login.submit": {
+      "t": "Giriş Yap",
+      "h": "749b9803"
+    },
+    "login.switch_theme": {
+      "t": "Tema Değiştir",
+      "h": "f07a303c"
+    },
+    "login.theme_note": {
+      "t": "Tek renkli tema sistemi izler",
+      "h": "b1498da8"
+    },
+    "login.username": {
+      "t": "Yönetici Kullanıcı Adı",
+      "h": "336c868a"
+    },
+    "login.username_ph": {
+      "t": "örn. admin_xxxxxx",
+      "h": "2509f085"
+    },
+    "login.verify_submit": {
+      "t": "Doğrula ve Giriş Yap",
+      "h": "495f65fe"
+    },
+    "nav.docker": {
+      "t": "Docker ve Korumalı Alan",
+      "h": "6d8c4bd8"
+    },
+    "nav.overview": {
+      "t": "Genel Bakış",
+      "h": "6a494fba"
+    },
+    "nav.ports": {
+      "t": "Portlar ve TLS",
+      "h": "07e84ce8"
+    },
+    "nav.proxy": {
+      "t": "Proxy Yöneticisi",
+      "h": "665cd290"
+    },
+    "nav.settings": {
+      "t": "Ayarlar ve Tanılama",
+      "h": "ca3d51c6"
+    },
+    "nav.sites": {
+      "t": "Uygulama ve Çalışma Merkezi",
+      "h": "c106e353"
+    },
+    "page.docker": {
+      "t": "Docker ve Korumalı Alan",
+      "h": "6d8c4bd8"
+    },
+    "page.overview": {
+      "t": "Genel Bakış",
+      "h": "6a494fba"
+    },
+    "page.ports": {
+      "t": "Port ve TLS Yöneticisi",
+      "h": "0279e7a7"
+    },
+    "page.proxy": {
+      "t": "Proxy Yöneticisi",
+      "h": "665cd290"
+    },
+    "page.settings": {
+      "t": "Ayarlar ve Tanılama",
+      "h": "ca3d51c6"
+    },
+    "page.sites": {
+      "t": "Uygulama ve Çalışma Merkezi",
+      "h": "c106e353"
+    },
+    "sidebar.announcements": {
+      "t": "Duyurular",
+      "h": "3f2266eb"
+    },
+    "sidebar.arch": {
+      "t": "Mimari",
+      "h": "590c76e2"
+    },
+    "sidebar.dev_status": {
+      "t": "Geliştirme Durumu",
+      "h": "ca1dbbbe"
+    },
+    "sidebar.locale": {
+      "t": "Türkçe",
+      "h": "1b9ae0bb"
+    },
+    "sidebar.vps": {
+      "t": "Etkin VPS",
+      "h": "f4a40f60"
+    },
+    "theme.dark": {
+      "t": "Tema: Koyu",
+      "h": "2a152734"
+    },
+    "theme.light": {
+      "t": "Tema: Açık",
+      "h": "13459cfc"
+    },
+    "theme.system": {
+      "t": "Tema: Sistem",
+      "h": "6ce1a8a9"
+    },
+    "toast.copied": {
+      "t": "Panoya kopyalandı",
+      "h": "bd385078"
+    },
+    "toast.lang_switched": {
+      "t": "Arayüz dili güncellendi",
+      "h": "ee449b69"
+    },
+    "toast.locale_reloaded": {
+      "t": "Özel dil durumu yeniden yüklendi",
+      "h": "1af77b0e"
+    },
+    "topbar.manage_vps": {
+      "t": "VPS Yönet",
+      "h": "8db032f5"
+    },
+    "topbar.refresh": {
+      "t": "Yenile",
+      "h": "0815aad4"
+    },
+    "topbar.sign_out": {
+      "t": "Çıkış Yap",
+      "h": "28c4a4d0"
+    }
+  },
+  "regex": [
+    [
+      "^CPU Usage \\((\\d+) cores\\)$",
+      "CPU Kullanımı ($1 çekirdek)"
+    ],
+    [
+      "^Memory \\((.+)\\)$",
+      "Bellek ($1)"
+    ],
+    [
+      "^Disk \\((.+)\\)$",
+      "Disk ($1)"
+    ],
+    [
+      "^Active Ports \\((.+)\\)$",
+      "Etkin Portlar ($1)"
+    ],
+    [
+      "^All Ports \\((.+)\\)$",
+      "Tüm Portlar ($1)"
+    ],
+    [
+      "^Port (\\d+)\\/(TCP|UDP) Mind-Map$",
+      "Port $1/$2 Bağlantı Haritası"
+    ],
+    [
+      "^(\\d+) policies$",
+      "$1 politika"
+    ],
+    [
+      "^(\\d+) active$",
+      "$1 etkin"
+    ],
+    [
+      "^(\\d+) on$",
+      "$1 açık"
+    ],
+    [
+      "^(\\d+) External Source\\(s\\)$",
+      "$1 Harici Kaynak"
+    ],
+    [
+      "^Cache (\\d+)\\/(\\d+)$",
+      "Önbellek $1/$2"
+    ],
+    [
+      "^(\\d+)\\/(\\d+) running$",
+      "$1/$2 çalışıyor"
+    ],
+    [
+      "^Pulling module (.+)\\.\\.\\.$",
+      "$1 modülü çekiliyor..."
+    ],
+    [
+      "^Pulling (\\d+) selected module\\(s\\)\\.\\.\\.$",
+      "Seçilen $1 modül çekiliyor..."
+    ],
+    [
+      "^Fetching & scanning (.+)\\.\\.\\.$",
+      "$1 getiriliyor ve taranıyor..."
+    ],
+    [
+      "^Saved custom source for (.+)$",
+      "$1 için özel kaynak kaydedildi"
+    ],
+    [
+      "^Removed custom source for (.+)$",
+      "$1 için özel kaynak kaldırıldı"
+    ],
+    [
+      "^(\\d+) / (\\d+) pts · Low Risk \\(Green\\)$",
+      "$1 / $2 puan · Düşük Risk (Yeşil)"
+    ],
+    [
+      "^(\\d+) / (\\d+) pts · Moderate Risk \\(Yellow - Caution During Sensitive Periods\\)$",
+      "$1 / $2 puan · Orta Risk (Sarı - Hassas Dönemlerde Dikkat)"
+    ],
+    [
+      "^(\\d+) / (\\d+) pts · High Risk \\(Orange - Hardening Recommended\\)$",
+      "$1 / $2 puan · Yüksek Risk (Turuncu - Sıkılaştırma Önerilir)"
+    ],
+    [
+      "^(\\d+) / (\\d+) pts · Critical Risk \\(Red - Immediate Hardening Required\\)$",
+      "$1 / $2 puan · Kritik Risk (Kırmızı - Acil Sıkılaştırma Gerekli)"
+    ],
+    [
+      "^0 pts ✓$",
+      "0 puan ✓"
+    ],
+    [
+      "^\\+(\\d+) pts$",
+      "+$1 puan"
+    ],
+    [
+      "^(\\d+) proxies · (\\d+) nodes · (\\d+) identities$",
+      "$1 proxy · $2 düğüm · $3 kimlik"
+    ],
+    [
+      "^\\s*/ 100 probe score$",
+      " / 100 yoklama skoru"
+    ],
+    [
+      "^\\s*host containers$",
+      " ana makine konteyneri"
+    ],
+    [
+      "^Docker ONLINE$",
+      "Docker ÇEVRİMİÇİ"
+    ],
+    [
+      "^Docker OFFLINE$",
+      "Docker ÇEVRİMDIŞI"
+    ]
+  ]
+}

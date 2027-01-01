@@ -1,0 +1,344 @@
+{
+  "phrases": {
+    "Unified hub for built-in starter templates, guarded third-party app stores, custom stack composer with kernel supplement, and download mirror settings.": {
+      "t": "अंतर्निहित स्टार्टर टेम्पलेट, संरक्षित तृतीय-पक्ष ऐप स्टोर, कर्नेल सप्लीमेंट के साथ कस्टम स्टैक कंपोज़र और डाउनलोड मिरर सेटिंग्स के लिए एकीकृत हब।",
+      "h": "4f1a23ec"
+    },
+    "Uninstall": {
+      "t": "अनइंस्टॉल करें",
+      "h": "83e71839"
+    },
+    "Unique Suspect IPs": {
+      "t": "अद्वितीय संदिग्ध IP",
+      "h": "aecf4859"
+    },
+    "Unix socket fallback (unix_socket)": {
+      "t": "Unix socket फ़ॉलबैक (unix_socket)",
+      "h": "76a33eeb"
+    },
+    "Unlock": {
+      "t": "अनलॉक करें",
+      "h": "9c799975"
+    },
+    "Unlock & Delete": {
+      "t": "अनलॉक करें और हटाएं",
+      "h": "03217306"
+    },
+    "Unlock / Lock Higher Privilege Commands (Server SSH / 9-Section Menu)": {
+      "t": "उच्च विशेषाधिकार कमांड अनलॉक / लॉक करें (सर्वर SSH / 9-अनुभाग मेनू)",
+      "h": "47efa3ea"
+    },
+    "Unlock App & Runtime Full Edition (independent from Tab 02 Proxy Edition)? Images remain lazy-pulled on demand.": {
+      "t": "क्या App और Runtime पूर्ण संस्करण (टैब 02 Proxy संस्करण से स्वतंत्र) को अनलॉक करें? इमेज आवश्यकतानुसार लेज़ी-पुल होती रहेंगी।",
+      "h": "0016501b"
+    },
+    "Unlock Full": {
+      "t": "पूर्ण संस्करण अनलॉक करें",
+      "h": "1d7e4c4a"
+    },
+    "Unlock Proxy Full Edition": {
+      "t": "Proxy Full संस्करण अनलॉक करें",
+      "h": "5457e5e0"
+    },
+    "Unlock Tier 2 (Docker Exec):": {
+      "t": "स्तर 2 अनलॉक करें (Docker Exec):",
+      "h": "d6450001"
+    },
+    "Unlock Tier 3 (Host Root):": {
+      "t": "स्तर 3 अनलॉक करें (Host Root):",
+      "h": "98f48587"
+    },
+    "Unlocked App & Runtime Full Edition": {
+      "t": "App और Runtime पूर्ण संस्करण अनलॉक हो गया",
+      "h": "0c2a16f4"
+    },
+    "Unmatched Fallback (mux / raw)": {
+      "t": "बेमेल फ़ॉलबैक (mux / raw)",
+      "h": "22c595f0"
+    },
+    "Unmatched Traffic": {
+      "t": "बेमेल ट्रैफ़िक",
+      "h": "71bfe96b"
+    },
+    "Unreachable": {
+      "t": "अप्राप्य",
+      "h": "69a3b391"
+    },
+    "Update Password": {
+      "t": "पासवर्ड अपडेट करें",
+      "h": "ad705ecd"
+    },
+    "Update Remote Token": {
+      "t": "रिमोट टोकन अपडेट करें",
+      "h": "bb987ffb"
+    },
+    "Updated route rule and synced outer router": {
+      "t": "रूट नियम अपडेट किया गया और बाहरी राउटर सिंक हो गया",
+      "h": "2f9539e6"
+    },
+    "Upgrade App & Runtime to Full": {
+      "t": "App और Runtime को पूर्ण संस्करण में अपग्रेड करें",
+      "h": "18ba6b90"
+    },
+    "Upgrade Edition to Full": {
+      "t": "Edition को Full में अपग्रेड करें",
+      "h": "0da2ba13"
+    },
+    "Upgraded stack builder & on-demand kernel supplement": {
+      "t": "अपग्रेड किया गया स्टैक बिल्डर और ऑन-डिमांड कर्नेल सप्लीमेंट",
+      "h": "b7acd73f"
+    },
+    "Upgraded to Full Enhanced Edition": {
+      "t": "Full उन्नत Edition में अपग्रेड हो गया",
+      "h": "88c81e8d"
+    },
+    "Upload Custom Cert": {
+      "t": "कस्टम प्रमाणपत्र अपलोड करें",
+      "h": "ce2af07b"
+    },
+    "Upload Custom Domain or IP Certificate": {
+      "t": "कस्टम Domain या IP प्रमाणपत्र अपलोड करें",
+      "h": "6c2289d8"
+    },
+    "Upload Wallpaper": {
+      "t": "वॉलपेपर अपलोड करें",
+      "h": "dc5020e2"
+    },
+    "Use 5 Quick Templates": {
+      "t": "5 त्वरित टेम्प्लेट उपयोग करें",
+      "h": "b4a6c613"
+    },
+    "Use your web login password (not the 48-char Root API Key or subscription token)": {
+      "t": "अपने वेब लॉगिन पासवर्ड का उपयोग करें (48-अक्षर वाली Root API Key या सदस्यता टोकन का नहीं)",
+      "h": "e827da41"
+    },
+    "Used exclusively for Multi-VPS and CLI automation. Stored hashed on disk (never paste into the Web login password field).": {
+      "t": "विशेष रूप से Multi-VPS और CLI स्वचालन के लिए उपयोग किया जाता है। डिस्क पर हैश करके संग्रहीत (वेब लॉगिन पासवर्ड फ़ील्ड में कभी पेस्ट न करें)।",
+      "h": "c38a5b5e"
+    },
+    "Used when no rule above matches": {
+      "t": "जब ऊपर का कोई नियम मेल न खाए तो उपयोग किया जाता है",
+      "h": "33e60cdb"
+    },
+    "Uses non-Anycast targets (avoids 223.5.5.5 edge illusion)": {
+      "t": "गैर-Anycast टार्गेट का उपयोग करता है (223.5.5.5 एज भ्रम से बचता है)",
+      "h": "43590941"
+    },
+    "V2RayN / Base64": {
+      "t": "V2RayN / Base64",
+      "h": "78e54845"
+    },
+    "VLESS Encryption (none or PQC string)": {
+      "t": "VLESS एन्क्रिप्शन (none या PQC स्ट्रिंग)",
+      "h": "f311d938"
+    },
+    "VPS Diagnostics [80]": {
+      "t": "VPS डायग्नोस्टिक्स [80]",
+      "h": "373626d0"
+    },
+    "Validate": {
+      "t": "सत्यापित करें",
+      "h": "7a98446b"
+    },
+    "Validate & Apply": {
+      "t": "सत्यापित करें और लागू करें",
+      "h": "f8ae6d81"
+    },
+    "Validate & Reload": {
+      "t": "सत्यापित करें और पुनः लोड करें",
+      "h": "02a9eae6"
+    },
+    "Validate & Save": {
+      "t": "सत्यापित करें और सहेजें",
+      "h": "2e01b4ba"
+    },
+    "Value": {
+      "t": "मान",
+      "h": "d147f96a"
+    },
+    "Verify & Enable 2FA": {
+      "t": "सत्यापित करें और 2FA सक्षम करें",
+      "h": "b0b2ecd2"
+    },
+    "Version / Build": {
+      "t": "संस्करण / बिल्ड",
+      "h": "449d2d92"
+    },
+    "Vertical Policy": {
+      "t": "वर्टिकल नीति",
+      "h": "7cd1f8fb"
+    },
+    "View 443 Mind-Map": {
+      "t": "443 माइंड-मैप देखें",
+      "h": "0181c22c"
+    },
+    "View Schema": {
+      "t": "स्कीमा देखें",
+      "h": "2a6139c3"
+    },
+    "View in Tab 04": {
+      "t": "टैब 04 में देखें",
+      "h": "0bec8fb8"
+    },
+    "WS/gRPC": {
+      "t": "WS/gRPC",
+      "h": "44578ca4"
+    },
+    "Wallpaper removed": {
+      "t": "वॉलपेपर हटाया गया",
+      "h": "35455e69"
+    },
+    "Wallpaper uploaded successfully": {
+      "t": "वॉलपेपर सफलतापूर्वक अपलोड हो गया",
+      "h": "bee93dbc"
+    },
+    "Warm": {
+      "t": "गर्म",
+      "h": "04a11b58"
+    },
+    "Web & Runtime": {
+      "t": "Web और Runtime",
+      "h": "d6bf7eb3"
+    },
+    "Web Ingress (Single Select)": {
+      "t": "Web इनग्रेस (एकल चयन)",
+      "h": "2fa553a1"
+    },
+    "Web Login Password": {
+      "t": "वेब लॉगिन पासवर्ड",
+      "h": "708f46b9"
+    },
+    "Web Stacks & Docker Containers": {
+      "t": "Web Stack और Docker Container",
+      "h": "98e83170"
+    },
+    "Web UI": {
+      "t": "Web UI",
+      "h": "ea037271"
+    },
+    "Web UI Entry Path": {
+      "t": "Web UI प्रवेश पथ",
+      "h": "0e53eef0"
+    },
+    "Web UI Language (ui_language)": {
+      "t": "Web UI भाषा (ui_language)",
+      "h": "2021d5cd"
+    },
+    "Web stacks (Tab 03) and external/sandbox Docker apps (Tab 05) stay strictly separated": {
+      "t": "वेब स्टैक (टैब 03) और बाहरी/सैंडबॉक्स Docker ऐप (टैब 05) सख्ती से अलग रहते हैं",
+      "h": "9d2ff40e"
+    },
+    "Web2 & DB": {
+      "t": "Web2 और DB",
+      "h": "be067f63"
+    },
+    "WebSocket Path / gRPC ServiceName": {
+      "t": "WebSocket पथ / gRPC सेवा नाम",
+      "h": "36096866"
+    },
+    "WebStack": {
+      "t": "WebStack",
+      "h": "b21e746b"
+    },
+    "What This Console Does": {
+      "t": "यह कंसोल क्या करता है",
+      "h": "b1255585"
+    },
+    "Working Directory (optional)": {
+      "t": "कार्य निर्देशिका (वैकल्पिक)",
+      "h": "cb0eac86"
+    },
+    "XHTTP Mode": {
+      "t": "XHTTP मोड",
+      "h": "dc4fdaf2"
+    },
+    "XHTTP Path / gRPC ServiceName": {
+      "t": "XHTTP पथ / gRPC ServiceName",
+      "h": "3ddf41d9"
+    },
+    "XTLS Flow Control": {
+      "t": "XTLS फ़्लो नियंत्रण",
+      "h": "03255351"
+    },
+    "You must confirm the HIGH/CRITICAL risk acknowledgement checkbox": {
+      "t": "आपको HIGH/CRITICAL जोखिम स्वीकृति चेकबॉक्स की पुष्टि करनी होगी",
+      "h": "22c5d88e"
+    },
+    "Your browser default language differs from the current panel language. Switch now?": {
+      "t": "आपके ब्राउज़र की डिफ़ॉल्ट भाषा वर्तमान पैनल भाषा से भिन्न है। क्या अभी स्विच करें?",
+      "h": "768b9c2f"
+    },
+    "Zero-Dep File Path Map (umbramux rescue)": {
+      "t": "शून्य-निर्भरता फ़ाइल पथ मानचित्र (umbramux rescue)",
+      "h": "d83a5d9d"
+    },
+    "chrome (recommended)": {
+      "t": "chrome (अनुशंसित)",
+      "h": "4f28bcc5"
+    },
+    "dns (DNS API challenge - required for wildcards)": {
+      "t": "dns (DNS API चुनौती - wildcard के लिए आवश्यक)",
+      "h": "97ae2945"
+    },
+    "drop — Silent drop": {
+      "t": "drop — चुपचाप ड्रॉप करें",
+      "h": "0284e740"
+    },
+    "host containers": {
+      "t": "होस्ट कंटेनर",
+      "h": "f5a78129"
+    },
+    "hybrid — GUI rules + custom snippets": {
+      "t": "hybrid — GUI नियम + कस्टम स्निपेट",
+      "h": "8817caf3"
+    },
+    "managed — Compiled from ordered GUI rules": {
+      "t": "managed — क्रमबद्ध GUI नियमों से कंपाइल",
+      "h": "643b3c9c"
+    },
+    "mid-nginx.conf Preview": {
+      "t": "mid-nginx.conf पूर्वावलोकन",
+      "h": "c4d6d830"
+    },
+    "online probe needed": {
+      "t": "ऑनलाइन प्रोब आवश्यक",
+      "h": "1b34ac55"
+    },
+    "raw_override — Full manual nginx.conf": {
+      "t": "raw_override — पूर्ण मैनुअल nginx.conf",
+      "h": "c616c80b"
+    },
+    "standalone (temporary port 80 listener)": {
+      "t": "standalone (अस्थायी Port 80 लिसनर)",
+      "h": "3ee5bc4b"
+    },
+    "uTLS Fingerprint": {
+      "t": "uTLS फ़िंगरप्रिंट",
+      "h": "0551499d"
+    },
+    "umbramux-features Execution Error": {
+      "t": "umbramux-features निष्पादन त्रुटि",
+      "h": "87bb20bc"
+    },
+    "webroot (port 80 static directory)": {
+      "t": "webroot (Port 80 स्टैटिक डायरेक्टरी)",
+      "h": "9b5265be"
+    },
+    "← Active Ports": {
+      "t": "← सक्रिय Ports",
+      "h": "b0fe2b5b"
+    },
+    "← Back to 5 Templates": {
+      "t": "← 5 टेम्प्लेट पर वापस जाएं",
+      "h": "81a33fe3"
+    },
+    "↑ Higher Priority": {
+      "t": "↑ उच्च प्राथमिकता",
+      "h": "6733d20d"
+    },
+    "▾ Hide More & Legacy Kernels": {
+      "t": "▾ अधिक और पुराने कर्नेल छिपाएँ",
+      "h": "b35aea47"
+    }
+  }
+}

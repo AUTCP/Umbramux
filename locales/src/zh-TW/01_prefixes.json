@@ -1,0 +1,848 @@
+{
+  "prefixes": [
+    [
+      "Port Topology (",
+      "端口拓撲 ("
+    ],
+    [
+      "TLS Cert Manager (",
+      "TLS 憑證管理 ("
+    ],
+    [
+      "Mid-Nginx Sites (",
+      "Mid-Nginx 站點 ("
+    ],
+    [
+      "NAT Hopping (",
+      "NAT 端口跳躍 ("
+    ],
+    [
+      "Active Probes (",
+      "主動探測 ("
+    ],
+    [
+      "Expert (",
+      "專家模式 ("
+    ],
+    [
+      "Identities & Quota (",
+      "身份與月流量 ("
+    ],
+    [
+      "03 Web & Runtime (",
+      "03 應用與執行 ("
+    ],
+    [
+      "03 App & Runtime (",
+      "03 應用與執行 ("
+    ],
+    [
+      "05 Docker & Sandbox (",
+      "05 Docker 與沙盒 ("
+    ],
+    [
+      "Deployed Proxy Kernels (",
+      "已部署代理內核 ("
+    ],
+    [
+      "Exported Nodes & Multi-Client Subscriptions (",
+      "已匯出節點與多客戶端訂閱 ("
+    ],
+    [
+      "Deployed App & Web Stacks (",
+      "已部署應用與網站堆疊 ("
+    ],
+    [
+      "Standalone Web & Runtime Containers (",
+      "獨立網站與執行環境容器 ("
+    ],
+    [
+      "Built-In Minimal Official Templates (",
+      "內建最小官方範本 ("
+    ],
+    [
+      "Deployed Template Apps (",
+      "已部署範本應用 ("
+    ],
+    [
+      "Deployed Third-Party Apps (",
+      "已部署第三方應用 ("
+    ],
+    [
+      "External Community Store Catalog (",
+      "外部社群商店目錄 ("
+    ],
+    [
+      "Auto-Detected Environment Variables (",
+      "自動偵測到的環境變數 ("
+    ],
+    [
+      "Active Third-Party Download Sources (",
+      "已啟用的第三方下載源 ("
+    ],
+    [
+      "Single-Module Standalone Catalog (",
+      "單模組獨立建立目錄 ("
+    ],
+    [
+      "Standard Baseline (",
+      "標準版基礎快取 ("
+    ],
+    [
+      "Full Extensions (",
+      "完整版擴展快取 ("
+    ],
+    [
+      "Pull Selected (",
+      "拉取所選元件 ("
+    ],
+    [
+      "All Host Docker Containers (",
+      "宿主機所有 Docker 容器 ("
+    ],
+    [
+      "Local Docker Images (",
+      "本機 Docker 映像 ("
+    ],
+    [
+      "External Imports, App Store & Blank Linux Sandboxes (",
+      "外部匯入、應用商店與空白 Linux 沙盒 ("
+    ],
+    [
+      "External Imports & Blank Linux Sandboxes (",
+      "外部匯入與空白 Linux 沙盒 ("
+    ],
+    [
+      "All (",
+      "全部 ("
+    ],
+    [
+      "Clear (",
+      "清除 ("
+    ],
+    [
+      "Loading (",
+      "載入中 ("
+    ],
+    [
+      "Syntax Check: ",
+      "語法檢查："
+    ],
+    [
+      "Deploy Template: ",
+      "部署範本："
+    ],
+    [
+      "Template Deployed: ",
+      "範本已部署："
+    ],
+    [
+      "Deploy Third-Party App: ",
+      "部署第三方應用："
+    ],
+    [
+      "Third-Party App Deployed: ",
+      "第三方應用已部署："
+    ],
+    [
+      "Stack Preview: ",
+      "堆疊預覽："
+    ],
+    [
+      "Stack Built: ",
+      "堆疊已建置："
+    ],
+    [
+      "Build Complete: ",
+      "建置完成："
+    ],
+    [
+      "Create Instance: ",
+      "建立實例："
+    ],
+    [
+      "Runtime Build Result: ",
+      "執行環境建置結果："
+    ],
+    [
+      "Node Export: ",
+      "節點匯出："
+    ],
+    [
+      "Unable to reach target server (",
+      "無法連線至目標伺服器 ("
+    ],
+    [
+      "Quick Add Hop Range to ",
+      "快速新增跳躍埠段至 "
+    ],
+    [
+      "Deployed template: ",
+      "已部署範本："
+    ],
+    [
+      "Deployed third-party app: ",
+      "已部署第三方應用："
+    ],
+    [
+      "Template deploy failed: ",
+      "範本部署失敗："
+    ],
+    [
+      "Third-party deploy failed: ",
+      "第三方應用部署失敗："
+    ],
+    [
+      "Scan failed: ",
+      "掃描失敗："
+    ],
+    [
+      "Build failed: ",
+      "建置失敗："
+    ],
+    [
+      "Deploy failed: ",
+      "部署失敗："
+    ],
+    [
+      "Delete failed: ",
+      "刪除失敗："
+    ],
+    [
+      "Save failed: ",
+      "儲存失敗："
+    ],
+    [
+      "Create failed: ",
+      "建立失敗："
+    ],
+    [
+      "Restart failed: ",
+      "重啟失敗："
+    ],
+    [
+      "Pull failed: ",
+      "拉取失敗："
+    ],
+    [
+      "Supplement pull failed: ",
+      "補全拉取失敗："
+    ],
+    [
+      "Remote fetch failed: ",
+      "遠端拉取失敗："
+    ],
+    [
+      "Fetch & scan failed: ",
+      "拉取與掃描失敗："
+    ],
+    [
+      "Catalog sync failed: ",
+      "目錄同步失敗："
+    ],
+    [
+      "Update source failed: ",
+      "更新來源失敗："
+    ],
+    [
+      "Removed instance: ",
+      "已移除實例："
+    ],
+    [
+      "Removed web stack: ",
+      "已移除應用堆疊："
+    ],
+    [
+      "Removed store source: ",
+      "已移除商店來源："
+    ],
+    [
+      "Added custom store source: ",
+      "已新增自訂商店來源："
+    ],
+    [
+      "Switched active server to: ",
+      "已切換目標伺服器至："
+    ],
+    [
+      "Applied stack preset: ",
+      "已套用堆疊組合："
+    ],
+    [
+      "Created and started instance: ",
+      "已建立並啟動實例："
+    ],
+    [
+      "Created instance: ",
+      "已建立實例："
+    ],
+    [
+      "Image pulled: ",
+      "已拉取映像："
+    ],
+    [
+      "Image removed: ",
+      "已移除映像："
+    ],
+    [
+      "Services (",
+      "服務清單 ("
+    ],
+    [
+      "Images (",
+      "映像清單 ("
+    ],
+    [
+      "Detected ENV Vars (",
+      "偵測到的環境變數 ("
+    ],
+    [
+      "Enabled source: ",
+      "已啟用來源："
+    ],
+    [
+      "Disabled source: ",
+      "已停用來源："
+    ],
+    [
+      "Show Advanced Settings (",
+      "展開進階設定 ("
+    ],
+    [
+      "Select Proxy Kernel (",
+      "選擇代理內核 ("
+    ],
+    [
+      "Select Protocol & Endpoint (",
+      "選擇協議與連線端點 ("
+    ],
+    [
+      "Proxy Full & Legacy (",
+      "代理全內核與舊版 ("
+    ],
+    [
+      "Proxy Cache ",
+      "代理鏡像快取 "
+    ],
+    [
+      "App Cache ",
+      "應用鏡像快取 "
+    ],
+    [
+      "App Standard (",
+      "應用標準基線 ("
+    ],
+    [
+      "App Full Extensions (",
+      "應用全內核擴充 ("
+    ],
+    [
+      "Live Config Preview: ",
+      "即時設定預覽："
+    ],
+    [
+      "Exposure risk scorer error: ",
+      "暴露風險評分器錯誤："
+    ],
+    [
+      "Active Instances & Nodes (",
+      "運作實例與節點 ("
+    ],
+    [
+      "Active Proxy Instances (",
+      "運作中代理實例 ("
+    ],
+    [
+      "Kernel Manager (",
+      "內核管理 ("
+    ],
+    [
+      "More & Legacy Kernels (",
+      "更多與舊版內核 ("
+    ],
+    [
+      "▸ Show More & Legacy Kernels (",
+      "▸ 展開更多與舊版內核 ("
+    ],
+    [
+      "Active Proxy TLS & Fallback Bindings (",
+      "運作中代理 TLS 與回落綁定 ("
+    ],
+    [
+      "Proxy Kernels (",
+      "代理內核 ("
+    ],
+    [
+      "App & Runtime (",
+      "應用與執行環境 ("
+    ],
+    [
+      "Cached Only (",
+      "僅已快取 ("
+    ],
+    [
+      "Unified Docker Cache & Kernel Overview (",
+      "統一 Docker 快取與內核總覽 ("
+    ],
+    [
+      "Uninstalling module ",
+      "正在卸載模組 "
+    ],
+    [
+      "Removed cached image for ",
+      "已移除快取映像："
+    ],
+    [
+      "One-Step Proxy TLS & Fallback Bindings (",
+      "一鍵代理 TLS 與回落綁定 ("
+    ],
+    [
+      "Shared Camouflage Webroot Files (",
+      "共享偽裝站 Webroot 檔案 ("
+    ],
+    [
+      "Bind TLS & Fallback: ",
+      "綁定 TLS 與回落："
+    ],
+    [
+      "Users & Identities (",
+      "用戶與身分 ("
+    ],
+    [
+      "Edit Identity: ",
+      "編輯身分："
+    ],
+    [
+      "ACME issuance failed: ",
+      "ACME 簽發失敗："
+    ],
+    [
+      "AI bundle export failed: ",
+      "AI 診斷包匯出失敗："
+    ],
+    [
+      "Action failed: ",
+      "操作失敗："
+    ],
+    [
+      "Adapter not found for kernel: ",
+      "找不到內核適配器："
+    ],
+    [
+      "Add failed: ",
+      "新增失敗："
+    ],
+    [
+      "Add rule failed: ",
+      "新增規則失敗："
+    ],
+    [
+      "Applied custom language: ",
+      "已套用自訂語言："
+    ],
+    [
+      "Applied static camouflage template: ",
+      "已套用靜態偽裝站範本："
+    ],
+    [
+      "Apply failed: ",
+      "套用失敗："
+    ],
+    [
+      "Auto-fix failed: ",
+      "自動修復失敗："
+    ],
+    [
+      "Batch action failed: ",
+      "批次操作失敗："
+    ],
+    [
+      "Cannot enable identity: ",
+      "無法啟用身分："
+    ],
+    [
+      "Cert distribution failed: ",
+      "憑證分發失敗："
+    ],
+    [
+      "Check failed: ",
+      "檢查失敗："
+    ],
+    [
+      "Config update failed: ",
+      "設定更新失敗："
+    ],
+    [
+      "Container action failed: ",
+      "容器操作失敗："
+    ],
+    [
+      "Convert failed: ",
+      "轉換失敗："
+    ],
+    [
+      "Create sandbox failed: ",
+      "建立沙盒失敗："
+    ],
+    [
+      "Diff failed: ",
+      "差異比對失敗："
+    ],
+    [
+      "Disable failed: ",
+      "停用失敗："
+    ],
+    [
+      "Download failed: ",
+      "下載失敗："
+    ],
+    [
+      "Editing Managed Instance: ",
+      "編輯受管實例："
+    ],
+    [
+      "Enable BBR failed: ",
+      "啟用 BBR 失敗："
+    ],
+    [
+      "Execution failed: ",
+      "執行失敗："
+    ],
+    [
+      "Export failed: ",
+      "匯出失敗："
+    ],
+    [
+      "External probe failed: ",
+      "外部探測失敗："
+    ],
+    [
+      "Failed to add hopping rule: ",
+      "新增跳躍規則失敗："
+    ],
+    [
+      "Failed to add source: ",
+      "新增來源失敗："
+    ],
+    [
+      "Failed to apply custom language: ",
+      "套用自訂語言失敗："
+    ],
+    [
+      "Failed to generate QR: ",
+      "產生 QR 碼失敗："
+    ],
+    [
+      "Failed to generate share link: ",
+      "產生分享連結失敗："
+    ],
+    [
+      "Failed to load AI Guide: ",
+      "載入 AI 手冊失敗："
+    ],
+    [
+      "Failed to load custom language library: ",
+      "載入自訂語言庫失敗："
+    ],
+    [
+      "Failed to load file content: ",
+      "載入檔案內容失敗："
+    ],
+    [
+      "Failed to load file: ",
+      "載入檔案失敗："
+    ],
+    [
+      "Failed to load identities: ",
+      "載入身分清單失敗："
+    ],
+    [
+      "Failed to load instance config: ",
+      "載入實例設定失敗："
+    ],
+    [
+      "Failed to load proxy kernel catalog: ",
+      "載入代理內核目錄失敗："
+    ],
+    [
+      "Failed to load quick templates: ",
+      "載入快捷範本失敗："
+    ],
+    [
+      "Failed to load sandbox catalog: ",
+      "載入沙盒目錄失敗："
+    ],
+    [
+      "Failed to load scoped tokens: ",
+      "載入受限權杖失敗："
+    ],
+    [
+      "Failed to load snapshots: ",
+      "載入快照清單失敗："
+    ],
+    [
+      "Failed to load unified cache overview: ",
+      "載入統一快取總覽失敗："
+    ],
+    [
+      "Failed to open Escape Hatch: ",
+      "開啟逃生艙失敗："
+    ],
+    [
+      "Failed to prepare Compose deploy wizard: ",
+      "準備 Compose 部署精靈失敗："
+    ],
+    [
+      "Failed to remove source: ",
+      "移除來源失敗："
+    ],
+    [
+      "Failed to update disclaimer state: ",
+      "更新免責聲明狀態失敗："
+    ],
+    [
+      "Failed to update strict scan mode: ",
+      "更新嚴格掃描模式失敗："
+    ],
+    [
+      "Fleet apply halted: ",
+      "叢集套用已中止："
+    ],
+    [
+      "Hardening applied: ",
+      "加固已套用："
+    ],
+    [
+      "Hardening failed: ",
+      "加固失敗："
+    ],
+    [
+      "Import failed: ",
+      "匯入失敗："
+    ],
+    [
+      "Imported Compose stack: ",
+      "已匯入 Compose 堆疊："
+    ],
+    [
+      "Imported and started Compose stack: ",
+      "已匯入並啟動 Compose 堆疊："
+    ],
+    [
+      "Imported and started external app: ",
+      "已匯入並啟動外部應用："
+    ],
+    [
+      "Imported external app: ",
+      "已匯入外部應用："
+    ],
+    [
+      "Invalid JSON payload: ",
+      "無效的 JSON 載荷："
+    ],
+    [
+      "Invalid JSON: ",
+      "無效的 JSON："
+    ],
+    [
+      "Kickoff prompt failed: ",
+      "產生啟動提示詞失敗："
+    ],
+    [
+      "Mode switch failed: ",
+      "模式切換失敗："
+    ],
+    [
+      "Overview diagnostic failed: ",
+      "總覽診斷失敗："
+    ],
+    [
+      "Password update failed: ",
+      "密碼更新失敗："
+    ],
+    [
+      "Ping failed: ",
+      "Ping 測試失敗："
+    ],
+    [
+      "Policy update failed: ",
+      "策略更新失敗："
+    ],
+    [
+      "Poll failed: ",
+      "輪詢失敗："
+    ],
+    [
+      "Preview failed: ",
+      "預覽失敗："
+    ],
+    [
+      "Probe failed: ",
+      "探測失敗："
+    ],
+    [
+      "Promote failed: ",
+      "提升優先級失敗："
+    ],
+    [
+      "Proxy edition update failed: ",
+      "代理版本規模更新失敗："
+    ],
+    [
+      "Prune failed: ",
+      "清理失敗："
+    ],
+    [
+      "Query failed: ",
+      "查詢失敗："
+    ],
+    [
+      "Regeneration failed: ",
+      "重新產生失敗："
+    ],
+    [
+      "Remove custom source failed: ",
+      "移除自訂來源失敗："
+    ],
+    [
+      "Remove failed: ",
+      "移除失敗："
+    ],
+    [
+      "Removed container: ",
+      "已移除容器："
+    ],
+    [
+      "Renewal failed: ",
+      "續簽失敗："
+    ],
+    [
+      "Reorder failed: ",
+      "排序更新失敗："
+    ],
+    [
+      "Reset failed: ",
+      "重置失敗："
+    ],
+    [
+      "Resolve failed: ",
+      "解析失敗："
+    ],
+    [
+      "Restore failed: ",
+      "還原失敗："
+    ],
+    [
+      "Revoke failed: ",
+      "撤銷失敗："
+    ],
+    [
+      "Rollback failed: ",
+      "回滾失敗："
+    ],
+    [
+      "Rotation failed: ",
+      "輪換失敗："
+    ],
+    [
+      "SQLite import failed: ",
+      "SQLite 匯入失敗："
+    ],
+    [
+      "Save custom source failed: ",
+      "儲存自訂來源失敗："
+    ],
+    [
+      "Save theme failed: ",
+      "儲存主題失敗："
+    ],
+    [
+      "Schema load failed: ",
+      "載入 Schema 失敗："
+    ],
+    [
+      "Snapshot failed: ",
+      "建立快照失敗："
+    ],
+    [
+      "Spec export failed: ",
+      "匯出規格失敗："
+    ],
+    [
+      "Speedtest failed: ",
+      "測速失敗："
+    ],
+    [
+      "Subscription aggregation failed: ",
+      "訂閱彙整失敗："
+    ],
+    [
+      "Switch failed: ",
+      "切換失敗："
+    ],
+    [
+      "TLS bind failed: ",
+      "TLS 綁定失敗："
+    ],
+    [
+      "Template not found: ",
+      "找不到範本："
+    ],
+    [
+      "Template reset failed: ",
+      "範本重置失敗："
+    ],
+    [
+      "Token creation failed: ",
+      "建立權杖失敗："
+    ],
+    [
+      "Trace failed: ",
+      "路由追蹤失敗："
+    ],
+    [
+      "Uninstall failed: ",
+      "解除安裝失敗："
+    ],
+    [
+      "Unlock check failed: ",
+      "解鎖檢測失敗："
+    ],
+    [
+      "Unlock failed: ",
+      "解鎖失敗："
+    ],
+    [
+      "Update failed: ",
+      "更新失敗："
+    ],
+    [
+      "Update rule failed: ",
+      "更新規則失敗："
+    ],
+    [
+      "Upgrade failed: ",
+      "升級失敗："
+    ],
+    [
+      "Username update failed: ",
+      "帳號更新失敗："
+    ],
+    [
+      "Username updated to: ",
+      "帳號已更新為："
+    ],
+    [
+      "Validation failed: ",
+      "校驗失敗："
+    ],
+    [
+      "Verification failed: ",
+      "驗證失敗："
+    ],
+    [
+      "Wallpaper upload failed: ",
+      "桌布上傳失敗："
+    ]
+  ]
+}

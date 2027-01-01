@@ -1,0 +1,848 @@
+{
+  "prefixes": [
+    [
+      "Port Topology (",
+      "Port Topolojisi ("
+    ],
+    [
+      "TLS Cert Manager (",
+      "TLS Sertifika Yöneticisi ("
+    ],
+    [
+      "Mid-Nginx Sites (",
+      "mid-nginx Siteleri ("
+    ],
+    [
+      "NAT Hopping (",
+      "NAT Atlama ("
+    ],
+    [
+      "Active Probes (",
+      "Etkin Yoklamalar ("
+    ],
+    [
+      "Expert (",
+      "Uzman ("
+    ],
+    [
+      "Identities & Quota (",
+      "Kimlikler ve Kota ("
+    ],
+    [
+      "03 Web & Runtime (",
+      "03 Web ve Çalışma ("
+    ],
+    [
+      "03 App & Runtime (",
+      "03 Uygulama ve Çalışma ("
+    ],
+    [
+      "05 Docker & Sandbox (",
+      "05 Docker ve Korumalı Alan ("
+    ],
+    [
+      "Deployed Proxy Kernels (",
+      "Dağıtılan Proxy Çekirdekleri ("
+    ],
+    [
+      "Exported Nodes & Multi-Client Subscriptions (",
+      "Dışa Aktarılan Düğümler ve Çoklu İstemci Abonelikleri ("
+    ],
+    [
+      "Deployed App & Web Stacks (",
+      "Dağıtılan Uygulama ve Web Yığınları ("
+    ],
+    [
+      "Standalone Web & Runtime Containers (",
+      "Tekil Web ve Çalışma Zamanı Konteynerleri ("
+    ],
+    [
+      "Built-In Minimal Official Templates (",
+      "Yerleşik Minimal Resmi Şablonlar ("
+    ],
+    [
+      "Deployed Template Apps (",
+      "Dağıtılan Şablon Uygulamalar ("
+    ],
+    [
+      "Deployed Third-Party Apps (",
+      "Dağıtılan Üçüncü Taraf Uygulamalar ("
+    ],
+    [
+      "External Community Store Catalog (",
+      "Harici Topluluk Mağazası Kataloğu ("
+    ],
+    [
+      "Auto-Detected Environment Variables (",
+      "Otomatik Algılanan Ortam Değişkenleri ("
+    ],
+    [
+      "Active Third-Party Download Sources (",
+      "Etkin Üçüncü Taraf İndirme Kaynakları ("
+    ],
+    [
+      "Single-Module Standalone Catalog (",
+      "Tek Modüllü Bağımsız Katalog ("
+    ],
+    [
+      "Standard Baseline (",
+      "Standart Temel ("
+    ],
+    [
+      "Full Extensions (",
+      "Tam Eklentiler ("
+    ],
+    [
+      "Pull Selected (",
+      "Seçilenleri Çek ("
+    ],
+    [
+      "All Host Docker Containers (",
+      "Tüm Ana Makine Docker Konteynerleri ("
+    ],
+    [
+      "Local Docker Images (",
+      "Yerel Docker İmajları ("
+    ],
+    [
+      "External Imports, App Store & Blank Linux Sandboxes (",
+      "Harici İçe Aktarmalar, Mağaza ve Boş Linux Korumalı Alanları ("
+    ],
+    [
+      "External Imports & Blank Linux Sandboxes (",
+      "Harici İçe Aktarmalar ve Boş Linux Korumalı Alanları ("
+    ],
+    [
+      "All (",
+      "Tümü ("
+    ],
+    [
+      "Clear (",
+      "Temizle ("
+    ],
+    [
+      "Loading (",
+      "Yükleniyor ("
+    ],
+    [
+      "Syntax Check: ",
+      "Sözdizimi Kontrolü: "
+    ],
+    [
+      "Deploy Template: ",
+      "Şablon Dağıt: "
+    ],
+    [
+      "Template Deployed: ",
+      "Şablon Dağıtıldı: "
+    ],
+    [
+      "Deploy Third-Party App: ",
+      "Üçüncü Taraf Uygulama Dağıt: "
+    ],
+    [
+      "Third-Party App Deployed: ",
+      "Üçüncü Taraf Uygulama Dağıtıldı: "
+    ],
+    [
+      "Stack Preview: ",
+      "Yığın Önizlemesi: "
+    ],
+    [
+      "Stack Built: ",
+      "Yığın Oluşturuldu: "
+    ],
+    [
+      "Build Complete: ",
+      "Oluşturma Tamamlandı: "
+    ],
+    [
+      "Create Instance: ",
+      "Örnek Oluştur: "
+    ],
+    [
+      "Runtime Build Result: ",
+      "Çalışma Zamanı Derleme Sonucu: "
+    ],
+    [
+      "Node Export: ",
+      "Düğüm Dışa Aktarma: "
+    ],
+    [
+      "Unable to reach target server (",
+      "Hedef sunucuya ulaşılamıyor ("
+    ],
+    [
+      "Quick Add Hop Range to ",
+      "Hızlı Atlama Aralığı Ekle: "
+    ],
+    [
+      "Deployed template: ",
+      "Şablon dağıtıldı: "
+    ],
+    [
+      "Deployed third-party app: ",
+      "Üçüncü taraf uygulama dağıtıldı: "
+    ],
+    [
+      "Template deploy failed: ",
+      "Şablon dağıtımı başarısız: "
+    ],
+    [
+      "Third-party deploy failed: ",
+      "Üçüncü taraf dağıtımı başarısız: "
+    ],
+    [
+      "Scan failed: ",
+      "Tarama başarısız: "
+    ],
+    [
+      "Build failed: ",
+      "Oluşturma başarısız: "
+    ],
+    [
+      "Deploy failed: ",
+      "Dağıtım başarısız: "
+    ],
+    [
+      "Delete failed: ",
+      "Silme başarısız: "
+    ],
+    [
+      "Save failed: ",
+      "Kaydetme başarısız: "
+    ],
+    [
+      "Create failed: ",
+      "Oluşturma başarısız: "
+    ],
+    [
+      "Restart failed: ",
+      "Yeniden başlatma başarısız: "
+    ],
+    [
+      "Pull failed: ",
+      "İmaj çekme başarısız: "
+    ],
+    [
+      "Supplement pull failed: ",
+      "Bileşen tamamlama başarısız: "
+    ],
+    [
+      "Remote fetch failed: ",
+      "Uzak indirme başarısız: "
+    ],
+    [
+      "Fetch & scan failed: ",
+      "Getirme ve tarama başarısız: "
+    ],
+    [
+      "Catalog sync failed: ",
+      "Katalog eşitleme başarısız: "
+    ],
+    [
+      "Update source failed: ",
+      "Kaynak güncelleme başarısız: "
+    ],
+    [
+      "Removed instance: ",
+      "Örnek kaldırıldı: "
+    ],
+    [
+      "Removed web stack: ",
+      "Web yığını kaldırıldı: "
+    ],
+    [
+      "Removed store source: ",
+      "Mağaza kaynağı kaldırıldı: "
+    ],
+    [
+      "Added custom store source: ",
+      "Özel mağaza kaynağı eklendi: "
+    ],
+    [
+      "Switched active server to: ",
+      "Etkin sunucu değiştirildi: "
+    ],
+    [
+      "Applied stack preset: ",
+      "Yığın ön ayarı uygulandı: "
+    ],
+    [
+      "Created and started instance: ",
+      "Örnek oluşturuldu ve başlatıldı: "
+    ],
+    [
+      "Created instance: ",
+      "Örnek oluşturuldu: "
+    ],
+    [
+      "Image pulled: ",
+      "İmaj çekildi: "
+    ],
+    [
+      "Image removed: ",
+      "İmaj kaldırıldı: "
+    ],
+    [
+      "Services (",
+      "Servisler ("
+    ],
+    [
+      "Images (",
+      "İmajlar ("
+    ],
+    [
+      "Detected ENV Vars (",
+      "Algılanan ENV Değişkenleri ("
+    ],
+    [
+      "Enabled source: ",
+      "Kaynak etkinleştirildi: "
+    ],
+    [
+      "Disabled source: ",
+      "Kaynak devre dışı bırakıldı: "
+    ],
+    [
+      "Show Advanced Settings (",
+      "Gelişmiş Ayarları Göster ("
+    ],
+    [
+      "Select Proxy Kernel (",
+      "Proxy Çekirdeği Seç ("
+    ],
+    [
+      "Select Protocol & Endpoint (",
+      "Protokol ve Uç Nokta Seç ("
+    ],
+    [
+      "Proxy Full & Legacy (",
+      "Proxy Tam ve Eski Sürümler ("
+    ],
+    [
+      "Proxy Cache ",
+      "Proxy Önbelleği "
+    ],
+    [
+      "App Cache ",
+      "Uygulama Önbelleği "
+    ],
+    [
+      "App Standard (",
+      "Uygulama Standart ("
+    ],
+    [
+      "App Full Extensions (",
+      "Uygulama Tam Uzantılar ("
+    ],
+    [
+      "Live Config Preview: ",
+      "Canlı Yapılandırma Önizlemesi: "
+    ],
+    [
+      "Exposure risk scorer error: ",
+      "Maruz kalma riski puanlayıcı hatası: "
+    ],
+    [
+      "Active Instances & Nodes (",
+      "Etkin Örnekler ve Düğümler ("
+    ],
+    [
+      "Active Proxy Instances (",
+      "Etkin Proxy Örnekleri ("
+    ],
+    [
+      "Kernel Manager (",
+      "Çekirdek Yöneticisi ("
+    ],
+    [
+      "More & Legacy Kernels (",
+      "Diğer ve Eski Çekirdekler ("
+    ],
+    [
+      "▸ Show More & Legacy Kernels (",
+      "▸ Diğer ve Eski Çekirdekleri Göster ("
+    ],
+    [
+      "Active Proxy TLS & Fallback Bindings (",
+      "Etkin Proxy TLS ve Yedek Bağlantıları ("
+    ],
+    [
+      "Proxy Kernels (",
+      "Proxy Çekirdekleri ("
+    ],
+    [
+      "App & Runtime (",
+      "Uygulama ve Çalışma Zamanı ("
+    ],
+    [
+      "Cached Only (",
+      "Yalnızca Önbellekte ("
+    ],
+    [
+      "Unified Docker Cache & Kernel Overview (",
+      "Birleşik Docker Önbelleği ve Çekirdek Genel Bakışı ("
+    ],
+    [
+      "Uninstalling module ",
+      "Modül kaldırılıyor "
+    ],
+    [
+      "Removed cached image for ",
+      "Önbellekteki görüntü kaldırıldı: "
+    ],
+    [
+      "One-Step Proxy TLS & Fallback Bindings (",
+      "Tek Adımlı Proxy TLS ve Yedek Bağlantıları ("
+    ],
+    [
+      "Shared Camouflage Webroot Files (",
+      "Paylaşılan Kamuflaj Webroot Dosyaları ("
+    ],
+    [
+      "Bind TLS & Fallback: ",
+      "TLS ve Yedek Bağla: "
+    ],
+    [
+      "Users & Identities (",
+      "Kullanıcılar ve Kimlikler ("
+    ],
+    [
+      "Edit Identity: ",
+      "Kimliği Düzenle: "
+    ],
+    [
+      "ACME issuance failed: ",
+      "ACME sertifika oluşturma başarısız oldu: "
+    ],
+    [
+      "AI bundle export failed: ",
+      "Yapay zeka paketi dışa aktarma başarısız oldu: "
+    ],
+    [
+      "Action failed: ",
+      "İşlem başarısız oldu: "
+    ],
+    [
+      "Adapter not found for kernel: ",
+      "Çekirdek için bağdaştırıcı bulunamadı: "
+    ],
+    [
+      "Add failed: ",
+      "Ekleme başarısız oldu: "
+    ],
+    [
+      "Add rule failed: ",
+      "Kural ekleme başarısız oldu: "
+    ],
+    [
+      "Applied custom language: ",
+      "Özel dil uygulandı: "
+    ],
+    [
+      "Applied static camouflage template: ",
+      "Statik kamuflaj şablonu uygulandı: "
+    ],
+    [
+      "Apply failed: ",
+      "Uygulama başarısız oldu: "
+    ],
+    [
+      "Auto-fix failed: ",
+      "Otomatik düzeltme başarısız oldu: "
+    ],
+    [
+      "Batch action failed: ",
+      "Toplu işlem başarısız oldu: "
+    ],
+    [
+      "Cannot enable identity: ",
+      "Kimlik etkinleştirilemiyor: "
+    ],
+    [
+      "Cert distribution failed: ",
+      "Sertifika dağıtımı başarısız oldu: "
+    ],
+    [
+      "Check failed: ",
+      "Denetim başarısız oldu: "
+    ],
+    [
+      "Config update failed: ",
+      "Yapılandırma güncellemesi başarısız oldu: "
+    ],
+    [
+      "Container action failed: ",
+      "Konteyner işlemi başarısız oldu: "
+    ],
+    [
+      "Convert failed: ",
+      "Dönüştürme başarısız oldu: "
+    ],
+    [
+      "Create sandbox failed: ",
+      "Korumalı alan oluşturma başarısız oldu: "
+    ],
+    [
+      "Diff failed: ",
+      "Fark karşılaştırması başarısız oldu: "
+    ],
+    [
+      "Disable failed: ",
+      "Devre dışı bırakma başarısız oldu: "
+    ],
+    [
+      "Download failed: ",
+      "İndirme başarısız oldu: "
+    ],
+    [
+      "Editing Managed Instance: ",
+      "Yönetilen Örnek Düzenleniyor: "
+    ],
+    [
+      "Enable BBR failed: ",
+      "BBR etkinleştirme başarısız oldu: "
+    ],
+    [
+      "Execution failed: ",
+      "Yürütme başarısız oldu: "
+    ],
+    [
+      "Export failed: ",
+      "Dışa aktarma başarısız oldu: "
+    ],
+    [
+      "External probe failed: ",
+      "Harici yoklama başarısız oldu: "
+    ],
+    [
+      "Failed to add hopping rule: ",
+      "Atlama kuralı eklenemedi: "
+    ],
+    [
+      "Failed to add source: ",
+      "Kaynak eklenemedi: "
+    ],
+    [
+      "Failed to apply custom language: ",
+      "Özel dil uygulanamadı: "
+    ],
+    [
+      "Failed to generate QR: ",
+      "QR oluşturulamadı: "
+    ],
+    [
+      "Failed to generate share link: ",
+      "Paylaşım bağlantısı oluşturulamadı: "
+    ],
+    [
+      "Failed to load AI Guide: ",
+      "Yapay Zeka Kılavuzu yüklenemedi: "
+    ],
+    [
+      "Failed to load custom language library: ",
+      "Özel dil kitaplığı yüklenemedi: "
+    ],
+    [
+      "Failed to load file content: ",
+      "Dosya içeriği yüklenemedi: "
+    ],
+    [
+      "Failed to load file: ",
+      "Dosya yüklenemedi: "
+    ],
+    [
+      "Failed to load identities: ",
+      "Kimlikler yüklenemedi: "
+    ],
+    [
+      "Failed to load instance config: ",
+      "Örnek yapılandırması yüklenemedi: "
+    ],
+    [
+      "Failed to load proxy kernel catalog: ",
+      "Proxy çekirdek kataloğu yüklenemedi: "
+    ],
+    [
+      "Failed to load quick templates: ",
+      "Hızlı şablonlar yüklenemedi: "
+    ],
+    [
+      "Failed to load sandbox catalog: ",
+      "Korumalı alan kataloğu yüklenemedi: "
+    ],
+    [
+      "Failed to load scoped tokens: ",
+      "Kapsamlı belirteçler yüklenemedi: "
+    ],
+    [
+      "Failed to load snapshots: ",
+      "Anlık görüntüler yüklenemedi: "
+    ],
+    [
+      "Failed to load unified cache overview: ",
+      "Birleşik önbellek genel bakışı yüklenemedi: "
+    ],
+    [
+      "Failed to open Escape Hatch: ",
+      "Escape Hatch açılamadı: "
+    ],
+    [
+      "Failed to prepare Compose deploy wizard: ",
+      "Compose dağıtım sihirbazı hazırlanamadı: "
+    ],
+    [
+      "Failed to remove source: ",
+      "Kaynak kaldırılamadı: "
+    ],
+    [
+      "Failed to update disclaimer state: ",
+      "Sorumluluk reddi durumu güncellenemedi: "
+    ],
+    [
+      "Failed to update strict scan mode: ",
+      "Katı tarama modu güncellenemedi: "
+    ],
+    [
+      "Fleet apply halted: ",
+      "Filo uygulaması durduruldu: "
+    ],
+    [
+      "Hardening applied: ",
+      "Sıkılaştırma uygulandı: "
+    ],
+    [
+      "Hardening failed: ",
+      "Sıkılaştırma başarısız oldu: "
+    ],
+    [
+      "Import failed: ",
+      "İçe aktarma başarısız oldu: "
+    ],
+    [
+      "Imported Compose stack: ",
+      "Compose yığını içe aktarıldı: "
+    ],
+    [
+      "Imported and started Compose stack: ",
+      "Compose yığını içe aktarıldı ve başlatıldı: "
+    ],
+    [
+      "Imported and started external app: ",
+      "Harici uygulama içe aktarıldı ve başlatıldı: "
+    ],
+    [
+      "Imported external app: ",
+      "Harici uygulama içe aktarıldı: "
+    ],
+    [
+      "Invalid JSON payload: ",
+      "Geçersiz JSON verisi: "
+    ],
+    [
+      "Invalid JSON: ",
+      "Geçersiz JSON: "
+    ],
+    [
+      "Kickoff prompt failed: ",
+      "Başlangıç istemi başarısız oldu: "
+    ],
+    [
+      "Mode switch failed: ",
+      "Mod değiştirme başarısız oldu: "
+    ],
+    [
+      "Overview diagnostic failed: ",
+      "Genel tanılama başarısız oldu: "
+    ],
+    [
+      "Password update failed: ",
+      "Şifre güncellemesi başarısız oldu: "
+    ],
+    [
+      "Ping failed: ",
+      "Ping başarısız oldu: "
+    ],
+    [
+      "Policy update failed: ",
+      "İlke güncellemesi başarısız oldu: "
+    ],
+    [
+      "Poll failed: ",
+      "Sorgulama başarısız oldu: "
+    ],
+    [
+      "Preview failed: ",
+      "Önizleme başarısız oldu: "
+    ],
+    [
+      "Probe failed: ",
+      "Yoklama başarısız oldu: "
+    ],
+    [
+      "Promote failed: ",
+      "Yükseltme başarısız oldu: "
+    ],
+    [
+      "Proxy edition update failed: ",
+      "Proxy sürüm güncellemesi başarısız oldu: "
+    ],
+    [
+      "Prune failed: ",
+      "Temizleme başarısız oldu: "
+    ],
+    [
+      "Query failed: ",
+      "Sorgu başarısız oldu: "
+    ],
+    [
+      "Regeneration failed: ",
+      "Yeniden oluşturma başarısız oldu: "
+    ],
+    [
+      "Remove custom source failed: ",
+      "Özel kaynak kaldırılamadı: "
+    ],
+    [
+      "Remove failed: ",
+      "Kaldırma başarısız oldu: "
+    ],
+    [
+      "Removed container: ",
+      "Konteyner kaldırıldı: "
+    ],
+    [
+      "Renewal failed: ",
+      "Yenileme başarısız oldu: "
+    ],
+    [
+      "Reorder failed: ",
+      "Yeniden sıralama başarısız oldu: "
+    ],
+    [
+      "Reset failed: ",
+      "Sıfırlama başarısız oldu: "
+    ],
+    [
+      "Resolve failed: ",
+      "Çözümleme başarısız oldu: "
+    ],
+    [
+      "Restore failed: ",
+      "Geri yükleme başarısız oldu: "
+    ],
+    [
+      "Revoke failed: ",
+      "İptal etme başarısız oldu: "
+    ],
+    [
+      "Rollback failed: ",
+      "Geri alma başarısız oldu: "
+    ],
+    [
+      "Rotation failed: ",
+      "Döndürme başarısız oldu: "
+    ],
+    [
+      "SQLite import failed: ",
+      "SQLite içe aktarma başarısız oldu: "
+    ],
+    [
+      "Save custom source failed: ",
+      "Özel kaynak kaydedilemedi: "
+    ],
+    [
+      "Save theme failed: ",
+      "Tema kaydedilemedi: "
+    ],
+    [
+      "Schema load failed: ",
+      "Şema yüklenemedi: "
+    ],
+    [
+      "Snapshot failed: ",
+      "Anlık görüntü başarısız oldu: "
+    ],
+    [
+      "Spec export failed: ",
+      "Teknik özellik dışa aktarma başarısız oldu: "
+    ],
+    [
+      "Speedtest failed: ",
+      "Hız testi başarısız oldu: "
+    ],
+    [
+      "Subscription aggregation failed: ",
+      "Abonelik birleştirme başarısız oldu: "
+    ],
+    [
+      "Switch failed: ",
+      "Geçiş başarısız oldu: "
+    ],
+    [
+      "TLS bind failed: ",
+      "TLS bağlama başarısız oldu: "
+    ],
+    [
+      "Template not found: ",
+      "Şablon bulunamadı: "
+    ],
+    [
+      "Template reset failed: ",
+      "Şablon sıfırlama başarısız oldu: "
+    ],
+    [
+      "Token creation failed: ",
+      "Belirteç oluşturma başarısız oldu: "
+    ],
+    [
+      "Trace failed: ",
+      "İzleme başarısız oldu: "
+    ],
+    [
+      "Uninstall failed: ",
+      "Kaldırma başarısız oldu: "
+    ],
+    [
+      "Unlock check failed: ",
+      "Kilit açma denetimi başarısız oldu: "
+    ],
+    [
+      "Unlock failed: ",
+      "Kilit açma başarısız oldu: "
+    ],
+    [
+      "Update failed: ",
+      "Güncelleme başarısız oldu: "
+    ],
+    [
+      "Update rule failed: ",
+      "Kural güncellemesi başarısız oldu: "
+    ],
+    [
+      "Upgrade failed: ",
+      "Yükseltme başarısız oldu: "
+    ],
+    [
+      "Username update failed: ",
+      "Kullanıcı adı güncellemesi başarısız oldu: "
+    ],
+    [
+      "Username updated to: ",
+      "Kullanıcı adı şununla güncellendi: "
+    ],
+    [
+      "Validation failed: ",
+      "Doğrulama başarısız oldu: "
+    ],
+    [
+      "Verification failed: ",
+      "Onaylama başarısız oldu: "
+    ],
+    [
+      "Wallpaper upload failed: ",
+      "Duvar kağıdı yüklemesi başarısız oldu: "
+    ]
+  ]
+}

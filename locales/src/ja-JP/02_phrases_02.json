@@ -1,0 +1,1024 @@
+{
+  "phrases": {
+    "Console": {
+      "t": "コンソール",
+      "h": "5edb76ca"
+    },
+    "Console Window": {
+      "t": "別窓コンソール",
+      "h": "55574202"
+    },
+    "Console Window ↗": {
+      "t": "別窓コンソール ↗",
+      "h": "e77eda6b"
+    },
+    "Console ↗": {
+      "t": "コンソール ↗",
+      "h": "1582d033"
+    },
+    "Consolidated Multi-VPS Node Subscription": {
+      "t": "統合マルチ VPS ノードサブスクリプション",
+      "h": "5acc6470"
+    },
+    "Contact Email (optional)": {
+      "t": "連絡先メール（任意）",
+      "h": "cc11ce56"
+    },
+    "Container": {
+      "t": "コンテナ",
+      "h": "b23d4718"
+    },
+    "Container Console": {
+      "t": "コンテナコンソール",
+      "h": "f2e32511"
+    },
+    "Control Console": {
+      "t": "コントロールコンソール",
+      "h": "aebb6863"
+    },
+    "Control Console (Ctrl+K)": {
+      "t": "コントロールコンソール (Ctrl+K)",
+      "h": "0cab0c1b"
+    },
+    "Control Standard vs. Full catalog visibility and optional Docker Hub mirror prefix applied automatically during pulls and compose generation.": {
+      "t": "Standard / Full カタログの表示と、プルおよび Compose 生成時に自動適用される任意の Docker Hub ミラープレフィックスを制御します。",
+      "h": "520ccb9f"
+    },
+    "Controller Master (master)": {
+      "t": "コントローラーマスター (master)",
+      "h": "f9cec57a"
+    },
+    "Convert": {
+      "t": "変換",
+      "h": "92e29218"
+    },
+    "Cool": {
+      "t": "クール",
+      "h": "706a76dc"
+    },
+    "Copy": {
+      "t": "コピー",
+      "h": "658f3664"
+    },
+    "Copy All 8 Recovery Codes": {
+      "t": "全 8 個のリカバリーコードをコピー",
+      "h": "7180dd94"
+    },
+    "Copy CLI": {
+      "t": "CLI コピー",
+      "h": "8531923e"
+    },
+    "Copy Cmd": {
+      "t": "コマンドコピー",
+      "h": "bc7f5c1c"
+    },
+    "Copy Docker": {
+      "t": "Docker コピー",
+      "h": "05468508"
+    },
+    "Copy JSON": {
+      "t": "JSON コピー",
+      "h": "e595bc8e"
+    },
+    "Copy Manual": {
+      "t": "マニュアルをコピー",
+      "h": "6cb9259a"
+    },
+    "Copy Output": {
+      "t": "出力をコピー",
+      "h": "aa881981"
+    },
+    "Copy Raw JSON": {
+      "t": "生 JSON コピー",
+      "h": "b4914620"
+    },
+    "Copy Root API Key": {
+      "t": "Root API Key をコピー",
+      "h": "5a84ec03"
+    },
+    "Copy Secret": {
+      "t": "シークレットをコピー",
+      "h": "effb6090"
+    },
+    "Copy Share URI": {
+      "t": "共有リンクをコピー",
+      "h": "3fccdcfd"
+    },
+    "Copy Token Now (Shown Once):": {
+      "t": "今すぐトークンをコピーしてください（1 回のみ表示）:",
+      "h": "fb2f2c70"
+    },
+    "Copy and store this Root API Key now. It will never be displayed again after closing this window.": {
+      "t": "この Root API Key を今すぐ保存してください。このウィンドウを閉じると二度と表示されません。",
+      "h": "46f07e21"
+    },
+    "Copy for AI (Last 2 Turns)": {
+      "t": "AI 用にコピー（直近 2 ターン）",
+      "h": "14abd7e8"
+    },
+    "Copy otpauth URI": {
+      "t": "otpauth URI をコピー",
+      "h": "68339c95"
+    },
+    "Core CLI & HTTPS": {
+      "t": "コア CLI と HTTPS",
+      "h": "9117c823"
+    },
+    "Core Spec Snapshots (core/v1)": {
+      "t": "コアスナップショット (core/v1)",
+      "h": "e1a7682c"
+    },
+    "Core Studio": {
+      "t": "Core Studio",
+      "h": "5676b808"
+    },
+    "Core Studio (Multi-Core Proxy Configurator)": {
+      "t": "Core Studio（マルチコア・プロキシコンフィギュレーター）",
+      "h": "a892bc77"
+    },
+    "Core Studio multi-core proxy builder + 5 single-protocol quick templates": {
+      "t": "Core Studio マルチコアプロキシビルダー + 5種の単一プロトコルクイックテンプレート",
+      "h": "24daf811"
+    },
+    "Core Studio — Multi-Core Proxy Builder": {
+      "t": "Core Studio — マルチコアプロキシビルダー",
+      "h": "5f1d805e"
+    },
+    "Create": {
+      "t": "作成",
+      "h": "990de47d"
+    },
+    "Create & Sync Kernel Config": {
+      "t": "作成してカーネル設定を同期",
+      "h": "5491d093"
+    },
+    "Create Advanced Slot": {
+      "t": "詳細スロット作成",
+      "h": "6bb8f1c7"
+    },
+    "Create Blank Linux Sandbox (Zero-sshd Script Container)": {
+      "t": "空白 Linux サンドボックスを作成（Zero-sshd スクリプトコンテナ）",
+      "h": "905267fa"
+    },
+    "Create Blank Sandbox": {
+      "t": "空白サンドボックス作成",
+      "h": "9d302ad0"
+    },
+    "Create Client Identity": {
+      "t": "クライアント ID を作成",
+      "h": "4b1806fa"
+    },
+    "Create External App": {
+      "t": "外部アプリ作成",
+      "h": "ec1968c7"
+    },
+    "Create Slot": {
+      "t": "スロットを作成",
+      "h": "3530ebdb"
+    },
+    "Create Snapshot": {
+      "t": "スナップショット作成",
+      "h": "d76cad1f"
+    },
+    "Create Standalone": {
+      "t": "単体インスタンス作成",
+      "h": "b61069c8"
+    },
+    "Created": {
+      "t": "作成日時",
+      "h": "09de135b"
+    },
+    "Critical Risk (Red - Immediate Hardening Required)": {
+      "t": "重大リスク（赤・即時強化が必須）",
+      "h": "a3d24f02"
+    },
+    "Curated official-image templates & deployed app cards": {
+      "t": "厳選された公式イメージテンプレートとデプロイ済みアプリカード",
+      "h": "aa8443c7"
+    },
+    "Curated zero-bloat official upstream images with automatic umbramux-net isolation, mirror support, and one-click Tab 04 443 HTTPS subdomain or high-port publishing.": {
+      "t": "umbramux-net による自動分離、ミラー対応、タブ 04 でのワンクリック 443 HTTPS サブドメインまたは上位ポート公開を備えた、無駄のない厳選公式イメージです。",
+      "h": "864ee895"
+    },
+    "Current 6-Digit Code or Recovery Code": {
+      "t": "現在の 6 桁コードまたはリカバリーコード",
+      "h": "1cd43a3e"
+    },
+    "Current Administrator Password": {
+      "t": "現在の管理者パスワード",
+      "h": "1c77fa04"
+    },
+    "Current Edition & Docker Cache": {
+      "t": "現在のエディション・Docker キャッシュ",
+      "h": "7936d270"
+    },
+    "Current password": {
+      "t": "現在のパスワード",
+      "h": "8eedf1f3"
+    },
+    "Currently self-signed. For public websites or VVT nodes, upgrade to an ACME CA certificate.": {
+      "t": "現在は自己署名証明書です。公開ウェブサイトや VVT ノードでは、ACME CA 証明書へアップグレードしてください。",
+      "h": "a01a1de1"
+    },
+    "Custom": {
+      "t": "カスタム",
+      "h": "9525b78e"
+    },
+    "Custom Command (optional, space-separated)": {
+      "t": "カスタムコマンド（任意・スペース区切り）",
+      "h": "a4430e80"
+    },
+    "Custom Docker Image Ref or HTTPS URL": {
+      "t": "カスタム Docker イメージ参照または HTTPS URL",
+      "h": "b1e38003"
+    },
+    "Custom Image Ref / URL": {
+      "t": "カスタムイメージ参照 / URL",
+      "h": "4277c7ba"
+    },
+    "Custom Language Library [20]": {
+      "t": "カスタム言語ライブラリ [20]",
+      "h": "32d11dfb"
+    },
+    "Custom Language Library [Level 2]": {
+      "t": "カスタム言語ライブラリ [第 2 階層]",
+      "h": "2e217b55"
+    },
+    "Custom Mode B: Background Wallpaper (Mutually Exclusive w/ Gradient)": {
+      "t": "カスタムモード B: 背景壁紙（グラデーションと排他）",
+      "h": "9af0a035"
+    },
+    "Custom Password / PSK (blank = auto)": {
+      "t": "カスタムパスワード / PSK（空欄で自動）",
+      "h": "c576879b"
+    },
+    "Custom Stack Composer (Upgraded Puzzle Selector)": {
+      "t": "カスタムスタックコンポーザー（パズル式構成）",
+      "h": "f61a2214"
+    },
+    "Custom UUID (blank = auto)": {
+      "t": "カスタム UUID（空欄で自動）",
+      "h": "a460b378"
+    },
+    "Custom UUID / Password (blank = auto)": {
+      "t": "カスタム UUID / パスワード（空欄で自動）",
+      "h": "e609d9c4"
+    },
+    "Customize in Mode B": {
+      "t": "モード B でカスタマイズ",
+      "h": "c9fd9a3c"
+    },
+    "DNS API Env Vars (KEY=VALUE per line, dns mode only)": {
+      "t": "DNS API 環境変数（1 行ごとに KEY=VALUE、dns モード専用）",
+      "h": "0b3a4afe"
+    },
+    "DNS Provider Code (dns mode only, e.g. dns_cf)": {
+      "t": "DNS プロバイダコード（dns モード専用、例: dns_cf）",
+      "h": "3e298714"
+    },
+    "DRIFT": {
+      "t": "ドリフト",
+      "h": "03893944"
+    },
+    "Dark": {
+      "t": "ダーク",
+      "h": "45570065"
+    },
+    "Dark (Monochrome)": {
+      "t": "ダーク（モノクロ）",
+      "h": "4caa9aab"
+    },
+    "Dark Base": {
+      "t": "ダークベース",
+      "h": "2e9141c2"
+    },
+    "Dark Text": {
+      "t": "ダークテキスト",
+      "h": "74df6dc8"
+    },
+    "Database CLI Clients": {
+      "t": "データベース CLI クライアント",
+      "h": "6b25bd4a"
+    },
+    "Databases & Addons (Internal Only)": {
+      "t": "データベース・アドオン（内部専用）",
+      "h": "c4b554ba"
+    },
+    "Days Left": {
+      "t": "残日数",
+      "h": "718d8b4b"
+    },
+    "Declarative Core Spec (core/v1)": {
+      "t": "宣言的コア仕様エンジン (core/v1)",
+      "h": "e4d1c7e5"
+    },
+    "Default Fallback Rule": {
+      "t": "既定フォールバックルール",
+      "h": "5fc80d46"
+    },
+    "Default Server IP (optional)": {
+      "t": "既定サーバー IP（任意）",
+      "h": "7cc9ccdd"
+    },
+    "Default backend passthrough (default_backend)": {
+      "t": "既定バックエンドパススルー (default_backend)",
+      "h": "ed695859"
+    },
+    "Delete": {
+      "t": "削除",
+      "h": "5797ea6a"
+    },
+    "Delete Port": {
+      "t": "ポート削除",
+      "h": "6da35019"
+    },
+    "Delete Stack": {
+      "t": "スタック削除",
+      "h": "362db04e"
+    },
+    "Delete this Mid-Nginx site and release its 443 domain lock?": {
+      "t": "この mid-nginx サイトを削除し、ポート 443 のドメインロックを解除しますか？",
+      "h": "989b44f9"
+    },
+    "Delete this identity and remove it from the proxy kernel?": {
+      "t": "この ID を削除し、プロキシカーネルからも削除しますか？",
+      "h": "e7136f4d"
+    },
+    "Delete this node record?": {
+      "t": "このノードレコードを削除しますか？",
+      "h": "5fede700"
+    },
+    "Delete this remote server registration?": {
+      "t": "このリモートサーバー登録を削除しますか？",
+      "h": "ebae75d9"
+    },
+    "Demo Only": {
+      "t": "デモ専用",
+      "h": "d5a6e604"
+    },
+    "Deny Source CIDRs (comma-separated)": {
+      "t": "拒否送信元 CIDR（カンマ区切り）",
+      "h": "eee0677f"
+    },
+    "Deploy Scanned Compose →": {
+      "t": "スキャン済み Compose を配備 →",
+      "h": "6a045960"
+    },
+    "Deploy Template": {
+      "t": "テンプレートを配備",
+      "h": "d780a11c"
+    },
+    "Deploy Third-Party App": {
+      "t": "外部アプリを配備",
+      "h": "061fa579"
+    },
+    "Deployment complete": {
+      "t": "配備が完了しました",
+      "h": "e3265111"
+    },
+    "Description (optional)": {
+      "t": "説明（任意）",
+      "h": "31e71764"
+    },
+    "Detail": {
+      "t": "詳細",
+      "h": "344473b4"
+    },
+    "Detailed Tests (Individual Probes)": {
+      "t": "詳細テスト（個別プローブ）",
+      "h": "4b6d7251"
+    },
+    "Detected ASNs / Key Hops": {
+      "t": "検出された ASN / 主要ホップ",
+      "h": "61ba6d34"
+    },
+    "Dev Status": {
+      "t": "開発状況",
+      "h": "ca1dbbbe"
+    },
+    "Diagnostics Component Error": {
+      "t": "診断コンポーネントエラー",
+      "h": "85f749d6"
+    },
+    "Dimension": {
+      "t": "評価項目",
+      "h": "4254dc83"
+    },
+    "Direct Compose URL (compose-url)": {
+      "t": "直接 Compose URL (compose-url)",
+      "h": "f175c6ca"
+    },
+    "Direct Host TCP Port (0 = internal only)": {
+      "t": "ホスト直結 TCP ポート（0 = 内部専用）",
+      "h": "6aaa9645"
+    },
+    "Direct Mainland CN SSH Exposure": {
+      "t": "中国本土からの直接 SSH 露出",
+      "h": "5de44bc0"
+    },
+    "Direct Remote Compose URL (HTTPS / GitHub)": {
+      "t": "リモート Compose URL を直接指定（HTTPS / GitHub）",
+      "h": "d6af887f"
+    },
+    "Direct TCP": {
+      "t": "Direct TCP",
+      "h": "1ec2cacb"
+    },
+    "Direct Target Instance (Mode 1 only)": {
+      "t": "直接転送先インスタンス（モード 1 専用）",
+      "h": "8b9f9acd"
+    },
+    "Directory": {
+      "t": "ディレクトリ",
+      "h": "94226a28"
+    },
+    "Disable": {
+      "t": "無効化",
+      "h": "fe508d03"
+    },
+    "Disable 2FA": {
+      "t": "2FA を無効化",
+      "h": "77fea9fc"
+    },
+    "Disable QUIC Path MTU Discovery": {
+      "t": "QUIC Path MTU Discovery を無効化",
+      "h": "ad923794"
+    },
+    "Disable automatically (disable)": {
+      "t": "自動無効化 (disable)",
+      "h": "4be08d4d"
+    },
+    "Disabled": {
+      "t": "無効",
+      "h": "bfce9925"
+    },
+    "Disclaimer Accepted": {
+      "t": "免責事項に同意済み",
+      "h": "61368bc7"
+    },
+    "Disclaimer Not Accepted": {
+      "t": "免責事項未同意",
+      "h": "35f16284"
+    },
+    "Disclaimer revoked and all external sources disabled": {
+      "t": "免責同意を取り消し、すべての外部ソースを無効化しました",
+      "h": "23dd0aad"
+    },
+    "Disclosure Level": {
+      "t": "開示レベル",
+      "h": "4bef5e1e"
+    },
+    "Disclosure to Peer": {
+      "t": "ピアへの開示",
+      "h": "d79215a3"
+    },
+    "Disk Usage (system df)": {
+      "t": "ディスク使用量 (system df)",
+      "h": "6fb4d703"
+    },
+    "Display Name": {
+      "t": "表示名",
+      "h": "ce42c7ac"
+    },
+    "Distribute Shared / Wildcard TLS Certificate": {
+      "t": "共有 / ワイルドカード TLS 証明書を配布",
+      "h": "785d7f1a"
+    },
+    "Docker & Sandbox": {
+      "t": "Docker・サンドボックス",
+      "h": "6d8c4bd8"
+    },
+    "Docker Disk Usage (system df)": {
+      "t": "Docker ディスク使用量 (system df)",
+      "h": "4ffda789"
+    },
+    "Docker Image (image:tag)": {
+      "t": "Docker イメージ (image:tag)",
+      "h": "9542a5ea"
+    },
+    "Docker Image Registry Mirror (blank = direct upstream)": {
+      "t": "Docker レジストリミラー（空欄で公式直結）",
+      "h": "8450ee8c"
+    },
+    "Domain (443 SNI Lock)": {
+      "t": "ドメイン (443 SNI ロック)",
+      "h": "ba7544b0"
+    },
+    "Domain / Edition": {
+      "t": "ドメイン / エディション",
+      "h": "2d340dde"
+    },
+    "Domain / SAN / Wildcard": {
+      "t": "ドメイン / SAN / ワイルドカード",
+      "h": "fbda50e7"
+    },
+    "Domain or Public IP": {
+      "t": "ドメインまたはパブリック IP",
+      "h": "27870dc4"
+    },
+    "Don't Ask Again": {
+      "t": "今後表示しない",
+      "h": "01086f44"
+    },
+    "Done": {
+      "t": "完了",
+      "h": "8dd31791"
+    },
+    "Download External Pack": {
+      "t": "外部言語パックを取得",
+      "h": "ab5adc59"
+    },
+    "Download File": {
+      "t": "ファイルをダウンロード",
+      "h": "42becb35"
+    },
+    "Download Full .tar.gz Backup": {
+      "t": "完全 .tar.gz バックアップをダウンロード",
+      "h": "f8596a7c"
+    },
+    "Download en-US Reference Template": {
+      "t": "en-US 参照テンプレートを取得 (custom.json)",
+      "h": "433d6d04"
+    },
+    "Downloading external language pack...": {
+      "t": "外部言語パックをダウンロード中...",
+      "h": "c7422e09"
+    },
+    "Dry-run complete (no changes written)": {
+      "t": "ドライラン完了（変更は書き込まれていません）",
+      "h": "1f0e9fbb"
+    },
+    "Edit": {
+      "t": "編集",
+      "h": "c2c76cb1"
+    },
+    "Edit /srv/webroot File": {
+      "t": "/srv/webroot ファイルを編集",
+      "h": "d045b5aa"
+    },
+    "Edit Camouflage Webroot File": {
+      "t": "偽装 Webroot ファイルを編集",
+      "h": "e3d2347d"
+    },
+    "Edit Config": {
+      "t": "設定を編集",
+      "h": "bf5eff61"
+    },
+    "Edit Rule": {
+      "t": "ルール編集",
+      "h": "794b5bdd"
+    },
+    "Edit Target": {
+      "t": "転送先編集",
+      "h": "64ca2166"
+    },
+    "Edition Specification & Docker Image Mirror": {
+      "t": "エディション仕様・Docker イメージミラー",
+      "h": "ba339ea2"
+    },
+    "Edition tier, image mirror, custom core URLs & store URLs": {
+      "t": "エディション階層、イメージミラー、カスタムコア URL およびストア URL",
+      "h": "29a0488a"
+    },
+    "Edition updated with no images requested.": {
+      "t": "エディションを更新しました（イメージ取得のリクエストなし）。",
+      "h": "188d478d"
+    },
+    "Egress filter injected; restart affected proxy containers to apply": {
+      "t": "送信フィルターを注入しました。適用するには対象のプロキシコンテナを再起動してください",
+      "h": "26ca21b7"
+    },
+    "Elapsed 0s": {
+      "t": "経過 0秒",
+      "h": "22bbd570"
+    },
+    "Empty": {
+      "t": "空",
+      "h": "d1571f8e"
+    },
+    "Empty result (0 items).": {
+      "t": "結果が空です（0 件）。",
+      "h": "d764f316"
+    },
+    "Enable": {
+      "t": "有効化",
+      "h": "8614a9ee"
+    },
+    "Enable 0-RTT QUIC Handshake": {
+      "t": "0-RTT QUIC ハンドシェイクを有効化",
+      "h": "4f0462cc"
+    },
+    "Enable 2FA": {
+      "t": "2FA を有効化",
+      "h": "fe751131"
+    },
+    "Enable HTTP/3 (UDP alongside direct TCP)": {
+      "t": "HTTP/3 を有効化（直接 TCP と併用した UDP）",
+      "h": "93a2e85c"
+    },
+    "Enable Padding in Client URI": {
+      "t": "クライアント URI でパディングを有効化",
+      "h": "ffa3807f"
+    },
+    "Enable Self-Signed HTTPS (-50)": {
+      "t": "自己署名 HTTPS を有効化 (-50)",
+      "h": "14afee63"
+    },
+    "Enable Source": {
+      "t": "ソースを有効化",
+      "h": "4d191857"
+    },
+    "Enable TCP Fast Open (sockopt)": {
+      "t": "TCP Fast Open (sockopt) を有効化",
+      "h": "a66f939b"
+    },
+    "Enable Traffic Sniffing": {
+      "t": "トラフィックスニッフィングを有効化",
+      "h": "e0b3efe9"
+    },
+    "Enable Traffic Sniffing (HTTP/TLS/QUIC)": {
+      "t": "トラフィックスニッフィングを有効化 (HTTP/TLS/QUIC)",
+      "h": "7e2d6f29"
+    },
+    "Enabled": {
+      "t": "有効",
+      "h": "9c86e43e"
+    },
+    "End Port": {
+      "t": "終了ポート",
+      "h": "2b6365b9"
+    },
+    "Enter 6-Digit Code from App": {
+      "t": "認証アプリの 6 桁コードを入力",
+      "h": "c44fe51f"
+    },
+    "Enter a 443 HTTPS subdomain or uncheck 443 auto-bind": {
+      "t": "443 HTTPS サブドメインを入力するか、443 自動バインドのチェックを外してください",
+      "h": "64b7c870"
+    },
+    "Enter a command first.": {
+      "t": "先にコマンドを入力してください。",
+      "h": "800f46fd"
+    },
+    "Enter an HTTPS docker-compose.yml URL first": {
+      "t": "先に HTTPS の docker-compose.yml URL を入力してください",
+      "h": "76f32c11"
+    },
+    "Enter current administrator password": {
+      "t": "現在の管理者パスワードを入力",
+      "h": "e0b899c6"
+    },
+    "Enter current password": {
+      "t": "現在のパスワードを入力してください",
+      "h": "677b9851"
+    },
+    "Enter current password and a new password of at least 6 characters": {
+      "t": "現在のパスワードと6文字以上の新しいパスワードを入力してください",
+      "h": "ff0d37d9"
+    },
+    "Enter current password and a new username of at least 3 characters": {
+      "t": "現在のパスワードと3文字以上の新しいユーザー名を入力してください",
+      "h": "ac4dc007"
+    },
+    "Enter current web login password": {
+      "t": "現在のWebログインパスワードを入力してください",
+      "h": "6e37be00"
+    },
+    "Enter panel password": {
+      "t": "パネルパスワードを入力してください",
+      "h": "10d895c0"
+    },
+    "Enter password and current 6-digit code": {
+      "t": "パスワードと現在の6桁コードを入力してください",
+      "h": "9134d0a9"
+    },
+    "Enter password and verification code": {
+      "t": "パスワードと確認コードを入力してください",
+      "h": "9ff40343"
+    },
+    "Enter the 6-digit code": {
+      "t": "6桁のコードを入力してください",
+      "h": "fdf4a3a5"
+    },
+    "Enter the 6-digit code from your authenticator app or a one-time recovery code.": {
+      "t": "認証アプリの6桁コードまたは使い捨てのリカバリーコードを入力してください。",
+      "h": "7fad9b04"
+    },
+    "Entry Port": {
+      "t": "入口ポート",
+      "h": "36bf121a"
+    },
+    "Environment Variables": {
+      "t": "環境変数",
+      "h": "41f1822b"
+    },
+    "Environment Variables (KEY=VALUE per line)": {
+      "t": "環境変数（1 行ごとに KEY=VALUE）",
+      "h": "e4a44f5c"
+    },
+    "Environment Variables (KEY=VALUE per line, optional)": {
+      "t": "環境変数（1 行ごとに KEY=VALUE・任意）",
+      "h": "ec5c2d04"
+    },
+    "Error": {
+      "t": "エラー",
+      "h": "f38d9cf1"
+    },
+    "Escape Hatch": {
+      "t": "エスケープハッチ",
+      "h": "d01ebd10"
+    },
+    "Execute": {
+      "t": "実行",
+      "h": "26c0a538"
+    },
+    "Executing": {
+      "t": "実行中",
+      "h": "b08f21d3"
+    },
+    "Expert Nginx Snippet (Mode 3 raw only)": {
+      "t": "エキスパート Nginx スニペット（モード 3 raw 専用）",
+      "h": "93c32309"
+    },
+    "Expert gateway settings saved": {
+      "t": "エキスパートゲートウェイ設定を保存しました",
+      "h": "c1a21a37"
+    },
+    "Expires": {
+      "t": "有効期限",
+      "h": "c7aa0523"
+    },
+    "Expiry Date (blank keeps/clear)": {
+      "t": "有効期限（空欄で維持／クリア）",
+      "h": "13bca6eb"
+    },
+    "Expiry Date (optional)": {
+      "t": "有効期限（任意）",
+      "h": "53c1aabd"
+    },
+    "Explanation & Remediation": {
+      "t": "説明・対処方法",
+      "h": "9ccfc33f"
+    },
+    "Export": {
+      "t": "エクスポート",
+      "h": "e86349d3"
+    },
+    "Export Current": {
+      "t": "現在設定を出力",
+      "h": "39a61706"
+    },
+    "Exported core/v1 spec": {
+      "t": "core/v1 仕様をエクスポートしました",
+      "h": "6712ba3e"
+    },
+    "Exposure Risk Score (Offline Baseline)": {
+      "t": "露出リスクスコア（オフライン基準値）",
+      "h": "d0306426"
+    },
+    "Extended Cores (Proxy Full Edition)": {
+      "t": "拡張コア（Proxy Fullエディション）",
+      "h": "42d7cf8e"
+    },
+    "External Port": {
+      "t": "外部ポート",
+      "h": "942f45d9"
+    },
+    "External Port (blank = default)": {
+      "t": "外部ポート（空欄で既定）",
+      "h": "4cd599ca"
+    },
+    "External Sync ID": {
+      "t": "外部同期ID",
+      "h": "824ffeaa"
+    },
+    "External Sync ID (optional)": {
+      "t": "外部同期ID（任意）",
+      "h": "14bc59b9"
+    },
+    "External app entry not found": {
+      "t": "外部アプリのエントリが見つかりません",
+      "h": "52e6a178"
+    },
+    "External language pack downloaded": {
+      "t": "外部言語パックをダウンロードして適用しました",
+      "h": "7f56a57a"
+    },
+    "External panel disabled (headless_cli mode); zero web attack surface": {
+      "t": "外部パネル無効（headless_cliモード）：Web攻撃対象領域ゼロ",
+      "h": "8c9c1546"
+    },
+    "External site fallback (external_site)": {
+      "t": "外部サイトフォールバック (external_site)",
+      "h": "f91bba77"
+    },
+    "External store catalog updated": {
+      "t": "外部ストアカタログを更新しました",
+      "h": "1aef3a9f"
+    },
+    "External store sources, disclaimer gate & Compose scanner": {
+      "t": "外部ストアソース、免責事項確認、Compose スキャナー",
+      "h": "2e83bc01"
+    },
+    "Extract Commands": {
+      "t": "コマンドを抽出",
+      "h": "d6b2af68"
+    },
+    "Fallback": {
+      "t": "フォールバック",
+      "h": "5e8479db"
+    },
+    "Fallback Destination": {
+      "t": "フォールバック先",
+      "h": "20fed0db"
+    },
+    "Fallback Target": {
+      "t": "フォールバック先",
+      "h": "c6355d54"
+    },
+    "Fallback Target (for non-proxy probes)": {
+      "t": "フォールバック先（非プロキシプローブ用）",
+      "h": "90381a8f"
+    },
+    "Fallback Target (instance ID / host:port / sock)": {
+      "t": "フォールバック先（インスタンス ID / host:port / sock）",
+      "h": "640882f0"
+    },
+    "Fastest Region": {
+      "t": "最速リージョン",
+      "h": "11c95633"
+    },
+    "Fetch, Scan & Deploy": {
+      "t": "取得・スキャンして配備",
+      "h": "e6234e6f"
+    },
+    "Fetching remote Compose via SSRF-safe client...": {
+      "t": "SSRF 安全なクライアント経由でリモート Compose を取得中...",
+      "h": "6d4524f6"
+    },
+    "Field": {
+      "t": "フィールド",
+      "h": "0fb83d07"
+    },
+    "File Content": {
+      "t": "ファイル内容",
+      "h": "09d716be"
+    },
+    "File path is required": {
+      "t": "ファイルパスは必須です",
+      "h": "13a34197"
+    },
+    "File server / blog": {
+      "t": "ファイルサーバー／ブログ",
+      "h": "cafee6e9"
+    },
+    "Files": {
+      "t": "ファイル",
+      "h": "e71d1b30"
+    },
+    "Files / Logs": {
+      "t": "ファイル / ログ",
+      "h": "bd810e4c"
+    },
+    "Fill": {
+      "t": "入力",
+      "h": "32184168"
+    },
+    "First-Boot Init Script /workspace/init.sh (optional, runs once)": {
+      "t": "初回起動初期化スクリプト /workspace/init.sh（任意・1 回のみ実行）",
+      "h": "d4712e37"
+    },
+    "Flag alert only (alert)": {
+      "t": "警告フラグのみ (alert)",
+      "h": "ef5c7f20"
+    },
+    "Fleet Batch core/v1 Provisioning (Auto-Rollback on Partial Failure)": {
+      "t": "フリート一括 core/v1 プロビジョニング（部分失敗時は自動ロールバック）",
+      "h": "4ff98d72"
+    },
+    "Fleet Dry-Run": {
+      "t": "フリートドライラン",
+      "h": "b4d0f26e"
+    },
+    "Fleet Subscriptions": {
+      "t": "フリートサブスクリプション",
+      "h": "a2452c4d"
+    },
+    "Force (-f)": {
+      "t": "強制 (-f)",
+      "h": "71f8c032"
+    },
+    "Force Refresh": {
+      "t": "強制更新",
+      "h": "d6e98cf7"
+    },
+    "Force Remove": {
+      "t": "強制削除",
+      "h": "05210e3c"
+    },
+    "Full": {
+      "t": "Full",
+      "h": "7fa5ff5c"
+    },
+    "Full Custom Mode": {
+      "t": "フルカスタムモード",
+      "h": "b00d8cea"
+    },
+    "Full Edition Active": {
+      "t": "フル拡張エディション稼働中",
+      "h": "26a61304"
+    },
+    "Full Enhanced Edition": {
+      "t": "フル拡張エディション",
+      "h": "f17040a0"
+    },
+    "Full Enhanced Edition (C++/Rust/PHP, MariaDB/PostgreSQL/MySQL & Legacy)": {
+      "t": "Full 拡張エディション（C++/Rust/PHP、MariaDB/PostgreSQL/MySQL およびレガシー）",
+      "h": "16e2033b"
+    },
+    "Full Interactive PTY via SSH (zero sshd; ideal for apt / nano / interactive scripts)": {
+      "t": "SSH 経由の完全対話 PTY（Zero-sshd、apt / nano / 対話スクリプトに最適）",
+      "h": "bdeb5ed6"
+    },
+    "Full Kernel Edition": {
+      "t": "フル拡張エディション",
+      "h": "5f5ac843"
+    },
+    "Full raw nginx.conf (raw_override mode; validated with nginx -t on apply)": {
+      "t": "完全な生 nginx.conf（raw_override モード、適用時に nginx -t で検証）",
+      "h": "08f081ba"
+    },
+    "Generate / Reset Server Template": {
+      "t": "サーバーテンプレートを生成 / 初期化",
+      "h": "5b3d580b"
+    },
+    "Generate QR Code & Secret": {
+      "t": "QR Code・シークレットを生成",
+      "h": "11085bc0"
+    },
+    "Generated Ingress Config": {
+      "t": "生成されたイングレス設定",
+      "h": "a4467735"
+    },
+    "Generated Reverse-Proxy Routes": {
+      "t": "生成されたリバースプロキシルート",
+      "h": "334b0fc1"
+    },
+    "Git & Diagnostics": {
+      "t": "Git と診断",
+      "h": "4fee0805"
+    },
+    "GitHub Repository": {
+      "t": "GitHubリポジトリ",
+      "h": "dd0fcee6"
+    },
+    "Global Config Mode": {
+      "t": "グローバル設定モード",
+      "h": "4a766c6f"
+    },
+    "Global Proxy Identities (Scale-Ready Repository)": {
+      "t": "グローバルプロキシID（スケール対応リポジトリ）",
+      "h": "186b7f47"
+    },
+    "Global restart completed": {
+      "t": "全体再起動が完了しました",
+      "h": "f3c31c20"
+    },
+    "Go to Proxy Configurator": {
+      "t": "プロキシ設定ツールへ移動",
+      "h": "c0d90359"
+    },
+    "Gradient": {
+      "t": "グラデーション",
+      "h": "993c73c5"
+    },
+    "Guarded": {
+      "t": "保護済み",
+      "h": "230c6f0f"
+    },
+    "HTTP Path Prefix": {
+      "t": "HTTPパスプレフィックス",
+      "h": "60f8a144"
+    },
+    "HTTP Path Prefix (optional)": {
+      "t": "HTTPパスプレフィックス（任意）",
+      "h": "76bb193b"
+    },
+    "HTTPS Catalog URL": {
+      "t": "HTTPS カタログ URL",
+      "h": "c536a330"
+    },
+    "Headless CLI (Web UI disabled)": {
+      "t": "ヘッドレス CLI（Web UI 無効）",
+      "h": "16c34783"
+    },
+    "Hidden Easter Egg (7-Tap Version Trigger)": {
+      "t": "隠しイースターエッグ（バージョンの7回タップトリガー）",
+      "h": "08f536a4"
+    },
+    "Hide": {
+      "t": "非表示",
+      "h": "e10c7bcd"
+    }
+  }
+}

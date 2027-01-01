@@ -1,0 +1,46 @@
+{
+  "schema_version": "core/v1",
+  "panel": {
+    "mode": "port_443_sync",
+    "tls_tier": "domain_acme",
+    "tls_domain": "edge.example.com",
+    "panel_path": "/p-edge-console",
+    "sub_path": "/s-edge-feed",
+    "allowed_hosts": [
+      "edge.example.com"
+    ],
+    "decoy_mode": "html"
+  },
+  "ports": [
+    {
+      "port": 443,
+      "protocol": "tcp",
+      "mode": "mux",
+      "default_action": "mid_nginx",
+      "probe_monitoring": true,
+      "rules": [
+        {
+          "id": "rule-edge-primary",
+          "name": "edge-primary",
+          "enabled": true,
+          "priority": 10,
+          "sni": "edge.example.com",
+          "target_type": "instance",
+          "target": "edge-primary"
+        }
+      ]
+    }
+  ],
+  "domains": [
+    {
+      "id": "dom-edge-web",
+      "domain": "www.example.com",
+      "cert_domain": "*.example.com",
+      "http_path": "/",
+      "target_type": "webroot",
+      "target": "",
+      "enable_ws": false,
+      "enabled": true
+    }
+  ]
+}

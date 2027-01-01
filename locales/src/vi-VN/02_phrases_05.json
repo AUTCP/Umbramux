@@ -1,0 +1,992 @@
+{
+  "phrases": {
+    "Save Appearance": {
+      "t": "Lưu giao diện",
+      "h": "6c44235a"
+    },
+    "Save Binding": {
+      "t": "Lưu liên kết",
+      "h": "a8a930a9"
+    },
+    "Save Changes": {
+      "t": "Lưu thay đổi",
+      "h": "174a0119"
+    },
+    "Save Edition & Mirror": {
+      "t": "Lưu phiên bản \u0026 Mirror",
+      "h": "300df1db"
+    },
+    "Save Expert Settings": {
+      "t": "Lưu cài đặt chuyên gia",
+      "h": "7cfcf335"
+    },
+    "Save File": {
+      "t": "Lưu tệp",
+      "h": "662c310e"
+    },
+    "Save Panel Config (restart umbramux-portd / umbramux-core if listener changes)": {
+      "t": "Lưu cấu hình bảng điều khiển (khởi động lại umbramux-portd / umbramux-core nếu đổi listener)",
+      "h": "820c498d"
+    },
+    "Save Policy": {
+      "t": "Lưu chính sách",
+      "h": "12ed5962"
+    },
+    "Save Port Policy": {
+      "t": "Lưu chính sách cổng",
+      "h": "ab935033"
+    },
+    "Save Stealth & Anti-Leak Policy": {
+      "t": "Lưu chính sách ẩn danh \u0026 chống rò rỉ",
+      "h": "2b399665"
+    },
+    "Save these 8 one-time recovery codes now. They are shown only once (each code works once).": {
+      "t": "Hãy lưu ngay 8 mã khôi phục dùng một lần này. Chúng chỉ hiển thị một lần duy nhất (mỗi mã dùng được một lần).",
+      "h": "af2ee2fe"
+    },
+    "Saved .env variables": {
+      "t": "Đã lưu các biến .env",
+      "h": "2e7047bc"
+    },
+    "Saved Presets:": {
+      "t": "Cấu hình cài sẵn đã lưu:",
+      "h": "8700fc4e"
+    },
+    "Saved and created pre-edit snapshot": {
+      "t": "Đã lưu và tạo bản chụp trước khi sửa",
+      "h": "a7646745"
+    },
+    "Saved edition and image registry mirror settings": {
+      "t": "Đã lưu cài đặt phiên bản và mirror kho ảnh",
+      "h": "da3e2e95"
+    },
+    "Saved independent Proxy / App edition and image mirror settings": {
+      "t": "Đã lưu cài đặt phiên bản Proxy / Ứng dụng độc lập và máy chủ phản chiếu (mirror)",
+      "h": "4eabdf5e"
+    },
+    "Scan Compose Security": {
+      "t": "Quét bảo mật Compose",
+      "h": "214a9b4a"
+    },
+    "Scan Result:": {
+      "t": "Kết quả quét:",
+      "h": "ee8271e1"
+    },
+    "Scope": {
+      "t": "Phạm vi",
+      "h": "63e6658b"
+    },
+    "Scoped Tokens": {
+      "t": "Token theo phạm vi",
+      "h": "33f3af5d"
+    },
+    "Scoped or Root API Token": {
+      "t": "API Token theo phạm vi hoặc Root",
+      "h": "bd3d643f"
+    },
+    "Scoped token revoked": {
+      "t": "Đã thu hồi token theo phạm vi",
+      "h": "fd8c8b6a"
+    },
+    "Scoring methodology inspired by RPRX & the XTLS community.": {
+      "t": "Phương pháp chấm điểm lấy cảm hứng từ RPRX \u0026 cộng đồng XTLS.",
+      "h": "ed30f3b5"
+    },
+    "Search": {
+      "t": "Tìm kiếm",
+      "h": "c646a2c9"
+    },
+    "Search apps by name or keyword...": {
+      "t": "Tìm ứng dụng theo tên hoặc từ khóa...",
+      "h": "86fdd893"
+    },
+    "Search name, email, ext ID, tag...": {
+      "t": "Tìm tên, email, ID mở rộng, thẻ...",
+      "h": "d457bc4e"
+    },
+    "Secondary & Legacy": {
+      "t": "Phụ \u0026 Kế thừa",
+      "h": "6c9de806"
+    },
+    "Section": {
+      "t": "Mục",
+      "h": "2d877b6c"
+    },
+    "Security & Live Audit": {
+      "t": "Bảo mật \u0026 Kiểm tra trực tiếp",
+      "h": "af822de6"
+    },
+    "Security Audit & BBR": {
+      "t": "Kiểm tra bảo mật \u0026 BBR",
+      "h": "367bc8f4"
+    },
+    "Security Mode": {
+      "t": "Chế độ bảo mật",
+      "h": "4da2adde"
+    },
+    "Security Note:": {
+      "t": "Lưu ý bảo mật:",
+      "h": "d70ed199"
+    },
+    "Security, TLS & Camouflage": {
+      "t": "Bảo mật, TLS \u0026 Ngụy trang",
+      "h": "ef8dd94e"
+    },
+    "Select 3rd-Party Essentials": {
+      "t": "Chọn thành phần thiết yếu bên thứ ba",
+      "h": "8015c1b8"
+    },
+    "Select Download Sources to Activate Third-Party Store": {
+      "t": "Chọn nguồn tải để kích hoạt kho bên thứ ba",
+      "h": "acb95152"
+    },
+    "Select Missing Standard": {
+      "t": "Chọn mục Standard còn thiếu",
+      "h": "8136f53e"
+    },
+    "Select Overwrite Actions": {
+      "t": "Chọn hành động ghi đè",
+      "h": "0d0e1577"
+    },
+    "Select Primary Proxy Kernel": {
+      "t": "Chọn nhân Proxy chính",
+      "h": "5b05cf14"
+    },
+    "Select Protocol & Endpoint": {
+      "t": "Chọn giao thức \u0026 Điểm cuối",
+      "h": "8a28a8ea"
+    },
+    "Select a PNG, JPEG, or WebP image first": {
+      "t": "Vui lòng chọn tệp ảnh PNG, JPEG hoặc WebP trước",
+      "h": "2b0c1a67"
+    },
+    "Select a local certificate first.": {
+      "t": "Vui lòng chọn một chứng chỉ cục bộ trước.",
+      "h": "bc8ea4d2"
+    },
+    "Select a module and enter a custom Docker image ref or HTTPS URL": {
+      "t": "Chọn một mô-đun và nhập tham chiếu Docker image tùy chỉnh hoặc URL HTTPS",
+      "h": "4123ac68"
+    },
+    "Select at least one module to pull": {
+      "t": "Chọn ít nhất một mô-đun để tải về",
+      "h": "93d2059d"
+    },
+    "Select at least one overwrite option, or go back to change port/SNI": {
+      "t": "Chọn ít nhất một tùy chọn ghi đè, hoặc quay lại để thay đổi cổng/SNI",
+      "h": "24cc7e70"
+    },
+    "Select at least one puzzle piece above": {
+      "t": "Chọn ít nhất một mảnh ghép ở trên",
+      "h": "c2e9dbca"
+    },
+    "Select your preferred sign-in language and monochrome theme.": {
+      "t": "Chọn ngôn ngữ đăng nhập và giao diện đơn sắc ưa thích của bạn.",
+      "h": "90b81bcb"
+    },
+    "Selected fallback mode requires a target address or instance ID": {
+      "t": "Chế độ dự phòng đã chọn yêu cầu địa chỉ đích hoặc ID phiên bản",
+      "h": "fbd41b56"
+    },
+    "Self-Signed": {
+      "t": "Tự ký",
+      "h": "3184853a"
+    },
+    "Send": {
+      "t": "Gửi",
+      "h": "f28e14cf"
+    },
+    "Server": {
+      "t": "Máy chủ",
+      "h": "6d7302f2"
+    },
+    "Server Domain or IP (blank = auto)": {
+      "t": "Tên miền hoặc IP máy chủ (để trống = tự động)",
+      "h": "ff3d995f"
+    },
+    "Server Domain or Public IP (blank = auto)": {
+      "t": "Tên miền hoặc IP công cộng máy chủ (để trống = tự động)",
+      "h": "809214c0"
+    },
+    "Server removed": {
+      "t": "Đã xóa máy chủ",
+      "h": "e17f9e82"
+    },
+    "Server-Side Return-to-CN & Private Traffic Blocking": {
+      "t": "Chặn lưu lượng quay về CN \u0026 lưu lượng riêng tư phía máy chủ",
+      "h": "8111e373"
+    },
+    "Session Expired or Unauthorized": {
+      "t": "Phiên đã hết hạn hoặc không có quyền truy cập",
+      "h": "ed02f4c7"
+    },
+    "Shadowrocket": {
+      "t": "Shadowrocket",
+      "h": "cec7b2c9"
+    },
+    "Shared with VVT fallback & NaiveProxy file_server camouflage": {
+      "t": "Dùng chung với dự phòng VVT \u0026 ngụy trang file_server của NaiveProxy",
+      "h": "52d8ef2d"
+    },
+    "Shell Command (Bash-first; Enter executes)": {
+      "t": "Lệnh Shell (Ưu tiên Bash; nhấn Enter để chạy)",
+      "h": "bcb1115f"
+    },
+    "Shell: Auto (bash/sh)": {
+      "t": "Shell: Tự động (bash/sh)",
+      "h": "90d71e83"
+    },
+    "Shell: bash": {
+      "t": "Shell: bash",
+      "h": "c7623545"
+    },
+    "Shell: sh": {
+      "t": "Shell: sh",
+      "h": "650b3838"
+    },
+    "Short note about this external source": {
+      "t": "Ghi chú ngắn về nguồn bên ngoài này",
+      "h": "a25e853a"
+    },
+    "Show": {
+      "t": "Hiện",
+      "h": "29742e5c"
+    },
+    "Show Advanced Settings": {
+      "t": "Hiện cài đặt nâng cao",
+      "h": "029171df"
+    },
+    "Show Raw JSON": {
+      "t": "Hiện JSON thô",
+      "h": "b339a178"
+    },
+    "Shows only active, listening, or policy-configured ports. Click any port card to enter Layer 2's left-to-right connected mind-map.": {
+      "t": "Chỉ hiển thị các cổng đang hoạt động, đang lắng nghe hoặc đã cấu hình chính sách. Nhấn vào bất kỳ thẻ cổng nào để mở sơ đồ tư duy kết nối từ trái sang phải của Tầng 2.",
+      "h": "5bd9407f"
+    },
+    "Sign In": {
+      "t": "Đăng nhập",
+      "h": "749b9803"
+    },
+    "Sign Out": {
+      "t": "Đăng xuất",
+      "h": "28c4a4d0"
+    },
+    "Signatures": {
+      "t": "Chữ ký",
+      "h": "30f3a55a"
+    },
+    "Silent drop (drop)": {
+      "t": "Bỏ gói im lặng (drop)",
+      "h": "02d7cafb"
+    },
+    "Sing-box JSON": {
+      "t": "Sing-box JSON",
+      "h": "847c7b0c"
+    },
+    "Single-Thread Down": {
+      "t": "Tải xuống đơn luồng",
+      "h": "353e5488"
+    },
+    "Single-Thread Up": {
+      "t": "Tải lên đơn luồng",
+      "h": "03040621"
+    },
+    "Size": {
+      "t": "Kích thước",
+      "h": "a6478e7c"
+    },
+    "Snapshot ID": {
+      "t": "Mã bản chụp",
+      "h": "d6224efa"
+    },
+    "Snapshot created": {
+      "t": "Đã tạo bản chụp",
+      "h": "9ef49de1"
+    },
+    "Snapshot note (e.g. pre-edit backup)": {
+      "t": "Ghi chú bản chụp (vd: sao lưu trước khi sửa)",
+      "h": "6710e472"
+    },
+    "Snapshots & Rollback": {
+      "t": "Bản chụp \u0026 Khôi phục",
+      "h": "bfb8d93c"
+    },
+    "Solid": {
+      "t": "Đơn sắc",
+      "h": "56fbec94"
+    },
+    "Source ID": {
+      "t": "ID nguồn",
+      "h": "e492eb35"
+    },
+    "Source ID and HTTPS URL are required": {
+      "t": "Bắt buộc nhập ID nguồn và URL HTTPS",
+      "h": "7c546d43"
+    },
+    "Source Kernel": {
+      "t": "Nhân nguồn",
+      "h": "a3d651bd"
+    },
+    "Stack Name (blank = auto)": {
+      "t": "Tên stack (để trống = tự động)",
+      "h": "d456c881"
+    },
+    "Stage 1/1: Initializing probe request...": {
+      "t": "Giai đoạn 1/1: Đang khởi tạo yêu cầu thăm dò...",
+      "h": "78ecd758"
+    },
+    "Standalone (standalone)": {
+      "t": "Độc lập (standalone)",
+      "h": "c02c127c"
+    },
+    "Standalone Window": {
+      "t": "Cửa sổ độc lập",
+      "h": "9a43330e"
+    },
+    "Standard": {
+      "t": "Tiêu chuẩn",
+      "h": "0016ab68"
+    },
+    "Standard 404 Response (404)": {
+      "t": "Phản hồi 404 chuẩn (404)",
+      "h": "a516fc6c"
+    },
+    "Standard Edition": {
+      "t": "Phiên bản Standard",
+      "h": "de7885fa"
+    },
+    "Standard Edition (Lean Baseline, all modules ≤ 240MB)": {
+      "t": "Phiên bản Tiêu chuẩn (Nền tảng gọn nhẹ, mọi mô-đun ≤ 240MB)",
+      "h": "8d0f3776"
+    },
+    "Standard Only": {
+      "t": "Chỉ Standard",
+      "h": "a08e38ea"
+    },
+    "Start": {
+      "t": "Khởi chạy",
+      "h": "0ae8097f"
+    },
+    "Start Compose stack immediately on umbramux-net": {
+      "t": "Khởi động stack Compose ngay trên umbramux-net",
+      "h": "88fe24f1"
+    },
+    "Start Port": {
+      "t": "Cổng bắt đầu",
+      "h": "6f538c9e"
+    },
+    "Start Stack": {
+      "t": "Khởi chạy Stack",
+      "h": "47083b07"
+    },
+    "Start container immediately after deployment": {
+      "t": "Khởi động container ngay sau khi triển khai",
+      "h": "fd02757f"
+    },
+    "State": {
+      "t": "Trạng thái",
+      "h": "1deca496"
+    },
+    "Static Camouflage Site Templates (/srv/webroot)": {
+      "t": "Mẫu trang ngụy trang tĩnh (/srv/webroot)",
+      "h": "f8806cdb"
+    },
+    "Static English Decoy Page (html)": {
+      "t": "Trang mồi tĩnh tiếng Anh (html)",
+      "h": "4d41b816"
+    },
+    "Static Security Audit:": {
+      "t": "Kiểm toán bảo mật tĩnh:",
+      "h": "74c4aece"
+    },
+    "Status": {
+      "t": "Trạng thái",
+      "h": "005ef20f"
+    },
+    "Stealth Paths, Anti-Leak Controls & Isolated Credentials": {
+      "t": "Đường dẫn ẩn, Kiểm soát chống rò rỉ \u0026 Thông tin cách ly",
+      "h": "952eb609"
+    },
+    "Stealth path and anti-leak policy updated": {
+      "t": "Đã cập nhật đường dẫn ẩn và chính sách chống rò rỉ",
+      "h": "647e7ebb"
+    },
+    "Step 1: Verify Current Administrator Password": {
+      "t": "Bước 1: Xác minh mật khẩu quản trị viên hiện tại",
+      "h": "63da650c"
+    },
+    "Step 2: Scan the QR code with your authenticator app (or enter the Base32 secret manually), then enter the 6-digit code below.": {
+      "t": "Bước 2: Quét mã QR bằng ứng dụng xác thực (hoặc nhập thủ công khóa bí mật Base32), sau đó nhập mã 6 chữ số bên dưới.",
+      "h": "2f1cc740"
+    },
+    "Stop": {
+      "t": "Dừng",
+      "h": "4b7f7705"
+    },
+    "Stop Stack": {
+      "t": "Dừng Stack",
+      "h": "3fa2d531"
+    },
+    "Strict Mode Override:": {
+      "t": "Ghi đè chế độ nghiêm ngặt:",
+      "h": "0d07804d"
+    },
+    "Strict Scan Blocked": {
+      "t": "Quét nghiêm ngặt đã chặn",
+      "h": "cf424e19"
+    },
+    "Strict Security Scan Mode": {
+      "t": "Chế độ quét bảo mật nghiêm ngặt",
+      "h": "2162de9e"
+    },
+    "Strict Validate": {
+      "t": "Kiểm tra nghiêm ngặt",
+      "h": "7f6b46fa"
+    },
+    "Strict scan mode requires explicit critical-risk override confirmation": {
+      "t": "Chế độ quét nghiêm ngặt yêu cầu xác nhận ghi đè rủi ro nghiêm trọng một cách rõ ràng",
+      "h": "343abc82"
+    },
+    "Strict security scan mode enabled": {
+      "t": "Đã bật chế độ quét bảo mật nghiêm ngặt",
+      "h": "0bc806d7"
+    },
+    "Strict security scan mode set to advisory": {
+      "t": "Đã đặt chế độ quét bảo mật nghiêm ngặt sang cảnh báo",
+      "h": "c3a3732a"
+    },
+    "Strictly isolated from the Root API Key; rotating it does not affect panel login or API access.": {
+      "t": "Tách biệt hoàn toàn khỏi Khóa API Root; xoay vòng khóa này không ảnh hưởng đến đăng nhập bảng điều khiển hoặc truy cập API.",
+      "h": "23350c53"
+    },
+    "Subscription Token (sub_token)": {
+      "t": "Mã thuê bao (sub_token)",
+      "h": "b1a06cea"
+    },
+    "Subscription token rotated": {
+      "t": "Đã xoay vòng mã thuê bao",
+      "h": "bae3c934"
+    },
+    "Summary": {
+      "t": "Tóm tắt",
+      "h": "414eb5b3"
+    },
+    "Summary of 3 safe diagnostic checks; full JSON payload is available below.": {
+      "t": "Tóm tắt 3 kiểm tra chẩn đoán an toàn; toàn bộ dữ liệu JSON có sẵn bên dưới.",
+      "h": "0495f49c"
+    },
+    "Suspicious Hits": {
+      "t": "Lượt khả nghi",
+      "h": "bc21f68c"
+    },
+    "Suspicious Source IP": {
+      "t": "IP nguồn khả nghi",
+      "h": "1ebbd1a8"
+    },
+    "Switch": {
+      "t": "Chuyển",
+      "h": "d9f3d991"
+    },
+    "Switch App & Runtime Edition back to Standard? Existing running containers are not deleted.": {
+      "t": "Chuyển Phiên bản Ứng dụng \u0026 Thời gian chạy về Tiêu chuẩn? Các vùng chứa đang chạy hiện tại sẽ không bị xóa.",
+      "h": "4ce43d62"
+    },
+    "Switch Back to Proxy Standard": {
+      "t": "Chuyển về Proxy Tiêu chuẩn",
+      "h": "5046a5a2"
+    },
+    "Switch Now": {
+      "t": "Chuyển ngay",
+      "h": "82cfc64d"
+    },
+    "Switch VPS": {
+      "t": "Chuyển VPS",
+      "h": "0ddb689a"
+    },
+    "Switch Web UI immediately to default en-US if a language is unreadable.": {
+      "t": "Chuyển Web UI ngay lập tức về en-US mặc định nếu không đọc được ngôn ngữ.",
+      "h": "2b08e8d6"
+    },
+    "Switch to Full Custom Mode": {
+      "t": "Chuyển sang Chế độ Tùy chỉnh Toàn phần",
+      "h": "de2db0bd"
+    },
+    "Switch to Local VPS": {
+      "t": "Chuyển về VPS cục bộ",
+      "h": "a841aa8a"
+    },
+    "Switched App & Runtime Edition to Standard": {
+      "t": "Đã chuyển Phiên bản Ứng dụng \u0026 Thời gian chạy sang Tiêu chuẩn",
+      "h": "759a6f4d"
+    },
+    "Switched Web UI to English (en-US)": {
+      "t": "Đã chuyển Web UI sang Tiếng Anh (en-US)",
+      "h": "457b86d8"
+    },
+    "Switched to Proxy Standard Edition": {
+      "t": "Đã chuyển sang Phiên bản Proxy Tiêu chuẩn",
+      "h": "7eb58ea0"
+    },
+    "Syncing external store sources...": {
+      "t": "Đang đồng bộ nguồn kho bên ngoài...",
+      "h": "197b5f8c"
+    },
+    "System": {
+      "t": "Hệ thống",
+      "h": "8f3184bc"
+    },
+    "System Config Doctor": {
+      "t": "Kiểm tra sức khỏe cấu hình hệ thống",
+      "h": "9f84c4c9"
+    },
+    "System Default (Follow OS)": {
+      "t": "Mặc định hệ thống (Theo OS)",
+      "h": "366f5c55"
+    },
+    "System en-US reference template written to custom.json": {
+      "t": "Đã ghi mẫu tham chiếu en-US hệ thống vào custom.json",
+      "h": "e18a7ae8"
+    },
+    "TCP BBR + fq tuning applied": {
+      "t": "Đã áp dụng tinh chỉnh TCP BBR + fq",
+      "h": "d313dc04"
+    },
+    "TCP BBR Congestion Control": {
+      "t": "Kiểm soát tắc nghẽn TCP BBR",
+      "h": "1a1f775c"
+    },
+    "TCPing 443 (Port Reachability)": {
+      "t": "TCPing 443 (Khả năng truy cập cổng)",
+      "h": "b6449fc8"
+    },
+    "TLS & Fallback": {
+      "t": "TLS \u0026 Dự phòng",
+      "h": "e5de31ee"
+    },
+    "TLS / Security": {
+      "t": "TLS / Bảo mật",
+      "h": "adec5f67"
+    },
+    "TLS Cert": {
+      "t": "Chứng chỉ TLS",
+      "h": "ca6da418"
+    },
+    "TLS Cert Domain (blank = match SNI)": {
+      "t": "Tên miền chứng chỉ TLS (để trống = khớp SNI)",
+      "h": "3c5fe7c3"
+    },
+    "TLS Cert Domain (blank = same as domain above)": {
+      "t": "Tên miền chứng chỉ TLS (để trống = giống tên miền trên)",
+      "h": "91f13d1f"
+    },
+    "TLS Certificate Domain (from certs/)": {
+      "t": "Tên miền chứng chỉ TLS (từ certs/)",
+      "h": "3b293110"
+    },
+    "TLS Domain / SNI Hostname": {
+      "t": "Tên miền TLS / Tên máy chủ SNI",
+      "h": "6ab15678"
+    },
+    "TLS SNI Domain": {
+      "t": "Tên miền TLS SNI",
+      "h": "07ce6446"
+    },
+    "TLS SNI Hostname": {
+      "t": "Tên máy chủ TLS SNI",
+      "h": "b3f27ac7"
+    },
+    "TLS certificate actions available via Tab 04.": {
+      "t": "Các thao tác chứng chỉ TLS khả dụng qua Tab 04.",
+      "h": "ab52f0ec"
+    },
+    "Tag": {
+      "t": "Thẻ",
+      "h": "f8835433"
+    },
+    "Tags": {
+      "t": "Thẻ",
+      "h": "76bda0c0"
+    },
+    "Tags (comma-separated)": {
+      "t": "Thẻ (phân cách bằng dấu phẩy)",
+      "h": "69a6be10"
+    },
+    "Target Address (e.g. my-app:8080 or https://example.org)": {
+      "t": "Địa chỉ đích (vd: my-app:8080 hoặc https://example.org)",
+      "h": "d20de6c1"
+    },
+    "Target Address (e.g. my-app:8080)": {
+      "t": "Địa chỉ đích (vd: my-app:8080)",
+      "h": "4f254307"
+    },
+    "Target Address (e.g. vvr-xray-xx or my-app:8080)": {
+      "t": "Địa chỉ đích (vd: vvr-xray-xx hoặc my-app:8080)",
+      "h": "cc6f691c"
+    },
+    "Target Address:": {
+      "t": "Địa chỉ đích:",
+      "h": "1c648c56"
+    },
+    "Target Host / Group": {
+      "t": "Máy chủ / Nhóm đích",
+      "h": "82429e30"
+    },
+    "Target Kernel": {
+      "t": "Nhân đích",
+      "h": "373c7b2d"
+    },
+    "Target Module": {
+      "t": "Mô-đun đích",
+      "h": "6770cef0"
+    },
+    "Target Port": {
+      "t": "Cổng đích",
+      "h": "3b661243"
+    },
+    "Target Selector": {
+      "t": "Bộ chọn đích",
+      "h": "ba04b7ad"
+    },
+    "Target Selector (all, tag:name, or comma IDs)": {
+      "t": "Bộ chọn đích (all, tag:name, hoặc các ID phân cách bằng dấu phẩy)",
+      "h": "c88d31ec"
+    },
+    "Target Type": {
+      "t": "Loại đích",
+      "h": "9667a3b0"
+    },
+    "Template / Inactive": {
+      "t": "Mẫu / Không hoạt động",
+      "h": "574973c3"
+    },
+    "Test multi-domain / wildcard cert resolution (e.g. api.v2.example.com)": {
+      "t": "Kiểm tra phân giải chứng chỉ đa tên miền / ký tự đại diện (vd: api.v2.example.com)",
+      "h": "145b8a52"
+    },
+    "Text Contrast": {
+      "t": "Độ tương phản văn bản",
+      "h": "085ee658"
+    },
+    "Theme": {
+      "t": "Giao diện",
+      "h": "4eaf7c92"
+    },
+    "Third-Party App Store Security & Liability Notice": {
+      "t": "Thông báo bảo mật \u0026 Trách nhiệm Kho ứng dụng bên thứ ba",
+      "h": "3ca5931c"
+    },
+    "Third-Party App Store Sources & Safety Policy": {
+      "t": "Nguồn Kho ứng dụng bên thứ ba \u0026 Chính sách an toàn",
+      "h": "97d7fc31"
+    },
+    "Third-Party Store": {
+      "t": "Kho bên thứ ba",
+      "h": "c7a987ba"
+    },
+    "Third-party disclaimer accepted": {
+      "t": "Đã chấp nhận tuyên bố miễn trừ bên thứ ba",
+      "h": "2a677c2b"
+    },
+    "This port serves the Umbramux control deck and API directly. To change port mode, 443 sync, or stealth paths, go to Tab 06 Settings.": {
+      "t": "Cổng này phục vụ trực tiếp bảng điều khiển và API của Umbramux. Để đổi chế độ cổng, đồng bộ 443 hoặc đường dẫn ẩn, hãy vào Thẻ 06 Cài đặt.",
+      "h": "5dfb2beb"
+    },
+    "Title": {
+      "t": "Tiêu đề",
+      "h": "24d471a9"
+    },
+    "Token Label": {
+      "t": "Nhãn mã thông báo",
+      "h": "9954537c"
+    },
+    "Too many attempts or setup expired; generate a fresh QR code": {
+      "t": "Quá nhiều lần thử hoặc thiết lập đã hết hạn; vui lòng tạo mã QR mới",
+      "h": "4206a604"
+    },
+    "Total Cached Images": {
+      "t": "Tổng số ảnh đã lưu đệm",
+      "h": "7f2ab48d"
+    },
+    "Traffic Behavior": {
+      "t": "Hành vi lưu lượng",
+      "h": "ba2e1e44"
+    },
+    "Transactional Apply": {
+      "t": "Áp dụng theo giao dịch",
+      "h": "7ec79a52"
+    },
+    "Transport & Network": {
+      "t": "Truyền tải \u0026 Mạng",
+      "h": "dac4f0f6"
+    },
+    "Transport / Fingerprint": {
+      "t": "Truyền tải / Dấu vân tay",
+      "h": "ec789a6f"
+    },
+    "Transport Network": {
+      "t": "Mạng truyền tải",
+      "h": "4dc24bb4"
+    },
+    "Trigger status and remediation advice for each check": {
+      "t": "Trạng thái kích hoạt và khuyến nghị khắc phục cho từng kiểm tra",
+      "h": "76f12caf"
+    },
+    "Two-Factor Auth 2FA (TOTP)": {
+      "t": "Xác thực hai yếu tố 2FA (TOTP)",
+      "h": "b77e159c"
+    },
+    "Two-Factor Authentication (2FA)": {
+      "t": "Xác thực hai yếu tố (2FA)",
+      "h": "9fea67c7"
+    },
+    "Type command or click a Pre-fill preset above, then press Enter...": {
+      "t": "Nhập lệnh hoặc nhấp vào mẫu điền sẵn ở trên, sau đó nhấn Enter...",
+      "h": "5466d0a1"
+    },
+    "UDP (Hysteria 2)": {
+      "t": "UDP (Hysteria 2)",
+      "h": "442cd04e"
+    },
+    "UDP Hop End Port": {
+      "t": "Cổng nhảy kết thúc UDP",
+      "h": "e8fb6b0d"
+    },
+    "UDP Hop Start Port": {
+      "t": "Cổng nhảy bắt đầu UDP",
+      "h": "5829ce0a"
+    },
+    "UDP Port Hopping (Kernel NAT)": {
+      "t": "Nhảy cổng UDP (NAT nhân Linux)",
+      "h": "253a9085"
+    },
+    "UNLOCKED": {
+      "t": "ĐÃ MỞ KHÓA",
+      "h": "83f3021c"
+    },
+    "Umbramux Control Console": {
+      "t": "Bảng điều khiển Umbramux",
+      "h": "e7158fa4"
+    },
+    "Umbramux Manifest (umbramux-v1)": {
+      "t": "Tệp kê khai Umbramux (umbramux-v1)",
+      "h": "30a0ca0d"
+    },
+    "Umbramux Version": {
+      "t": "Phiên bản Umbramux",
+      "h": "34353e2c"
+    },
+    "Unbound": {
+      "t": "Chưa gắn",
+      "h": "fc0b173a"
+    },
+    "Unified Cache": {
+      "t": "Bộ nhớ đệm hợp nhất",
+      "h": "823d73eb"
+    },
+    "Unified hub for built-in starter templates, guarded third-party app stores, custom stack composer with kernel supplement, and download mirror settings.": {
+      "t": "Trung tâm hợp nhất cho các mẫu khởi đầu tích hợp sẵn, kho ứng dụng bên thứ ba có bảo vệ, trình tạo stack tùy chỉnh kèm nhân bổ sung và cài đặt mirror tải xuống.",
+      "h": "4f1a23ec"
+    },
+    "Uninstall": {
+      "t": "Gỡ cài đặt",
+      "h": "83e71839"
+    },
+    "Unique Suspect IPs": {
+      "t": "Số IP khả nghi duy nhất",
+      "h": "aecf4859"
+    },
+    "Unix socket fallback (unix_socket)": {
+      "t": "Dự phòng Unix socket (unix_socket)",
+      "h": "76a33eeb"
+    },
+    "Unlock": {
+      "t": "Mở khóa",
+      "h": "9c799975"
+    },
+    "Unlock & Delete": {
+      "t": "Mở khóa \u0026 Xóa",
+      "h": "03217306"
+    },
+    "Unlock / Lock Higher Privilege Commands (Server SSH / 9-Section Menu)": {
+      "t": "Mở khóa / Khóa các lệnh đặc quyền cao hơn (SSH máy chủ / Menu 9 mục)",
+      "h": "47efa3ea"
+    },
+    "Unlock App & Runtime Full Edition (independent from Tab 02 Proxy Edition)? Images remain lazy-pulled on demand.": {
+      "t": "Mở khóa Phiên bản Đầy đủ Ứng dụng \u0026 Thời gian chạy (độc lập với Phiên bản Proxy ở Tab 02)? Các ảnh vẫn sẽ được tải theo yêu cầu.",
+      "h": "0016501b"
+    },
+    "Unlock Full": {
+      "t": "Mở khóa Đầy đủ",
+      "h": "1d7e4c4a"
+    },
+    "Unlock Proxy Full Edition": {
+      "t": "Mở khóa Phiên bản Proxy Đầy đủ",
+      "h": "5457e5e0"
+    },
+    "Unlock Tier 2 (Docker Exec):": {
+      "t": "Mở khóa Cấp 2 (Docker Exec):",
+      "h": "d6450001"
+    },
+    "Unlock Tier 3 (Host Root):": {
+      "t": "Mở khóa Cấp 3 (Host Root):",
+      "h": "98f48587"
+    },
+    "Unlocked App & Runtime Full Edition": {
+      "t": "Đã mở khóa Phiên bản Đầy đủ Ứng dụng \u0026 Thời gian chạy",
+      "h": "0c2a16f4"
+    },
+    "Unmatched Fallback (mux / raw)": {
+      "t": "Dự phòng không khớp (mux / raw)",
+      "h": "22c595f0"
+    },
+    "Unmatched Traffic": {
+      "t": "Lưu lượng không khớp",
+      "h": "71bfe96b"
+    },
+    "Unreachable": {
+      "t": "Không thể kết nối",
+      "h": "69a3b391"
+    },
+    "Update Password": {
+      "t": "Cập nhật mật khẩu",
+      "h": "ad705ecd"
+    },
+    "Update Remote Token": {
+      "t": "Cập nhật Token từ xa",
+      "h": "bb987ffb"
+    },
+    "Updated route rule and synced outer router": {
+      "t": "Đã cập nhật quy tắc định tuyến và đồng bộ bộ định tuyến ngoài",
+      "h": "2f9539e6"
+    },
+    "Upgrade App & Runtime to Full": {
+      "t": "Nâng cấp Ứng dụng \u0026 Thời gian chạy lên Đầy đủ",
+      "h": "18ba6b90"
+    },
+    "Upgrade Edition to Full": {
+      "t": "Nâng cấp lên phiên bản Full",
+      "h": "0da2ba13"
+    },
+    "Upgraded stack builder & on-demand kernel supplement": {
+      "t": "Trình tạo stack nâng cấp \u0026 bổ sung nhân theo yêu cầu",
+      "h": "b7acd73f"
+    },
+    "Upgraded to Full Enhanced Edition": {
+      "t": "Đã nâng cấp lên phiên bản mở rộng đầy đủ",
+      "h": "88c81e8d"
+    },
+    "Upload Custom Cert": {
+      "t": "Tải lên chứng chỉ tùy chỉnh",
+      "h": "ce2af07b"
+    },
+    "Upload Custom Domain or IP Certificate": {
+      "t": "Tải lên chứng chỉ tên miền hoặc IP tùy chỉnh",
+      "h": "6c2289d8"
+    },
+    "Upload Wallpaper": {
+      "t": "Tải lên hình nền",
+      "h": "dc5020e2"
+    },
+    "Use 5 Quick Templates": {
+      "t": "Dùng 5 mẫu nhanh",
+      "h": "b4a6c613"
+    },
+    "Use your web login password (not the 48-char Root API Key or subscription token)": {
+      "t": "Sử dụng mật khẩu đăng nhập web của bạn (không phải khóa API Root 48 ký tự hoặc mã đăng ký)",
+      "h": "e827da41"
+    },
+    "Used exclusively for Multi-VPS and CLI automation. Stored hashed on disk (never paste into the Web login password field).": {
+      "t": "Chỉ dùng cho tự động hóa Đa VPS và CLI. Được lưu dạng băm trên ổ đĩa (không bao giờ dán vào ô mật khẩu đăng nhập Web).",
+      "h": "c38a5b5e"
+    },
+    "Used when no rule above matches": {
+      "t": "Được sử dụng khi không có quy tắc nào ở trên khớp",
+      "h": "33e60cdb"
+    },
+    "Uses non-Anycast targets (avoids 223.5.5.5 edge illusion)": {
+      "t": "Sử dụng các mục tiêu không phải Anycast (tránh ảo giác biên 223.5.5.5)",
+      "h": "43590941"
+    },
+    "V2RayN / Base64": {
+      "t": "V2RayN / Base64",
+      "h": "78e54845"
+    },
+    "VLESS Encryption (none or PQC string)": {
+      "t": "Mã hóa VLESS (none hoặc chuỗi PQC)",
+      "h": "f311d938"
+    },
+    "VPS Diagnostics [80]": {
+      "t": "Chẩn đoán VPS [80]",
+      "h": "373626d0"
+    },
+    "Validate": {
+      "t": "Kiểm hợp lệ",
+      "h": "7a98446b"
+    },
+    "Validate & Apply": {
+      "t": "Kiểm tra \u0026 Áp dụng",
+      "h": "f8ae6d81"
+    },
+    "Validate & Reload": {
+      "t": "Kiểm tra \u0026 Tải lại",
+      "h": "02a9eae6"
+    },
+    "Validate & Save": {
+      "t": "Kiểm tra \u0026 Lưu",
+      "h": "2e01b4ba"
+    },
+    "Value": {
+      "t": "Giá trị",
+      "h": "d147f96a"
+    },
+    "Verify & Enable 2FA": {
+      "t": "Xác minh \u0026 Bật 2FA",
+      "h": "b0b2ecd2"
+    },
+    "Version / Build": {
+      "t": "Phiên bản / Bản dựng",
+      "h": "449d2d92"
+    },
+    "Vertical Policy": {
+      "t": "Chính sách dọc",
+      "h": "7cd1f8fb"
+    },
+    "View 443 Mind-Map": {
+      "t": "Xem sơ đồ cổng 443",
+      "h": "0181c22c"
+    },
+    "View Schema": {
+      "t": "Xem lược đồ",
+      "h": "2a6139c3"
+    },
+    "View in Tab 04": {
+      "t": "Xem trong Thẻ 04",
+      "h": "0bec8fb8"
+    },
+    "WS/gRPC": {
+      "t": "WS/gRPC",
+      "h": "44578ca4"
+    },
+    "Wallpaper removed": {
+      "t": "Đã xóa hình nền",
+      "h": "35455e69"
+    },
+    "Wallpaper uploaded successfully": {
+      "t": "Đã tải lên hình nền thành công",
+      "h": "bee93dbc"
+    },
+    "Warm": {
+      "t": "Ấm",
+      "h": "04a11b58"
+    },
+    "Web & Runtime": {
+      "t": "Web \u0026 Runtime",
+      "h": "d6bf7eb3"
+    },
+    "Web Ingress (Single Select)": {
+      "t": "Cổng vào Web (Chọn một)",
+      "h": "2fa553a1"
+    }
+  }
+}

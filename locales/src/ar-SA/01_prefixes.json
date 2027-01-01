@@ -1,0 +1,848 @@
+{
+  "prefixes": [
+    [
+      "Port Topology (",
+      "طوبولوجيا المنافذ ("
+    ],
+    [
+      "TLS Cert Manager (",
+      "مدير شهادات TLS ("
+    ],
+    [
+      "Mid-Nginx Sites (",
+      "مواقع mid-nginx ("
+    ],
+    [
+      "NAT Hopping (",
+      "قفز منافذ NAT ("
+    ],
+    [
+      "Active Probes (",
+      "الفحوصات النشطة ("
+    ],
+    [
+      "Expert (",
+      "خبير ("
+    ],
+    [
+      "Identities & Quota (",
+      "الهويات والحصة ("
+    ],
+    [
+      "03 Web & Runtime (",
+      "03 الويب وبيئة التشغيل ("
+    ],
+    [
+      "03 App & Runtime (",
+      "03 التطبيق وبيئة التشغيل ("
+    ],
+    [
+      "05 Docker & Sandbox (",
+      "05 Docker والبيئة المعزولة ("
+    ],
+    [
+      "Deployed Proxy Kernels (",
+      "أنوية البروكسي المنشورة ("
+    ],
+    [
+      "Exported Nodes & Multi-Client Subscriptions (",
+      "العقد المصدّرة واشتراكات العملاء المتعددة ("
+    ],
+    [
+      "Deployed App & Web Stacks (",
+      "حزم التطبيقات والويب المنشورة ("
+    ],
+    [
+      "Standalone Web & Runtime Containers (",
+      "حاويات الويب وبيئات التشغيل المستقلة ("
+    ],
+    [
+      "Built-In Minimal Official Templates (",
+      "القوالب الرسمية الخفيفة المدمجة ("
+    ],
+    [
+      "Deployed Template Apps (",
+      "تطبيقات القوالب المنشورة ("
+    ],
+    [
+      "Deployed Third-Party Apps (",
+      "تطبيقات الطرف الثالث المنشورة ("
+    ],
+    [
+      "External Community Store Catalog (",
+      "فهرس متجر المجتمع الخارجي ("
+    ],
+    [
+      "Auto-Detected Environment Variables (",
+      "متغيرات البيئة المكتشفة تلقائياً ("
+    ],
+    [
+      "Active Third-Party Download Sources (",
+      "مصادر تنزيل الطرف الثالث النشطة ("
+    ],
+    [
+      "Single-Module Standalone Catalog (",
+      "الفهرس المستقل أحادي الوحدة ("
+    ],
+    [
+      "Standard Baseline (",
+      "الأساس القياسي ("
+    ],
+    [
+      "Full Extensions (",
+      "إضافات الإصدار الكامل ("
+    ],
+    [
+      "Pull Selected (",
+      "سحب المحدد ("
+    ],
+    [
+      "All Host Docker Containers (",
+      "جميع حاويات Docker على المضيف ("
+    ],
+    [
+      "Local Docker Images (",
+      "صور Docker المحلية ("
+    ],
+    [
+      "External Imports, App Store & Blank Linux Sandboxes (",
+      "الواردات الخارجية، متجر التطبيقات وبيئات Linux المعزولة الفارغة ("
+    ],
+    [
+      "External Imports & Blank Linux Sandboxes (",
+      "الواردات الخارجية وبيئات Linux المعزولة الفارغة ("
+    ],
+    [
+      "All (",
+      "الكل ("
+    ],
+    [
+      "Clear (",
+      "مسح ("
+    ],
+    [
+      "Loading (",
+      "جارٍ التحميل ("
+    ],
+    [
+      "Syntax Check: ",
+      "فحص الصياغة: "
+    ],
+    [
+      "Deploy Template: ",
+      "نشر القالب: "
+    ],
+    [
+      "Template Deployed: ",
+      "تم نشر القالب: "
+    ],
+    [
+      "Deploy Third-Party App: ",
+      "نشر تطبيق طرف ثالث: "
+    ],
+    [
+      "Third-Party App Deployed: ",
+      "تم نشر تطبيق الطرف الثالث: "
+    ],
+    [
+      "Stack Preview: ",
+      "معاينة الحزمة: "
+    ],
+    [
+      "Stack Built: ",
+      "تم بناء الحزمة: "
+    ],
+    [
+      "Build Complete: ",
+      "اكتمل البناء: "
+    ],
+    [
+      "Create Instance: ",
+      "إنشاء مثيل: "
+    ],
+    [
+      "Runtime Build Result: ",
+      "نتيجة بناء بيئة التشغيل: "
+    ],
+    [
+      "Node Export: ",
+      "تصدير العقدة: "
+    ],
+    [
+      "Unable to reach target server (",
+      "يتعذر الوصول إلى الخادم الهدف ("
+    ],
+    [
+      "Quick Add Hop Range to ",
+      "إضافة سريعة لنطاق القفز إلى "
+    ],
+    [
+      "Deployed template: ",
+      "تم نشر القالب: "
+    ],
+    [
+      "Deployed third-party app: ",
+      "تم نشر تطبيق الطرف الثالث: "
+    ],
+    [
+      "Template deploy failed: ",
+      "فشل نشر القالب: "
+    ],
+    [
+      "Third-party deploy failed: ",
+      "فشل نشر تطبيق الطرف الثالث: "
+    ],
+    [
+      "Scan failed: ",
+      "فشل الفحص: "
+    ],
+    [
+      "Build failed: ",
+      "فشل البناء: "
+    ],
+    [
+      "Deploy failed: ",
+      "فشل النشر: "
+    ],
+    [
+      "Delete failed: ",
+      "فشل الحذف: "
+    ],
+    [
+      "Save failed: ",
+      "فشل الحفظ: "
+    ],
+    [
+      "Create failed: ",
+      "فشل الإنشاء: "
+    ],
+    [
+      "Restart failed: ",
+      "فشلت إعادة التشغيل: "
+    ],
+    [
+      "Pull failed: ",
+      "فشل السحب: "
+    ],
+    [
+      "Supplement pull failed: ",
+      "فشل سحب الاستكمال: "
+    ],
+    [
+      "Remote fetch failed: ",
+      "فشل الجلب البعيد: "
+    ],
+    [
+      "Fetch & scan failed: ",
+      "فشل الجلب والفحص: "
+    ],
+    [
+      "Catalog sync failed: ",
+      "فشلت مزامنة الفهرس: "
+    ],
+    [
+      "Update source failed: ",
+      "فشل تحديث المصدر: "
+    ],
+    [
+      "Removed instance: ",
+      "تمت إزالة المثيل: "
+    ],
+    [
+      "Removed web stack: ",
+      "تمت إزالة حزمة الويب: "
+    ],
+    [
+      "Removed store source: ",
+      "تمت إزالة مصدر المتجر: "
+    ],
+    [
+      "Added custom store source: ",
+      "تمت إضافة مصدر متجر مخصص: "
+    ],
+    [
+      "Switched active server to: ",
+      "تم تبديل الخادم النشط إلى: "
+    ],
+    [
+      "Applied stack preset: ",
+      "تم تطبيق إعداد الحزمة المسبق: "
+    ],
+    [
+      "Created and started instance: ",
+      "تم إنشاء المثيل وتشغيله: "
+    ],
+    [
+      "Created instance: ",
+      "تم إنشاء المثيل: "
+    ],
+    [
+      "Image pulled: ",
+      "تم سحب الصورة: "
+    ],
+    [
+      "Image removed: ",
+      "تمت إزالة الصورة: "
+    ],
+    [
+      "Services (",
+      "الخدمات ("
+    ],
+    [
+      "Images (",
+      "الصور ("
+    ],
+    [
+      "Detected ENV Vars (",
+      "متغيرات ENV المكتشفة ("
+    ],
+    [
+      "Enabled source: ",
+      "تم تفعيل المصدر: "
+    ],
+    [
+      "Disabled source: ",
+      "تم تعطيل المصدر: "
+    ],
+    [
+      "Show Advanced Settings (",
+      "عرض الإعدادات المتقدمة ("
+    ],
+    [
+      "Select Proxy Kernel (",
+      "اختر نواة البروكسي ("
+    ],
+    [
+      "Select Protocol & Endpoint (",
+      "اختر البروتوكول ونقطة النهاية ("
+    ],
+    [
+      "Proxy Full & Legacy (",
+      "البروكسي الكامل والقديم ("
+    ],
+    [
+      "Proxy Cache ",
+      "ذاكرة التخزين المؤقت للبروكسي "
+    ],
+    [
+      "App Cache ",
+      "ذاكرة التخزين المؤقت للتطبيق "
+    ],
+    [
+      "App Standard (",
+      "التطبيق القياسي ("
+    ],
+    [
+      "App Full Extensions (",
+      "إضافات التطبيق الكاملة ("
+    ],
+    [
+      "Live Config Preview: ",
+      "معاينة التكوين المباشرة: "
+    ],
+    [
+      "Exposure risk scorer error: ",
+      "خطأ في مقيّم مخاطر الانكشاف: "
+    ],
+    [
+      "Active Instances & Nodes (",
+      "المثيلات والعقد النشطة ("
+    ],
+    [
+      "Active Proxy Instances (",
+      "مثيلات البروكسي النشطة ("
+    ],
+    [
+      "Kernel Manager (",
+      "مدير النوى ("
+    ],
+    [
+      "More & Legacy Kernels (",
+      "نوى إضافية وقديمة ("
+    ],
+    [
+      "▸ Show More & Legacy Kernels (",
+      "▸ عرض النوى الإضافية والقديمة ("
+    ],
+    [
+      "Active Proxy TLS & Fallback Bindings (",
+      "ارتباطات TLS والبديل الاحتياطي للبروكسي النشطة ("
+    ],
+    [
+      "Proxy Kernels (",
+      "نوى البروكسي ("
+    ],
+    [
+      "App & Runtime (",
+      "التطبيق وبيئة التشغيل ("
+    ],
+    [
+      "Cached Only (",
+      "المخزنة مؤقتاً فقط ("
+    ],
+    [
+      "Unified Docker Cache & Kernel Overview (",
+      "نظرة عامة موحدة على ذاكرة التخزين المؤقت لـ Docker والنوى ("
+    ],
+    [
+      "Uninstalling module ",
+      "جارٍ إلغاء تثبيت الوحدة "
+    ],
+    [
+      "Removed cached image for ",
+      "تمت إزالة الصورة المخزنة مؤقتاً لـ "
+    ],
+    [
+      "One-Step Proxy TLS & Fallback Bindings (",
+      "ارتباطات TLS والبديل الاحتياطي للبروكسي بخطوة واحدة ("
+    ],
+    [
+      "Shared Camouflage Webroot Files (",
+      "ملفات جذر الويب المشتركة للتمويه ("
+    ],
+    [
+      "Bind TLS & Fallback: ",
+      "ربط TLS والبديل الاحتياطي: "
+    ],
+    [
+      "Users & Identities (",
+      "المستخدمون والهويات ("
+    ],
+    [
+      "Edit Identity: ",
+      "تعديل الهوية: "
+    ],
+    [
+      "ACME issuance failed: ",
+      "فشل إصدار شهادة ACME: "
+    ],
+    [
+      "AI bundle export failed: ",
+      "فشل تصدير حزمة الذكاء الاصطناعي: "
+    ],
+    [
+      "Action failed: ",
+      "فشل الإجراء: "
+    ],
+    [
+      "Adapter not found for kernel: ",
+      "لم يُعثر على محول للنواة: "
+    ],
+    [
+      "Add failed: ",
+      "فشلت الإضافة: "
+    ],
+    [
+      "Add rule failed: ",
+      "فشلت إضافة القاعدة: "
+    ],
+    [
+      "Applied custom language: ",
+      "تم تطبيق اللغة المخصصة: "
+    ],
+    [
+      "Applied static camouflage template: ",
+      "تم تطبيق قالب التمويه الثابت: "
+    ],
+    [
+      "Apply failed: ",
+      "فشل التطبيق: "
+    ],
+    [
+      "Auto-fix failed: ",
+      "فشل الإصلاح التلقائي: "
+    ],
+    [
+      "Batch action failed: ",
+      "فشل الإجراء المجمّع: "
+    ],
+    [
+      "Cannot enable identity: ",
+      "تعذر تمكين الهوية: "
+    ],
+    [
+      "Cert distribution failed: ",
+      "فشل توزيع الشهادة: "
+    ],
+    [
+      "Check failed: ",
+      "فشل الفحص: "
+    ],
+    [
+      "Config update failed: ",
+      "فشل تحديث التكوين: "
+    ],
+    [
+      "Container action failed: ",
+      "فشل إجراء الحاوية: "
+    ],
+    [
+      "Convert failed: ",
+      "فشل التحويل: "
+    ],
+    [
+      "Create sandbox failed: ",
+      "فشل إنشاء البيئة المعزولة: "
+    ],
+    [
+      "Diff failed: ",
+      "فشلت المقارنة: "
+    ],
+    [
+      "Disable failed: ",
+      "فشل التعطيل: "
+    ],
+    [
+      "Download failed: ",
+      "فشل التنزيل: "
+    ],
+    [
+      "Editing Managed Instance: ",
+      "تعديل المثيل المُدار: "
+    ],
+    [
+      "Enable BBR failed: ",
+      "فشل تمكين BBR: "
+    ],
+    [
+      "Execution failed: ",
+      "فشل التنفيذ: "
+    ],
+    [
+      "Export failed: ",
+      "فشل التصدير: "
+    ],
+    [
+      "External probe failed: ",
+      "فشل الفحص الخارجي: "
+    ],
+    [
+      "Failed to add hopping rule: ",
+      "فشلت إضافة قاعدة القفز: "
+    ],
+    [
+      "Failed to add source: ",
+      "فشلت إضافة المصدر: "
+    ],
+    [
+      "Failed to apply custom language: ",
+      "فشل تطبيق اللغة المخصصة: "
+    ],
+    [
+      "Failed to generate QR: ",
+      "فشل إنشاء رمز QR: "
+    ],
+    [
+      "Failed to generate share link: ",
+      "فشل إنشاء رابط المشاركة: "
+    ],
+    [
+      "Failed to load AI Guide: ",
+      "فشل تحميل دليل الذكاء الاصطناعي: "
+    ],
+    [
+      "Failed to load custom language library: ",
+      "فشل تحميل مكتبة اللغات المخصصة: "
+    ],
+    [
+      "Failed to load file content: ",
+      "فشل تحميل محتوى الملف: "
+    ],
+    [
+      "Failed to load file: ",
+      "فشل تحميل الملف: "
+    ],
+    [
+      "Failed to load identities: ",
+      "فشل تحميل الهويات: "
+    ],
+    [
+      "Failed to load instance config: ",
+      "فشل تحميل تكوين المثيل: "
+    ],
+    [
+      "Failed to load proxy kernel catalog: ",
+      "فشل تحميل كتالوج نوى البروكسي: "
+    ],
+    [
+      "Failed to load quick templates: ",
+      "فشل تحميل القوالب السريعة: "
+    ],
+    [
+      "Failed to load sandbox catalog: ",
+      "فشل تحميل كتالوج البيئات المعزولة: "
+    ],
+    [
+      "Failed to load scoped tokens: ",
+      "فشل تحميل الرموز المقيّدة: "
+    ],
+    [
+      "Failed to load snapshots: ",
+      "فشل تحميل اللقطات: "
+    ],
+    [
+      "Failed to load unified cache overview: ",
+      "فشل تحميل النظرة العامة الموحدة لذاكرة التخزين المؤقت: "
+    ],
+    [
+      "Failed to open Escape Hatch: ",
+      "فشل فتح Escape Hatch: "
+    ],
+    [
+      "Failed to prepare Compose deploy wizard: ",
+      "فشل إعداد معالج نشر Compose: "
+    ],
+    [
+      "Failed to remove source: ",
+      "فشلت إزالة المصدر: "
+    ],
+    [
+      "Failed to update disclaimer state: ",
+      "فشل تحديث حالة إخلاء المسؤولية: "
+    ],
+    [
+      "Failed to update strict scan mode: ",
+      "فشل تحديث وضع الفحص الصارم: "
+    ],
+    [
+      "Fleet apply halted: ",
+      "توقف تطبيق الأسطول: "
+    ],
+    [
+      "Hardening applied: ",
+      "تم تطبيق التحصين: "
+    ],
+    [
+      "Hardening failed: ",
+      "فشل التحصين: "
+    ],
+    [
+      "Import failed: ",
+      "فشل الاستيراد: "
+    ],
+    [
+      "Imported Compose stack: ",
+      "تم استيراد مكدس Compose: "
+    ],
+    [
+      "Imported and started Compose stack: ",
+      "تم استيراد مكدس Compose وتشغيله: "
+    ],
+    [
+      "Imported and started external app: ",
+      "تم استيراد التطبيق الخارجي وتشغيله: "
+    ],
+    [
+      "Imported external app: ",
+      "تم استيراد التطبيق الخارجي: "
+    ],
+    [
+      "Invalid JSON payload: ",
+      "حمولة JSON غير صالحة: "
+    ],
+    [
+      "Invalid JSON: ",
+      "JSON غير صالح: "
+    ],
+    [
+      "Kickoff prompt failed: ",
+      "فشل إنشاء موجه البدء: "
+    ],
+    [
+      "Mode switch failed: ",
+      "فشل تبديل الوضع: "
+    ],
+    [
+      "Overview diagnostic failed: ",
+      "فشل تشخيص النظرة العامة: "
+    ],
+    [
+      "Password update failed: ",
+      "فشل تحديث كلمة المرور: "
+    ],
+    [
+      "Ping failed: ",
+      "فشل اختبار الاتصال (Ping): "
+    ],
+    [
+      "Policy update failed: ",
+      "فشل تحديث السياسة: "
+    ],
+    [
+      "Poll failed: ",
+      "فشل الاستطلاع: "
+    ],
+    [
+      "Preview failed: ",
+      "فشلت المعاينة: "
+    ],
+    [
+      "Probe failed: ",
+      "فشل الفحص: "
+    ],
+    [
+      "Promote failed: ",
+      "فشلت الترقية: "
+    ],
+    [
+      "Proxy edition update failed: ",
+      "فشل تحديث إصدار البروكسي: "
+    ],
+    [
+      "Prune failed: ",
+      "فشل التنظيف: "
+    ],
+    [
+      "Query failed: ",
+      "فشل الاستعلام: "
+    ],
+    [
+      "Regeneration failed: ",
+      "فشلت إعادة الإنشاء: "
+    ],
+    [
+      "Remove custom source failed: ",
+      "فشلت إزالة المصدر المخصص: "
+    ],
+    [
+      "Remove failed: ",
+      "فشلت الإزالة: "
+    ],
+    [
+      "Removed container: ",
+      "تمت إزالة الحاوية: "
+    ],
+    [
+      "Renewal failed: ",
+      "فشل التجديد: "
+    ],
+    [
+      "Reorder failed: ",
+      "فشلت إعادة الترتيب: "
+    ],
+    [
+      "Reset failed: ",
+      "فشلت إعادة التعيين: "
+    ],
+    [
+      "Resolve failed: ",
+      "فشل التحليل: "
+    ],
+    [
+      "Restore failed: ",
+      "فشلت الاستعادة: "
+    ],
+    [
+      "Revoke failed: ",
+      "فشل الإلغاء: "
+    ],
+    [
+      "Rollback failed: ",
+      "فشل التراجع: "
+    ],
+    [
+      "Rotation failed: ",
+      "فشل التدوير: "
+    ],
+    [
+      "SQLite import failed: ",
+      "فشل استيراد SQLite: "
+    ],
+    [
+      "Save custom source failed: ",
+      "فشل حفظ المصدر المخصص: "
+    ],
+    [
+      "Save theme failed: ",
+      "فشل حفظ السمة: "
+    ],
+    [
+      "Schema load failed: ",
+      "فشل تحميل المخطط: "
+    ],
+    [
+      "Snapshot failed: ",
+      "فشل إنشاء اللقطة: "
+    ],
+    [
+      "Spec export failed: ",
+      "فشل تصدير المواصفات: "
+    ],
+    [
+      "Speedtest failed: ",
+      "فشل اختبار السرعة: "
+    ],
+    [
+      "Subscription aggregation failed: ",
+      "فشل تجميع الاشتراكات: "
+    ],
+    [
+      "Switch failed: ",
+      "فشل التبديل: "
+    ],
+    [
+      "TLS bind failed: ",
+      "فشل ربط TLS: "
+    ],
+    [
+      "Template not found: ",
+      "لم يُعثر على القالب: "
+    ],
+    [
+      "Template reset failed: ",
+      "فشلت إعادة تعيين القالب: "
+    ],
+    [
+      "Token creation failed: ",
+      "فشل إنشاء الرمز: "
+    ],
+    [
+      "Trace failed: ",
+      "فشل التتبع: "
+    ],
+    [
+      "Uninstall failed: ",
+      "فشل إلغاء التثبيت: "
+    ],
+    [
+      "Unlock check failed: ",
+      "فشل فحص إلغاء القفل: "
+    ],
+    [
+      "Unlock failed: ",
+      "فشل إلغاء القفل: "
+    ],
+    [
+      "Update failed: ",
+      "فشل التحديث: "
+    ],
+    [
+      "Update rule failed: ",
+      "فشل تحديث القاعدة: "
+    ],
+    [
+      "Upgrade failed: ",
+      "فشلت الترقية: "
+    ],
+    [
+      "Username update failed: ",
+      "فشل تحديث اسم المستخدم: "
+    ],
+    [
+      "Username updated to: ",
+      "تم تحديث اسم المستخدم إلى: "
+    ],
+    [
+      "Validation failed: ",
+      "فشل التحقق: "
+    ],
+    [
+      "Verification failed: ",
+      "فشل التأكيد: "
+    ],
+    [
+      "Wallpaper upload failed: ",
+      "فشل رفع الخلفية: "
+    ]
+  ]
+}

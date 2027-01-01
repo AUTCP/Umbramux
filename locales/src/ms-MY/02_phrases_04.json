@@ -1,0 +1,1068 @@
+{
+  "phrases": {
+    "Pre-flight audit for any third-party docker-compose.yml (checks privileged mode, docker.sock, /opt/umbramux & host mounts, host networking, capabilities, and 80/443 port conflicts).": {
+      "t": "Audit pra-penerbangan untuk mana-mana docker-compose.yml pihak ketiga (menyemak mod istimewa, docker.sock, /opt/umbramux \u0026 lekapan hos, rangkaian hos, keupayaan, dan konflik port 80/443).",
+      "h": "9b974f2b"
+    },
+    "Pre-login display settings": {
+      "t": "Tetapan paparan pra-log masuk",
+      "h": "aa95e9f5"
+    },
+    "Prefer a dedicated full-screen interactive terminal (live PTY, no accidental close)?": {
+      "t": "Lebih suka terminal interaktif skrin penuh khusus (PTY langsung, tiada penutupan tidak sengaja)?",
+      "h": "ff0f64cb"
+    },
+    "Preset": {
+      "t": "Pratetap",
+      "h": "c91eb13e"
+    },
+    "Preset Mode (6)": {
+      "t": "Mod Pratetap (6)",
+      "h": "beb4e0d4"
+    },
+    "Preset community sources are disabled by default. Accepting the disclaimer is required before enabling any external catalog.": {
+      "t": "Sumber komuniti praset dinyahdayakan secara lalai. Menerima penafian diperlukan sebelum mendayakan mana-mana katalog luaran.",
+      "h": "483cc9ff"
+    },
+    "Preview": {
+      "t": "Pratonton",
+      "h": "fdda4cf7"
+    },
+    "Preview Config": {
+      "t": "Pratonton Konfigurasi",
+      "h": "3c675a57"
+    },
+    "Preview Diff": {
+      "t": "Pratonton Perbezaan",
+      "h": "dd40c9ea"
+    },
+    "Preview Proxy & Compose": {
+      "t": "Pratonton Proksi \u0026 Compose",
+      "h": "314fa821"
+    },
+    "Preview Share URI:": {
+      "t": "Pratonton URI Kongsi:",
+      "h": "701c4568"
+    },
+    "Preview mid-nginx.conf": {
+      "t": "Pratonton mid-nginx.conf",
+      "h": "94d3ba8c"
+    },
+    "Previous command is still running...": {
+      "t": "Arahan sebelumnya masih berjalan...",
+      "h": "5f5a0850"
+    },
+    "Primary Domain (e.g. example.com)": {
+      "t": "Domain Utama (cth. example.com)",
+      "h": "b1b5d6cf"
+    },
+    "Primary Domain or Public IP (e.g. example.com or 203.0.113.10)": {
+      "t": "Domain Utama atau IP Awam (cth. example.com atau 203.0.113.10)",
+      "h": "58570bd4"
+    },
+    "Primary Internal Port": {
+      "t": "Port Dalaman Utama",
+      "h": "ed867959"
+    },
+    "Primary Kernels": {
+      "t": "Kernel Utama",
+      "h": "5f18ced3"
+    },
+    "Primary Kernels (5 Modern Standard Cores)": {
+      "t": "Kernel Utama (5 Teras Standard Moden)",
+      "h": "6de8c00d"
+    },
+    "Primary Kernels (5)": {
+      "t": "Kernel Utama (5)",
+      "h": "0d88b181"
+    },
+    "Priority (lower matches first)": {
+      "t": "Keutamaan (nombor kecil dipadankan dahulu)",
+      "h": "8b5e310c"
+    },
+    "Private Key PEM (privkey.pem)": {
+      "t": "Kunci Peribadi PEM (privkey.pem)",
+      "h": "494d6a7a"
+    },
+    "Probe Resistance Secret Host": {
+      "t": "Hos Rahsia Rintangan Prob",
+      "h": "037fda64"
+    },
+    "Probe SNI": {
+      "t": "Kuar SNI",
+      "h": "25d32ac9"
+    },
+    "Project Name": {
+      "t": "Nama Projek",
+      "h": "8beae901"
+    },
+    "Promote to SNI Mux": {
+      "t": "Naik Taraf ke SNI Mux",
+      "h": "f2618ffe"
+    },
+    "Proto": {
+      "t": "Protokol",
+      "h": "45ba8e51"
+    },
+    "Protocol": {
+      "t": "Protokol",
+      "h": "4a57ebd5"
+    },
+    "Protocol / Security": {
+      "t": "Protokol / Keselamatan",
+      "h": "bbd8e936"
+    },
+    "Protocol Camouflage": {
+      "t": "Penyamaran Protokol",
+      "h": "221adc43"
+    },
+    "Protocol Parameters (Secrets Auto-Generated If Blank)": {
+      "t": "Parameter Protokol (Rahsia Dijana Automatik Jika Kosong)",
+      "h": "2de25e97"
+    },
+    "Provider": {
+      "t": "Penyedia",
+      "h": "35a888dc"
+    },
+    "Proxy & Identity Quotas": {
+      "t": "Kuota Proksi \u0026 Identiti",
+      "h": "af6a183e"
+    },
+    "Proxy Configurator": {
+      "t": "Konfigurator Proksi",
+      "h": "db980fb4"
+    },
+    "Proxy Configurator (Core Studio & Templates)": {
+      "t": "Konfigurator Proksi (Core Studio \u0026 Templat)",
+      "h": "2201668d"
+    },
+    "Proxy Edition & Cache": {
+      "t": "Edisi Proksi \u0026 Cache",
+      "h": "8b5e2c79"
+    },
+    "Proxy Full": {
+      "t": "Proksi Penuh",
+      "h": "593a7a48"
+    },
+    "Proxy Full (Adds Standalone TUIC, SS-Rust, Mihomo, OpenVPN & Legacy)": {
+      "t": "Proksi Penuh (Menambah TUIC Berdiri Sendiri, SS-Rust, Mihomo, OpenVPN \u0026 Legasi)",
+      "h": "68d88236"
+    },
+    "Proxy Full (Includes Standalone & Legacy)": {
+      "t": "Proksi Penuh (Termasuk Berdiri Sendiri \u0026 Legasi)",
+      "h": "3bfffae4"
+    },
+    "Proxy Full Active (Switch to Std)": {
+      "t": "Proksi Penuh Aktif (Tukar ke Std)",
+      "h": "bed281bd"
+    },
+    "Proxy Full Edition": {
+      "t": "Edisi Proksi Penuh",
+      "h": "50d83d9a"
+    },
+    "Proxy Full Edition Active": {
+      "t": "Edisi Proksi Penuh Aktif",
+      "h": "f5f8d8a8"
+    },
+    "Proxy Full Edition unlocked": {
+      "t": "Edisi Proksi Penuh dibuka kunci",
+      "h": "6090533b"
+    },
+    "Proxy Full Kernels Pack (Locked in Proxy Standard)": {
+      "t": "Pek Kernel Proksi Penuh (Dikunci dalam Proksi Standard)",
+      "h": "97c6d2a4"
+    },
+    "Proxy Full Unlocked": {
+      "t": "Proksi Penuh Dibuka Kunci",
+      "h": "245c05c5"
+    },
+    "Proxy Kernel Catalog (5 Standard Primary Cores & Independent Proxy Full Pack)": {
+      "t": "Katalog Kernel Proksi (5 Teras Utama Standard \u0026 Pek Proksi Penuh Bebas)",
+      "h": "cbe7caa6"
+    },
+    "Proxy Kernel Catalog (Primary Kernels Use PassWall Builder; Secondary/Legacy Keep Manual Slots)": {
+      "t": "Katalog Kernel Proksi (Kernel Utama Menggunakan Pembina PassWall; Sekunder/Legasi Mengekalkan Slot Manual)",
+      "h": "ce17755a"
+    },
+    "Proxy Kernels Edition (Tab 02)": {
+      "t": "Edisi Kernel Proksi (Tab 02)",
+      "h": "782c78e7"
+    },
+    "Proxy Manager": {
+      "t": "Pengurus Proksi",
+      "h": "665cd290"
+    },
+    "Proxy Password (blank = auto)": {
+      "t": "Kata Laluan Proksi (kosong = automatik)",
+      "h": "4113e683"
+    },
+    "Proxy Standard": {
+      "t": "Proksi Standard",
+      "h": "f2cce924"
+    },
+    "Proxy Standard (5 Modern Primary Cores Only)": {
+      "t": "Proksi Standard (5 Teras Utama Moden Sahaja)",
+      "h": "c740b761"
+    },
+    "Proxy Standard (5 Modern Primary)": {
+      "t": "Proksi Standard (5 Utama Moden)",
+      "h": "25edfcff"
+    },
+    "Proxy Standard (5 Primary)": {
+      "t": "Proksi Standard (5 Utama)",
+      "h": "bec9f204"
+    },
+    "Proxy TLS & Built-in Camouflage": {
+      "t": "TLS Proksi \u0026 Penyamaran Terbina Dalam",
+      "h": "77546d0c"
+    },
+    "Proxy TLS & Camouflage": {
+      "t": "TLS Proksi \u0026 Penyamaran",
+      "h": "ebb33e50"
+    },
+    "Proxy TLS Certificates (Shared certs/ Store)": {
+      "t": "Sijil TLS Proksi (Storan certs/ Kongsi)",
+      "h": "e703b8d3"
+    },
+    "Proxy TLS module loading...": {
+      "t": "Modul TLS proksi sedang dimuatkan...",
+      "h": "04faa4f4"
+    },
+    "Proxy Username (blank = auto)": {
+      "t": "Nama Pengguna Proksi (kosong = automatik)",
+      "h": "eaa56410"
+    },
+    "Prune Result": {
+      "t": "Keputusan Pemangkasan",
+      "h": "796dda94"
+    },
+    "Prune Unused": {
+      "t": "Buang yang Tidak Digunakan",
+      "h": "bbb8a52b"
+    },
+    "Prune all unused dangling Docker images?": {
+      "t": "Pangkas semua imej Docker tergantung yang tidak digunakan?",
+      "h": "c5ab0d65"
+    },
+    "Prune complete": {
+      "t": "Pemangkasan selesai",
+      "h": "58880e52"
+    },
+    "Public ASN unavailable (offline mode or lookup timed out; unscored)": {
+      "t": "ASN awam tidak tersedia (mod luar talian atau carian tamat masa; tidak diskor)",
+      "h": "e6203331"
+    },
+    "Public IP & Live Throughput": {
+      "t": "IP Awam \u0026 Daya Pemprosesan Langsung",
+      "h": "10830bdf"
+    },
+    "Pull Image": {
+      "t": "Tarik Imej",
+      "h": "26cc8f6f"
+    },
+    "Pull Now": {
+      "t": "Tarik Sekarang",
+      "h": "f03cd07a"
+    },
+    "Pulling image...": {
+      "t": "Menarik imej...",
+      "h": "52c32bc7"
+    },
+    "QR / URI": {
+      "t": "QR / URI",
+      "h": "575dc451"
+    },
+    "QUIC Max Idle Timeout": {
+      "t": "Tamat Masa Melahu Maksimum QUIC",
+      "h": "d47062a6"
+    },
+    "Quick Actions & 3-Block Status": {
+      "t": "Tindakan Pantas \u0026 Status 3 Blok",
+      "h": "8b48004a"
+    },
+    "Quick English (en-US)": {
+      "t": "Bahasa Inggeris Pantas (en-US)",
+      "h": "c85e40cd"
+    },
+    "Quick English Channel": {
+      "t": "Saluran Bahasa Inggeris Pantas",
+      "h": "6e42ff07"
+    },
+    "Quick Lock to Standard:": {
+      "t": "Kunci Pantas ke Standard:",
+      "h": "f34279ed"
+    },
+    "Quick Pick Instance for Fallback": {
+      "t": "Pilih Pantas Instans untuk Sandaran",
+      "h": "61b80ff7"
+    },
+    "Quick Proxy Templates (5 Single-Protocol)": {
+      "t": "Templat Proksi Pantas (5 Protokol Tunggal)",
+      "h": "41c325cc"
+    },
+    "Quick Single-Protocol Templates (5)": {
+      "t": "Templat Satu Protokol Pantas (5)",
+      "h": "aea7de16"
+    },
+    "Quick Templates (5)": {
+      "t": "Templat Pantas (5)",
+      "h": "7e4f746d"
+    },
+    "Quota Alert": {
+      "t": "Amaran Kuota",
+      "h": "ec074855"
+    },
+    "REALITY Camouflage SNI": {
+      "t": "SNI Penyamaran REALITY",
+      "h": "645dfa1d"
+    },
+    "REALITY Handshake Target (host:port)": {
+      "t": "Sasaran Jabat Tangan REALITY (host:port)",
+      "h": "2f3470a9"
+    },
+    "REALITY L4 Raw Passthrough (No X.509 Cert Required)": {
+      "t": "Laluan Terus Mentah REALITY L4 (Tiada Sijil X.509 Diperlukan)",
+      "h": "3a67895a"
+    },
+    "REALITY Parameters (No X.509 Cert Required)": {
+      "t": "Parameter REALITY (Tiada Sijil X.509 Diperlukan)",
+      "h": "d8641f5a"
+    },
+    "REALITY SNI Target Inspector (TLS 1.3 + H2)": {
+      "t": "Pemeriksa Sasaran REALITY SNI (TLS 1.3 + H2)",
+      "h": "725e1d66"
+    },
+    "REALITY Short IDs (hex, comma-separated)": {
+      "t": "ID Pendek REALITY (heks, dipisahkan koma)",
+      "h": "a7af0464"
+    },
+    "REALITY SpiderX Path": {
+      "t": "Laluan SpiderX REALITY",
+      "h": "dfa4e3e3"
+    },
+    "RPRX 6-Dimension Exposure Breakdown (Lower Is Safer)": {
+      "t": "Pecahan Pendedahan RPRX 6 Dimensi (Lebih Rendah Lebih Selamat)",
+      "h": "179abeb5"
+    },
+    "RPRX Exposure Score (Offline Baseline)": {
+      "t": "Skor Pendedahan RPRX (Garis Dasar Luar Talian)",
+      "h": "0e939201"
+    },
+    "RPRX Security & BBR": {
+      "t": "Keselamatan RPRX \u0026 BBR",
+      "h": "61ad72cd"
+    },
+    "Random High Port (HTTPS enforced)": {
+      "t": "Port Tinggi Rawak (HTTPS dikuatkuasakan)",
+      "h": "36b20cd3"
+    },
+    "Raw URIs": {
+      "t": "URI Mentah",
+      "h": "e1a8bc98"
+    },
+    "Reachable Probes": {
+      "t": "Ujian yang Boleh Dicapai",
+      "h": "8603f5ab"
+    },
+    "Read Error": {
+      "t": "Ralat Bacaan",
+      "h": "a23593af"
+    },
+    "Real-time container stdout/stderr stream (closes automatically when modal closes)": {
+      "t": "Strim stdout/stderr bekas masa nyata (ditutup secara automatik apabila modal ditutup)",
+      "h": "3b154903"
+    },
+    "Rebind 2FA": {
+      "t": "Ikat Semula 2FA",
+      "h": "df8e2938"
+    },
+    "Rebinding 2FA requires your current 6-digit code or a recovery code": {
+      "t": "Pengikatan semula 2FA memerlukan kod 6 digit semasa atau kod pemulihan",
+      "h": "8395588f"
+    },
+    "Recommendations": {
+      "t": "Cadangan",
+      "h": "7e9ff507"
+    },
+    "Reconnect": {
+      "t": "Sambung Semula",
+      "h": "cf289b06"
+    },
+    "Reconnect Stream": {
+      "t": "Sambung Semula Strim",
+      "h": "70d1e12a"
+    },
+    "Redacted AI Bundle": {
+      "t": "Berkas AI Disunting",
+      "h": "5d809c57"
+    },
+    "Redacted AI Diagnostic Bundle": {
+      "t": "Berkas Diagnostik AI Disunting",
+      "h": "8d650b2c"
+    },
+    "Redaction Mode": {
+      "t": "Mod Suntingan",
+      "h": "9264c5f1"
+    },
+    "Reference docker-compose.yml": {
+      "t": "docker-compose.yml Rujukan",
+      "h": "4871de1b"
+    },
+    "Refresh": {
+      "t": "Muat Semula",
+      "h": "0815aad4"
+    },
+    "Refresh Catalog": {
+      "t": "Muat Semula Katalog",
+      "h": "7760ff83"
+    },
+    "Refresh Graph": {
+      "t": "Segar Semula Graf",
+      "h": "53f5c950"
+    },
+    "Refresh Tier": {
+      "t": "Segar Semula Peringkat",
+      "h": "dae33cc0"
+    },
+    "Regenerate 8 Recovery Codes": {
+      "t": "Jana Semula 8 Kod Pemulihan",
+      "h": "1162947c"
+    },
+    "Regenerate Codes": {
+      "t": "Jana Semula Kod",
+      "h": "5ae3f27d"
+    },
+    "Regenerated 8 recovery codes": {
+      "t": "8 kod pemulihan berjaya dijana semula",
+      "h": "87a1645a"
+    },
+    "Region Note (optional)": {
+      "t": "Nota Rantau (pilihan)",
+      "h": "d3e29822"
+    },
+    "Regional Latency Chart (sorted fastest to slowest):": {
+      "t": "Carta Kependaman Serantau (disusun dari terpantas ke paling perlahan):",
+      "h": "0c639d6e"
+    },
+    "Reject Unknown SNI Handshakes": {
+      "t": "Tolak Jabat Tangan SNI Tidak Dikenali",
+      "h": "46db0cea"
+    },
+    "Relative File Path": {
+      "t": "Laluan Fail Relatif",
+      "h": "a65c9c4c"
+    },
+    "Reload": {
+      "t": "Muat Semula",
+      "h": "1a43a2ac"
+    },
+    "Reload Custom Locale": {
+      "t": "Muat Semula Bahasa Tersuai",
+      "h": "9833ffcf"
+    },
+    "Reload container immediately after saving": {
+      "t": "Muat semula bekas serta-merta selepas menyimpan",
+      "h": "5fcd95fb"
+    },
+    "Remote API URL": {
+      "t": "URL API Jauh",
+      "h": "48802eaa"
+    },
+    "Remote Panel URL (include port, omit /p-xxx)": {
+      "t": "URL Panel Jauh (sertakan port, abaikan /p-xxx)",
+      "h": "6c5d3ad7"
+    },
+    "Remote Panel URL (omit /p-xxx)": {
+      "t": "URL Panel Jauh (abaikan /p-xxx)",
+      "h": "6905fe58"
+    },
+    "Remote Root API Key (blank keeps existing on edit)": {
+      "t": "Kunci API Root Jauh (kosong mengekalkan yang sedia ada semasa suntingan)",
+      "h": "63cda2eb"
+    },
+    "Remove": {
+      "t": "Buang",
+      "h": "21a5901d"
+    },
+    "Remove Wallpaper": {
+      "t": "Alih Keluar Kertas Dinding",
+      "h": "de626eef"
+    },
+    "Remove this certificate record from the cert store?": {
+      "t": "Alih keluar rekod sijil ini daripada storan sijil?",
+      "h": "00711700"
+    },
+    "Removed": {
+      "t": "Dialih keluar",
+      "h": "70a26e7b"
+    },
+    "Repo ↗": {
+      "t": "Repositori ↗",
+      "h": "f15703a4"
+    },
+    "Repository": {
+      "t": "Repositori",
+      "h": "e763c8b5"
+    },
+    "Required Before Enabling Sources": {
+      "t": "Diperlukan Sebelum Mendayakan Sumber",
+      "h": "a5057be3"
+    },
+    "Required:": {
+      "t": "Diperlukan:",
+      "h": "6504f60e"
+    },
+    "Rescan Folder": {
+      "t": "Imbas Semula Folder",
+      "h": "a9415b2f"
+    },
+    "Rescue, Doctor & Spec": {
+      "t": "Pemulihan, Doctor \u0026 Spesifikasi",
+      "h": "c7452750"
+    },
+    "Reset": {
+      "t": "Tetap Semula",
+      "h": "0ac8a560"
+    },
+    "Reset Cycle": {
+      "t": "Tetap Semula Kitaran",
+      "h": "f1f4f3fe"
+    },
+    "Reset Day (1-28)": {
+      "t": "Hari Tetap Semula (1-28)",
+      "h": "6735c83d"
+    },
+    "Reset Default": {
+      "t": "Pulih Lalai",
+      "h": "782fae1d"
+    },
+    "Reset config files to module defaults (an automatic snapshot is taken first)?": {
+      "t": "Tetapkan semula fail konfigurasi ke lalai modul (syot kilat automatik diambil dahulu)?",
+      "h": "baf1e115"
+    },
+    "Reset this identity's monthly counters (previous totals will be archived)?": {
+      "t": "Tetapkan semula pembilang bulanan identiti ini (jumlah sebelumnya akan diarkibkan)?",
+      "h": "a15e403f"
+    },
+    "Reset to Default (en-US) & Standard Menu": {
+      "t": "Tetap Semula ke Lalai (en-US) \u0026 Menu Piawai",
+      "h": "07716c9b"
+    },
+    "Reset to System": {
+      "t": "Tetapkan Semula ke Sistem",
+      "h": "f465b312"
+    },
+    "Reset to default config": {
+      "t": "Tetapkan semula ke konfigurasi lalai",
+      "h": "8c57deb2"
+    },
+    "Reset to default language: English (en-US)": {
+      "t": "Ditetap semula ke bahasa lalai: English (en-US)",
+      "h": "21cbc19d"
+    },
+    "Resolve Cert": {
+      "t": "Sahkan Sijil",
+      "h": "d7faf5d7"
+    },
+    "Restart": {
+      "t": "Mula Semula",
+      "h": "2f44ed8c"
+    },
+    "Restart All": {
+      "t": "Mula Semula Semua",
+      "h": "8c6dba3f"
+    },
+    "Restart all enabled container instances on the active VPS?": {
+      "t": "Mulakan semula semua tika bekas yang didayakan pada VPS aktif?",
+      "h": "94e97003"
+    },
+    "Restore Managed": {
+      "t": "Pulihkan Terurus",
+      "h": "cf6008b0"
+    },
+    "Retry": {
+      "t": "Cuba Semula",
+      "h": "8036af59"
+    },
+    "Reuse Cert Center Host (blank = auto / self-signed)": {
+      "t": "Guna Semula Hos Pusat Sijil (kosong = automatik / ditandatangani sendiri)",
+      "h": "d273e9f5"
+    },
+    "Reverse Control Scope": {
+      "t": "Skop Kawalan Songsang",
+      "h": "98782054"
+    },
+    "Review Disclaimer": {
+      "t": "Semak Penafian",
+      "h": "21321424"
+    },
+    "Revoke": {
+      "t": "Batal",
+      "h": "2219c453"
+    },
+    "Revoke & Disable All": {
+      "t": "Batal \u0026 Nyahdayakan Semua",
+      "h": "efb1264e"
+    },
+    "Revoke third-party disclaimer and automatically disable all external app store sources?": {
+      "t": "Batal penafian pihak ketiga dan nyahdayakan semua sumber kedai aplikasi luaran secara automatik?",
+      "h": "05803d25"
+    },
+    "Revoke this scoped token immediately?": {
+      "t": "Batal token berskop ini serta-merta?",
+      "h": "0003a801"
+    },
+    "Revoked": {
+      "t": "Dibatalkan",
+      "h": "e58fe295"
+    },
+    "Rewrite Host Header on Proxy Masquerade": {
+      "t": "Tulis Semula Pengepala Host pada Penyamaran Proksi",
+      "h": "577a4c79"
+    },
+    "Role": {
+      "t": "Peranan",
+      "h": "902b7e39"
+    },
+    "Rollback": {
+      "t": "Undur Balik",
+      "h": "769c309d"
+    },
+    "Rolled back to snapshot": {
+      "t": "Diundur balik ke syot kilat",
+      "h": "7a25cb79"
+    },
+    "Root API Key (Shown Once)": {
+      "t": "Root API Key (Dipapar Sekali)",
+      "h": "ab38bae7"
+    },
+    "Root Path / Decoy Response (decoy_mode)": {
+      "t": "Laluan Akar / Respons Umpan (decoy_mode)",
+      "h": "bad76439"
+    },
+    "Root Proxy (/ directly to first runtime)": {
+      "t": "Root Proxy (/ terus ke runtime pertama)",
+      "h": "ae676d1e"
+    },
+    "Rotate & Reveal Once": {
+      "t": "Putar \u0026 Papar Sekali",
+      "h": "d8af6702"
+    },
+    "Rotate & Reveal Root API Key (Once)": {
+      "t": "Putar \u0026 Papar Root API Key (Sekali)",
+      "h": "e11cf918"
+    },
+    "Rotate Sub Token": {
+      "t": "Putar Token Langganan",
+      "h": "37671841"
+    },
+    "Route rule not found": {
+      "t": "Peraturan laluan tidak ditemui",
+      "h": "d4538ed1"
+    },
+    "Routing & Egress ACL": {
+      "t": "Penghalaan \u0026 ACL Keluar",
+      "h": "a0b5bd2e"
+    },
+    "Rule Name": {
+      "t": "Nama Peraturan",
+      "h": "3026a1e2"
+    },
+    "Rule deleted": {
+      "t": "Peraturan dipadam",
+      "h": "2baf129e"
+    },
+    "Run": {
+      "t": "Jalankan",
+      "h": "8d57e66a"
+    },
+    "Run Aggregate & Preview first.": {
+      "t": "Jalankan Agregat \u0026 Pratonton terlebih dahulu.",
+      "h": "dbf3b461"
+    },
+    "Run Cloudflare international speedtest? Free endpoints have bandwidth ceilings and consume ~90MB+ of VPS data.": {
+      "t": "Jalankan ujian kelajuan antarabangsa Cloudflare? Titik akhir percuma mempunyai had lebar jalur dan menggunakan ~90MB+ data VPS.",
+      "h": "cbd1b8bc"
+    },
+    "Run Global Probe": {
+      "t": "Jalankan Kuar Global",
+      "h": "2c6cb9ef"
+    },
+    "Run Ookla international speedtest? This consumes significant VPS data.": {
+      "t": "Jalankan ujian kelajuan antarabangsa Ookla? Ini menggunakan data VPS yang ketara.",
+      "h": "ba6113af"
+    },
+    "Run Overview (~12-25s)": {
+      "t": "Jalankan Gambaran (~12-25s)",
+      "h": "a465f05c"
+    },
+    "Run Safe Auto-Fix": {
+      "t": "Jalankan Pembaikan Automatik Selamat",
+      "h": "2e23c288"
+    },
+    "Run Selected Checks": {
+      "t": "Jalankan Semakan Dipilih",
+      "h": "e3a0f53c"
+    },
+    "Run at least one command first, or use Copy AI Kickoff Prompt.": {
+      "t": "Jalankan sekurang-kurangnya satu arahan dahulu, atau gunakan Salin Gesaan Permulaan AI.",
+      "h": "0232a54d"
+    },
+    "Running": {
+      "t": "Berjalan",
+      "h": "452925ec"
+    },
+    "Running containerized build...": {
+      "t": "Menjalankan binaan berkontena...",
+      "h": "e00071e9"
+    },
+    "Running diagnostic...": {
+      "t": "Menjalankan diagnostik...",
+      "h": "884cab97"
+    },
+    "Runs 3 safe checks sequentially:": {
+      "t": "Menjalankan 3 semakan selamat secara berurutan:",
+      "h": "3bf1d756"
+    },
+    "Runtimes": {
+      "t": "Runtime",
+      "h": "8ee606a8"
+    },
+    "SNI / Cert Domain": {
+      "t": "Domain SNI / Sijil",
+      "h": "69814168"
+    },
+    "SNI Rule": {
+      "t": "Peraturan SNI",
+      "h": "d4dd6f63"
+    },
+    "SSH CLI Language (cli_language)": {
+      "t": "Bahasa SSH CLI (cli_language)",
+      "h": "fe6b42d9"
+    },
+    "SSH Rescue: um-ui -> [30] -> [5] or umbramux sys setting theme reset": {
+      "t": "Penyelamat SSH: um-ui -\u003e [30] -\u003e [5] atau umbramux sys setting theme reset",
+      "h": "f528171c"
+    },
+    "Safe UI mode (?safe_ui=1): GPU effects & custom theme bypassed.": {
+      "t": "Mod UI selamat (?safe_ui=1): kesan GPU \u0026 tema tersuai dipintas.",
+      "h": "94ddf2bc"
+    },
+    "Salamander Obfs Password (optional)": {
+      "t": "Kata Laluan Obfs Salamander (pilihan)",
+      "h": "5a93f08d"
+    },
+    "Salamander Password (blank = auto)": {
+      "t": "Kata Laluan Salamander (kosong = automatik)",
+      "h": "c940e6bd"
+    },
+    "Sandbox Name (blank = auto)": {
+      "t": "Nama Sandbox (kosong = automatik)",
+      "h": "7bf5c866"
+    },
+    "Save": {
+      "t": "Simpan",
+      "h": "4d2d5d68"
+    },
+    "Save & Update Config": {
+      "t": "Simpan \u0026 Kemas Kini Konfigurasi",
+      "h": "09a062b7"
+    },
+    "Save & Verify Connection": {
+      "t": "Simpan \u0026 Sahkan Sambungan",
+      "h": "506f01d1"
+    },
+    "Save (Auto Snapshot)": {
+      "t": "Simpan (Syot Kilat Automatik)",
+      "h": "8b718a7c"
+    },
+    "Save .env": {
+      "t": "Simpan .env",
+      "h": "246035e5"
+    },
+    "Save Appearance": {
+      "t": "Simpan Penampilan",
+      "h": "6c44235a"
+    },
+    "Save Binding": {
+      "t": "Simpan Pengikatan",
+      "h": "a8a930a9"
+    },
+    "Save Changes": {
+      "t": "Simpan Perubahan",
+      "h": "174a0119"
+    },
+    "Save Edition & Mirror": {
+      "t": "Simpan Edisi \u0026 Cermin",
+      "h": "300df1db"
+    },
+    "Save Expert Settings": {
+      "t": "Simpan Tetapan Pakar",
+      "h": "7cfcf335"
+    },
+    "Save File": {
+      "t": "Simpan Fail",
+      "h": "662c310e"
+    },
+    "Save Panel Config (restart umbramux-portd / umbramux-core if listener changes)": {
+      "t": "Simpan Konfigurasi Panel (mulakan semula umbramux-portd / umbramux-core jika pendengar berubah)",
+      "h": "820c498d"
+    },
+    "Save Policy": {
+      "t": "Simpan Dasar",
+      "h": "12ed5962"
+    },
+    "Save Port Policy": {
+      "t": "Simpan Dasar Port",
+      "h": "ab935033"
+    },
+    "Save Stealth & Anti-Leak Policy": {
+      "t": "Simpan Dasar Halimunan \u0026 Anti-Bocor",
+      "h": "2b399665"
+    },
+    "Save these 8 one-time recovery codes now. They are shown only once (each code works once).": {
+      "t": "Simpan 8 kod pemulihan sekali guna ini sekarang. Ia hanya ditunjukkan sekali (setiap kod berfungsi sekali).",
+      "h": "af2ee2fe"
+    },
+    "Saved .env variables": {
+      "t": "Pemboleh ubah .env disimpan",
+      "h": "2e7047bc"
+    },
+    "Saved Presets:": {
+      "t": "Pratetap Disimpan:",
+      "h": "8700fc4e"
+    },
+    "Saved and created pre-edit snapshot": {
+      "t": "Disimpan dan syot kilat prasunting dicipta",
+      "h": "a7646745"
+    },
+    "Saved edition and image registry mirror settings": {
+      "t": "Tetapan edisi dan cermin registri imej disimpan",
+      "h": "da3e2e95"
+    },
+    "Saved independent Proxy / App edition and image mirror settings": {
+      "t": "Tetapan edisi Proksi / Aplikasi bebas dan cermin imej telah disimpan",
+      "h": "4eabdf5e"
+    },
+    "Scan Compose Security": {
+      "t": "Imbas Keselamatan Compose",
+      "h": "214a9b4a"
+    },
+    "Scan Result:": {
+      "t": "Keputusan Imbasan:",
+      "h": "ee8271e1"
+    },
+    "Scope": {
+      "t": "Skop",
+      "h": "63e6658b"
+    },
+    "Scoped Tokens": {
+      "t": "Token Berskop",
+      "h": "33f3af5d"
+    },
+    "Scoped or Root API Token": {
+      "t": "Token API Berskop atau Akar",
+      "h": "bd3d643f"
+    },
+    "Scoped token revoked": {
+      "t": "Token berskop dibatalkan",
+      "h": "fd8c8b6a"
+    },
+    "Scoring methodology inspired by RPRX & the XTLS community.": {
+      "t": "Metodologi pemarkahan diilhamkan oleh RPRX \u0026 komuniti XTLS.",
+      "h": "ed30f3b5"
+    },
+    "Search": {
+      "t": "Cari",
+      "h": "c646a2c9"
+    },
+    "Search apps by name or keyword...": {
+      "t": "Cari aplikasi mengikut nama atau kata kunci...",
+      "h": "86fdd893"
+    },
+    "Search name, email, ext ID, tag...": {
+      "t": "Cari nama, e-mel, ID luaran, tag...",
+      "h": "d457bc4e"
+    },
+    "Secondary & Legacy": {
+      "t": "Sekunder \u0026 Lama",
+      "h": "6c9de806"
+    },
+    "Section": {
+      "t": "Bahagian",
+      "h": "2d877b6c"
+    },
+    "Security & Live Audit": {
+      "t": "Keselamatan \u0026 Audit Langsung",
+      "h": "af822de6"
+    },
+    "Security Audit & BBR": {
+      "t": "Audit Keselamatan \u0026 BBR",
+      "h": "367bc8f4"
+    },
+    "Security Mode": {
+      "t": "Mod Keselamatan",
+      "h": "4da2adde"
+    },
+    "Security Note:": {
+      "t": "Nota Keselamatan:",
+      "h": "d70ed199"
+    },
+    "Security, TLS & Camouflage": {
+      "t": "Keselamatan, TLS \u0026 Penyamaran",
+      "h": "ef8dd94e"
+    },
+    "Select 3rd-Party Essentials": {
+      "t": "Pilih Keperluan Pihak Ketiga",
+      "h": "8015c1b8"
+    },
+    "Select Download Sources to Activate Third-Party Store": {
+      "t": "Pilih Sumber Muat Turun untuk Mengaktifkan Gedung Pihak Ketiga",
+      "h": "acb95152"
+    },
+    "Select Missing Standard": {
+      "t": "Pilih Standard yang Hilang",
+      "h": "8136f53e"
+    },
+    "Select Overwrite Actions": {
+      "t": "Pilih Tindakan Tulis Ganti",
+      "h": "0d0e1577"
+    },
+    "Select Primary Proxy Kernel": {
+      "t": "Pilih Kernel Proksi Utama",
+      "h": "5b05cf14"
+    },
+    "Select Protocol & Endpoint": {
+      "t": "Pilih Protokol \u0026 Titik Akhir",
+      "h": "8a28a8ea"
+    },
+    "Select a PNG, JPEG, or WebP image first": {
+      "t": "Pilih imej PNG, JPEG atau WebP terlebih dahulu",
+      "h": "2b0c1a67"
+    },
+    "Select a local certificate first.": {
+      "t": "Pilih sijil setempat terlebih dahulu.",
+      "h": "bc8ea4d2"
+    },
+    "Select a module and enter a custom Docker image ref or HTTPS URL": {
+      "t": "Pilih modul dan masukkan rujukan imej Docker tersuai atau URL HTTPS",
+      "h": "4123ac68"
+    },
+    "Select at least one module to pull": {
+      "t": "Pilih sekurang-kurangnya satu modul untuk ditarik",
+      "h": "93d2059d"
+    },
+    "Select at least one overwrite option, or go back to change port/SNI": {
+      "t": "Pilih sekurang-kurangnya satu pilihan tulis ganti, atau kembali untuk menukar port/SNI",
+      "h": "24cc7e70"
+    },
+    "Select at least one puzzle piece above": {
+      "t": "Pilih sekurang-kurangnya satu kepingan teka-teki di atas",
+      "h": "c2e9dbca"
+    },
+    "Select your preferred sign-in language and monochrome theme.": {
+      "t": "Pilih bahasa log masuk dan tema monokrom pilihan anda.",
+      "h": "90b81bcb"
+    },
+    "Selected fallback mode requires a target address or instance ID": {
+      "t": "Mod sandaran yang dipilih memerlukan alamat sasaran atau ID contoh",
+      "h": "fbd41b56"
+    },
+    "Self-Signed": {
+      "t": "Tandatangan Sendiri",
+      "h": "3184853a"
+    },
+    "Send": {
+      "t": "Hantar",
+      "h": "f28e14cf"
+    },
+    "Server": {
+      "t": "Pelayan",
+      "h": "6d7302f2"
+    },
+    "Server Domain or IP (blank = auto)": {
+      "t": "Domain atau IP Pelayan (kosong = automatik)",
+      "h": "ff3d995f"
+    },
+    "Server Domain or Public IP (blank = auto)": {
+      "t": "Domain Pelayan atau IP Awam (kosong = automatik)",
+      "h": "809214c0"
+    },
+    "Server removed": {
+      "t": "Pelayan dibuang",
+      "h": "e17f9e82"
+    },
+    "Server-Side Return-to-CN & Private Traffic Blocking": {
+      "t": "Sekatan Trafik Pulangan-ke-CN \u0026 Peribadi di Sisi Pelayan",
+      "h": "8111e373"
+    },
+    "Session Expired or Unauthorized": {
+      "t": "Sesi Tamat Tempoh atau Tidak Dibenarkan",
+      "h": "ed02f4c7"
+    },
+    "Shadowrocket": {
+      "t": "Shadowrocket",
+      "h": "cec7b2c9"
+    },
+    "Shared with VVT fallback & NaiveProxy file_server camouflage": {
+      "t": "Dikongsi dengan sandaran VVT \u0026 penyamaran file_server NaiveProxy",
+      "h": "52d8ef2d"
+    },
+    "Shell Command (Bash-first; Enter executes)": {
+      "t": "Perintah Shell (Utama Bash; Enter untuk laksana)",
+      "h": "bcb1115f"
+    },
+    "Shell: Auto (bash/sh)": {
+      "t": "Shell: Auto (bash/sh)",
+      "h": "90d71e83"
+    },
+    "Shell: bash": {
+      "t": "Shell: bash",
+      "h": "c7623545"
+    },
+    "Shell: sh": {
+      "t": "Shell: sh",
+      "h": "650b3838"
+    },
+    "Short note about this external source": {
+      "t": "Nota ringkas mengenai sumber luaran ini",
+      "h": "a25e853a"
+    },
+    "Show": {
+      "t": "Tunjukkan",
+      "h": "29742e5c"
+    },
+    "Show Advanced Settings": {
+      "t": "Tunjukkan Tetapan Lanjutan",
+      "h": "029171df"
+    },
+    "Show Raw JSON": {
+      "t": "Papar JSON Mentah",
+      "h": "b339a178"
+    },
+    "Shows only active, listening, or policy-configured ports. Click any port card to enter Layer 2's left-to-right connected mind-map.": {
+      "t": "Memaparkan hanya port yang aktif, mendengar, atau dikonfigurasikan oleh dasar. Klik mana-mana kad port untuk memasuki peta minda bersambung kiri ke kanan Lapisan 2.",
+      "h": "5bd9407f"
+    },
+    "Sign In": {
+      "t": "Log Masuk",
+      "h": "749b9803"
+    },
+    "Sign Out": {
+      "t": "Log Keluar",
+      "h": "28c4a4d0"
+    },
+    "Signatures": {
+      "t": "Tandatangan",
+      "h": "30f3a55a"
+    },
+    "Silent drop (drop)": {
+      "t": "Gugur senyap (drop)",
+      "h": "02d7cafb"
+    },
+    "Sing-box JSON": {
+      "t": "Sing-box JSON",
+      "h": "847c7b0c"
+    }
+  }
+}

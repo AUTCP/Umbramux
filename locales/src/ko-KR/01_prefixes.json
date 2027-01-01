@@ -1,0 +1,848 @@
+{
+  "prefixes": [
+    [
+      "Port Topology (",
+      "포트 토폴로지 ("
+    ],
+    [
+      "TLS Cert Manager (",
+      "TLS 인증서 관리 ("
+    ],
+    [
+      "Mid-Nginx Sites (",
+      "mid-nginx 사이트 ("
+    ],
+    [
+      "NAT Hopping (",
+      "NAT 호핑 ("
+    ],
+    [
+      "Active Probes (",
+      "능동 프로브 ("
+    ],
+    [
+      "Expert (",
+      "전문가 ("
+    ],
+    [
+      "Identities & Quota (",
+      "ID 및 할당량 ("
+    ],
+    [
+      "03 Web & Runtime (",
+      "03 웹 및 런타임 ("
+    ],
+    [
+      "03 App & Runtime (",
+      "03 앱 및 런타임 ("
+    ],
+    [
+      "05 Docker & Sandbox (",
+      "05 Docker 및 샌드박스 ("
+    ],
+    [
+      "Deployed Proxy Kernels (",
+      "배포된 프록시 커널 ("
+    ],
+    [
+      "Exported Nodes & Multi-Client Subscriptions (",
+      "내보낸 노드 및 멀티 클라이언트 구독 ("
+    ],
+    [
+      "Deployed App & Web Stacks (",
+      "배포된 앱 및 웹 스택 ("
+    ],
+    [
+      "Standalone Web & Runtime Containers (",
+      "독립 웹 및 런타임 컨테이너 ("
+    ],
+    [
+      "Built-In Minimal Official Templates (",
+      "내장 미니멀 공식 템플릿 ("
+    ],
+    [
+      "Deployed Template Apps (",
+      "배포된 템플릿 앱 ("
+    ],
+    [
+      "Deployed Third-Party Apps (",
+      "배포된 서드파티 앱 ("
+    ],
+    [
+      "External Community Store Catalog (",
+      "외부 커뮤니티 스토어 카탈로그 ("
+    ],
+    [
+      "Auto-Detected Environment Variables (",
+      "자동 감지된 환경 변수 ("
+    ],
+    [
+      "Active Third-Party Download Sources (",
+      "활성 서드파티 다운로드 소스 ("
+    ],
+    [
+      "Single-Module Standalone Catalog (",
+      "단일 모듈 독립 카탈로그 ("
+    ],
+    [
+      "Standard Baseline (",
+      "스탠다드 기본 ("
+    ],
+    [
+      "Full Extensions (",
+      "풀 확장 ("
+    ],
+    [
+      "Pull Selected (",
+      "선택 항목 풀 ("
+    ],
+    [
+      "All Host Docker Containers (",
+      "전체 호스트 Docker 컨테이너 ("
+    ],
+    [
+      "Local Docker Images (",
+      "로컬 Docker 이미지 ("
+    ],
+    [
+      "External Imports, App Store & Blank Linux Sandboxes (",
+      "외부 가져오기, 앱 스토어 및 빈 Linux 샌드박스 ("
+    ],
+    [
+      "External Imports & Blank Linux Sandboxes (",
+      "외부 가져오기 및 빈 Linux 샌드박스 ("
+    ],
+    [
+      "All (",
+      "전체 ("
+    ],
+    [
+      "Clear (",
+      "지우기 ("
+    ],
+    [
+      "Loading (",
+      "불러오는 중 ("
+    ],
+    [
+      "Syntax Check: ",
+      "구문 검사: "
+    ],
+    [
+      "Deploy Template: ",
+      "템플릿 배포: "
+    ],
+    [
+      "Template Deployed: ",
+      "템플릿 배포됨: "
+    ],
+    [
+      "Deploy Third-Party App: ",
+      "서드파티 앱 배포: "
+    ],
+    [
+      "Third-Party App Deployed: ",
+      "서드파티 앱 배포됨: "
+    ],
+    [
+      "Stack Preview: ",
+      "스택 미리보기: "
+    ],
+    [
+      "Stack Built: ",
+      "스택 빌드됨: "
+    ],
+    [
+      "Build Complete: ",
+      "빌드 완료: "
+    ],
+    [
+      "Create Instance: ",
+      "인스턴스 생성: "
+    ],
+    [
+      "Runtime Build Result: ",
+      "런타임 빌드 결과: "
+    ],
+    [
+      "Node Export: ",
+      "노드 내보내기: "
+    ],
+    [
+      "Unable to reach target server (",
+      "대상 서버에 연결할 수 없음 ("
+    ],
+    [
+      "Quick Add Hop Range to ",
+      "호핑 범위 빠른 추가: "
+    ],
+    [
+      "Deployed template: ",
+      "배포된 템플릿: "
+    ],
+    [
+      "Deployed third-party app: ",
+      "배포된 서드파티 앱: "
+    ],
+    [
+      "Template deploy failed: ",
+      "템플릿 배포 실패: "
+    ],
+    [
+      "Third-party deploy failed: ",
+      "서드파티 앱 배포 실패: "
+    ],
+    [
+      "Scan failed: ",
+      "스캔 실패: "
+    ],
+    [
+      "Build failed: ",
+      "빌드 실패: "
+    ],
+    [
+      "Deploy failed: ",
+      "배포 실패: "
+    ],
+    [
+      "Delete failed: ",
+      "삭제 실패: "
+    ],
+    [
+      "Save failed: ",
+      "저장 실패: "
+    ],
+    [
+      "Create failed: ",
+      "생성 실패: "
+    ],
+    [
+      "Restart failed: ",
+      "재시작 실패: "
+    ],
+    [
+      "Pull failed: ",
+      "풀 실패: "
+    ],
+    [
+      "Supplement pull failed: ",
+      "보완 풀 실패: "
+    ],
+    [
+      "Remote fetch failed: ",
+      "원격 가져오기 실패: "
+    ],
+    [
+      "Fetch & scan failed: ",
+      "가져오기 및 스캔 실패: "
+    ],
+    [
+      "Catalog sync failed: ",
+      "카탈로그 동기화 실패: "
+    ],
+    [
+      "Update source failed: ",
+      "소스 업데이트 실패: "
+    ],
+    [
+      "Removed instance: ",
+      "인스턴스 제거됨: "
+    ],
+    [
+      "Removed web stack: ",
+      "웹 스택 제거됨: "
+    ],
+    [
+      "Removed store source: ",
+      "스토어 소스 제거됨: "
+    ],
+    [
+      "Added custom store source: ",
+      "사용자 지정 스토어 소스 추가됨: "
+    ],
+    [
+      "Switched active server to: ",
+      "활성 서버 전환됨: "
+    ],
+    [
+      "Applied stack preset: ",
+      "스택 프리셋 적용됨: "
+    ],
+    [
+      "Created and started instance: ",
+      "인스턴스 생성 및 시작됨: "
+    ],
+    [
+      "Created instance: ",
+      "인스턴스 생성됨: "
+    ],
+    [
+      "Image pulled: ",
+      "이미지 풀 완료: "
+    ],
+    [
+      "Image removed: ",
+      "이미지 제거됨: "
+    ],
+    [
+      "Services (",
+      "서비스 ("
+    ],
+    [
+      "Images (",
+      "이미지 ("
+    ],
+    [
+      "Detected ENV Vars (",
+      "감지된 환경 변수 ("
+    ],
+    [
+      "Enabled source: ",
+      "소스 활성화됨: "
+    ],
+    [
+      "Disabled source: ",
+      "소스 비활성화됨: "
+    ],
+    [
+      "Show Advanced Settings (",
+      "고급 설정 표시 ("
+    ],
+    [
+      "Select Proxy Kernel (",
+      "프록시 커널 선택 ("
+    ],
+    [
+      "Select Protocol & Endpoint (",
+      "프로토콜 및 엔드포인트 선택 ("
+    ],
+    [
+      "Proxy Full & Legacy (",
+      "프록시 전체 및 레거시 ("
+    ],
+    [
+      "Proxy Cache ",
+      "프록시 캐시 "
+    ],
+    [
+      "App Cache ",
+      "앱 캐시 "
+    ],
+    [
+      "App Standard (",
+      "앱 표준 ("
+    ],
+    [
+      "App Full Extensions (",
+      "앱 전체 확장 ("
+    ],
+    [
+      "Live Config Preview: ",
+      "실시간 설정 미리보기: "
+    ],
+    [
+      "Exposure risk scorer error: ",
+      "노출 위험 점수 산출 오류: "
+    ],
+    [
+      "Active Instances & Nodes (",
+      "활성 인스턴스 및 노드 ("
+    ],
+    [
+      "Active Proxy Instances (",
+      "활성 프록시 인스턴스 ("
+    ],
+    [
+      "Kernel Manager (",
+      "커널 관리자 ("
+    ],
+    [
+      "More & Legacy Kernels (",
+      "추가 및 레거시 커널 ("
+    ],
+    [
+      "▸ Show More & Legacy Kernels (",
+      "▸ 추가 및 레거시 커널 표시 ("
+    ],
+    [
+      "Active Proxy TLS & Fallback Bindings (",
+      "활성 프록시 TLS 및 폴백 바인딩 ("
+    ],
+    [
+      "Proxy Kernels (",
+      "프록시 커널 ("
+    ],
+    [
+      "App & Runtime (",
+      "앱 및 런타임 ("
+    ],
+    [
+      "Cached Only (",
+      "캐시됨만 ("
+    ],
+    [
+      "Unified Docker Cache & Kernel Overview (",
+      "통합 Docker 캐시 및 커널 개요 ("
+    ],
+    [
+      "Uninstalling module ",
+      "모듈 제거 중: "
+    ],
+    [
+      "Removed cached image for ",
+      "캐시 이미지 삭제됨: "
+    ],
+    [
+      "One-Step Proxy TLS & Fallback Bindings (",
+      "원스텝 프록시 TLS 및 폴백 바인딩 ("
+    ],
+    [
+      "Shared Camouflage Webroot Files (",
+      "공유 위장 웹루트 파일 ("
+    ],
+    [
+      "Bind TLS & Fallback: ",
+      "TLS 및 폴백 바인딩: "
+    ],
+    [
+      "Users & Identities (",
+      "사용자 및 자격증명 ("
+    ],
+    [
+      "Edit Identity: ",
+      "자격증명 편집: "
+    ],
+    [
+      "ACME issuance failed: ",
+      "ACME 발급 실패: "
+    ],
+    [
+      "AI bundle export failed: ",
+      "AI 번들 내보내기 실패: "
+    ],
+    [
+      "Action failed: ",
+      "작업 실패: "
+    ],
+    [
+      "Adapter not found for kernel: ",
+      "커널용 어댑터를 찾을 수 없음: "
+    ],
+    [
+      "Add failed: ",
+      "추가 실패: "
+    ],
+    [
+      "Add rule failed: ",
+      "규칙 추가 실패: "
+    ],
+    [
+      "Applied custom language: ",
+      "사용자 지정 언어 적용됨: "
+    ],
+    [
+      "Applied static camouflage template: ",
+      "정적 위장 템플릿 적용됨: "
+    ],
+    [
+      "Apply failed: ",
+      "적용 실패: "
+    ],
+    [
+      "Auto-fix failed: ",
+      "자동 수정 실패: "
+    ],
+    [
+      "Batch action failed: ",
+      "일괄 작업 실패: "
+    ],
+    [
+      "Cannot enable identity: ",
+      "자격증명을 활성화할 수 없음: "
+    ],
+    [
+      "Cert distribution failed: ",
+      "인증서 배포 실패: "
+    ],
+    [
+      "Check failed: ",
+      "확인 실패: "
+    ],
+    [
+      "Config update failed: ",
+      "설정 업데이트 실패: "
+    ],
+    [
+      "Container action failed: ",
+      "컨테이너 작업 실패: "
+    ],
+    [
+      "Convert failed: ",
+      "변환 실패: "
+    ],
+    [
+      "Create sandbox failed: ",
+      "샌드박스 생성 실패: "
+    ],
+    [
+      "Diff failed: ",
+      "차이 비교 실패: "
+    ],
+    [
+      "Disable failed: ",
+      "비활성화 실패: "
+    ],
+    [
+      "Download failed: ",
+      "다운로드 실패: "
+    ],
+    [
+      "Editing Managed Instance: ",
+      "관리형 인스턴스 편집 중: "
+    ],
+    [
+      "Enable BBR failed: ",
+      "BBR 활성화 실패: "
+    ],
+    [
+      "Execution failed: ",
+      "실행 실패: "
+    ],
+    [
+      "Export failed: ",
+      "내보내기 실패: "
+    ],
+    [
+      "External probe failed: ",
+      "외부 프로브 실패: "
+    ],
+    [
+      "Failed to add hopping rule: ",
+      "호핑 규칙 추가 실패: "
+    ],
+    [
+      "Failed to add source: ",
+      "소스 추가 실패: "
+    ],
+    [
+      "Failed to apply custom language: ",
+      "사용자 지정 언어 적용 실패: "
+    ],
+    [
+      "Failed to generate QR: ",
+      "QR 생성 실패: "
+    ],
+    [
+      "Failed to generate share link: ",
+      "공유 링크 생성 실패: "
+    ],
+    [
+      "Failed to load AI Guide: ",
+      "AI 가이드 로드 실패: "
+    ],
+    [
+      "Failed to load custom language library: ",
+      "사용자 지정 언어 라이브러리 로드 실패: "
+    ],
+    [
+      "Failed to load file content: ",
+      "파일 내용 로드 실패: "
+    ],
+    [
+      "Failed to load file: ",
+      "파일 로드 실패: "
+    ],
+    [
+      "Failed to load identities: ",
+      "자격증명 로드 실패: "
+    ],
+    [
+      "Failed to load instance config: ",
+      "인스턴스 설정 로드 실패: "
+    ],
+    [
+      "Failed to load proxy kernel catalog: ",
+      "프록시 커널 카탈로그 로드 실패: "
+    ],
+    [
+      "Failed to load quick templates: ",
+      "빠른 템플릿 로드 실패: "
+    ],
+    [
+      "Failed to load sandbox catalog: ",
+      "샌드박스 카탈로그 로드 실패: "
+    ],
+    [
+      "Failed to load scoped tokens: ",
+      "범위 제한 토큰 로드 실패: "
+    ],
+    [
+      "Failed to load snapshots: ",
+      "스냅샷 로드 실패: "
+    ],
+    [
+      "Failed to load unified cache overview: ",
+      "통합 캐시 개요 로드 실패: "
+    ],
+    [
+      "Failed to open Escape Hatch: ",
+      "비상 탈출구(Escape Hatch) 열기 실패: "
+    ],
+    [
+      "Failed to prepare Compose deploy wizard: ",
+      "Compose 배포 마법사 준비 실패: "
+    ],
+    [
+      "Failed to remove source: ",
+      "소스 삭제 실패: "
+    ],
+    [
+      "Failed to update disclaimer state: ",
+      "면책 조항 상태 업데이트 실패: "
+    ],
+    [
+      "Failed to update strict scan mode: ",
+      "엄격 검사 모드 업데이트 실패: "
+    ],
+    [
+      "Fleet apply halted: ",
+      "플릿 적용 중단됨: "
+    ],
+    [
+      "Hardening applied: ",
+      "보안 강화 적용됨: "
+    ],
+    [
+      "Hardening failed: ",
+      "보안 강화 실패: "
+    ],
+    [
+      "Import failed: ",
+      "가져오기 실패: "
+    ],
+    [
+      "Imported Compose stack: ",
+      "Compose 스택 가져옴: "
+    ],
+    [
+      "Imported and started Compose stack: ",
+      "Compose 스택 가져오기 및 시작 완료: "
+    ],
+    [
+      "Imported and started external app: ",
+      "외부 앱 가져오기 및 시작 완료: "
+    ],
+    [
+      "Imported external app: ",
+      "외부 앱 가져옴: "
+    ],
+    [
+      "Invalid JSON payload: ",
+      "잘못된 JSON 페이로드: "
+    ],
+    [
+      "Invalid JSON: ",
+      "잘못된 JSON: "
+    ],
+    [
+      "Kickoff prompt failed: ",
+      "시작 프롬프트 실패: "
+    ],
+    [
+      "Mode switch failed: ",
+      "모드 전환 실패: "
+    ],
+    [
+      "Overview diagnostic failed: ",
+      "개요 진단 실패: "
+    ],
+    [
+      "Password update failed: ",
+      "비밀번호 변경 실패: "
+    ],
+    [
+      "Ping failed: ",
+      "핑 실패: "
+    ],
+    [
+      "Policy update failed: ",
+      "정책 업데이트 실패: "
+    ],
+    [
+      "Poll failed: ",
+      "폴링 실패: "
+    ],
+    [
+      "Preview failed: ",
+      "미리보기 실패: "
+    ],
+    [
+      "Probe failed: ",
+      "프로브 실패: "
+    ],
+    [
+      "Promote failed: ",
+      "승격 실패: "
+    ],
+    [
+      "Proxy edition update failed: ",
+      "프록시 에디션 업데이트 실패: "
+    ],
+    [
+      "Prune failed: ",
+      "정리 실패: "
+    ],
+    [
+      "Query failed: ",
+      "쿼리 실패: "
+    ],
+    [
+      "Regeneration failed: ",
+      "재생성 실패: "
+    ],
+    [
+      "Remove custom source failed: ",
+      "사용자 지정 소스 삭제 실패: "
+    ],
+    [
+      "Remove failed: ",
+      "삭제 실패: "
+    ],
+    [
+      "Removed container: ",
+      "컨테이너 삭제됨: "
+    ],
+    [
+      "Renewal failed: ",
+      "갱신 실패: "
+    ],
+    [
+      "Reorder failed: ",
+      "재정렬 실패: "
+    ],
+    [
+      "Reset failed: ",
+      "초기화 실패: "
+    ],
+    [
+      "Resolve failed: ",
+      "확인 실패: "
+    ],
+    [
+      "Restore failed: ",
+      "복원 실패: "
+    ],
+    [
+      "Revoke failed: ",
+      "폐기 실패: "
+    ],
+    [
+      "Rollback failed: ",
+      "롤백 실패: "
+    ],
+    [
+      "Rotation failed: ",
+      "순환 실패: "
+    ],
+    [
+      "SQLite import failed: ",
+      "SQLite 가져오기 실패: "
+    ],
+    [
+      "Save custom source failed: ",
+      "사용자 지정 소스 저장 실패: "
+    ],
+    [
+      "Save theme failed: ",
+      "테마 저장 실패: "
+    ],
+    [
+      "Schema load failed: ",
+      "스키마 로드 실패: "
+    ],
+    [
+      "Snapshot failed: ",
+      "스냅샷 생성 실패: "
+    ],
+    [
+      "Spec export failed: ",
+      "명세 내보내기 실패: "
+    ],
+    [
+      "Speedtest failed: ",
+      "속도 테스트 실패: "
+    ],
+    [
+      "Subscription aggregation failed: ",
+      "구독 통합 실패: "
+    ],
+    [
+      "Switch failed: ",
+      "전환 실패: "
+    ],
+    [
+      "TLS bind failed: ",
+      "TLS 바인딩 실패: "
+    ],
+    [
+      "Template not found: ",
+      "템플릿을 찾을 수 없음: "
+    ],
+    [
+      "Template reset failed: ",
+      "템플릿 초기화 실패: "
+    ],
+    [
+      "Token creation failed: ",
+      "토큰 생성 실패: "
+    ],
+    [
+      "Trace failed: ",
+      "추적 실패: "
+    ],
+    [
+      "Uninstall failed: ",
+      "제거 실패: "
+    ],
+    [
+      "Unlock check failed: ",
+      "잠금 해제 확인 실패: "
+    ],
+    [
+      "Unlock failed: ",
+      "잠금 해제 실패: "
+    ],
+    [
+      "Update failed: ",
+      "업데이트 실패: "
+    ],
+    [
+      "Update rule failed: ",
+      "규칙 업데이트 실패: "
+    ],
+    [
+      "Upgrade failed: ",
+      "업그레이드 실패: "
+    ],
+    [
+      "Username update failed: ",
+      "사용자 이름 변경 실패: "
+    ],
+    [
+      "Username updated to: ",
+      "사용자 이름 변경됨: "
+    ],
+    [
+      "Validation failed: ",
+      "유효성 검사 실패: "
+    ],
+    [
+      "Verification failed: ",
+      "검증 실패: "
+    ],
+    [
+      "Wallpaper upload failed: ",
+      "배경화면 업로드 실패: "
+    ]
+  ]
+}

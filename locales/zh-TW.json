@@ -1,0 +1,6483 @@
+{
+  "meta": {
+    "code": "zh-TW",
+    "name": "繁體中文（台灣）",
+    "dir": "ltr",
+    "fallback": "zh-CN",
+    "pack_version": "0.9.7"
+  },
+  "scope_versions": {
+    "cli_1x": 1,
+    "cli_2x": 1,
+    "cli_3x": 1,
+    "cli_4x": 1,
+    "cli_5x": 1,
+    "cli_6x": 1,
+    "cli_7x": 1,
+    "cli_8x": 1,
+    "cli_9x": 1,
+    "cli_core": 1,
+    "console": 1,
+    "tab_apps": 1,
+    "tab_docker": 1,
+    "tab_overview": 1,
+    "tab_ports": 1,
+    "tab_proxy": 1,
+    "tab_settings": 1,
+    "ui_chrome": 1
+  },
+  "cli": {
+    "invalid_choice": {
+      "t": "無效選項，請輸入選單中的兩位數代碼或快捷鍵 (c / p / e)。",
+      "h": "0a775ccb"
+    },
+    "m_00": {
+      "t": "00. 退出控制台 (輸入 00 / 0 / q)",
+      "h": "4701eaf6"
+    },
+    "m_10": {
+      "t": "10. 系統狀態總覽與宿主機殘留路徑掃描",
+      "h": "54f0b565"
+    },
+    "m_11": {
+      "t": "11. 設定健康診斷與跨版本升級自動修復 (Config Doctor)",
+      "h": "b6510641"
+    },
+    "m_12": {
+      "t": "12. 重新執行初始化精靈 (版本規模 / 面板模式 / 節點)",
+      "h": "05b9939e"
+    },
+    "m_13": {
+      "t": "13. 切換介面語言與外置語言包狀態 (en-US / zh-TW / 自訂包)",
+      "h": "9c07acf7"
+    },
+    "m_20": {
+      "t": "20. 瀏覽並安裝內核模組 (標準版 / 完整版按需拉取)",
+      "h": "e73b7cd8"
+    },
+    "m_21": {
+      "t": "21. 內核版本管理 (即時查詢 / 鎖定最新或舊版 Tag)",
+      "h": "0afb9923"
+    },
+    "m_22": {
+      "t": "22. 管理、啟停或移除已安裝內核實例",
+      "h": "d422b86b"
+    },
+    "m_23": {
+      "t": "23. Docker 管理器 v2 (空白沙盒 / 免 sshd 終端 / 第三方應用)",
+      "h": "c88ab43d"
+    },
+    "m_30": {
+      "t": "30. 面板模式、語言與 HTTPS 憑證層級 (高埠/443/本地/CLI)",
+      "h": "66e2004b"
+    },
+    "m_31": {
+      "t": "31. 帳密、2FA (TOTP)、Root API Key 與登入鎖定管理",
+      "h": "fe00c6e0"
+    },
+    "m_32": {
+      "t": "32. 共享 TLS 憑證中心 (線上 ACME / 上傳與 IP 憑證 / 自簽 / 續簽)",
+      "h": "826c7f79"
+    },
+    "m_40": {
+      "t": "40. 表層端口總覽矩陣 (TCP/UDP 模式、域名鎖與衝突檢查)",
+      "h": "99338064"
+    },
+    "m_41": {
+      "t": "41. 新增/刪除端口或設定 3 種物理模式 (direct / mux / raw)",
+      "h": "067e9a4a"
+    },
+    "m_42": {
+      "t": "42. 分流規則、優先級、mid-nginx 站點與專家設定套用",
+      "h": "7b738dfc"
+    },
+    "m_43": {
+      "t": "43. 主動探測評估工具 (443/80 探測強度與來源 IP 分析)",
+      "h": "6d719a7d"
+    },
+    "m_44": {
+      "t": "44. 靜態偽裝站範本庫與 Webroot 目錄管理",
+      "h": "817f0c5f"
+    },
+    "m_45": {
+      "t": "45. Linux 內核 NAT 端口跳躍 (UDP 區段如 20000-50000 -\u003e 443)",
+      "h": "e6205787"
+    },
+    "m_50": {
+      "t": "50. 代理建構器與 7 項單一協議範本 (VVR/VVT/H2/跳躍/WG/Naive/AnyTLS)",
+      "h": "72ed01fd"
+    },
+    "m_51": {
+      "t": "51. 清理或移除已佈署之代理節點與實例",
+      "h": "c703079d"
+    },
+    "m_52": {
+      "t": "52. 匯出分享連結、終端 QR Code 與多客戶端訂閱",
+      "h": "da00fd10"
+    },
+    "m_53": {
+      "t": "53. 舊版遷移中心 (3x-ui SQLite 匯入 / 跨內核轉換)",
+      "h": "a3afe982"
+    },
+    "m_60": {
+      "t": "60. 專家逃生艙 (鎖定解鎖 / .env / Diff 快照與回滾)",
+      "h": "5685a74c"
+    },
+    "m_61": {
+      "t": "61. 程式語言專案建置與 Cron 定時任務排程",
+      "h": "a4f19b10"
+    },
+    "m_70": {
+      "t": "70. 容器即時日誌與系統監控詳情",
+      "h": "4d53dc46"
+    },
+    "m_71": {
+      "t": "71. 匯出與還原可攜式備份封存 (.tar.gz)",
+      "h": "210145d5"
+    },
+    "m_80": {
+      "t": "80. VPS 網路體檢中心 (IP 品質/解鎖/全球延遲/測速 [免費輔助])",
+      "h": "8706a0cf"
+    },
+    "m_81": {
+      "t": "81. 6 維度暴露風險評分評估",
+      "h": "7120c659"
+    },
+    "m_82": {
+      "t": "82. 暴露風險一鍵加固工具箱與 REALITY SNI 探測",
+      "h": "f1ffdbae"
+    },
+    "m_83": {
+      "t": "83. Linux 內核網路調優與 TCP BBR 狀態/啟用",
+      "h": "2125b8f7"
+    },
+    "m_90": {
+      "t": "90. 快捷重啟全部或單一 Docker 容器",
+      "h": "352c1ed1"
+    },
+    "m_91": {
+      "t": "91. 重啟 Umbramux 雙核心守護進程 (umbramux-portd + umbramux-core)",
+      "h": "6efe4f1b"
+    },
+    "m_c": {
+      "t": "c.  CLI 指令速查表 (顯示 10 大類 umbramux / um-ui 指令)",
+      "h": "989128a9"
+    },
+    "m_e": {
+      "t": "e.  專家原始模式 (用 nano/vi 編輯或直呼 docker compose)",
+      "h": "3913c838"
+    },
+    "m_p": {
+      "t": "p.  磁碟檔案路徑地圖與手動救援指南 (umbramux rescue)",
+      "h": "084dbf0f"
+    },
+    "press_enter": {
+      "t": "按 Enter 返回主選單...",
+      "h": "b1ea3fb6"
+    },
+    "press_enter_stay": {
+      "t": "按 Enter 留在此子選單...",
+      "h": "e6288346"
+    },
+    "prompt_choice": {
+      "t": "請輸入選項 [10-91 / c,p,e / 00]: ",
+      "h": "64fb340c"
+    },
+    "sec_1x": {
+      "t": "-- [1x] 系統總覽、設定體檢與初始化精靈 ------------------------",
+      "h": "c896354d"
+    },
+    "sec_2x": {
+      "t": "-- [2x] 內核應用商店與 Docker 管理器 v2 -----------------------",
+      "h": "501e5866"
+    },
+    "sec_3x": {
+      "t": "-- [3x] 面板安全模式、TLS 憑證中心與認證設定 ------------------",
+      "h": "b0b28e8a"
+    },
+    "sec_4x": {
+      "t": "-- [4x] 宿主機表層端口管理器 v3 (direct/mux/raw/跳躍/探測) ----",
+      "h": "4e83bcab"
+    },
+    "sec_5x": {
+      "t": "-- [5x] 代理建構器、快速範本、節點匯出與舊版遷移 --------------",
+      "h": "ca68d9c0"
+    },
+    "sec_6x": {
+      "t": "-- [6x] 專家逃生艙與程式語言執行環境工作區 --------------------",
+      "h": "1081adc7"
+    },
+    "sec_7x": {
+      "t": "-- [7x] 容器即時日誌、系統監控與備份還原 ----------------------",
+      "h": "ffcc91f3"
+    },
+    "sec_8x": {
+      "t": "-- [8x] VPS 網路體檢、防封評估加固與 BBR 調優 -----------------",
+      "h": "7eca7bb9"
+    },
+    "sec_9x": {
+      "t": "-- [9x] 服務快捷重啟與電源控制 --------------------------------",
+      "h": "2e288ab9"
+    },
+    "sec_exp": {
+      "t": "-- [專家與底層快捷鍵 (不佔用兩位數選單槽位)] ------------------",
+      "h": "69dd9c3c"
+    }
+  },
+  "ui": {
+    "brand.sub": {
+      "t": "模組化代理、端口與容器控制面板",
+      "h": "4ef42373"
+    },
+    "login.2fa_back": {
+      "t": "← 返回帳密登入",
+      "h": "a83e3119"
+    },
+    "login.2fa_desc": {
+      "t": "請輸入驗證器 App 的 6 位數驗證碼，或一組一次性復原碼。",
+      "h": "7fad9b04"
+    },
+    "login.2fa_hint": {
+      "t": "30 秒 TOTP 或復原碼",
+      "h": "c13a6b79"
+    },
+    "login.2fa_label": {
+      "t": "6 位數驗證碼 / 復原碼",
+      "h": "7948e663"
+    },
+    "login.2fa_title": {
+      "t": "兩步驟驗證 (2FA)",
+      "h": "9fea67c7"
+    },
+    "login.hide": {
+      "t": "隱藏",
+      "h": "e10c7bcd"
+    },
+    "login.password": {
+      "t": "Web 登入密碼",
+      "h": "708f46b9"
+    },
+    "login.password_hint": {
+      "t": "請輸入 Web 登入密碼（切勿貼入 48 碼 Root API Key 或訂閱 Token）",
+      "h": "e827da41"
+    },
+    "login.password_ph": {
+      "t": "請輸入面板登入密碼",
+      "h": "10d895c0"
+    },
+    "login.show": {
+      "t": "顯示",
+      "h": "29742e5c"
+    },
+    "login.submit": {
+      "t": "登入控制台",
+      "h": "749b9803"
+    },
+    "login.switch_theme": {
+      "t": "切換主題",
+      "h": "f07a303c"
+    },
+    "login.theme_note": {
+      "t": "純黑白單色主題跟隨系統",
+      "h": "b1498da8"
+    },
+    "login.username": {
+      "t": "管理員帳號",
+      "h": "336c868a"
+    },
+    "login.username_ph": {
+      "t": "例如 admin_xxxxxx",
+      "h": "2509f085"
+    },
+    "login.verify_submit": {
+      "t": "驗證並登入",
+      "h": "495f65fe"
+    },
+    "nav.docker": {
+      "t": "Docker 與沙盒",
+      "h": "6d8c4bd8"
+    },
+    "nav.overview": {
+      "t": "系統總覽",
+      "h": "6a494fba"
+    },
+    "nav.ports": {
+      "t": "端口與 TLS",
+      "h": "07e84ce8"
+    },
+    "nav.proxy": {
+      "t": "代理管理",
+      "h": "665cd290"
+    },
+    "nav.settings": {
+      "t": "設定與體檢",
+      "h": "ca3d51c6"
+    },
+    "nav.sites": {
+      "t": "應用與執行中心",
+      "h": "c106e353"
+    },
+    "page.docker": {
+      "t": "Docker 與空白沙盒",
+      "h": "6d8c4bd8"
+    },
+    "page.overview": {
+      "t": "系統總覽",
+      "h": "6a494fba"
+    },
+    "page.ports": {
+      "t": "端口與 TLS 管理器",
+      "h": "0279e7a7"
+    },
+    "page.proxy": {
+      "t": "代理管理",
+      "h": "665cd290"
+    },
+    "page.settings": {
+      "t": "系統設定與網路體檢",
+      "h": "ca3d51c6"
+    },
+    "page.sites": {
+      "t": "應用與執行中心",
+      "h": "c106e353"
+    },
+    "sidebar.announcements": {
+      "t": "公告",
+      "h": "3f2266eb"
+    },
+    "sidebar.arch": {
+      "t": "架構與語系",
+      "h": "590c76e2"
+    },
+    "sidebar.dev_status": {
+      "t": "開發狀態",
+      "h": "ca1dbbbe"
+    },
+    "sidebar.locale": {
+      "t": "繁體中文",
+      "h": "1b9ae0bb"
+    },
+    "sidebar.vps": {
+      "t": "目前節點",
+      "h": "f4a40f60"
+    },
+    "theme.dark": {
+      "t": "主題：深色",
+      "h": "2a152734"
+    },
+    "theme.light": {
+      "t": "主題：淺色",
+      "h": "13459cfc"
+    },
+    "theme.system": {
+      "t": "主題：跟隨系統",
+      "h": "6ce1a8a9"
+    },
+    "toast.copied": {
+      "t": "已複製到剪貼簿",
+      "h": "bd385078"
+    },
+    "toast.lang_switched": {
+      "t": "已切換介面語言",
+      "h": "ee449b69"
+    },
+    "toast.locale_reloaded": {
+      "t": "已重新載入自訂語言包狀態",
+      "h": "1af77b0e"
+    },
+    "topbar.manage_vps": {
+      "t": "管理 VPS",
+      "h": "8db032f5"
+    },
+    "topbar.refresh": {
+      "t": "重新整理",
+      "h": "0815aad4"
+    },
+    "topbar.sign_out": {
+      "t": "登出",
+      "h": "28c4a4d0"
+    }
+  },
+  "phrases": {
+    "+ 443 Site (mid-nginx)": {
+      "t": "+ 443 站點 (mid-nginx)",
+      "h": "7d0611fc"
+    },
+    "+ Add 443 Domain Site": {
+      "t": "+ 新增 443 域名站點",
+      "h": "7deaf35b"
+    },
+    "+ Add First SNI / Domain Rule": {
+      "t": "+ 新增首條 SNI／域名規則",
+      "h": "e0feb8c0"
+    },
+    "+ Add Port": {
+      "t": "+ 新增端口",
+      "h": "89cf7a60"
+    },
+    "+ Add Route Rule": {
+      "t": "+ 新增路由規則",
+      "h": "a124ef5a"
+    },
+    "+ Blank Linux Sandbox": {
+      "t": "+ 建立空白 Linux 沙盒",
+      "h": "7b800029"
+    },
+    "+ Build Proxy": {
+      "t": "+ 建立代理",
+      "h": "4fda88ce"
+    },
+    "+ Build Proxy (Core Studio)": {
+      "t": "+ 建置代理（多核工作室）",
+      "h": "14104488"
+    },
+    "+ Build Proxy (PassWall Mode)": {
+      "t": "+ 建立代理（PassWall 模式）",
+      "h": "29dee9dd"
+    },
+    "+ Create / Edit File": {
+      "t": "+ 新增 / 編輯檔案",
+      "h": "3a542109"
+    },
+    "+ Full Custom Mode": {
+      "t": "+ 全自訂模式",
+      "h": "117f60f1"
+    },
+    "+ Import Image": {
+      "t": "+ 匯入 Docker 映像",
+      "h": "1b59c52e"
+    },
+    "+ Issue ACME Cert": {
+      "t": "+ 申請 ACME 憑證",
+      "h": "9087dd45"
+    },
+    "+ Launch Core Studio": {
+      "t": "+ 開啟核心工作室",
+      "h": "48380ed6"
+    },
+    "+ Open Proxy Configurator": {
+      "t": "+ 開啟代理建置工作台",
+      "h": "8159e3e3"
+    },
+    "+ Paste docker-compose.yml": {
+      "t": "+ 貼上 docker-compose.yml",
+      "h": "84a95dbe"
+    },
+    "+ Upload Custom / IP Cert": {
+      "t": "+ 上傳自訂／IP 憑證",
+      "h": "6689772a"
+    },
+    "/ 100 probe score": {
+      "t": "/ 100 探測分數",
+      "h": "f46490dd"
+    },
+    "0 (use 443 reverse proxy)": {
+      "t": "0（建議走 443 反向代理）",
+      "h": "73cf7ccc"
+    },
+    "0. No External TLS (localhost / CLI only)": {
+      "t": "0. 無外部 TLS（僅本機／CLI）",
+      "h": "0f2b081b"
+    },
+    "02 Proxy Manager (Core Studio & Dedicated Proxy Kernels)": {
+      "t": "02 代理管理（多核工作室與專屬代理核心）",
+      "h": "0e226215"
+    },
+    "02 Proxy Manager (Dedicated Proxy Kernels & Full Config Generation)": {
+      "t": "02 代理管理（專屬代理內核與完整設定生成）",
+      "h": "3a7891d9"
+    },
+    "03 App & Runtime Center": {
+      "t": "03 應用與執行中心",
+      "h": "9b259dd2"
+    },
+    "04 Mid-Nginx L7 Routes →": {
+      "t": "04 Mid-Nginx L7 路由 →",
+      "h": "3e790da5"
+    },
+    "05 Docker & Sandbox": {
+      "t": "05 Docker 與沙盒",
+      "h": "1f2a237b"
+    },
+    "1. Choose Base Linux Distribution (OS & Package Manager)": {
+      "t": "1. 選擇底層 Linux 發行版（作業系統與套件管理器）",
+      "h": "33637476"
+    },
+    "1. Domain ACME Certificate": {
+      "t": "1. 正式域名 ACME 憑證",
+      "h": "44f26473"
+    },
+    "1. IP Quality & Risk": {
+      "t": "1. IP 品質與風險",
+      "h": "6799092b"
+    },
+    "1. IP Quality (Native/Broadcast + BGP + Risk)": {
+      "t": "1. IP 品質（原生／廣播＋BGP＋風險）",
+      "h": "9cce2ece"
+    },
+    "1. Import 3x-ui / x-ui SQLite Database": {
+      "t": "1. 匯入 3x-ui / x-ui SQLite 資料庫",
+      "h": "3dff18ea"
+    },
+    "1. Missing-Pack Fallback: If an external pack is missing or corrupted, Umbramux falls back automatically without blank screens or crashes.": {
+      "t": "1. 無語言缺包退格：外置包缺失或損壞時自動安全退回，絕不白屏或崩潰。",
+      "h": "bb3dc569"
+    },
+    "1. Template Apps": {
+      "t": "1. 範本應用",
+      "h": "a03d7414"
+    },
+    "2. 5-Level Guard: Isolated across File -> Surface (CLI/UI) -> 18 Module Scopes -> Per-Key/Regex -> FNV-1a src_hash Drift Check; an updated module falls back only within itself.": {
+      "t": "2. 5 級防崩潰退格：單一模組升級或詞條改義僅該區退回英文，其餘介面保持原翻譯。",
+      "h": "605d72e9"
+    },
+    "2. Cross-Kernel JSON Converter": {
+      "t": "2. 跨內核 JSON 設定轉換器",
+      "h": "146fca81"
+    },
+    "2. Global 8-Region External Probe (APAC + US/EU)": {
+      "t": "2. 全球 8 區外部延遲探測（亞太＋歐美）",
+      "h": "130a558e"
+    },
+    "2. Global 8-Region Probe (TW/HK/JP/SG/KR/US/DE/GB)": {
+      "t": "2. 全球 8 區延遲探測 (台/港/日/新/韓/美/德/英)",
+      "h": "c7f94394"
+    },
+    "2. Select Pre-Installed Components (auto-filled below; freely editable)": {
+      "t": "2. 勾選預裝基礎元件（自動預填於下方，可自由增刪）",
+      "h": "c1fc3ecb"
+    },
+    "2. Self-Signed ECDSA (not for VVT)": {
+      "t": "2. 自簽 ECDSA 憑證（不適用 VVT）",
+      "h": "bf28efdd"
+    },
+    "2. Third-Party Apps": {
+      "t": "2. 其他第三方應用",
+      "h": "50ca7963"
+    },
+    "24h Connections": {
+      "t": "24 小時連線數",
+      "h": "6f027750"
+    },
+    "2FA disabled": {
+      "t": "已停用 2FA 兩步驟驗證",
+      "h": "f5caf430"
+    },
+    "2FA enabled successfully": {
+      "t": "已成功啟用 2FA 兩步驟驗證",
+      "h": "d75d52c2"
+    },
+    "3-Carrier Active Ping (Risky)": {
+      "t": "三網主動 Ping 測試（高風險）",
+      "h": "ca731fb4"
+    },
+    "3-Carrier Return Trace (Traceroute/ASN)": {
+      "t": "三網回程路由追蹤 (Traceroute/ASN)",
+      "h": "29e82af0"
+    },
+    "3. 10-Service Streaming & AI Unlocks": {
+      "t": "3. 10 項串流與 AI 服務解鎖",
+      "h": "8d0b9b8c"
+    },
+    "3. CA-Issued IP Certificate": {
+      "t": "3. CA 簽發 IP 憑證",
+      "h": "421eb440"
+    },
+    "3. Chinese Fallback Chain: zh-TW falls back to built-in latest zh-CN first before en-US (and ms-MY -> id-ID -> en-US).": {
+      "t": "3. 中文專屬退格鏈：繁體中文缺漏優先回退至最新內置簡體中文，其次回退英文（ms-MY → id-ID → en-US）。",
+      "h": "ac20aa98"
+    },
+    "3. Custom Composer & Supplement": {
+      "t": "3. 自訂選擇單 ＋ 補全內核",
+      "h": "fd4301dc"
+    },
+    "3. Streaming & AI Service Unlock Check (Local Direct)": {
+      "t": "3. 串流與 AI 服務解鎖檢測（本機直連）",
+      "h": "dbfd77e0"
+    },
+    "3x-ui / v2 Migration": {
+      "t": "3x-ui / v2 遷移匯入",
+      "h": "58f50556"
+    },
+    "3x-ui / v2ray Legacy Migration": {
+      "t": "3x-ui / v2ray 舊版遷移",
+      "h": "d5f6da65"
+    },
+    "4. Dual-Track System: Track 1 (Built-in · Latest) embeds en-US, zh-CN & zh-TW synced every release; Track 2 (Plugin · compatible) bundles external plugins frozen between major syncs and guarded automatically.": {
+      "t": "4. 雙軌運行機制：內置三語（en-US / zh-CN / zh-TW）每次同步最新，外置插件軌由 5 級守衛相容運行，大版本統一同步。",
+      "h": "869c7731"
+    },
+    "4. International Speedtest (High Traffic Usage)": {
+      "t": "4. 國際頻寬測速（高流量消耗）",
+      "h": "6e61f085"
+    },
+    "4. Runtime & Sources": {
+      "t": "4. 執行環境與來源設定",
+      "h": "a5ecb74b"
+    },
+    "443 HTTPS Subdomain": {
+      "t": "443 HTTPS 子網域",
+      "h": "be0fa411"
+    },
+    "443 Ready": {
+      "t": "支援 443 網域",
+      "h": "4b0cb715"
+    },
+    "5 Minimal Single-Protocol Templates": {
+      "t": "5 項精簡單一協議範本",
+      "h": "2e26a2c7"
+    },
+    "5-Level Locale Guard": {
+      "t": "5 級防崩潰語言守衛",
+      "h": "cd5a91ce"
+    },
+    "5. High-Risk: China 3-Carrier Unicast Probes": {
+      "t": "5. 高風險：中國三網單播探測",
+      "h": "4a2f8b11"
+    },
+    "6 Probe Signature Counters": {
+      "t": "6 大主動探測特徵計數",
+      "h": "da4433d6"
+    },
+    "6-Digit Code or Recovery Code": {
+      "t": "6 位數驗證碼或復原碼",
+      "h": "d2662743"
+    },
+    "6-Digit TOTP Code": {
+      "t": "6 位數 TOTP 驗證碼",
+      "h": "90916733"
+    },
+    "6-Dimension Exposure Risk Breakdown (Lower Is Safer)": {
+      "t": "6 維度暴露風險拆解（分數越低越安全）",
+      "h": "2c42866c"
+    },
+    "A diagnostic test is already running": {
+      "t": "目前已有診斷任務正在執行中",
+      "h": "e59482e4"
+    },
+    "A diagnostic test is currently running; please wait": {
+      "t": "目前有診斷測試正在執行，請稍候",
+      "h": "3126d6c8"
+    },
+    "ACME certificate issued": {
+      "t": "ACME 憑證簽發成功",
+      "h": "4c135c45"
+    },
+    "AI Control Manual (AI_GUIDE.md)": {
+      "t": "AI 控制手冊 (AI_GUIDE.md)",
+      "h": "0fcfe4c3"
+    },
+    "AI Copy-Paste Relay Loop (Works with Any Web AI)": {
+      "t": "AI 複製貼上接力模式（適用任何網頁 AI）",
+      "h": "0c7e35c4"
+    },
+    "AI Guide": {
+      "t": "AI 手冊",
+      "h": "6347bff3"
+    },
+    "ALPN Hint (optional, e.g. h2,http/1.1)": {
+      "t": "ALPN 提示（選填，如 h2,http/1.1）",
+      "h": "c202e3e1"
+    },
+    "Accept Disclaimer & Unlock Store Sources": {
+      "t": "同意免責聲明並解鎖下載源",
+      "h": "7541cd2d"
+    },
+    "Action": {
+      "t": "操作",
+      "h": "0a77a91f"
+    },
+    "Action Needed": {
+      "t": "需處理",
+      "h": "fdee146c"
+    },
+    "Actions": {
+      "t": "操作",
+      "h": "e65fb504"
+    },
+    "Active": {
+      "t": "活躍",
+      "h": "1f89134f"
+    },
+    "Active Probe Intensity": {
+      "t": "主動探測強度",
+      "h": "9725e388"
+    },
+    "Active VPS": {
+      "t": "目前 VPS",
+      "h": "f4a40f60"
+    },
+    "Add & Apply": {
+      "t": "新增並套用",
+      "h": "a5120662"
+    },
+    "Add / Update": {
+      "t": "新增／更新",
+      "h": "73307c2a"
+    },
+    "Add Custom Store Source": {
+      "t": "新增自訂商店來源",
+      "h": "ed9e9c87"
+    },
+    "Add Custom Store URL (Sub-tab 4)": {
+      "t": "新增自訂商店網址（子分頁 4）",
+      "h": "bdd52300"
+    },
+    "Add Custom Third-Party Store Source (HTTPS Only)": {
+      "t": "新增自訂第三方商店來源（僅限 HTTPS）",
+      "h": "0687b951"
+    },
+    "Add Hopping Rule": {
+      "t": "新增跳躍規則",
+      "h": "9b7c18db"
+    },
+    "Add Kernel NAT Port-Hopping Rule": {
+      "t": "新增 Linux 內核 NAT 端口跳躍規則",
+      "h": "6a037d63"
+    },
+    "Add Mid-Nginx Multi-Domain HTTPS Site": {
+      "t": "新增 Mid-Nginx 多域名 HTTPS 站點",
+      "h": "9e42d497"
+    },
+    "Add Remote Umbramux Server": {
+      "t": "新增遠端 Umbramux 伺服器",
+      "h": "d9a509ba"
+    },
+    "Add Rule": {
+      "t": "新增規則",
+      "h": "5c14c342"
+    },
+    "Additional Domains / Wildcard SANs (comma-separated, optional)": {
+      "t": "附加域名／萬用字元 SAN（逗號分隔，選填）",
+      "h": "43fa4da1"
+    },
+    "Additional Domains / Wildcard or IP SANs (comma-separated, optional)": {
+      "t": "附加網域 / 萬用字元或 IP SAN（逗號分隔，選填）",
+      "h": "4a3adefb"
+    },
+    "Address & Port": {
+      "t": "位址與埠號",
+      "h": "cb55c7a0"
+    },
+    "Admin & Network Utils": {
+      "t": "系統管理與網路工具",
+      "h": "4b335445"
+    },
+    "Administrator Credentials": {
+      "t": "管理員帳號與密碼",
+      "h": "ae1eb578"
+    },
+    "Administrator Password": {
+      "t": "管理員密碼",
+      "h": "b81a5083"
+    },
+    "Administrator Username": {
+      "t": "管理員帳號",
+      "h": "336c868a"
+    },
+    "Aether — Essay No. 1887": {
+      "t": "以太 (Aether) — Essay No. 1887",
+      "h": "ad280e4a"
+    },
+    "Aggregate nodes from local + remote VPS hosts into one unified client subscription file.": {
+      "t": "將本機與遠端 VPS 的節點彙整為單一用戶端訂閱檔。",
+      "h": "a78d7deb"
+    },
+    "All Pieces": {
+      "t": "顯示全部元件",
+      "h": "f5cad067"
+    },
+    "All TLS/REALITY nodes run on port 443 with valid SNI configuration": {
+      "t": "所有 TLS/REALITY 節點皆運行於 443 埠且 SNI 設定有效",
+      "h": "1b6f28fd"
+    },
+    "All configs, certificates, and container links are healthy.": {
+      "t": "所有設定、憑證與容器關聯皆正常健康。",
+      "h": "e6c8bf71"
+    },
+    "All scopes healthy": {
+      "t": "全部模組正常",
+      "h": "84708bf4"
+    },
+    "Allow Source CIDRs (comma-separated)": {
+      "t": "允許來源 CIDR 白名單（逗號分隔）",
+      "h": "9ec3b878"
+    },
+    "Allow self-signed certificate for lab testing (not recommended for public 443)": {
+      "t": "允許使用自簽憑證進行實驗測試（不建議用於公網 443）",
+      "h": "345f9b1a"
+    },
+    "Allowed Host Whitelist (comma-separated, blank = any)": {
+      "t": "允許存取的 Host 白名單（逗號分隔，留空不限）",
+      "h": "8ab2968d"
+    },
+    "Also switch edition to Full": {
+      "t": "同時將規格切換為完整版",
+      "h": "8df537fe"
+    },
+    "Also unlock App & Runtime Full": {
+      "t": "同時解鎖應用全內核版",
+      "h": "f7e50a94"
+    },
+    "Announcements": {
+      "t": "公告",
+      "h": "3f2266eb"
+    },
+    "Any": {
+      "t": "任意",
+      "h": "8eb61aed"
+    },
+    "AnyTLS Password (blank = auto)": {
+      "t": "AnyTLS 密碼（留空自動產生）",
+      "h": "32204032"
+    },
+    "App & Runtime": {
+      "t": "應用與執行中心",
+      "h": "dd5230ca"
+    },
+    "App & Runtime Edition & Cache": {
+      "t": "應用執行版本與快取",
+      "h": "f1dc3580"
+    },
+    "App & Runtime Edition (Tab 03)": {
+      "t": "應用與執行環境版本（03 應用與執行中心）",
+      "h": "ac6a7013"
+    },
+    "App & Runtime Full": {
+      "t": "應用全內核版",
+      "h": "2ac68227"
+    },
+    "App & Runtime Full (C++/Rust/PHP, MariaDB/Postgres/MySQL, HAProxy/Apache)": {
+      "t": "應用全內核版（C++/Rust/PHP、MariaDB/Postgres/MySQL、HAProxy/Apache）",
+      "h": "73c0e5dc"
+    },
+    "App & Runtime Full (Compilers & Full DBs)": {
+      "t": "應用全內核版（含重型編譯器與完整資料庫）",
+      "h": "cb1ab784"
+    },
+    "App & Runtime Standard": {
+      "t": "應用標準版",
+      "h": "66ffa50f"
+    },
+    "App Full Active (Switch to Std)": {
+      "t": "應用全內核已啟用（切回標準版）",
+      "h": "d6447f86"
+    },
+    "App Standard (Nginx/Caddy, Python/Node/Go/Bash, Redis)": {
+      "t": "應用標準版（Nginx/Caddy、Python/Node/Go/Bash、Redis）",
+      "h": "266bc84e"
+    },
+    "App Store · 3rd-Party": {
+      "t": "應用商店 · 第三方",
+      "h": "c6095fa2"
+    },
+    "App Store · Built-in": {
+      "t": "應用商店 · 內建範本",
+      "h": "7de6da2c"
+    },
+    "Appearance Studio": {
+      "t": "外觀工作室",
+      "h": "f80a840b"
+    },
+    "Appearance reset to System Default": {
+      "t": "外觀已恢復為跟隨系統預設",
+      "h": "32ffdb53"
+    },
+    "Appearance settings saved": {
+      "t": "已儲存外觀設定",
+      "h": "5eae3bcb"
+    },
+    "Apply": {
+      "t": "套用",
+      "h": "ca77bbdb"
+    },
+    "Apply & Hot Reload": {
+      "t": "套用並熱重載",
+      "h": "3495152f"
+    },
+    "Apply Across Fleet": {
+      "t": "套用至整個叢集",
+      "h": "81b24afc"
+    },
+    "Apply Kernel NAT": {
+      "t": "套用內核 NAT",
+      "h": "7fa58ce3"
+    },
+    "Apply Languages": {
+      "t": "套用語言設定",
+      "h": "e830512c"
+    },
+    "Apply as Camouflage Index": {
+      "t": "套用為偽裝站首頁",
+      "h": "6403a3db"
+    },
+    "Apply this core/v1 spec? (An automatic rollback snapshot is created first.)": {
+      "t": "確定要套用此 core/v1 規格？（系統將先自動建立回滾快照。）",
+      "h": "950b46ef"
+    },
+    "Apply to Linux Kernel": {
+      "t": "寫入 Linux 內核規則",
+      "h": "0b28795b"
+    },
+    "Architecture": {
+      "t": "系統架構",
+      "h": "590c76e2"
+    },
+    "Authentication & Identity": {
+      "t": "認證與身分參數",
+      "h": "660f89b3"
+    },
+    "Auto Contrast": {
+      "t": "自動對比",
+      "h": "9f7fa7c0"
+    },
+    "Auto-Generated WireGuard Peers": {
+      "t": "自動產生 WireGuard 客戶端數量",
+      "h": "20c08779"
+    },
+    "Auto-bind HTTPS subdomain via Tab 04 Port 443 (mid-nginx)": {
+      "t": "自動透過分頁 04 的 443 埠 (mid-nginx) 綁定 HTTPS 子網域",
+      "h": "4bfe2b92"
+    },
+    "Auto-detect host IP": {
+      "t": "留空自動偵測宿主機 IP",
+      "h": "a66d6b55"
+    },
+    "Auto-detect host IP if blank": {
+      "t": "留空將自動偵測宿主機 IP",
+      "h": "027f34b2"
+    },
+    "Auto-filled if blank": {
+      "t": "留空自動填入",
+      "h": "ab047f3a"
+    },
+    "Auto-generated if blank": {
+      "t": "留空自動產生",
+      "h": "d08b4afb"
+    },
+    "Auto-match SNI certificate if blank": {
+      "t": "留空自動比對 SNI 憑證",
+      "h": "67870caa"
+    },
+    "Auto-match TLS Cert Manager": {
+      "t": "自動比對 TLS 憑證中心",
+      "h": "1653ff30"
+    },
+    "Average Loss": {
+      "t": "平均封包遺失率",
+      "h": "5952dd47"
+    },
+    "Average RTT": {
+      "t": "平均延遲 (RTT)",
+      "h": "848ba3de"
+    },
+    "BGP Route & ASN": {
+      "t": "BGP 路由與 ASN",
+      "h": "9e4a8bd3"
+    },
+    "Back": {
+      "t": "返回",
+      "h": "c2954bc2"
+    },
+    "Back to Language Settings": {
+      "t": "返回語言設定",
+      "h": "9bd66178"
+    },
+    "Back to Parameters": {
+      "t": "返回修改參數",
+      "h": "1080fbb5"
+    },
+    "Back to Workshop": {
+      "t": "返回工作坊",
+      "h": "106cf110"
+    },
+    "Backbone Classification": {
+      "t": "骨幹網路歸類",
+      "h": "7e428d9c"
+    },
+    "Backend Target": {
+      "t": "後端目標",
+      "h": "ff7b4a60"
+    },
+    "Base OS / Image": {
+      "t": "底層系統 / 映像",
+      "h": "24ab7b66"
+    },
+    "Bind 443 Domain": {
+      "t": "綁定 443 網域",
+      "h": "70b7f6dd"
+    },
+    "Bind 443 HTTPS": {
+      "t": "綁定 443 HTTPS",
+      "h": "658e0246"
+    },
+    "Bind 443 HTTPS Domain (optional)": {
+      "t": "綁定 443 HTTPS 域名（選填）",
+      "h": "e5535a75"
+    },
+    "Bind TLS & Fallback": {
+      "t": "綁定 TLS 與回落",
+      "h": "f176e365"
+    },
+    "Bind to 443": {
+      "t": "綁定 443 埠",
+      "h": "18d32e9a"
+    },
+    "Blank = local VPS public IP": {
+      "t": "留空 = 本機 VPS 公網 IP",
+      "h": "d3358d38"
+    },
+    "Blank = local host IP": {
+      "t": "留空 = 宿主機 IP",
+      "h": "68ac2fc2"
+    },
+    "Blank uses image default ENTRYPOINT/CMD": {
+      "t": "留空使用映像預設 ENTRYPOINT/CMD",
+      "h": "eef3694c"
+    },
+    "Block CN & private egress (anti-return ACL)": {
+      "t": "預設阻斷回國與內網出口（防回國 ACL）",
+      "h": "e4f68b55"
+    },
+    "Blocked (In Use)": {
+      "t": "已阻擋（使用中）",
+      "h": "74117b9e"
+    },
+    "Blocked by Strict Scan Mode": {
+      "t": "已由嚴格掃描模式攔截",
+      "h": "808063d1"
+    },
+    "Both": {
+      "t": "兩者皆是",
+      "h": "516318c2"
+    },
+    "Bound Targets": {
+      "t": "綁定目標",
+      "h": "7a1be555"
+    },
+    "Browser Language Detected": {
+      "t": "偵測到瀏覽器語言",
+      "h": "4f85ebcf"
+    },
+    "Build": {
+      "t": "建置",
+      "h": "95967543"
+    },
+    "Build Docker Stack": {
+      "t": "建置 Docker 堆疊",
+      "h": "4a167e3d"
+    },
+    "Build in Core Studio": {
+      "t": "在多核工作室建置",
+      "h": "a4b1a739"
+    },
+    "Build via PassWall": {
+      "t": "以 PassWall 建構",
+      "h": "1b0badcc"
+    },
+    "Building full AI Kickoff Prompt...": {
+      "t": "正在產生完整 AI 啟動提示詞...",
+      "h": "8124639f"
+    },
+    "Built-in Static Camouflage Site Templates (/srv/webroot)": {
+      "t": "內建靜態偽裝站範本（/srv/webroot）",
+      "h": "471d3fc9"
+    },
+    "Built-in artistic demo page. For high-stealth deployments, use a custom static site instead.": {
+      "t": "內建藝術示範頁。高隱蔽部署場景請改用自訂靜態網站。",
+      "h": "68ebbccb"
+    },
+    "C/C++ Build Toolchain": {
+      "t": "C/C++ 編譯工具鏈",
+      "h": "74683865"
+    },
+    "CPU / Mem / NetIO": {
+      "t": "CPU / 記憶體 / 網路流量",
+      "h": "c20b8afb"
+    },
+    "Cached": {
+      "t": "已快取",
+      "h": "2c905533"
+    },
+    "Cached Only": {
+      "t": "僅顯示已快取",
+      "h": "87a206a3"
+    },
+    "Camouflage / TLS SNI Domain": {
+      "t": "偽裝／TLS SNI 域名",
+      "h": "8605cf3b"
+    },
+    "Camouflage Site Mode": {
+      "t": "偽裝站點模式",
+      "h": "bd53403b"
+    },
+    "Camouflage Upstream URL": {
+      "t": "反代偽裝目標網址",
+      "h": "9d7291cb"
+    },
+    "Cancel": {
+      "t": "取消",
+      "h": "35afca3b"
+    },
+    "Cancel Edit": {
+      "t": "取消編輯",
+      "h": "a04d0ad5"
+    },
+    "Carrier (Unicast Target)": {
+      "t": "電信商（單播目標）",
+      "h": "179ee9cc"
+    },
+    "CasaOS Compatible (casaos-v1)": {
+      "t": "CasaOS 相容格式 (casaos-v1)",
+      "h": "c5d0f1d0"
+    },
+    "CasaOS x-casaos": {
+      "t": "CasaOS x-casaos",
+      "h": "07177b90"
+    },
+    "CasaOS x-casaos Detected": {
+      "t": "偵測到 CasaOS x-casaos 欄位",
+      "h": "a25dfa9e"
+    },
+    "Catalog Format": {
+      "t": "清單格式",
+      "h": "394774cb"
+    },
+    "Certificate Chain PEM (fullchain.pem)": {
+      "t": "憑證鏈 PEM (fullchain.pem)",
+      "h": "67fc8ab2"
+    },
+    "Certificate imported into shared store": {
+      "t": "憑證已匯入共享憑證中心",
+      "h": "fc06c4e6"
+    },
+    "Challenge Mode": {
+      "t": "驗證方式",
+      "h": "a1396981"
+    },
+    "Challenge Mode (IP certs require standalone or webroot on port 80)": {
+      "t": "驗證模式（IP 憑證必須使用 80 埠 standalone 或 webroot）",
+      "h": "ba7f7efd"
+    },
+    "Change Administrator Username": {
+      "t": "修改管理員帳號",
+      "h": "63ee7d94"
+    },
+    "Change Username": {
+      "t": "修改帳號",
+      "h": "8f31d94f"
+    },
+    "Check": {
+      "t": "語法預檢",
+      "h": "592c8de7"
+    },
+    "Check (Cached)": {
+      "t": "檢查（快取）",
+      "h": "e1deaadc"
+    },
+    "Check Conflicts & Build": {
+      "t": "檢查衝突並建置",
+      "h": "74d01d72"
+    },
+    "Check Conflicts & Deploy": {
+      "t": "檢查衝突並部署",
+      "h": "888213c9"
+    },
+    "Check Renewals": {
+      "t": "檢查續期",
+      "h": "14308150"
+    },
+    "Check the acknowledgement box before accepting the third-party disclaimer": {
+      "t": "同意前請先勾選第三方安全免責確認方塊",
+      "h": "41043302"
+    },
+    "Child (Managed Node)": {
+      "t": "子節點（受管節點）",
+      "h": "03dcfe4d"
+    },
+    "Cipher Method": {
+      "t": "加密演算法",
+      "h": "1fcb90b3"
+    },
+    "Clash / Mihomo YAML": {
+      "t": "Clash / Mihomo YAML",
+      "h": "27750165"
+    },
+    "Clear": {
+      "t": "清除",
+      "h": "04a57fc2"
+    },
+    "Clear 429 Lock": {
+      "t": "解除 429 登入鎖定",
+      "h": "f258970a"
+    },
+    "Cleared all Web UI 429 login lockout counters": {
+      "t": "已清除所有 Web UI 429 登入鎖定計數",
+      "h": "36764016"
+    },
+    "Click Load Local core/v1 or paste a core/v1 JSON spec...": {
+      "t": "點擊「載入本機 core/v1」或貼上 core/v1 JSON 規格...",
+      "h": "ffddc83e"
+    },
+    "Click Show to reveal": {
+      "t": "點擊「顯示」以檢視",
+      "h": "4de9c692"
+    },
+    "Click any port card to open its connected mind-map": {
+      "t": "點擊端口卡展開連線拓撲圖",
+      "h": "7d2006f7"
+    },
+    "Click to edit fallback action or switch to silent drop": {
+      "t": "點擊編輯回落動作或改為靜默丟棄",
+      "h": "b94ba696"
+    },
+    "Click to switch direct / mux / raw mode": {
+      "t": "點擊切換 direct / mux / raw 模式",
+      "h": "643415e4"
+    },
+    "Click to toggle IP visibility": {
+      "t": "點擊切換顯示 / 隱藏 IP",
+      "h": "b9a2a767"
+    },
+    "Client Config JSON (NaiveProxy / Portable):": {
+      "t": "用戶端設定 JSON（NaiveProxy / 可攜式）：",
+      "h": "9866e574"
+    },
+    "Client Fingerprint & Transport Hygiene": {
+      "t": "用戶端指紋與傳輸層衛生",
+      "h": "c96cae42"
+    },
+    "Client Format": {
+      "t": "用戶端格式",
+      "h": "e3f4d1f9"
+    },
+    "Client Link Scheme": {
+      "t": "客戶端分享協議格式",
+      "h": "35fb57dd"
+    },
+    "Client fingerprint and transport parameters are compliant": {
+      "t": "用戶端指紋與傳輸層參數均符合規範",
+      "h": "2e9dda8d"
+    },
+    "Close": {
+      "t": "關閉",
+      "h": "cd86acc3"
+    },
+    "Close Window": {
+      "t": "關閉視窗",
+      "h": "c8b458e9"
+    },
+    "Cloudflare Single/Multi Speedtest": {
+      "t": "Cloudflare 單／多執行緒測速",
+      "h": "12ca42ff"
+    },
+    "Color Temperature": {
+      "t": "色溫調節",
+      "h": "fdea6762"
+    },
+    "Combine ingress, language runtimes, and private databases with live cache awareness and one-click 443 HTTPS wiring.": {
+      "t": "自由組合入口反代、程式執行環境與內網資料庫，即時顯示本機快取狀態並支援一鍵綁定 443 HTTPS。",
+      "h": "fdb1842d"
+    },
+    "Command (Up/Down for history, Enter to run)": {
+      "t": "輸入指令（上/下鍵切換紀錄，Enter 執行）",
+      "h": "36d0c954"
+    },
+    "Command executed cleanly": {
+      "t": "指令執行完成",
+      "h": "3226e949"
+    },
+    "Compiled nginx.conf Preview": {
+      "t": "已編譯 nginx.conf 預覽",
+      "h": "9c608b1e"
+    },
+    "Component ID": {
+      "t": "組件代號",
+      "h": "73baba5d"
+    },
+    "Component Name": {
+      "t": "組件名稱",
+      "h": "b9e52e43"
+    },
+    "Compose Static Security & Permission Scanner": {
+      "t": "Compose 靜態安全與權限掃描器",
+      "h": "0a0b7a8e"
+    },
+    "Compose security scan completed": {
+      "t": "Compose 安全掃描完成",
+      "h": "de4d3b91"
+    },
+    "Composite Risk Score": {
+      "t": "綜合風險評分",
+      "h": "64520c4d"
+    },
+    "Configure & Build": {
+      "t": "設定並建置",
+      "h": "a6e72925"
+    },
+    "Configure & Deploy": {
+      "t": "設定並部署",
+      "h": "da7ab884"
+    },
+    "Configure 443/TCP Mux": {
+      "t": "設定 443/TCP 分流",
+      "h": "a086cd38"
+    },
+    "Configure NaiveProxy": {
+      "t": "設定 NaiveProxy",
+      "h": "c54a4e3e"
+    },
+    "Confirm & Build Stack": {
+      "t": "確認並建置堆疊",
+      "h": "27809b6d"
+    },
+    "Confirm Change": {
+      "t": "確認修改",
+      "h": "6c729335"
+    },
+    "Confirm Disable": {
+      "t": "確認停用",
+      "h": "22b92ccb"
+    },
+    "Confirm Overwrite & Deploy": {
+      "t": "確認覆寫並部署",
+      "h": "1629373b"
+    },
+    "Confirm Rotation": {
+      "t": "確認輪換",
+      "h": "5696b7d7"
+    },
+    "Conflict Confirmation & Dual Overwrite": {
+      "t": "衝突確認與雙重覆寫策略",
+      "h": "c8bf5d15"
+    },
+    "Congestion Control": {
+      "t": "壅塞控制演算法",
+      "h": "f4c4de53"
+    },
+    "Connecting to log stream...": {
+      "t": "正在連線至日誌串流...",
+      "h": "92b94c80"
+    },
+    "Connecting...": {
+      "t": "連線中...",
+      "h": "c4d22f83"
+    },
+    "Console": {
+      "t": "主控台",
+      "h": "5edb76ca"
+    },
+    "Console Window": {
+      "t": "外置終端視窗",
+      "h": "55574202"
+    },
+    "Console Window ↗": {
+      "t": "外置終端視窗 ↗",
+      "h": "e77eda6b"
+    },
+    "Console ↗": {
+      "t": "終端 ↗",
+      "h": "1582d033"
+    },
+    "Consolidated Multi-VPS Node Subscription": {
+      "t": "多 VPS 節點統一訂閱彙整",
+      "h": "5acc6470"
+    },
+    "Contact Email (optional)": {
+      "t": "聯絡信箱（選填）",
+      "h": "cc11ce56"
+    },
+    "Container": {
+      "t": "容器名稱",
+      "h": "b23d4718"
+    },
+    "Container Console": {
+      "t": "容器終端機",
+      "h": "f2e32511"
+    },
+    "Control Console": {
+      "t": "控制主控台",
+      "h": "aebb6863"
+    },
+    "Control Console (Ctrl+K)": {
+      "t": "控制主控台 (Ctrl+K)",
+      "h": "0cab0c1b"
+    },
+    "Control Standard vs. Full catalog visibility and optional Docker Hub mirror prefix applied automatically during pulls and compose generation.": {
+      "t": "管理標準版與完整版目錄可見範圍，以及拉取與建置時自動套用的 Docker Hub 加速鏡像前綴。",
+      "h": "520ccb9f"
+    },
+    "Controller Master (master)": {
+      "t": "主控節點 (master)",
+      "h": "f9cec57a"
+    },
+    "Convert": {
+      "t": "轉換",
+      "h": "92e29218"
+    },
+    "Cool": {
+      "t": "冷色調",
+      "h": "706a76dc"
+    },
+    "Copy": {
+      "t": "複製",
+      "h": "658f3664"
+    },
+    "Copy All 8 Recovery Codes": {
+      "t": "複製全部 8 組復原碼",
+      "h": "7180dd94"
+    },
+    "Copy CLI": {
+      "t": "複製 CLI",
+      "h": "8531923e"
+    },
+    "Copy Cmd": {
+      "t": "複製指令",
+      "h": "bc7f5c1c"
+    },
+    "Copy Docker": {
+      "t": "複製 Docker",
+      "h": "05468508"
+    },
+    "Copy JSON": {
+      "t": "複製 JSON",
+      "h": "e595bc8e"
+    },
+    "Copy Manual": {
+      "t": "複製手冊",
+      "h": "6cb9259a"
+    },
+    "Copy Output": {
+      "t": "複製輸出",
+      "h": "aa881981"
+    },
+    "Copy Raw JSON": {
+      "t": "複製原始 JSON",
+      "h": "b4914620"
+    },
+    "Copy Root API Key": {
+      "t": "複製 Root API Key",
+      "h": "5a84ec03"
+    },
+    "Copy Secret": {
+      "t": "複製密鑰",
+      "h": "effb6090"
+    },
+    "Copy Share URI": {
+      "t": "複製分享連結",
+      "h": "3fccdcfd"
+    },
+    "Copy Token Now (Shown Once):": {
+      "t": "請立即複製權杖（僅顯示一次）：",
+      "h": "fb2f2c70"
+    },
+    "Copy and store this Root API Key now. It will never be displayed again after closing this window.": {
+      "t": "請立即複製並妥善保存此 Root API Key，關閉視窗後將永遠不再顯示。",
+      "h": "46f07e21"
+    },
+    "Copy for AI (Last 2 Turns)": {
+      "t": "複製給 AI（最近 2 輪）",
+      "h": "14abd7e8"
+    },
+    "Copy otpauth URI": {
+      "t": "複製 otpauth 連結",
+      "h": "68339c95"
+    },
+    "Core CLI & HTTPS": {
+      "t": "核心 CLI 與 HTTPS 傳輸",
+      "h": "9117c823"
+    },
+    "Core Spec Snapshots (core/v1)": {
+      "t": "核心設定檔快照 (core/v1)",
+      "h": "e1a7682c"
+    },
+    "Core Studio": {
+      "t": "多核代理工作室",
+      "h": "5676b808"
+    },
+    "Core Studio (Multi-Core Proxy Configurator)": {
+      "t": "多核代理工作室（Schema 驅動多核配置器）",
+      "h": "a892bc77"
+    },
+    "Core Studio multi-core proxy builder + 5 single-protocol quick templates": {
+      "t": "多核代理工作室（Core Studio）＋ 5 項單一協議快速範本",
+      "h": "24daf811"
+    },
+    "Core Studio — Multi-Core Proxy Builder": {
+      "t": "多核代理工作室（Core Studio）",
+      "h": "5f1d805e"
+    },
+    "Create": {
+      "t": "建立",
+      "h": "990de47d"
+    },
+    "Create & Sync Kernel Config": {
+      "t": "建立並同步至內核設定",
+      "h": "5491d093"
+    },
+    "Create Advanced Slot": {
+      "t": "建立進階槽位",
+      "h": "6bb8f1c7"
+    },
+    "Create Blank Linux Sandbox (Zero-sshd Script Container)": {
+      "t": "建立空白 Linux 沙盒（免 sshd 腳本容器）",
+      "h": "905267fa"
+    },
+    "Create Blank Sandbox": {
+      "t": "建立空白沙盒",
+      "h": "9d302ad0"
+    },
+    "Create Client Identity": {
+      "t": "建立客戶端身份",
+      "h": "4b1806fa"
+    },
+    "Create External App": {
+      "t": "建立外部應用",
+      "h": "ec1968c7"
+    },
+    "Create Slot": {
+      "t": "建立進階槽位",
+      "h": "3530ebdb"
+    },
+    "Create Snapshot": {
+      "t": "建立快照",
+      "h": "d76cad1f"
+    },
+    "Create Standalone": {
+      "t": "建立獨立實例",
+      "h": "b61069c8"
+    },
+    "Created": {
+      "t": "建立時間",
+      "h": "09de135b"
+    },
+    "Critical Risk (Red - Immediate Hardening Required)": {
+      "t": "極高風險（紅燈・請立即加固）",
+      "h": "a3d24f02"
+    },
+    "Curated official-image templates & deployed app cards": {
+      "t": "精選官方映像範本與已部署應用卡片",
+      "h": "aa8443c7"
+    },
+    "Curated zero-bloat official upstream images with automatic umbramux-net isolation, mirror support, and one-click Tab 04 443 HTTPS subdomain or high-port publishing.": {
+      "t": "精選零膨脹官方上游映像，自動隔離於 umbramux-net、支援映像加速，並可一鍵綁定分頁 04 的 443 HTTPS 子網域或高埠發布。",
+      "h": "864ee895"
+    },
+    "Current 6-Digit Code or Recovery Code": {
+      "t": "目前 6 位數驗證碼或復原碼",
+      "h": "1cd43a3e"
+    },
+    "Current Administrator Password": {
+      "t": "目前管理員密碼",
+      "h": "1c77fa04"
+    },
+    "Current Edition & Docker Cache": {
+      "t": "目前規格與本機映像快取",
+      "h": "7936d270"
+    },
+    "Current password": {
+      "t": "目前密碼",
+      "h": "8eedf1f3"
+    },
+    "Currently self-signed. For public websites or VVT nodes, upgrade to an ACME CA certificate.": {
+      "t": "目前為自簽憑證；若用於公開網站或 VVT 節點，建議升級為 ACME 正式憑證。",
+      "h": "a01a1de1"
+    },
+    "Custom": {
+      "t": "自訂",
+      "h": "9525b78e"
+    },
+    "Custom Command (optional, space-separated)": {
+      "t": "自訂啟動指令（選填，空白分隔）",
+      "h": "a4430e80"
+    },
+    "Custom Docker Image Ref or HTTPS URL": {
+      "t": "自訂 Docker 映像位址或 HTTPS 下載網址",
+      "h": "b1e38003"
+    },
+    "Custom Image Ref / URL": {
+      "t": "自訂映像位址 / 網址",
+      "h": "4277c7ba"
+    },
+    "Custom Language Library [20]": {
+      "t": "自訂語言庫 [20]",
+      "h": "32d11dfb"
+    },
+    "Custom Language Library [Level 2]": {
+      "t": "自訂語言庫 [二級選單]",
+      "h": "2e217b55"
+    },
+    "Custom Mode B: Background Wallpaper (Mutually Exclusive w/ Gradient)": {
+      "t": "自訂模式 B：背景桌布（與漸層互斥）",
+      "h": "9af0a035"
+    },
+    "Custom Password / PSK (blank = auto)": {
+      "t": "自訂密碼／PSK（留空自動產生）",
+      "h": "c576879b"
+    },
+    "Custom Stack Composer (Upgraded Puzzle Selector)": {
+      "t": "自訂選擇單（升級版堆疊拼圖）",
+      "h": "f61a2214"
+    },
+    "Custom UUID (blank = auto)": {
+      "t": "自訂 UUID（留空自動產生）",
+      "h": "a460b378"
+    },
+    "Custom UUID / Password (blank = auto)": {
+      "t": "自訂 UUID／密碼（留空自動產生）",
+      "h": "e609d9c4"
+    },
+    "Customize in Mode B": {
+      "t": "在模式 B 自訂",
+      "h": "c9fd9a3c"
+    },
+    "DNS API Env Vars (KEY=VALUE per line, dns mode only)": {
+      "t": "DNS API 環境變數（每行 KEY=VALUE，僅 dns 模式）",
+      "h": "0b3a4afe"
+    },
+    "DNS Provider Code (dns mode only, e.g. dns_cf)": {
+      "t": "DNS 供應商代碼（僅 dns 模式，如 dns_cf）",
+      "h": "3e298714"
+    },
+    "DRIFT": {
+      "t": "已漂移",
+      "h": "03893944"
+    },
+    "Dark": {
+      "t": "黑色",
+      "h": "45570065"
+    },
+    "Dark (Monochrome)": {
+      "t": "深色（黑白極簡）",
+      "h": "4caa9aab"
+    },
+    "Dark Base": {
+      "t": "深色基底",
+      "h": "2e9141c2"
+    },
+    "Dark Text": {
+      "t": "深色文字",
+      "h": "74df6dc8"
+    },
+    "Database CLI Clients": {
+      "t": "資料庫命令列工具組",
+      "h": "6b25bd4a"
+    },
+    "Databases & Addons (Internal Only)": {
+      "t": "資料庫與附加元件（僅內網）",
+      "h": "c4b554ba"
+    },
+    "Days Left": {
+      "t": "剩餘天數",
+      "h": "718d8b4b"
+    },
+    "Declarative Core Spec (core/v1)": {
+      "t": "宣告式核心設定檔引擎 (core/v1)",
+      "h": "e4d1c7e5"
+    },
+    "Default Fallback Rule": {
+      "t": "預設回落規則",
+      "h": "5fc80d46"
+    },
+    "Default Server IP (optional)": {
+      "t": "預設伺服器 IP（選填）",
+      "h": "7cc9ccdd"
+    },
+    "Default backend passthrough (default_backend)": {
+      "t": "預設後端透傳 (default_backend)",
+      "h": "ed695859"
+    },
+    "Delete": {
+      "t": "刪除",
+      "h": "5797ea6a"
+    },
+    "Delete Port": {
+      "t": "刪除端口",
+      "h": "6da35019"
+    },
+    "Delete Stack": {
+      "t": "刪除堆疊",
+      "h": "362db04e"
+    },
+    "Delete this Mid-Nginx site and release its 443 domain lock?": {
+      "t": "確定要刪除此 Mid-Nginx 站點並釋放其 443 網域鎖定？",
+      "h": "989b44f9"
+    },
+    "Delete this identity and remove it from the proxy kernel?": {
+      "t": "確定要刪除此身分並從代理內核移除？",
+      "h": "e7136f4d"
+    },
+    "Delete this node record?": {
+      "t": "確定要刪除此節點紀錄？",
+      "h": "5fede700"
+    },
+    "Delete this remote server registration?": {
+      "t": "確定要刪除此遠端伺服器登錄？",
+      "h": "ebae75d9"
+    },
+    "Demo Only": {
+      "t": "僅供示範",
+      "h": "d5a6e604"
+    },
+    "Deny Source CIDRs (comma-separated)": {
+      "t": "封鎖來源 CIDR 黑名單（逗號分隔）",
+      "h": "eee0677f"
+    },
+    "Deploy Scanned Compose →": {
+      "t": "部署此份掃描通過的 Compose →",
+      "h": "6a045960"
+    },
+    "Deploy Template": {
+      "t": "部署此範本",
+      "h": "d780a11c"
+    },
+    "Deploy Third-Party App": {
+      "t": "確認部署第三方應用",
+      "h": "061fa579"
+    },
+    "Deployment complete": {
+      "t": "部署完成",
+      "h": "e3265111"
+    },
+    "Description (optional)": {
+      "t": "說明備註（選填）",
+      "h": "31e71764"
+    },
+    "Detail": {
+      "t": "詳情",
+      "h": "344473b4"
+    },
+    "Detailed Tests (Individual Probes)": {
+      "t": "進階分項測試（逐項探針）",
+      "h": "4b6d7251"
+    },
+    "Detected ASNs / Key Hops": {
+      "t": "偵測到的 ASN / 關鍵跳點",
+      "h": "61ba6d34"
+    },
+    "Dev Status": {
+      "t": "開發進度",
+      "h": "ca1dbbbe"
+    },
+    "Diagnostics Component Error": {
+      "t": "體檢組件執行異常",
+      "h": "85f749d6"
+    },
+    "Dimension": {
+      "t": "檢測維度",
+      "h": "4254dc83"
+    },
+    "Direct Compose URL (compose-url)": {
+      "t": "直接 Compose 網址 (compose-url)",
+      "h": "f175c6ca"
+    },
+    "Direct Host TCP Port (0 = internal only)": {
+      "t": "直接對外 TCP 埠（0 = 僅內網）",
+      "h": "6aaa9645"
+    },
+    "Direct Mainland CN SSH Exposure": {
+      "t": "中國大陸直連 SSH 暴露",
+      "h": "5de44bc0"
+    },
+    "Direct Remote Compose URL (HTTPS / GitHub)": {
+      "t": "直接貼上遠端 Compose 網址（HTTPS / GitHub）",
+      "h": "d6af887f"
+    },
+    "Direct TCP": {
+      "t": "TCP 直連",
+      "h": "1ec2cacb"
+    },
+    "Direct Target Instance (Mode 1 only)": {
+      "t": "直連目標實例（僅模式 1）",
+      "h": "8b9f9acd"
+    },
+    "Directory": {
+      "t": "目錄",
+      "h": "94226a28"
+    },
+    "Disable": {
+      "t": "停用",
+      "h": "fe508d03"
+    },
+    "Disable 2FA": {
+      "t": "停用 2FA",
+      "h": "77fea9fc"
+    },
+    "Disable QUIC Path MTU Discovery": {
+      "t": "停用 QUIC Path MTU 探測",
+      "h": "ad923794"
+    },
+    "Disable automatically (disable)": {
+      "t": "自動停用（disable）",
+      "h": "4be08d4d"
+    },
+    "Disabled": {
+      "t": "未啟用",
+      "h": "bfce9925"
+    },
+    "Disclaimer Accepted": {
+      "t": "已同意免責聲明",
+      "h": "61368bc7"
+    },
+    "Disclaimer Not Accepted": {
+      "t": "尚未同意免責聲明",
+      "h": "35f16284"
+    },
+    "Disclaimer revoked and all external sources disabled": {
+      "t": "已撤銷免責聲明並停用全部外部來源",
+      "h": "23dd0aad"
+    },
+    "Disclosure Level": {
+      "t": "資訊揭露層級",
+      "h": "4bef5e1e"
+    },
+    "Disclosure to Peer": {
+      "t": "對端資訊揭露層級",
+      "h": "d79215a3"
+    },
+    "Disk Usage (system df)": {
+      "t": "磁碟使用量 (system df)",
+      "h": "6fb4d703"
+    },
+    "Display Name": {
+      "t": "顯示名稱",
+      "h": "ce42c7ac"
+    },
+    "Distribute Shared / Wildcard TLS Certificate": {
+      "t": "分發共享 / 萬用字元 TLS 憑證",
+      "h": "785d7f1a"
+    },
+    "Docker & Sandbox": {
+      "t": "Docker 與沙盒",
+      "h": "6d8c4bd8"
+    },
+    "Docker Disk Usage (system df)": {
+      "t": "Docker 磁碟使用量 (system df)",
+      "h": "4ffda789"
+    },
+    "Docker Image (image:tag)": {
+      "t": "Docker 映像檔 (image:tag)",
+      "h": "9542a5ea"
+    },
+    "Docker Image Registry Mirror (blank = direct upstream)": {
+      "t": "Docker 映像倉庫加速鏡像（留空則直連官方）",
+      "h": "8450ee8c"
+    },
+    "Domain (443 SNI Lock)": {
+      "t": "網域（443 SNI 鎖定）",
+      "h": "ba7544b0"
+    },
+    "Domain / Edition": {
+      "t": "領域 / 版本",
+      "h": "2d340dde"
+    },
+    "Domain / SAN / Wildcard": {
+      "t": "域名 / SAN / 萬用字元",
+      "h": "fbda50e7"
+    },
+    "Domain or Public IP": {
+      "t": "網域或公網 IP",
+      "h": "27870dc4"
+    },
+    "Don't Ask Again": {
+      "t": "不再提示",
+      "h": "01086f44"
+    },
+    "Done": {
+      "t": "完成",
+      "h": "8dd31791"
+    },
+    "Download External Pack": {
+      "t": "按需下載外置語言包",
+      "h": "ab5adc59"
+    },
+    "Download File": {
+      "t": "下載檔案",
+      "h": "42becb35"
+    },
+    "Download Full .tar.gz Backup": {
+      "t": "下載完整 .tar.gz 備份封存",
+      "h": "f8596a7c"
+    },
+    "Download en-US Reference Template": {
+      "t": "下載英文參考範本 (custom.json)",
+      "h": "433d6d04"
+    },
+    "Downloading external language pack...": {
+      "t": "正在按需下載外置語言包...",
+      "h": "c7422e09"
+    },
+    "Dry-run complete (no changes written)": {
+      "t": "乾跑預檢完成（未寫入任何變更）",
+      "h": "1f0e9fbb"
+    },
+    "Edit": {
+      "t": "編輯",
+      "h": "c2c76cb1"
+    },
+    "Edit /srv/webroot File": {
+      "t": "編輯 /srv/webroot 檔案",
+      "h": "d045b5aa"
+    },
+    "Edit Camouflage Webroot File": {
+      "t": "編輯偽裝站 Webroot 檔案",
+      "h": "e3d2347d"
+    },
+    "Edit Config": {
+      "t": "編輯設定",
+      "h": "bf5eff61"
+    },
+    "Edit Rule": {
+      "t": "編輯規則",
+      "h": "794b5bdd"
+    },
+    "Edit Target": {
+      "t": "編輯目標",
+      "h": "64ca2166"
+    },
+    "Edition Specification & Docker Image Mirror": {
+      "t": "版本規模設定與 Docker 映像鏡像",
+      "h": "ba339ea2"
+    },
+    "Edition tier, image mirror, custom core URLs & store URLs": {
+      "t": "版本分級、映像加速、自訂內核與商店源網址",
+      "h": "29a0488a"
+    },
+    "Edition updated with no images requested.": {
+      "t": "已更新版本規格（未指定額外拉取映像）。",
+      "h": "188d478d"
+    },
+    "Egress filter injected; restart affected proxy containers to apply": {
+      "t": "已注入出站過濾規則，請重新啟動受影響的代理容器以套用",
+      "h": "26ca21b7"
+    },
+    "Elapsed 0s": {
+      "t": "已耗時 0 秒",
+      "h": "22bbd570"
+    },
+    "Empty": {
+      "t": "空白",
+      "h": "d1571f8e"
+    },
+    "Empty result (0 items).": {
+      "t": "無回傳資料（0 筆）。",
+      "h": "d764f316"
+    },
+    "Enable": {
+      "t": "啟用",
+      "h": "8614a9ee"
+    },
+    "Enable 0-RTT QUIC Handshake": {
+      "t": "啟用 0-RTT QUIC 握手",
+      "h": "4f0462cc"
+    },
+    "Enable 2FA": {
+      "t": "啟用 2FA",
+      "h": "fe751131"
+    },
+    "Enable HTTP/3 (UDP alongside direct TCP)": {
+      "t": "啟用 HTTP/3（直連 TCP 時同步開啟 UDP）",
+      "h": "93a2e85c"
+    },
+    "Enable Padding in Client URI": {
+      "t": "在客戶端連結啟用 Padding 填充",
+      "h": "ffa3807f"
+    },
+    "Enable Self-Signed HTTPS (-50)": {
+      "t": "啟用自簽 HTTPS (-50)",
+      "h": "14afee63"
+    },
+    "Enable Source": {
+      "t": "啟用此來源",
+      "h": "4d191857"
+    },
+    "Enable TCP Fast Open (sockopt)": {
+      "t": "啟用 TCP Fast Open（sockopt）",
+      "h": "a66f939b"
+    },
+    "Enable Traffic Sniffing": {
+      "t": "啟用流量嗅探",
+      "h": "e0b3efe9"
+    },
+    "Enable Traffic Sniffing (HTTP/TLS/QUIC)": {
+      "t": "啟用流量嗅探（HTTP/TLS/QUIC）",
+      "h": "7e2d6f29"
+    },
+    "Enabled": {
+      "t": "已啟用",
+      "h": "9c86e43e"
+    },
+    "End Port": {
+      "t": "結束埠",
+      "h": "2b6365b9"
+    },
+    "Enter 6-Digit Code from App": {
+      "t": "請輸入驗證器 App 顯示的 6 位數驗證碼",
+      "h": "c44fe51f"
+    },
+    "Enter a 443 HTTPS subdomain or uncheck 443 auto-bind": {
+      "t": "請填寫 443 HTTPS 子網域，或取消勾選自動綁定 443",
+      "h": "64b7c870"
+    },
+    "Enter a command first.": {
+      "t": "請先輸入指令。",
+      "h": "800f46fd"
+    },
+    "Enter an HTTPS docker-compose.yml URL first": {
+      "t": "請先輸入 HTTPS 格式的 docker-compose.yml 網址",
+      "h": "76f32c11"
+    },
+    "Enter current administrator password": {
+      "t": "請輸入目前管理員密碼",
+      "h": "e0b899c6"
+    },
+    "Enter current password": {
+      "t": "請輸入目前密碼",
+      "h": "677b9851"
+    },
+    "Enter current password and a new password of at least 6 characters": {
+      "t": "請輸入目前密碼與至少 6 位數的新密碼",
+      "h": "ff0d37d9"
+    },
+    "Enter current password and a new username of at least 3 characters": {
+      "t": "請輸入目前密碼與至少 3 字元的新帳號",
+      "h": "ac4dc007"
+    },
+    "Enter current web login password": {
+      "t": "請輸入目前 Web 登入密碼",
+      "h": "6e37be00"
+    },
+    "Enter panel password": {
+      "t": "請輸入面板登入密碼",
+      "h": "10d895c0"
+    },
+    "Enter password and current 6-digit code": {
+      "t": "請輸入密碼與目前 6 位數驗證碼",
+      "h": "9134d0a9"
+    },
+    "Enter password and verification code": {
+      "t": "請輸入密碼與驗證碼",
+      "h": "9ff40343"
+    },
+    "Enter the 6-digit code": {
+      "t": "請輸入 6 位數驗證碼",
+      "h": "fdf4a3a5"
+    },
+    "Enter the 6-digit code from your authenticator app or a one-time recovery code.": {
+      "t": "請輸入驗證器 App 產生的 6 位數驗證碼，或一次性救援碼。",
+      "h": "7fad9b04"
+    },
+    "Entry Port": {
+      "t": "入口埠",
+      "h": "36bf121a"
+    },
+    "Environment Variables": {
+      "t": "環境變數設定",
+      "h": "41f1822b"
+    },
+    "Environment Variables (KEY=VALUE per line)": {
+      "t": "環境變數（每行 KEY=VALUE）",
+      "h": "e4a44f5c"
+    },
+    "Environment Variables (KEY=VALUE per line, optional)": {
+      "t": "環境變數（每行 KEY=VALUE，選填）",
+      "h": "ec5c2d04"
+    },
+    "Error": {
+      "t": "錯誤",
+      "h": "f38d9cf1"
+    },
+    "Escape Hatch": {
+      "t": "專家逃生艙",
+      "h": "d01ebd10"
+    },
+    "Execute": {
+      "t": "執行",
+      "h": "26c0a538"
+    },
+    "Executing": {
+      "t": "執行中",
+      "h": "b08f21d3"
+    },
+    "Expert Nginx Snippet (Mode 3 raw only)": {
+      "t": "專家 Nginx 片段（僅模式 3 raw）",
+      "h": "93c32309"
+    },
+    "Expert gateway settings saved": {
+      "t": "已儲存專家網關設定",
+      "h": "c1a21a37"
+    },
+    "Expires": {
+      "t": "到期時間",
+      "h": "c7aa0523"
+    },
+    "Expiry Date (blank keeps/clear)": {
+      "t": "到期日（留空保留或清除）",
+      "h": "13bca6eb"
+    },
+    "Expiry Date (optional)": {
+      "t": "到期日（選填）",
+      "h": "53c1aabd"
+    },
+    "Explanation & Remediation": {
+      "t": "原因說明與修復建議",
+      "h": "9ccfc33f"
+    },
+    "Export": {
+      "t": "匯出",
+      "h": "e86349d3"
+    },
+    "Export Current": {
+      "t": "匯出目前設定",
+      "h": "39a61706"
+    },
+    "Exported core/v1 spec": {
+      "t": "已匯出 core/v1 宣告式設定",
+      "h": "6712ba3e"
+    },
+    "Exposure Risk Score (Offline Baseline)": {
+      "t": "暴露風險評分（離線基線）",
+      "h": "d0306426"
+    },
+    "Extended Cores (Proxy Full Edition)": {
+      "t": "擴充核心（代理全內核版）",
+      "h": "42d7cf8e"
+    },
+    "External Port": {
+      "t": "對外監聽埠",
+      "h": "942f45d9"
+    },
+    "External Port (blank = default)": {
+      "t": "對外埠號（留空為預設）",
+      "h": "4cd599ca"
+    },
+    "External Sync ID": {
+      "t": "外部同步 ID",
+      "h": "824ffeaa"
+    },
+    "External Sync ID (optional)": {
+      "t": "外部同步 ID（選填）",
+      "h": "14bc59b9"
+    },
+    "External app entry not found": {
+      "t": "找不到外部應用項目",
+      "h": "52e6a178"
+    },
+    "External language pack downloaded": {
+      "t": "外置語言包已下載並套用",
+      "h": "7f56a57a"
+    },
+    "External panel disabled (headless_cli mode); zero web attack surface": {
+      "t": "外部面板已停用（headless_cli 模式），零 Web 攻擊面",
+      "h": "8c9c1546"
+    },
+    "External site fallback (external_site)": {
+      "t": "外部站點回落 (external_site)",
+      "h": "f91bba77"
+    },
+    "External store catalog updated": {
+      "t": "已更新外部商店目錄",
+      "h": "1aef3a9f"
+    },
+    "External store sources, disclaimer gate & Compose scanner": {
+      "t": "外部商店源、免責門檻與 Compose 安全掃描",
+      "h": "2e83bc01"
+    },
+    "Extract Commands": {
+      "t": "擷取指令",
+      "h": "d6b2af68"
+    },
+    "Fallback": {
+      "t": "回落",
+      "h": "5e8479db"
+    },
+    "Fallback Destination": {
+      "t": "回落目標",
+      "h": "20fed0db"
+    },
+    "Fallback Target": {
+      "t": "回落目標",
+      "h": "c6355d54"
+    },
+    "Fallback Target (for non-proxy probes)": {
+      "t": "回落目標（用於非代理探測流量）",
+      "h": "90381a8f"
+    },
+    "Fallback Target (instance ID / host:port / sock)": {
+      "t": "回落目標（實例 ID / host:port / sock）",
+      "h": "640882f0"
+    },
+    "Fastest Region": {
+      "t": "最快地區",
+      "h": "11c95633"
+    },
+    "Fetch, Scan & Deploy": {
+      "t": "拉取、掃描並部署",
+      "h": "e6234e6f"
+    },
+    "Fetching remote Compose via SSRF-safe client...": {
+      "t": "正在透過 SSRF 防護客戶端拉取遠端 Compose...",
+      "h": "6d4524f6"
+    },
+    "Field": {
+      "t": "欄位",
+      "h": "0fb83d07"
+    },
+    "File Content": {
+      "t": "檔案內容",
+      "h": "09d716be"
+    },
+    "File path is required": {
+      "t": "請填寫檔案路徑",
+      "h": "13a34197"
+    },
+    "File server / blog": {
+      "t": "檔案伺服器 / 部落格",
+      "h": "cafee6e9"
+    },
+    "Files": {
+      "t": "檔案",
+      "h": "e71d1b30"
+    },
+    "Files / Logs": {
+      "t": "檔案 / 日誌",
+      "h": "bd810e4c"
+    },
+    "Fill": {
+      "t": "填入",
+      "h": "32184168"
+    },
+    "First-Boot Init Script /workspace/init.sh (optional, runs once)": {
+      "t": "首次啟動初始化腳本 /workspace/init.sh（選填，僅執行一次）",
+      "h": "d4712e37"
+    },
+    "Flag alert only (alert)": {
+      "t": "僅標記告警（alert）",
+      "h": "ef5c7f20"
+    },
+    "Fleet Batch core/v1 Provisioning (Auto-Rollback on Partial Failure)": {
+      "t": "叢集批次 core/v1 部署（部分失敗自動回滾）",
+      "h": "4ff98d72"
+    },
+    "Fleet Dry-Run": {
+      "t": "叢集預演",
+      "h": "b4d0f26e"
+    },
+    "Fleet Subscriptions": {
+      "t": "叢集統一訂閱",
+      "h": "a2452c4d"
+    },
+    "Force (-f)": {
+      "t": "強制 (-f)",
+      "h": "71f8c032"
+    },
+    "Force Refresh": {
+      "t": "強制重新整理",
+      "h": "d6e98cf7"
+    },
+    "Force Remove": {
+      "t": "強制移除",
+      "h": "05210e3c"
+    },
+    "Full": {
+      "t": "完整版",
+      "h": "7fa5ff5c"
+    },
+    "Full Custom Mode": {
+      "t": "完全自訂模式",
+      "h": "b00d8cea"
+    },
+    "Full Edition Active": {
+      "t": "目前為完整增強版",
+      "h": "26a61304"
+    },
+    "Full Enhanced Edition": {
+      "t": "完整增強版",
+      "h": "f17040a0"
+    },
+    "Full Enhanced Edition (C++/Rust/PHP, MariaDB/PostgreSQL/MySQL & Legacy)": {
+      "t": "完整增強版（含 C++/Rust/PHP、MariaDB/PostgreSQL/MySQL 與舊版內核）",
+      "h": "16e2033b"
+    },
+    "Full Interactive PTY via SSH (zero sshd; ideal for apt / nano / interactive scripts)": {
+      "t": "透過 SSH 進入完整互動 PTY（免 sshd，適用 apt / nano / 互動腳本）",
+      "h": "bdeb5ed6"
+    },
+    "Full Kernel Edition": {
+      "t": "完整增強版",
+      "h": "5f5ac843"
+    },
+    "Full raw nginx.conf (raw_override mode; validated with nginx -t on apply)": {
+      "t": "完整原始 nginx.conf（raw_override 模式，套用前執行 nginx -t 預檢）",
+      "h": "08f081ba"
+    },
+    "Generate / Reset Server Template": {
+      "t": "在伺服器產生／重設範本",
+      "h": "5b3d580b"
+    },
+    "Generate QR Code & Secret": {
+      "t": "產生 QR Code 與密鑰",
+      "h": "11085bc0"
+    },
+    "Generated Ingress Config": {
+      "t": "自動產生的入口設定檔",
+      "h": "a4467735"
+    },
+    "Generated Reverse-Proxy Routes": {
+      "t": "自動產生的反向代理路由",
+      "h": "334b0fc1"
+    },
+    "Git & Diagnostics": {
+      "t": "Git 與網路診斷工具",
+      "h": "4fee0805"
+    },
+    "GitHub Repository": {
+      "t": "GitHub 儲存庫",
+      "h": "dd0fcee6"
+    },
+    "Global Config Mode": {
+      "t": "全域設定模式",
+      "h": "4a766c6f"
+    },
+    "Global Proxy Identities (Scale-Ready Repository)": {
+      "t": "全域代理身分資料庫（可擴展檢索）",
+      "h": "186b7f47"
+    },
+    "Global restart completed": {
+      "t": "全域重啟已完成",
+      "h": "f3c31c20"
+    },
+    "Go to Proxy Configurator": {
+      "t": "前往代理建置工作台",
+      "h": "c0d90359"
+    },
+    "Gradient": {
+      "t": "漸層",
+      "h": "993c73c5"
+    },
+    "Guarded": {
+      "t": "已觸發保護",
+      "h": "230c6f0f"
+    },
+    "HTTP Path Prefix": {
+      "t": "HTTP 路徑前綴",
+      "h": "60f8a144"
+    },
+    "HTTP Path Prefix (optional)": {
+      "t": "HTTP 路徑前綴（選填）",
+      "h": "76bb193b"
+    },
+    "HTTPS Catalog URL": {
+      "t": "HTTPS 清單網址",
+      "h": "c536a330"
+    },
+    "Headless CLI (Web UI disabled)": {
+      "t": "純終端模式（停用外部 Web UI）",
+      "h": "16c34783"
+    },
+    "Hidden Easter Egg (7-Tap Version Trigger)": {
+      "t": "隱藏彩蛋（連點 7 下版本號觸發）",
+      "h": "08f536a4"
+    },
+    "Hide": {
+      "t": "隱藏",
+      "h": "e10c7bcd"
+    },
+    "Hide Advanced Settings": {
+      "t": "收合進階設定",
+      "h": "422c2616"
+    },
+    "Hide Client IP (hide_ip)": {
+      "t": "隱藏客戶端真實 IP（hide_ip）",
+      "h": "a3fbc4b6"
+    },
+    "Hide Preview": {
+      "t": "隱藏預覽",
+      "h": "254746e1"
+    },
+    "Hide Proxy Via Header (hide_via)": {
+      "t": "隱藏代理 Via 標頭（hide_via）",
+      "h": "8f772dac"
+    },
+    "Hierarchy Role": {
+      "t": "層級角色",
+      "h": "99020da8"
+    },
+    "High GPU": {
+      "t": "高階 GPU",
+      "h": "4e96b87f"
+    },
+    "High Risk (Orange - Hardening Recommended)": {
+      "t": "高風險（橘燈・建議盡速加固）",
+      "h": "7ec4acbb"
+    },
+    "High-Scrutiny Datacenter ASN Reputation": {
+      "t": "高關注度機房 ASN 信譽",
+      "h": "128f5c2f"
+    },
+    "History": {
+      "t": "快照歷史",
+      "h": "7d96597f"
+    },
+    "Hits": {
+      "t": "次數",
+      "h": "cae549bb"
+    },
+    "Hop End Port": {
+      "t": "跳躍結束埠",
+      "h": "42aa3d60"
+    },
+    "Hop Range": {
+      "t": "跳躍埠段",
+      "h": "a825842d"
+    },
+    "Hop Start Port": {
+      "t": "跳躍起始埠",
+      "h": "56de5a47"
+    },
+    "Hopping rule added": {
+      "t": "已新增跳躍規則",
+      "h": "c1b67c98"
+    },
+    "Hopping rule deleted": {
+      "t": "已刪除跳躍規則",
+      "h": "7569b273"
+    },
+    "Hops / RTT": {
+      "t": "跳數 / 延遲",
+      "h": "594a70ea"
+    },
+    "Host .db Path": {
+      "t": "宿主機 .db 檔案路徑",
+      "h": "e70d6b5e"
+    },
+    "How to Run the AI Text-Relay Loop (No API Key Required)": {
+      "t": "如何使用 AI 文字接力模式（無需 API Key）",
+      "h": "e03fbc35"
+    },
+    "Human View": {
+      "t": "人類檢視",
+      "h": "9396cb4f"
+    },
+    "Hybrid (/ static + /api/<lang>/ proxy)": {
+      "t": "混合模式（/ 靜態頁 ＋ /api/\u003clang\u003e/ 反代）",
+      "h": "e03c9435"
+    },
+    "Hysteria 2 Password (blank = auto)": {
+      "t": "Hysteria 2 密碼（留空自動產生）",
+      "h": "e7a22362"
+    },
+    "I understand that third-party app store templates are unreviewed external code and accept full responsibility.": {
+      "t": "我了解第三方應用商店範本為未經本專案審查之外部程式碼，並願自行承擔全部風險與責任。",
+      "h": "8091d8ee"
+    },
+    "ICMP Ping (RTT + Loss)": {
+      "t": "ICMP Ping（延遲＋遺失率）",
+      "h": "a174c305"
+    },
+    "ISP / Hosting Type": {
+      "t": "電信商 / 機房屬性",
+      "h": "ab2892fc"
+    },
+    "Identity / Credential": {
+      "t": "身份 / 憑證",
+      "h": "45e8f59b"
+    },
+    "Identity created and synced": {
+      "t": "已建立客戶端身份並同步設定",
+      "h": "4126cba8"
+    },
+    "Identity deleted": {
+      "t": "已刪除客戶端身份",
+      "h": "9bb09cb6"
+    },
+    "Identity updated": {
+      "t": "身分資料已更新",
+      "h": "ca8817ec"
+    },
+    "Idle": {
+      "t": "閒置",
+      "h": "45aa17b3"
+    },
+    "Ignore Client Bandwidth (force BBR)": {
+      "t": "忽略客戶端頻寬宣告（強制 BBR）",
+      "h": "53e7c613"
+    },
+    "Ignore Client Bandwidth (use BBR)": {
+      "t": "忽略客戶端頻寬宣告（改用 BBR）",
+      "h": "b44f3857"
+    },
+    "Image & Size": {
+      "t": "映像與大小",
+      "h": "7066bbb9"
+    },
+    "Image exceeds 5 MB limit": {
+      "t": "圖片超過 5 MB 上限",
+      "h": "ea2be974"
+    },
+    "Import Compose Stack": {
+      "t": "匯入 Compose 堆疊",
+      "h": "c49ced98"
+    },
+    "Import External Docker Image": {
+      "t": "匯入外部 Docker 映像",
+      "h": "3deb9e68"
+    },
+    "Independent Subscription Path (sub_path)": {
+      "t": "獨立訂閱路徑 (sub_path)",
+      "h": "d1a03b6c"
+    },
+    "Infrastructure / IP Reputation": {
+      "t": "基礎設施 / IP 信譽",
+      "h": "2a93b187"
+    },
+    "Ingress": {
+      "t": "表層入口",
+      "h": "70240878"
+    },
+    "Ingress Interface (optional)": {
+      "t": "入口網卡介面（選填）",
+      "h": "225e0bc6"
+    },
+    "Ingress Route Strategy": {
+      "t": "入口路由策略",
+      "h": "4909d472"
+    },
+    "Initial Packages (pre-filled from components above; add or remove freely)": {
+      "t": "初始安裝套件（由上方元件自動預填，可自由增刪）",
+      "h": "306e3ab2"
+    },
+    "Inject Egress Block (-40)": {
+      "t": "注入出口防回連規則 (-40)",
+      "h": "199ce56c"
+    },
+    "Injected Database Connection Variables": {
+      "t": "自動注入的資料庫連線環境變數",
+      "h": "864141cb"
+    },
+    "Inline Exec": {
+      "t": "頁內執行",
+      "h": "d70a8735"
+    },
+    "Inspect & Deploy": {
+      "t": "檢視風險並部署",
+      "h": "6855b160"
+    },
+    "Inspect Map": {
+      "t": "檢視拓撲",
+      "h": "bfbc4b41"
+    },
+    "Inspect local Docker image cache vs. Standard/Full catalog. Supplement individual missing kernels or databases on demand without switching to Full or reinstalling.": {
+      "t": "即時比對本機 Docker 映像快取與標準／完整目錄，可按需單獨補齊缺少的內核或資料庫，無需重裝面板。",
+      "h": "6ee00bb6"
+    },
+    "Install": {
+      "t": "安裝",
+      "h": "b50cbd40"
+    },
+    "Instance": {
+      "t": "所屬實例",
+      "h": "055831b2"
+    },
+    "Instance ID": {
+      "t": "實例 ID",
+      "h": "b222e42b"
+    },
+    "Instance name already exists; enable Docker overwrite or rename the instance": {
+      "t": "實例名稱已存在，請啟用 Docker 覆寫或更改實例名稱",
+      "h": "6219753d"
+    },
+    "Instances": {
+      "t": "實例",
+      "h": "2ad652d3"
+    },
+    "Interactive Easter Egg (Not an active interface language)": {
+      "t": "互動彩蛋（非可用介面語言）",
+      "h": "7917d802"
+    },
+    "Interactive Keys:": {
+      "t": "互動按鍵：",
+      "h": "0e5f4d11"
+    },
+    "Interactive Topology": {
+      "t": "互動式拓撲",
+      "h": "50370ba0"
+    },
+    "Interface": {
+      "t": "介面",
+      "h": "7d000dd0"
+    },
+    "Interface MTU (0 = auto)": {
+      "t": "介面 MTU（0 為自動）",
+      "h": "67eae0c1"
+    },
+    "Interface Theme (Appearance)": {
+      "t": "介面主題（外觀）",
+      "h": "b5caeb62"
+    },
+    "Internal Container Port (umbramux-net)": {
+      "t": "容器內部埠 (umbramux-net)",
+      "h": "8177ebf0"
+    },
+    "Internal HTTP fallback (internal_http)": {
+      "t": "內網 HTTP 服務回落 (internal_http)",
+      "h": "271120f7"
+    },
+    "Internal Port": {
+      "t": "內部埠",
+      "h": "7361aa1b"
+    },
+    "Internal Service Port (for Tab 04 443 binding, default 8080)": {
+      "t": "容器內部服務埠（供分頁 04 綁定 443，預設 8080）",
+      "h": "c0901cf0"
+    },
+    "Internal VPN Subnet": {
+      "t": "內部 VPN 網段",
+      "h": "8760edcd"
+    },
+    "Internal Web UI Port": {
+      "t": "容器內部 Web 埠號",
+      "h": "e4821ab7"
+    },
+    "Invalid JSON": {
+      "t": "無效的 JSON",
+      "h": "152abda2"
+    },
+    "Invariant: one domain on a given port maps to exactly one backend": {
+      "t": "不變量：同一端口上每個域名嚴格一對一對應單一後端",
+      "h": "99915d3b"
+    },
+    "Issue ACME": {
+      "t": "簽發 ACME",
+      "h": "a2e97ee6"
+    },
+    "Issue ACME Cert": {
+      "t": "申請 ACME 憑證",
+      "h": "1929119c"
+    },
+    "Issue Certificate": {
+      "t": "申請憑證",
+      "h": "b33fa177"
+    },
+    "Issue Let's Encrypt / ZeroSSL ACME Certificate": {
+      "t": "申請 Let's Encrypt / ZeroSSL ACME 憑證",
+      "h": "6378e5b4"
+    },
+    "Issue Scoped Token": {
+      "t": "簽發受限權杖",
+      "h": "019726f5"
+    },
+    "Issuing ACME certificate...": {
+      "t": "正在申請 ACME 憑證...",
+      "h": "9a4ae402"
+    },
+    "JSON Envelope": {
+      "t": "JSON 封包",
+      "h": "e95efe91"
+    },
+    "Keep Current": {
+      "t": "保持目前",
+      "h": "8a9fbc9d"
+    },
+    "Kernel": {
+      "t": "內核",
+      "h": "0ff98bf8"
+    },
+    "Kernel & Component Supplement Assistant": {
+      "t": "補全內核／補齊套件助手",
+      "h": "cd364444"
+    },
+    "Kernel & Module Uninstall Result": {
+      "t": "內核與模組卸載結果",
+      "h": "01fe2361"
+    },
+    "Kernel & Runtime Edition": {
+      "t": "內核與執行環境規模",
+      "h": "50bc03c0"
+    },
+    "Kernel Edition (Lazy-Pull)": {
+      "t": "內核與環境規模（按需拉取）",
+      "h": "a114a00b"
+    },
+    "Kernel Manager": {
+      "t": "內核管理",
+      "h": "b3869317"
+    },
+    "Kernel Manager (Install / Uninstall)": {
+      "t": "內核管理（安裝 / 卸載）",
+      "h": "ddffd7a8"
+    },
+    "Kernel NAT Hop": {
+      "t": "內核 NAT 跳躍",
+      "h": "19619528"
+    },
+    "Kernel State": {
+      "t": "內核狀態",
+      "h": "cd3d1a2d"
+    },
+    "Kernel Supplement Pull Result": {
+      "t": "內核補全拉取結果",
+      "h": "9ebfbda7"
+    },
+    "Key": {
+      "t": "鍵",
+      "h": "cd1ac90c"
+    },
+    "L4 SNI Pass": {
+      "t": "L4 SNI 透傳",
+      "h": "b132faca"
+    },
+    "Language": {
+      "t": "介面語言",
+      "h": "9a73db9b"
+    },
+    "Language & Appearance": {
+      "t": "語言與外觀中心",
+      "h": "47d4c995"
+    },
+    "Language & Theme": {
+      "t": "語言與外觀",
+      "h": "264fbd50"
+    },
+    "Language Pack (A–Z)": {
+      "t": "語言包 (A–Z 排序)",
+      "h": "648b7be3"
+    },
+    "Language Runtimes (Multi Select)": {
+      "t": "程式執行環境（複選）",
+      "h": "ab832cbe"
+    },
+    "Last Seen": {
+      "t": "最後出現",
+      "h": "bb68a138"
+    },
+    "Launch Core Studio": {
+      "t": "開啟多核代理工作室",
+      "h": "1db9ce15"
+    },
+    "Launch Core Studio Modal": {
+      "t": "開啟核心工作室視窗",
+      "h": "afe821e8"
+    },
+    "Launch PassWall Builder": {
+      "t": "開啟 PassWall 建構器",
+      "h": "a4942320"
+    },
+    "Layer": {
+      "t": "層級",
+      "h": "afdc1b96"
+    },
+    "Least-Privilege Scoped Tokens (AI & Automation)": {
+      "t": "最小權限受限權杖（AI 與自動化）",
+      "h": "14f87f30"
+    },
+    "Legacy Protocol Converter & 3x-ui / v2 Migration": {
+      "t": "舊版協議轉換器與 3x-ui / v2 遷移匯入",
+      "h": "4ac7d3ef"
+    },
+    "Level-2 Submenu": {
+      "t": "二級選單",
+      "h": "e2a38817"
+    },
+    "Light": {
+      "t": "白色",
+      "h": "8ad2f8cf"
+    },
+    "Light (Monochrome)": {
+      "t": "淺色（黑白極簡）",
+      "h": "c83abd09"
+    },
+    "Light Base": {
+      "t": "淺色基底",
+      "h": "81e692f0"
+    },
+    "Light Text": {
+      "t": "淺色文字",
+      "h": "62450886"
+    },
+    "Listening": {
+      "t": "監聽中",
+      "h": "1dd4ab8a"
+    },
+    "Live Interactive PTY": {
+      "t": "即時互動終端 (PTY)",
+      "h": "4427783c"
+    },
+    "Live Logs": {
+      "t": "即時日誌",
+      "h": "aae601fe"
+    },
+    "Live Logs (SSE)": {
+      "t": "即時日誌 (SSE)",
+      "h": "fe5be86e"
+    },
+    "Live Wiring:": {
+      "t": "即時連線拓撲：",
+      "h": "bccd1733"
+    },
+    "Load High-Risk Sample": {
+      "t": "載入高風險範例",
+      "h": "59c0fced"
+    },
+    "Load Local core/v1": {
+      "t": "載入本機 core/v1",
+      "h": "0566ff6f"
+    },
+    "Load Safe Sample": {
+      "t": "載入安全範例",
+      "h": "936ef3b8"
+    },
+    "Load or paste a core/v1 JSON spec first.": {
+      "t": "請先載入或貼上 core/v1 JSON 規格。",
+      "h": "075a047a"
+    },
+    "Loading Control Console...": {
+      "t": "正在載入控制主控台...",
+      "h": "4ae2391f"
+    },
+    "Loading...": {
+      "t": "載入中...",
+      "h": "17b11033"
+    },
+    "Local Certificate": {
+      "t": "本機憑證",
+      "h": "2998c85f"
+    },
+    "Local panel fallback (panel_backend)": {
+      "t": "本機面板回落 (panel_backend)",
+      "h": "9995f2f0"
+    },
+    "Locale Engine & Dual-Track Guide": {
+      "t": "多語言運行與回退機制說明",
+      "h": "be9d599f"
+    },
+    "Localhost Only (127.0.0.1)": {
+      "t": "僅限本機（127.0.0.1）",
+      "h": "01dd81d4"
+    },
+    "Location & Origin": {
+      "t": "地理位置與歸屬",
+      "h": "4996493e"
+    },
+    "Lock Domain & Apply": {
+      "t": "鎖定域名並套用",
+      "h": "a26c7d7c"
+    },
+    "Lock Panel to Localhost (-50)": {
+      "t": "鎖定面板僅限本機 (-50)",
+      "h": "6d3c5291"
+    },
+    "Locked": {
+      "t": "已鎖定",
+      "h": "406a5eb3"
+    },
+    "Locked Domain / SNI": {
+      "t": "已鎖定域名 / SNI",
+      "h": "e11b1dd4"
+    },
+    "Logs": {
+      "t": "日誌",
+      "h": "51a96da6"
+    },
+    "Low GPU": {
+      "t": "低耗能 GPU",
+      "h": "a9991703"
+    },
+    "Low Risk (Green)": {
+      "t": "低風險（綠燈）",
+      "h": "8d9e259a"
+    },
+    "Manage Hopping": {
+      "t": "管理端口跳躍",
+      "h": "d082b21d"
+    },
+    "Manage Kernel Images →": {
+      "t": "管理內核映像 →",
+      "h": "14691b89"
+    },
+    "Manage Mid-Nginx": {
+      "t": "管理 Mid-Nginx",
+      "h": "c52ec281"
+    },
+    "Manage Proxies": {
+      "t": "管理代理",
+      "h": "996d23e6"
+    },
+    "Manage Store Sources": {
+      "t": "管理商店來源",
+      "h": "d715fed5"
+    },
+    "Manage port-hopping rules": {
+      "t": "管理端口跳躍規則",
+      "h": "ac7c1124"
+    },
+    "Managed Agent (agent)": {
+      "t": "受控節點 (agent)",
+      "h": "775f541f"
+    },
+    "Manual Secret (Base32)": {
+      "t": "手動輸入密鑰 (Base32)",
+      "h": "8e67ca28"
+    },
+    "Masquerade HTTP Status Code": {
+      "t": "偽裝回傳 HTTP 狀態碼",
+      "h": "c29d085a"
+    },
+    "Masquerade Mode": {
+      "t": "偽裝站點模式",
+      "h": "2d8e68ba"
+    },
+    "Masquerade Upstream URL": {
+      "t": "反代偽裝上游網址",
+      "h": "5b6550f9"
+    },
+    "Master Endpoint (optional for agents)": {
+      "t": "主控端位址（Agent 選填）",
+      "h": "07de475e"
+    },
+    "Match Domain / SNI (*.single / **.multi)": {
+      "t": "比對域名 / SNI（*.單層 / **.多層）",
+      "h": "ec9b30f0"
+    },
+    "Max Download Bandwidth (Mbps, 0 = auto)": {
+      "t": "最大下行頻寬（Mbps，0 為自動）",
+      "h": "a422722d"
+    },
+    "Max Upload Bandwidth (Mbps, 0 = auto)": {
+      "t": "最大上行頻寬（Mbps，0 為自動）",
+      "h": "079649b2"
+    },
+    "Mid-Nginx Upstream:": {
+      "t": "Mid-Nginx 上游：",
+      "h": "7f1d49d9"
+    },
+    "Mid-Nginx camouflage site (mid_nginx)": {
+      "t": "Mid-Nginx 偽裝站點 (mid_nginx)",
+      "h": "61f0c86f"
+    },
+    "Mid-Nginx site created and bound to 443 SNI lock": {
+      "t": "已建立 Mid-Nginx 站點並鎖定 443 SNI",
+      "h": "e0164745"
+    },
+    "Mid-Nginx site removed": {
+      "t": "已移除 Mid-Nginx 站點",
+      "h": "d7956ffb"
+    },
+    "Mind-Map": {
+      "t": "拓撲圖",
+      "h": "c82e16b2"
+    },
+    "Mind-Map →": {
+      "t": "拓撲圖 →",
+      "h": "96751b74"
+    },
+    "Minimal Built-In Template Slots (5 Official Upstream Images)": {
+      "t": "最小內建範本槽位（5 項官方上游映像）",
+      "h": "f2b8dd05"
+    },
+    "Minimum TLS Version": {
+      "t": "最低 TLS 版本",
+      "h": "5b5091f2"
+    },
+    "Mirror applies to Docker Hub images; ghcr.io and lscr.io remain direct unless overridden per module below.": {
+      "t": "鏡像前綴套用於 Docker Hub 映像；ghcr.io 與 lscr.io 維持直連（除非於下方單模組覆寫）。",
+      "h": "48e108d7"
+    },
+    "Missing Only": {
+      "t": "僅顯示未快取",
+      "h": "02289bd7"
+    },
+    "Mode & Fallback": {
+      "t": "模式與回落",
+      "h": "385ed6b6"
+    },
+    "Mode 1: direct — Single container binds host port directly": {
+      "t": "模式 1：direct — 單一容器直接綁定宿主端口",
+      "h": "4d6d278c"
+    },
+    "Mode 2: mux — 1-to-1 domain SNI/Host router + independent fallback": {
+      "t": "模式 2：mux — 一對一域名 SNI/Host 分流＋獨立回落",
+      "h": "99b8d9d4"
+    },
+    "Mode 3: Expert Nginx Config Override": {
+      "t": "模式 3：專家 Nginx 原始設定覆蓋",
+      "h": "84f58ebf"
+    },
+    "Mode 3: raw — Custom expert Nginx snippet": {
+      "t": "模式 3：raw — 專家自訂 Nginx 原始片段",
+      "h": "05d8ed1b"
+    },
+    "Mode A: Preset Mode (6)": {
+      "t": "模式 A：快速預設模式 (6)",
+      "h": "ec723d72"
+    },
+    "Mode B: Full Custom Mode": {
+      "t": "模式 B：全自訂正交模式",
+      "h": "6f4aa449"
+    },
+    "Moderate Risk (Yellow - Caution During Sensitive Periods)": {
+      "t": "中度風險（黃燈・敏感時期請留意）",
+      "h": "ed00de87"
+    },
+    "Module": {
+      "t": "模組",
+      "h": "c4fc60bd"
+    },
+    "Module ID": {
+      "t": "模組代號",
+      "h": "cf3c732a"
+    },
+    "Monochrome Theme": {
+      "t": "黑白外觀",
+      "h": "3cd3f455"
+    },
+    "Monochrome theme follows system": {
+      "t": "純黑白單色主題跟隨系統",
+      "h": "b1498da8"
+    },
+    "Monthly Quota (GB)": {
+      "t": "每月流量配額 (GB)",
+      "h": "879ecaaa"
+    },
+    "Monthly Quota (GB, 0 = unlimited)": {
+      "t": "每月流量配額（GB，0 = 無上限）",
+      "h": "36de9804"
+    },
+    "Monthly Reset Day (1-28)": {
+      "t": "每月重置日（1–28）",
+      "h": "d3b919d6"
+    },
+    "Monthly Usage / Quota": {
+      "t": "本月流量 / 配額",
+      "h": "4a8b72d0"
+    },
+    "Monthly usage reset and archived": {
+      "t": "已重置並歸檔本月流量紀錄",
+      "h": "e45b949f"
+    },
+    "Multi-Thread Down (4x)": {
+      "t": "多執行緒下載 (4x)",
+      "h": "8f3df1ee"
+    },
+    "Multi-VPS Server Manager": {
+      "t": "多 VPS 節點伺服器管理",
+      "h": "c5182c30"
+    },
+    "Multi-VPS Vertical Control & Fleet Topology": {
+      "t": "多 VPS 垂直控制與叢集拓撲",
+      "h": "bc54fa1a"
+    },
+    "NAT Hop": {
+      "t": "NAT 跳躍",
+      "h": "39532393"
+    },
+    "Name": {
+      "t": "名稱",
+      "h": "0fe07306"
+    },
+    "Never triggers high-risk CN probes or heavy bandwidth speedtests automatically.": {
+      "t": "絕不自動觸發高風險回國探測或高流量測速。",
+      "h": "68255814"
+    },
+    "New Username (3-32 chars: letters, digits, . _ -)": {
+      "t": "新帳號（3–32 碼，限英數及 . _ -）",
+      "h": "d9bd8e1f"
+    },
+    "New password (min 6 chars)": {
+      "t": "新密碼（至少 6 碼）",
+      "h": "f93ba4c8"
+    },
+    "No Docker containers found on host": {
+      "t": "宿主機上找不到任何 Docker 容器",
+      "h": "e4bdccdf"
+    },
+    "No Routing Branches": {
+      "t": "無分流分支",
+      "h": "72a6c6c4"
+    },
+    "No TLS certificates registered yet": {
+      "t": "尚未登錄任何 TLS 憑證",
+      "h": "7c458ba5"
+    },
+    "No active ports with bound services yet. Click \"+ Add Port\" or reveal idle default ports (443 / 80).": {
+      "t": "尚無綁定服務的活躍端口，請點「+ 新增端口」或顯示閒置預設端口 (443 / 80)。",
+      "h": "223bedbb"
+    },
+    "No active proxy core instances yet (new blueprints block CN return traffic by default)": {
+      "t": "尚無運行中的代理內核實例（新建藍圖預設阻斷回國流量）",
+      "h": "7d4c31c1"
+    },
+    "No active proxy instances deployed yet": {
+      "t": "尚未部署任何運行中的代理實例",
+      "h": "e1d994d4"
+    },
+    "No auto HTTP reverse-proxy routes (static or worker-only stack)": {
+      "t": "無自動 HTTP 反向代理路由（純靜態或背景任務堆疊）",
+      "h": "7594f119"
+    },
+    "No bound domains or containers yet": {
+      "t": "尚無綁定的域名或容器",
+      "h": "15cc5e92"
+    },
+    "No cert needed": {
+      "t": "無需憑證",
+      "h": "8c5be09d"
+    },
+    "No command output yet.": {
+      "t": "尚無指令輸出。",
+      "h": "6a30b218"
+    },
+    "No custom module overrides configured (using upstream defaults or global mirror)": {
+      "t": "尚未設定自訂模組覆寫（使用上游預設或全域鏡像）",
+      "h": "09fec7cd"
+    },
+    "No domain locks active": {
+      "t": "目前無啟用中的網域鎖定",
+      "h": "f07779a4"
+    },
+    "No elevated host privileges or sensitive mounts detected.": {
+      "t": "未偵測到高風險宿主權限或敏感目錄掛載。",
+      "h": "447ddcff"
+    },
+    "No elevated permission or host-exposure findings detected.": {
+      "t": "未偵測到高權限或敏感宿主機暴露風險。",
+      "h": "28a0f2ca"
+    },
+    "No entries found.": {
+      "t": "找不到項目。",
+      "h": "f29ef988"
+    },
+    "No exportable node records yet": {
+      "t": "尚無可匯出的節點紀錄",
+      "h": "afe64884"
+    },
+    "No external store sources are enabled yet. Toggle an optional preset source below or add your own custom HTTPS catalog URL in Sub-tab 4.": {
+      "t": "目前尚未啟用任何外部商店源。可在下方直接開啟可選預設源，或至子分頁 4 新增自訂 HTTPS 清單網址。",
+      "h": "21ebae5f"
+    },
+    "No files in /srv/webroot yet. Apply a template above or create index.html.": {
+      "t": "/srv/webroot 尚無檔案，請套用上方範本或建立 index.html。",
+      "h": "dd4f11b1"
+    },
+    "No high-risk probe sources in the last 24h": {
+      "t": "過去 24 小時內無高風險探測來源",
+      "h": "36c33090"
+    },
+    "No hopping rules targeting this port yet.": {
+      "t": "此端口尚無端口跳躍規則。",
+      "h": "fb149cee"
+    },
+    "No local certificates": {
+      "t": "尚無本機憑證",
+      "h": "7bb784f7"
+    },
+    "No local images found": {
+      "t": "找不到本機映像檔",
+      "h": "6d773f01"
+    },
+    "No matching applications found in enabled sources. Try Refresh Catalog, broaden your search, or paste a direct Compose URL below.": {
+      "t": "目前啟用的來源中找不到相符應用。請嘗試重新同步清單、調整搜尋關鍵字，或於下方直接貼上 Compose 網址。",
+      "h": "5f595daf"
+    },
+    "No matching cached modules": {
+      "t": "沒有符合條件的快取模組",
+      "h": "d6910adc"
+    },
+    "No matching client identities. Create one below or adjust search/status filters.": {
+      "t": "找不到符合條件的用戶端身分，請在下方建立或調整篩選條件。",
+      "h": "5e0bf069"
+    },
+    "No modules selected.": {
+      "t": "未勾選任何模組。",
+      "h": "2ab5427a"
+    },
+    "No port-hopping rules configured": {
+      "t": "尚未設定任何埠跳躍規則",
+      "h": "4bc5b908"
+    },
+    "No probe data returned": {
+      "t": "尚無探測紀錄資料",
+      "h": "385b3dbf"
+    },
+    "No proxy kernels available": {
+      "t": "目前無可用的代理內核",
+      "h": "ef390247"
+    },
+    "No proxy nodes configured yet": {
+      "t": "尚未設定任何代理節點",
+      "h": "de6dca3f"
+    },
+    "No public SSH source IPs detected (local or non-SSH environment)": {
+      "t": "未偵測到公網 SSH 來源 IP（本機或非 SSH 環境）",
+      "h": "fc86f106"
+    },
+    "No scoped tokens created yet.": {
+      "t": "尚未建立任何受限權杖。",
+      "h": "e56b8f24"
+    },
+    "No snapshots yet": {
+      "t": "尚無快照",
+      "h": "47bb8b61"
+    },
+    "No spec snapshots yet": {
+      "t": "尚無規格快照",
+      "h": "0a6a7a12"
+    },
+    "No structural changes detected.": {
+      "t": "未偵測到結構性變更。",
+      "h": "2a08a088"
+    },
+    "No user custom locale files detected yet.": {
+      "t": "尚未偵測到使用者放入的自訂語言檔案。",
+      "h": "2611b6f7"
+    },
+    "Node / Instance Name (blank = auto)": {
+      "t": "節點／實例名稱（留空自動產生）",
+      "h": "68b226dd"
+    },
+    "Node Name (blank = auto)": {
+      "t": "節點名稱（留空自動產生）",
+      "h": "9158a1bb"
+    },
+    "Node Region Tag (optional)": {
+      "t": "節點區域標籤（選填）",
+      "h": "376e7876"
+    },
+    "Node Role (node_role)": {
+      "t": "節點角色 (node_role)",
+      "h": "9312541f"
+    },
+    "Node Tag": {
+      "t": "節點標籤",
+      "h": "c81c731d"
+    },
+    "Node removed": {
+      "t": "已移除節點紀錄",
+      "h": "380c828d"
+    },
+    "None": {
+      "t": "無",
+      "h": "304ff7fb"
+    },
+    "Not Installed": {
+      "t": "未安裝",
+      "h": "f2eeef0c"
+    },
+    "Note": {
+      "t": "備註",
+      "h": "1440c15d"
+    },
+    "One-Click VPS Health Overview (Pass / Fail Summary)": {
+      "t": "一鍵 VPS 健康總覽（通過／異常摘要）",
+      "h": "c6bf6a57"
+    },
+    "One-Shot Bash": {
+      "t": "單次 Bash 指令",
+      "h": "a1e67ee0"
+    },
+    "Ookla Speedtest": {
+      "t": "Ookla Speedtest 測速",
+      "h": "78265024"
+    },
+    "Open 5 Quick Templates": {
+      "t": "開啟 5 項快速範本",
+      "h": "0156dd36"
+    },
+    "Open Core Studio": {
+      "t": "開啟多核代理工作室",
+      "h": "b73c2b86"
+    },
+    "Open Custom Composer": {
+      "t": "開啟自訂選擇單",
+      "h": "2f0d7c92"
+    },
+    "Open Custom PassWall Builder": {
+      "t": "開啟自訂 PassWall 建構器",
+      "h": "b36f312a"
+    },
+    "Open Mid-Nginx Manager": {
+      "t": "開啟 Mid-Nginx 管理",
+      "h": "4e5fd68d"
+    },
+    "Open Migration Tools": {
+      "t": "開啟遷移工具",
+      "h": "3f74ddf6"
+    },
+    "Open More & Legacy Kernels (8)": {
+      "t": "開啟更多與舊版內核 (8)",
+      "h": "bf6f96b2"
+    },
+    "Open Pop-out Console Window ↗": {
+      "t": "開啟外置獨立終端視窗 ↗",
+      "h": "bf0c17ff"
+    },
+    "Open Port Topology": {
+      "t": "開啟端口拓撲",
+      "h": "31d7da11"
+    },
+    "Open Source Settings": {
+      "t": "前往來源設定",
+      "h": "e94c752f"
+    },
+    "Open TLS Manager": {
+      "t": "開啟 TLS 憑證管理",
+      "h": "f7584a1f"
+    },
+    "Open Tab 06 Settings": {
+      "t": "開啟分頁 06 設定",
+      "h": "9d611009"
+    },
+    "Open Web UI ↗": {
+      "t": "開啟管理頁 ↗",
+      "h": "ba882d2a"
+    },
+    "Open in Tab 03": {
+      "t": "於分頁 03 管理",
+      "h": "0c05ef64"
+    },
+    "Operational Exposure": {
+      "t": "維運面暴露",
+      "h": "94e11f3c"
+    },
+    "Option 1: Overwrite & remove conflicting Docker container/instance": {
+      "t": "選項 1：覆寫並移除衝突的 Docker 容器／實例",
+      "h": "a58c48a5"
+    },
+    "Optional Component umbramux-features Not Installed": {
+      "t": "尚未安裝選配組件 umbramux-features",
+      "h": "a42031aa"
+    },
+    "Optional core/v1 JSON Payload (for config check / diff / apply)": {
+      "t": "選填 core/v1 JSON 載荷（用於設定檢查 / 差異 / 套用）",
+      "h": "59c279af"
+    },
+    "Optional remote node_id": {
+      "t": "選填遠端 node_id",
+      "h": "d7765559"
+    },
+    "Optional: Apply Camouflage Site Template to /srv/webroot": {
+      "t": "選用：套用偽裝站範本至 /srv/webroot",
+      "h": "fb8a72ec"
+    },
+    "Or deploy a proxy in Tab 02 to auto-wire": {
+      "t": "或於分頁 02 部署代理自動連線",
+      "h": "c007c1dc"
+    },
+    "Ordered route rule added": {
+      "t": "已新增排序路由規則",
+      "h": "e37bb83d"
+    },
+    "Outer Port Manager v3 (Host Go)": {
+      "t": "表層端口管理器 v3 (Host Go)",
+      "h": "3c521398"
+    },
+    "Over-Quota Policy": {
+      "t": "超額處理策略",
+      "h": "9ea4995c"
+    },
+    "Overview": {
+      "t": "系統總覽",
+      "h": "6a494fba"
+    },
+    "Overview (One-Click Check)": {
+      "t": "總覽（一鍵快速體檢）",
+      "h": "42db0252"
+    },
+    "Overview diagnostic complete": {
+      "t": "總覽診斷完成",
+      "h": "8a95bfa0"
+    },
+    "Owner": {
+      "t": "擁有者",
+      "h": "9b22be74"
+    },
+    "Package Status": {
+      "t": "套件完整性狀態",
+      "h": "bc05ff83"
+    },
+    "Padding Profile": {
+      "t": "流量填充策略（Padding）",
+      "h": "ece36dbf"
+    },
+    "Panel": {
+      "t": "面板",
+      "h": "a17337e5"
+    },
+    "Panel & Cert Center": {
+      "t": "面板與憑證中心",
+      "h": "b53a02fc"
+    },
+    "Panel Entry Path (panel_path)": {
+      "t": "面板隱蔽路徑 (panel_path)",
+      "h": "a7babe3b"
+    },
+    "Panel Exposure Mode, Edition & Locale": {
+      "t": "面板暴露模式、版本規模與介面語系",
+      "h": "d690d42f"
+    },
+    "Panel HTTPS Domain (required for 443 sync or ACME)": {
+      "t": "面板 HTTPS 網域（共用 443 或 ACME 必填）",
+      "h": "18e00622"
+    },
+    "Panel Mode": {
+      "t": "面板存取模式",
+      "h": "ace1cc78"
+    },
+    "Panel TLS Certificate Tier": {
+      "t": "面板 TLS 憑證層級",
+      "h": "4cf00e95"
+    },
+    "Panel bound strictly to 127.0.0.1 (access via SSH tunnel or encrypted proxy)": {
+      "t": "面板嚴格綁定 127.0.0.1（僅透過 SSH 通道或加密代理存取）",
+      "h": "2c2ca04f"
+    },
+    "Panel bound strictly to loopback address": {
+      "t": "面板嚴格綁定本機回環位址",
+      "h": "5af4b03f"
+    },
+    "Panel hardening applied; restart umbramux-portd / umbramux-core to apply new listener": {
+      "t": "面板加固已套用，請重新啟動 umbramux-portd / umbramux-core 以套用新監聽位址",
+      "h": "9ef0230e"
+    },
+    "Panel running in port_443_sync mode (loopback listener behind port 443 HTTPS)": {
+      "t": "面板運行於 port_443_sync 模式（443 HTTPS 後方本機回環監聽）",
+      "h": "c500c10c"
+    },
+    "Parse & Import Nodes": {
+      "t": "解析並匯入節點",
+      "h": "ca0a9962"
+    },
+    "Pass": {
+      "t": "通過",
+      "h": "e25b9d38"
+    },
+    "PassWall-Style Primary Proxy Builder": {
+      "t": "PassWall 風格主力代理建構器",
+      "h": "d1f096a1"
+    },
+    "PassWall-style primary proxy builder + 5 single-protocol quick templates": {
+      "t": "PassWall 風格主力代理建構器 ＋ 5 項單一協議快速範本",
+      "h": "2ddf2bd0"
+    },
+    "Password updated; other sessions signed out": {
+      "t": "密碼已更新，其他工作階段已自動登出",
+      "h": "035b8a91"
+    },
+    "Paste Full docker-compose.yml": {
+      "t": "貼上完整 docker-compose.yml",
+      "h": "0742a7d2"
+    },
+    "Paste Source JSON": {
+      "t": "貼上來源 JSON 設定",
+      "h": "f768a8e5"
+    },
+    "Paste Third-Party docker-compose.yml": {
+      "t": "貼上第三方 docker-compose.yml 內容",
+      "h": "aa811441"
+    },
+    "Paste a docker-compose.yml first": {
+      "t": "請先貼上 docker-compose.yml 內容",
+      "h": "e3c5b876"
+    },
+    "Paste and scan a Compose YAML first": {
+      "t": "請先貼上並掃描 Compose YAML",
+      "h": "8b6cb4d2"
+    },
+    "Path": {
+      "t": "路徑",
+      "h": "eb66e456"
+    },
+    "Peer (Sibling Node)": {
+      "t": "同級節點（對等節點）",
+      "h": "75780fca"
+    },
+    "Peer AllowedIPs (Full or Split Tunnel)": {
+      "t": "Peer 路由範圍 AllowedIPs（全域或分流）",
+      "h": "cf2d44c4"
+    },
+    "Peer Caller ID (for reverse policy)": {
+      "t": "對端呼叫者 ID（用於反向策略）",
+      "h": "c8d23b27"
+    },
+    "Peer DNS Servers": {
+      "t": "Peer 預設 DNS 伺服器",
+      "h": "c98f1eaa"
+    },
+    "Peer policy updated": {
+      "t": "對端策略已更新",
+      "h": "55494066"
+    },
+    "Penalty": {
+      "t": "罰分",
+      "h": "63768e36"
+    },
+    "Per-Module Custom Image / Download URLs (CustomCoreURLs)": {
+      "t": "單模組自訂映像或下載網址 (CustomCoreURLs)",
+      "h": "2a8fae59"
+    },
+    "Performance, QUIC & Sniffing": {
+      "t": "效能、QUIC 與嗅探調參",
+      "h": "f6f848bb"
+    },
+    "Permission Scope": {
+      "t": "權限範圍",
+      "h": "eb8bfc62"
+    },
+    "Persistent Keepalive (seconds)": {
+      "t": "長連線保活間隔（秒）",
+      "h": "6cb9d092"
+    },
+    "Pick Internal Container": {
+      "t": "挑選內部容器",
+      "h": "8dab66e6"
+    },
+    "Pick umbramux-net Container": {
+      "t": "挑選 umbramux-net 容器",
+      "h": "b71bb558"
+    },
+    "Ping": {
+      "t": "測試連線",
+      "h": "7fb7f0a9"
+    },
+    "Pinned Image Tag": {
+      "t": "鎖定映像版本 (Tag)",
+      "h": "18ae8a96"
+    },
+    "Pinned Tag": {
+      "t": "鎖定版本 (Tag)",
+      "h": "12d2851b"
+    },
+    "Plaintext HTTP Admin Panel Exposure": {
+      "t": "明文 HTTP 管理面板暴露",
+      "h": "9d6129ce"
+    },
+    "Please enter administrator password": {
+      "t": "請輸入管理員密碼",
+      "h": "4d4cfac1"
+    },
+    "Please enter server name, remote URL, and API token.": {
+      "t": "請輸入伺服器名稱、遠端網址與 API 權杖。",
+      "h": "a6b642d6"
+    },
+    "Please sign in from the main Umbramux panel first, then click Refresh.": {
+      "t": "請先在 Umbramux 主面板登入，再點擊重新整理。",
+      "h": "30096de2"
+    },
+    "Policy": {
+      "t": "策略",
+      "h": "bc1c379f"
+    },
+    "Poll Usage Now": {
+      "t": "立即統計流量",
+      "h": "f4de636f"
+    },
+    "Pop-up blocked by browser; keeping inline Control Console open.": {
+      "t": "瀏覽器封鎖了彈出視窗，已改為保持頁內控制主控台開啟。",
+      "h": "287b504e"
+    },
+    "Port": {
+      "t": "端口",
+      "h": "e2c53cc6"
+    },
+    "Port 443 & SNI Camouflage Quality": {
+      "t": "443 埠與 SNI 偽裝品質",
+      "h": "b6dd3852"
+    },
+    "Port 443 Sync (panel.sock)": {
+      "t": "共用 443 埠同步（panel.sock）",
+      "h": "161d016d"
+    },
+    "Port Mode": {
+      "t": "端口模式",
+      "h": "12bb08d9"
+    },
+    "Port Sync": {
+      "t": "埠同步",
+      "h": "c3231249"
+    },
+    "Port policy deleted": {
+      "t": "已刪除端口策略",
+      "h": "f4149469"
+    },
+    "Port-hopping rule added": {
+      "t": "已新增端口跳躍規則",
+      "h": "6e542f84"
+    },
+    "Port/SNI/hopping conflict exists; enable Port rule overwrite or change port/SNI": {
+      "t": "存在埠/SNI/跳躍衝突，請啟用埠規則覆寫或更改埠/SNI",
+      "h": "3a1a0bfe"
+    },
+    "Ports": {
+      "t": "端口映射",
+      "h": "b17e90ef"
+    },
+    "Pre-Pull": {
+      "t": "預拉取",
+      "h": "2be5a5a2"
+    },
+    "Pre-flight audit for any third-party docker-compose.yml (checks privileged mode, docker.sock, /opt/umbramux & host mounts, host networking, capabilities, and 80/443 port conflicts).": {
+      "t": "對任何第三方 docker-compose.yml 進行靜態權限預檢（偵測 privileged、docker.sock、/opt/umbramux 與敏感宿主目錄掛載、host 網路、特權能力與 80/443 埠衝突）。",
+      "h": "9b974f2b"
+    },
+    "Pre-login display settings": {
+      "t": "登入頁顯示設定",
+      "h": "aa95e9f5"
+    },
+    "Prefer a dedicated full-screen interactive terminal (live PTY, no accidental close)?": {
+      "t": "偏好獨立全螢幕互動終端（即時 PTY、不誤關）？",
+      "h": "ff0f64cb"
+    },
+    "Preset": {
+      "t": "預設源",
+      "h": "c91eb13e"
+    },
+    "Preset Mode (6)": {
+      "t": "快速預設 (6)",
+      "h": "beb4e0d4"
+    },
+    "Preset community sources are disabled by default. Accepting the disclaimer is required before enabling any external catalog.": {
+      "t": "預設社群源出廠均為停用，必須先同意安全免責聲明才可啟用任何外部清單。",
+      "h": "483cc9ff"
+    },
+    "Preview": {
+      "t": "預覽",
+      "h": "fdda4cf7"
+    },
+    "Preview Config": {
+      "t": "即時預覽設定檔",
+      "h": "3c675a57"
+    },
+    "Preview Diff": {
+      "t": "預覽差異 (Diff)",
+      "h": "dd40c9ea"
+    },
+    "Preview Proxy & Compose": {
+      "t": "預覽反代與 Compose",
+      "h": "314fa821"
+    },
+    "Preview Share URI:": {
+      "t": "預覽分享連結：",
+      "h": "701c4568"
+    },
+    "Preview mid-nginx.conf": {
+      "t": "預覽 mid-nginx.conf",
+      "h": "94d3ba8c"
+    },
+    "Previous command is still running...": {
+      "t": "上一條指令仍在執行中...",
+      "h": "5f5a0850"
+    },
+    "Primary Domain (e.g. example.com)": {
+      "t": "主域名（如 example.com）",
+      "h": "b1b5d6cf"
+    },
+    "Primary Domain or Public IP (e.g. example.com or 203.0.113.10)": {
+      "t": "主網域或公網 IP（例如 example.com 或 203.0.113.10）",
+      "h": "58570bd4"
+    },
+    "Primary Internal Port": {
+      "t": "主服務內部埠",
+      "h": "ed867959"
+    },
+    "Primary Kernels": {
+      "t": "主力內核",
+      "h": "5f18ced3"
+    },
+    "Primary Kernels (5 Modern Standard Cores)": {
+      "t": "主力內核（5 大現代標準核心）",
+      "h": "6de8c00d"
+    },
+    "Primary Kernels (5)": {
+      "t": "主力內核 (5)",
+      "h": "0d88b181"
+    },
+    "Priority (lower matches first)": {
+      "t": "優先級（數字越小越先匹配）",
+      "h": "8b5e310c"
+    },
+    "Private Key PEM (privkey.pem)": {
+      "t": "私鑰 PEM (privkey.pem)",
+      "h": "494d6a7a"
+    },
+    "Probe Resistance Secret Host": {
+      "t": "抗主動探測密鑰域名（probe_resistance）",
+      "h": "037fda64"
+    },
+    "Probe SNI": {
+      "t": "探測 SNI",
+      "h": "25d32ac9"
+    },
+    "Project Name": {
+      "t": "專案名稱",
+      "h": "8beae901"
+    },
+    "Promote to SNI Mux": {
+      "t": "升級為 SNI 分流",
+      "h": "f2618ffe"
+    },
+    "Proto": {
+      "t": "協議",
+      "h": "45ba8e51"
+    },
+    "Protocol": {
+      "t": "協議",
+      "h": "4a57ebd5"
+    },
+    "Protocol / Security": {
+      "t": "協議 / 加密",
+      "h": "bbd8e936"
+    },
+    "Protocol Camouflage": {
+      "t": "協定偽裝",
+      "h": "221adc43"
+    },
+    "Protocol Parameters (Secrets Auto-Generated If Blank)": {
+      "t": "3. 協議參數（留空將自動產生密鑰）",
+      "h": "2de25e97"
+    },
+    "Provider": {
+      "t": "簽發來源",
+      "h": "35a888dc"
+    },
+    "Proxy & Identity Quotas": {
+      "t": "代理節點與身份月流量配額",
+      "h": "af6a183e"
+    },
+    "Proxy Configurator": {
+      "t": "代理建置工作台",
+      "h": "db980fb4"
+    },
+    "Proxy Configurator (Core Studio & Templates)": {
+      "t": "代理建置工作台（核心工作室與範本）",
+      "h": "2201668d"
+    },
+    "Proxy Edition & Cache": {
+      "t": "代理版本與快取",
+      "h": "8b5e2c79"
+    },
+    "Proxy Full": {
+      "t": "代理完整版",
+      "h": "593a7a48"
+    },
+    "Proxy Full (Adds Standalone TUIC, SS-Rust, Mihomo, OpenVPN & Legacy)": {
+      "t": "代理全內核版（額外解鎖獨立 TUIC、SS-Rust、Mihomo、OpenVPN 與舊版）",
+      "h": "68d88236"
+    },
+    "Proxy Full (Includes Standalone & Legacy)": {
+      "t": "代理全內核版（含獨立與舊版核心）",
+      "h": "3bfffae4"
+    },
+    "Proxy Full Active (Switch to Std)": {
+      "t": "代理完整版啟用中（切回標準版）",
+      "h": "bed281bd"
+    },
+    "Proxy Full Edition": {
+      "t": "代理全內核版",
+      "h": "50d83d9a"
+    },
+    "Proxy Full Edition Active": {
+      "t": "已啟用代理全內核版",
+      "h": "f5f8d8a8"
+    },
+    "Proxy Full Edition unlocked": {
+      "t": "已解鎖代理全內核版",
+      "h": "6090533b"
+    },
+    "Proxy Full Kernels Pack (Locked in Proxy Standard)": {
+      "t": "代理全內核擴充包（代理標準版預設未啟用）",
+      "h": "97c6d2a4"
+    },
+    "Proxy Full Unlocked": {
+      "t": "代理完整版已解鎖",
+      "h": "245c05c5"
+    },
+    "Proxy Kernel Catalog (5 Standard Primary Cores & Independent Proxy Full Pack)": {
+      "t": "代理內核目錄（5 大標準主力核 ＋ 獨立代理全內核擴充包）",
+      "h": "cbe7caa6"
+    },
+    "Proxy Kernel Catalog (Primary Kernels Use PassWall Builder; Secondary/Legacy Keep Manual Slots)": {
+      "t": "代理內核目錄（主力內核走 PassWall 建構器；其餘與舊版保留進階槽位）",
+      "h": "ce17755a"
+    },
+    "Proxy Kernels Edition (Tab 02)": {
+      "t": "代理內核版本（02 代理管理）",
+      "h": "782c78e7"
+    },
+    "Proxy Manager": {
+      "t": "代理管理",
+      "h": "665cd290"
+    },
+    "Proxy Password (blank = auto)": {
+      "t": "代理密碼（留空自動產生）",
+      "h": "4113e683"
+    },
+    "Proxy Standard": {
+      "t": "代理標準版",
+      "h": "f2cce924"
+    },
+    "Proxy Standard (5 Modern Primary Cores Only)": {
+      "t": "代理標準版（僅保留 5 大現代主力核）",
+      "h": "c740b761"
+    },
+    "Proxy Standard (5 Modern Primary)": {
+      "t": "代理標準版（5 大現代主力）",
+      "h": "25edfcff"
+    },
+    "Proxy Standard (5 Primary)": {
+      "t": "代理標準版（5 大主力核）",
+      "h": "bec9f204"
+    },
+    "Proxy TLS & Built-in Camouflage": {
+      "t": "代理 TLS 與內建偽裝",
+      "h": "77546d0c"
+    },
+    "Proxy TLS & Camouflage": {
+      "t": "代理 TLS 與偽裝",
+      "h": "ebb33e50"
+    },
+    "Proxy TLS Certificates (Shared certs/ Store)": {
+      "t": "代理 TLS 憑證（共享 certs/ 憑證庫）",
+      "h": "e703b8d3"
+    },
+    "Proxy TLS module loading...": {
+      "t": "代理 TLS 模組載入中...",
+      "h": "04faa4f4"
+    },
+    "Proxy Username (blank = auto)": {
+      "t": "代理使用者名稱（留空自動產生）",
+      "h": "eaa56410"
+    },
+    "Prune Result": {
+      "t": "清理結果",
+      "h": "796dda94"
+    },
+    "Prune Unused": {
+      "t": "清理未使用映像",
+      "h": "bbb8a52b"
+    },
+    "Prune all unused dangling Docker images?": {
+      "t": "確定清理所有未使用的懸空 Docker 映像檔？",
+      "h": "c5ab0d65"
+    },
+    "Prune complete": {
+      "t": "清理完成",
+      "h": "58880e52"
+    },
+    "Public ASN unavailable (offline mode or lookup timed out; unscored)": {
+      "t": "無法取得公開 ASN（離線模式或查詢逾時，暫不計分）",
+      "h": "e6203331"
+    },
+    "Public IP & Live Throughput": {
+      "t": "公網 IP 與即時吞吐量",
+      "h": "10830bdf"
+    },
+    "Pull Image": {
+      "t": "拉取映像",
+      "h": "26cc8f6f"
+    },
+    "Pull Now": {
+      "t": "立即拉取",
+      "h": "f03cd07a"
+    },
+    "Pulling image...": {
+      "t": "正在拉取映像...",
+      "h": "52c32bc7"
+    },
+    "QR / URI": {
+      "t": "QR 碼 / 連結",
+      "h": "575dc451"
+    },
+    "QUIC Max Idle Timeout": {
+      "t": "QUIC 最大閒置逾時",
+      "h": "d47062a6"
+    },
+    "Quick Actions & 3-Block Status": {
+      "t": "快捷操作與三組件狀態",
+      "h": "8b48004a"
+    },
+    "Quick English (en-US)": {
+      "t": "快速切回英文 (en-US)",
+      "h": "c85e40cd"
+    },
+    "Quick English Channel": {
+      "t": "快速英語通道",
+      "h": "6e42ff07"
+    },
+    "Quick Lock to Standard:": {
+      "t": "快速鎖回標準層級：",
+      "h": "f34279ed"
+    },
+    "Quick Pick Instance for Fallback": {
+      "t": "快速挑選回落實例",
+      "h": "61b80ff7"
+    },
+    "Quick Proxy Templates (5 Single-Protocol)": {
+      "t": "快速代理範本（5 項單一協議）",
+      "h": "41c325cc"
+    },
+    "Quick Single-Protocol Templates (5)": {
+      "t": "快速單一協議範本 (5)",
+      "h": "aea7de16"
+    },
+    "Quick Templates (5)": {
+      "t": "快速範本 (5)",
+      "h": "7e4f746d"
+    },
+    "Quota Alert": {
+      "t": "配額警示",
+      "h": "ec074855"
+    },
+    "REALITY Camouflage SNI": {
+      "t": "REALITY 偽裝目標 SNI",
+      "h": "645dfa1d"
+    },
+    "REALITY Handshake Target (host:port)": {
+      "t": "REALITY 握手目標（主機:埠）",
+      "h": "2f3470a9"
+    },
+    "REALITY L4 Raw Passthrough (No X.509 Cert Required)": {
+      "t": "REALITY L4 原始透傳（無需 X.509 憑證）",
+      "h": "3a67895a"
+    },
+    "REALITY Parameters (No X.509 Cert Required)": {
+      "t": "REALITY 參數（無需 X.509 憑證）",
+      "h": "d8641f5a"
+    },
+    "REALITY SNI Target Inspector (TLS 1.3 + H2)": {
+      "t": "REALITY 偽裝目標 SNI 探測器 (TLS 1.3 + H2)",
+      "h": "725e1d66"
+    },
+    "REALITY Short IDs (hex, comma-separated)": {
+      "t": "REALITY Short ID（16 進位，逗號分隔）",
+      "h": "a7af0464"
+    },
+    "REALITY SpiderX Path": {
+      "t": "REALITY SpiderX 路徑",
+      "h": "dfa4e3e3"
+    },
+    "RPRX 6-Dimension Exposure Breakdown (Lower Is Safer)": {
+      "t": "RPRX 6 維度暴露風險拆解（分數越低越安全）",
+      "h": "179abeb5"
+    },
+    "RPRX Exposure Score (Offline Baseline)": {
+      "t": "RPRX 暴露風險評分（離線基線）",
+      "h": "0e939201"
+    },
+    "RPRX Security & BBR": {
+      "t": "RPRX 安全加固與 BBR",
+      "h": "61ad72cd"
+    },
+    "Random High Port (HTTPS enforced)": {
+      "t": "隨機高埠（強制 HTTPS）",
+      "h": "36b20cd3"
+    },
+    "Raw URIs": {
+      "t": "原始連結 (Raw URIs)",
+      "h": "e1a8bc98"
+    },
+    "Reachable Probes": {
+      "t": "可達探測節點",
+      "h": "8603f5ab"
+    },
+    "Read Error": {
+      "t": "讀取錯誤",
+      "h": "a23593af"
+    },
+    "Real-time container stdout/stderr stream (closes automatically when modal closes)": {
+      "t": "即時容器標準輸出／錯誤串流（關閉視窗時自動斷開）",
+      "h": "3b154903"
+    },
+    "Rebind 2FA": {
+      "t": "重新綁定 2FA",
+      "h": "df8e2938"
+    },
+    "Rebinding 2FA requires your current 6-digit code or a recovery code": {
+      "t": "重新綁定 2FA 需要輸入目前 6 位數驗證碼或救援碼",
+      "h": "8395588f"
+    },
+    "Recommendations": {
+      "t": "加固建議",
+      "h": "7e9ff507"
+    },
+    "Reconnect": {
+      "t": "重新連線",
+      "h": "cf289b06"
+    },
+    "Reconnect Stream": {
+      "t": "重新連線串流",
+      "h": "70d1e12a"
+    },
+    "Redacted AI Bundle": {
+      "t": "脫敏 AI 診斷包",
+      "h": "5d809c57"
+    },
+    "Redacted AI Diagnostic Bundle": {
+      "t": "脫敏 AI 診斷資訊包",
+      "h": "8d650b2c"
+    },
+    "Redaction Mode": {
+      "t": "脫敏模式",
+      "h": "9264c5f1"
+    },
+    "Reference docker-compose.yml": {
+      "t": "參考用 docker-compose.yml",
+      "h": "4871de1b"
+    },
+    "Refresh": {
+      "t": "重新拉取",
+      "h": "0815aad4"
+    },
+    "Refresh Catalog": {
+      "t": "重新同步清單",
+      "h": "7760ff83"
+    },
+    "Refresh Graph": {
+      "t": "重新整理拓撲圖",
+      "h": "53f5c950"
+    },
+    "Refresh Tier": {
+      "t": "重新整理權限層級",
+      "h": "dae33cc0"
+    },
+    "Regenerate 8 Recovery Codes": {
+      "t": "重新產生 8 組復原碼",
+      "h": "1162947c"
+    },
+    "Regenerate Codes": {
+      "t": "重新產生復原碼",
+      "h": "5ae3f27d"
+    },
+    "Regenerated 8 recovery codes": {
+      "t": "已重新產生 8 組一次性復原碼",
+      "h": "87a1645a"
+    },
+    "Region Note (optional)": {
+      "t": "區域備註（選填）",
+      "h": "d3e29822"
+    },
+    "Regional Latency Chart (sorted fastest to slowest):": {
+      "t": "各地區延遲圖表（由快至慢排序）：",
+      "h": "0c639d6e"
+    },
+    "Reject Unknown SNI Handshakes": {
+      "t": "拒絕未知 SNI 握手",
+      "h": "46db0cea"
+    },
+    "Relative File Path": {
+      "t": "相對檔案路徑",
+      "h": "a65c9c4c"
+    },
+    "Reload": {
+      "t": "熱重載",
+      "h": "1a43a2ac"
+    },
+    "Reload Custom Locale": {
+      "t": "重新載入自訂語言包",
+      "h": "9833ffcf"
+    },
+    "Reload container immediately after saving": {
+      "t": "儲存後立即重載容器",
+      "h": "5fcd95fb"
+    },
+    "Remote API URL": {
+      "t": "遠端 API 網址",
+      "h": "48802eaa"
+    },
+    "Remote Panel URL (include port, omit /p-xxx)": {
+      "t": "遠端面板網址（含埠號，省略 /p-xxx）",
+      "h": "6c5d3ad7"
+    },
+    "Remote Panel URL (omit /p-xxx)": {
+      "t": "遠端面板網址（免填 /p-xxx）",
+      "h": "6905fe58"
+    },
+    "Remote Root API Key (blank keeps existing on edit)": {
+      "t": "遠端 Root API Key（編輯時留空維持不變）",
+      "h": "63cda2eb"
+    },
+    "Remove": {
+      "t": "移除",
+      "h": "21a5901d"
+    },
+    "Remove Wallpaper": {
+      "t": "移除背景圖片",
+      "h": "de626eef"
+    },
+    "Remove this certificate record from the cert store?": {
+      "t": "確定要從憑證庫移除此憑證紀錄？",
+      "h": "00711700"
+    },
+    "Removed": {
+      "t": "已移除",
+      "h": "70a26e7b"
+    },
+    "Repo ↗": {
+      "t": "專案倉庫 ↗",
+      "h": "f15703a4"
+    },
+    "Repository": {
+      "t": "映像倉庫",
+      "h": "e763c8b5"
+    },
+    "Required Before Enabling Sources": {
+      "t": "啟用外部下載源前必須確認",
+      "h": "a5057be3"
+    },
+    "Required:": {
+      "t": "必須確認：",
+      "h": "6504f60e"
+    },
+    "Rescan Folder": {
+      "t": "重新掃描資料夾",
+      "h": "a9415b2f"
+    },
+    "Rescue, Doctor & Spec": {
+      "t": "災難救援、體檢與宣告式設定",
+      "h": "c7452750"
+    },
+    "Reset": {
+      "t": "重設",
+      "h": "0ac8a560"
+    },
+    "Reset Cycle": {
+      "t": "重置週期",
+      "h": "f1f4f3fe"
+    },
+    "Reset Day (1-28)": {
+      "t": "重置日 (1-28)",
+      "h": "6735c83d"
+    },
+    "Reset Default": {
+      "t": "重設為預設",
+      "h": "782fae1d"
+    },
+    "Reset config files to module defaults (an automatic snapshot is taken first)?": {
+      "t": "確定將設定檔重置為模組預設值？（系統將先自動建立快照。）",
+      "h": "baf1e115"
+    },
+    "Reset this identity's monthly counters (previous totals will be archived)?": {
+      "t": "確定重置此身分的本月流量統計？（先前累計將歸檔保留。）",
+      "h": "a15e403f"
+    },
+    "Reset to Default (en-US) & Standard Menu": {
+      "t": "切回預設語言 (en-US) 並返回標準選單",
+      "h": "07716c9b"
+    },
+    "Reset to System": {
+      "t": "恢復系統預設",
+      "h": "f465b312"
+    },
+    "Reset to default config": {
+      "t": "還原為預設設定",
+      "h": "8c57deb2"
+    },
+    "Reset to default language: English (en-US)": {
+      "t": "已重設為預設語言：English (en-US)",
+      "h": "21cbc19d"
+    },
+    "Resolve Cert": {
+      "t": "測試憑證比對",
+      "h": "d7faf5d7"
+    },
+    "Restart": {
+      "t": "重啟",
+      "h": "2f44ed8c"
+    },
+    "Restart All": {
+      "t": "全部重啟",
+      "h": "8c6dba3f"
+    },
+    "Restart all enabled container instances on the active VPS?": {
+      "t": "確定要重新啟動目前 VPS 上所有已啟用的容器實例？",
+      "h": "94e97003"
+    },
+    "Restore Managed": {
+      "t": "還原回託管模式",
+      "h": "cf6008b0"
+    },
+    "Retry": {
+      "t": "重試",
+      "h": "8036af59"
+    },
+    "Reuse Cert Center Host (blank = auto / self-signed)": {
+      "t": "複用憑證中心域名憑證（留空自動／自簽）",
+      "h": "d273e9f5"
+    },
+    "Reverse Control Scope": {
+      "t": "反向控制權限範圍",
+      "h": "98782054"
+    },
+    "Review Disclaimer": {
+      "t": "檢視並同意免責聲明",
+      "h": "21321424"
+    },
+    "Revoke": {
+      "t": "撤銷",
+      "h": "2219c453"
+    },
+    "Revoke & Disable All": {
+      "t": "撤銷同意並停用全部來源",
+      "h": "efb1264e"
+    },
+    "Revoke third-party disclaimer and automatically disable all external app store sources?": {
+      "t": "確定撤銷第三方免責聲明並自動停用所有外部應用商店來源？",
+      "h": "05803d25"
+    },
+    "Revoke this scoped token immediately?": {
+      "t": "確定要立即撤銷此受限權杖？",
+      "h": "0003a801"
+    },
+    "Revoked": {
+      "t": "已撤銷",
+      "h": "e58fe295"
+    },
+    "Rewrite Host Header on Proxy Masquerade": {
+      "t": "反代偽裝時重寫 Host 標頭",
+      "h": "577a4c79"
+    },
+    "Role": {
+      "t": "角色",
+      "h": "902b7e39"
+    },
+    "Rollback": {
+      "t": "回滾",
+      "h": "769c309d"
+    },
+    "Rolled back to snapshot": {
+      "t": "已回滾至指定快照",
+      "h": "7a25cb79"
+    },
+    "Root API Key (Shown Once)": {
+      "t": "Root API Key（僅顯示一次）",
+      "h": "ab38bae7"
+    },
+    "Root Path / Decoy Response (decoy_mode)": {
+      "t": "根路徑偽裝回應 (decoy_mode)",
+      "h": "bad76439"
+    },
+    "Root Proxy (/ directly to first runtime)": {
+      "t": "根路徑直連（/ 直接反代至首個執行環境）",
+      "h": "ae676d1e"
+    },
+    "Rotate & Reveal Once": {
+      "t": "輪換並顯示一次",
+      "h": "d8af6702"
+    },
+    "Rotate & Reveal Root API Key (Once)": {
+      "t": "輪換並顯示 Root API Key（僅此一次）",
+      "h": "e11cf918"
+    },
+    "Rotate Sub Token": {
+      "t": "輪換訂閱 Token",
+      "h": "37671841"
+    },
+    "Route rule not found": {
+      "t": "找不到路由規則",
+      "h": "d4538ed1"
+    },
+    "Routing & Egress ACL": {
+      "t": "路由與防回國存取規則",
+      "h": "a0b5bd2e"
+    },
+    "Rule Name": {
+      "t": "規則名稱",
+      "h": "3026a1e2"
+    },
+    "Rule deleted": {
+      "t": "已刪除路由規則",
+      "h": "2baf129e"
+    },
+    "Run": {
+      "t": "執行",
+      "h": "8d57e66a"
+    },
+    "Run Aggregate & Preview first.": {
+      "t": "請先執行彙整與預覽。",
+      "h": "dbf3b461"
+    },
+    "Run Cloudflare international speedtest? Free endpoints have bandwidth ceilings and consume ~90MB+ of VPS data.": {
+      "t": "確定執行 Cloudflare 國際測速？免費端點具頻寬上限，且約消耗 90MB 以上 VPS 流量。",
+      "h": "cbd1b8bc"
+    },
+    "Run Global Probe": {
+      "t": "執行全球探測",
+      "h": "2c6cb9ef"
+    },
+    "Run Ookla international speedtest? This consumes significant VPS data.": {
+      "t": "確定執行 Ookla 國際測速？此操作將消耗大量 VPS 流量。",
+      "h": "ba6113af"
+    },
+    "Run Overview (~12-25s)": {
+      "t": "執行一鍵總覽（約 12–25 秒）",
+      "h": "a465f05c"
+    },
+    "Run Safe Auto-Fix": {
+      "t": "執行安全自動修復",
+      "h": "2e23c288"
+    },
+    "Run Selected Checks": {
+      "t": "執行所選檢測",
+      "h": "e3a0f53c"
+    },
+    "Run at least one command first, or use Copy AI Kickoff Prompt.": {
+      "t": "請先執行至少一條指令，或使用「複製 AI 啟動提示詞」。",
+      "h": "0232a54d"
+    },
+    "Running": {
+      "t": "運作中",
+      "h": "452925ec"
+    },
+    "Running containerized build...": {
+      "t": "正在容器中執行建置...",
+      "h": "e00071e9"
+    },
+    "Running diagnostic...": {
+      "t": "正在執行診斷...",
+      "h": "884cab97"
+    },
+    "Runs 3 safe checks sequentially:": {
+      "t": "依序執行 3 項安全檢查：",
+      "h": "3bf1d756"
+    },
+    "Runtimes": {
+      "t": "程式執行環境",
+      "h": "8ee606a8"
+    },
+    "SNI / Cert Domain": {
+      "t": "SNI / 憑證網域",
+      "h": "69814168"
+    },
+    "SNI Rule": {
+      "t": "SNI 規則",
+      "h": "d4dd6f63"
+    },
+    "SSH CLI Language (cli_language)": {
+      "t": "SSH 終端語言 (cli_language)",
+      "h": "fe6b42d9"
+    },
+    "SSH Rescue: um-ui -> [30] -> [5] or umbramux sys setting theme reset": {
+      "t": "顯卡崩潰救援：um-ui → [30] → [5] 或 umbramux sys setting theme reset",
+      "h": "f528171c"
+    },
+    "Safe UI mode (?safe_ui=1): GPU effects & custom theme bypassed.": {
+      "t": "安全介面模式 (?safe_ui=1)：已略過 GPU 特效與自訂主題。",
+      "h": "94ddf2bc"
+    },
+    "Salamander Obfs Password (optional)": {
+      "t": "Salamander 混淆密碼（選填）",
+      "h": "5a93f08d"
+    },
+    "Salamander Password (blank = auto)": {
+      "t": "Salamander 混淆密碼（留空自動產生）",
+      "h": "c940e6bd"
+    },
+    "Sandbox Name (blank = auto)": {
+      "t": "沙盒名稱（留空自動產生）",
+      "h": "7bf5c866"
+    },
+    "Save": {
+      "t": "儲存",
+      "h": "4d2d5d68"
+    },
+    "Save & Update Config": {
+      "t": "儲存並更新設定",
+      "h": "09a062b7"
+    },
+    "Save & Verify Connection": {
+      "t": "儲存並驗證連線",
+      "h": "506f01d1"
+    },
+    "Save (Auto Snapshot)": {
+      "t": "儲存（自動快照）",
+      "h": "8b718a7c"
+    },
+    "Save .env": {
+      "t": "儲存 .env",
+      "h": "246035e5"
+    },
+    "Save Appearance": {
+      "t": "儲存外觀設定",
+      "h": "6c44235a"
+    },
+    "Save Binding": {
+      "t": "儲存綁定",
+      "h": "a8a930a9"
+    },
+    "Save Changes": {
+      "t": "儲存變更",
+      "h": "174a0119"
+    },
+    "Save Edition & Mirror": {
+      "t": "儲存規格與映像鏡像",
+      "h": "300df1db"
+    },
+    "Save Expert Settings": {
+      "t": "儲存專家設定",
+      "h": "7cfcf335"
+    },
+    "Save File": {
+      "t": "儲存檔案",
+      "h": "662c310e"
+    },
+    "Save Panel Config (restart umbramux-portd / umbramux-core if listener changes)": {
+      "t": "儲存面板設定（若變更監聽埠請重啟 umbramux-portd / umbramux-core）",
+      "h": "820c498d"
+    },
+    "Save Policy": {
+      "t": "儲存策略",
+      "h": "12ed5962"
+    },
+    "Save Port Policy": {
+      "t": "儲存端口策略",
+      "h": "ab935033"
+    },
+    "Save Stealth & Anti-Leak Policy": {
+      "t": "儲存隱蔽路徑與防洩漏策略",
+      "h": "2b399665"
+    },
+    "Save these 8 one-time recovery codes now. They are shown only once (each code works once).": {
+      "t": "請立即妥善保存這 8 組一次性復原碼，關閉視窗後將不再顯示（每組限用一次）。",
+      "h": "af2ee2fe"
+    },
+    "Saved .env variables": {
+      "t": "已儲存 .env 環境變數",
+      "h": "2e7047bc"
+    },
+    "Saved Presets:": {
+      "t": "已存指令預設：",
+      "h": "8700fc4e"
+    },
+    "Saved and created pre-edit snapshot": {
+      "t": "已儲存並自動建立修改前快照",
+      "h": "a7646745"
+    },
+    "Saved edition and image registry mirror settings": {
+      "t": "已儲存版本規格與映像鏡像設定",
+      "h": "da3e2e95"
+    },
+    "Saved independent Proxy / App edition and image mirror settings": {
+      "t": "已儲存獨立的代理／應用版本規模與鏡像站設定",
+      "h": "4eabdf5e"
+    },
+    "Scan Compose Security": {
+      "t": "執行 Compose 安全掃描",
+      "h": "214a9b4a"
+    },
+    "Scan Result:": {
+      "t": "掃描結果：",
+      "h": "ee8271e1"
+    },
+    "Scope": {
+      "t": "範圍",
+      "h": "63e6658b"
+    },
+    "Scoped Tokens": {
+      "t": "受限權杖",
+      "h": "33f3af5d"
+    },
+    "Scoped or Root API Token": {
+      "t": "受限權杖或 Root API Key",
+      "h": "bd3d643f"
+    },
+    "Scoped token revoked": {
+      "t": "受限權杖已撤銷",
+      "h": "fd8c8b6a"
+    },
+    "Scoring methodology inspired by RPRX & the XTLS community.": {
+      "t": "評分方法論靈感源自 RPRX 與 XTLS 社群。",
+      "h": "ed30f3b5"
+    },
+    "Search": {
+      "t": "搜尋",
+      "h": "c646a2c9"
+    },
+    "Search apps by name or keyword...": {
+      "t": "依名稱或關鍵字搜尋應用...",
+      "h": "86fdd893"
+    },
+    "Search name, email, ext ID, tag...": {
+      "t": "搜尋名稱、Email、外部 ID、標籤...",
+      "h": "d457bc4e"
+    },
+    "Secondary & Legacy": {
+      "t": "備用與舊版內核",
+      "h": "6c9de806"
+    },
+    "Section": {
+      "t": "區段",
+      "h": "2d877b6c"
+    },
+    "Security & Live Audit": {
+      "t": "安全與即時審計",
+      "h": "af822de6"
+    },
+    "Security Audit & BBR": {
+      "t": "安全評分與 BBR",
+      "h": "367bc8f4"
+    },
+    "Security Mode": {
+      "t": "安全模式",
+      "h": "4da2adde"
+    },
+    "Security Note:": {
+      "t": "安全提示：",
+      "h": "d70ed199"
+    },
+    "Security, TLS & Camouflage": {
+      "t": "安全、TLS 與偽裝設定",
+      "h": "ef8dd94e"
+    },
+    "Select 3rd-Party Essentials": {
+      "t": "勾選第三方必備擴展",
+      "h": "8015c1b8"
+    },
+    "Select Download Sources to Activate Third-Party Store": {
+      "t": "請先選擇下載源以啟用第三方應用商店",
+      "h": "acb95152"
+    },
+    "Select Missing Standard": {
+      "t": "勾選缺少的標準版元件",
+      "h": "8136f53e"
+    },
+    "Select Overwrite Actions": {
+      "t": "選擇覆寫處理方式",
+      "h": "0d0e1577"
+    },
+    "Select Primary Proxy Kernel": {
+      "t": "1. 選擇主力代理內核",
+      "h": "5b05cf14"
+    },
+    "Select Protocol & Endpoint": {
+      "t": "2. 選擇協議與連線端點",
+      "h": "8a28a8ea"
+    },
+    "Select a PNG, JPEG, or WebP image first": {
+      "t": "請先選擇 PNG、JPEG 或 WebP 圖片",
+      "h": "2b0c1a67"
+    },
+    "Select a local certificate first.": {
+      "t": "請先選擇一張本機憑證。",
+      "h": "bc8ea4d2"
+    },
+    "Select a module and enter a custom Docker image ref or HTTPS URL": {
+      "t": "請選擇模組並輸入自訂 Docker 映像位址或 HTTPS 網址",
+      "h": "4123ac68"
+    },
+    "Select at least one module to pull": {
+      "t": "請至少勾選一個要拉取的模組",
+      "h": "93d2059d"
+    },
+    "Select at least one overwrite option, or go back to change port/SNI": {
+      "t": "請至少勾選一項覆寫選項，或返回修改埠/SNI",
+      "h": "24cc7e70"
+    },
+    "Select at least one puzzle piece above": {
+      "t": "請先於上方挑選至少一項元件",
+      "h": "c2e9dbca"
+    },
+    "Select your preferred sign-in language and monochrome theme.": {
+      "t": "選擇登入介面的顯示語言與黑白外觀。",
+      "h": "90b81bcb"
+    },
+    "Selected fallback mode requires a target address or instance ID": {
+      "t": "所選回落模式需要填寫目標位址或實例 ID",
+      "h": "fbd41b56"
+    },
+    "Self-Signed": {
+      "t": "自簽憑證",
+      "h": "3184853a"
+    },
+    "Send": {
+      "t": "傳送",
+      "h": "f28e14cf"
+    },
+    "Server": {
+      "t": "伺服器",
+      "h": "6d7302f2"
+    },
+    "Server Domain or IP (blank = auto)": {
+      "t": "伺服器域名或 IP（留空自動偵測）",
+      "h": "ff3d995f"
+    },
+    "Server Domain or Public IP (blank = auto)": {
+      "t": "伺服器域名或公網 IP（留空自動偵測）",
+      "h": "809214c0"
+    },
+    "Server removed": {
+      "t": "已移除遠端伺服器",
+      "h": "e17f9e82"
+    },
+    "Server-Side Return-to-CN & Private Traffic Blocking": {
+      "t": "伺服器端回國與內網流量阻斷",
+      "h": "8111e373"
+    },
+    "Session Expired or Unauthorized": {
+      "t": "登入階段已過期或未授權",
+      "h": "ed02f4c7"
+    },
+    "Shadowrocket": {
+      "t": "Shadowrocket",
+      "h": "cec7b2c9"
+    },
+    "Shared with VVT fallback & NaiveProxy file_server camouflage": {
+      "t": "與 VVT 回落及 NaiveProxy file_server 偽裝共享",
+      "h": "52d8ef2d"
+    },
+    "Shell Command (Bash-first; Enter executes)": {
+      "t": "Shell 指令（優先 Bash，按 Enter 執行）",
+      "h": "bcb1115f"
+    },
+    "Shell: Auto (bash/sh)": {
+      "t": "Shell：自動 (bash/sh)",
+      "h": "90d71e83"
+    },
+    "Shell: bash": {
+      "t": "Shell：bash",
+      "h": "c7623545"
+    },
+    "Shell: sh": {
+      "t": "Shell：sh",
+      "h": "650b3838"
+    },
+    "Short note about this external source": {
+      "t": "簡短備註此外部來源用途",
+      "h": "a25e853a"
+    },
+    "Show": {
+      "t": "顯示",
+      "h": "29742e5c"
+    },
+    "Show Advanced Settings": {
+      "t": "展開進階設定",
+      "h": "029171df"
+    },
+    "Show Raw JSON": {
+      "t": "顯示原始 JSON",
+      "h": "b339a178"
+    },
+    "Shows only active, listening, or policy-configured ports. Click any port card to enter Layer 2's left-to-right connected mind-map.": {
+      "t": "僅顯示運作中、監聽中或已設定策略的端口；點擊任一端口卡即可進入第二層左右連線拓撲圖。",
+      "h": "5bd9407f"
+    },
+    "Sign In": {
+      "t": "登入",
+      "h": "749b9803"
+    },
+    "Sign Out": {
+      "t": "登出",
+      "h": "28c4a4d0"
+    },
+    "Signatures": {
+      "t": "特徵標籤",
+      "h": "30f3a55a"
+    },
+    "Silent drop (drop)": {
+      "t": "靜默丟棄 (drop)",
+      "h": "02d7cafb"
+    },
+    "Sing-box JSON": {
+      "t": "Sing-box JSON",
+      "h": "847c7b0c"
+    },
+    "Single-Thread Down": {
+      "t": "單執行緒下載",
+      "h": "353e5488"
+    },
+    "Single-Thread Up": {
+      "t": "單執行緒上傳",
+      "h": "03040621"
+    },
+    "Size": {
+      "t": "大小",
+      "h": "a6478e7c"
+    },
+    "Snapshot ID": {
+      "t": "快照編號",
+      "h": "d6224efa"
+    },
+    "Snapshot created": {
+      "t": "已建立快照",
+      "h": "9ef49de1"
+    },
+    "Snapshot note (e.g. pre-edit backup)": {
+      "t": "快照備註（如編輯前備份）",
+      "h": "6710e472"
+    },
+    "Snapshots & Rollback": {
+      "t": "快照與回滾",
+      "h": "bfb8d93c"
+    },
+    "Solid": {
+      "t": "純色",
+      "h": "56fbec94"
+    },
+    "Source ID": {
+      "t": "來源代號 (ID)",
+      "h": "e492eb35"
+    },
+    "Source ID and HTTPS URL are required": {
+      "t": "必須填寫來源代號 (ID) 與 HTTPS 網址",
+      "h": "7c546d43"
+    },
+    "Source Kernel": {
+      "t": "來源內核",
+      "h": "a3d651bd"
+    },
+    "Stack Name (blank = auto)": {
+      "t": "堆疊名稱（留空自動產生）",
+      "h": "d456c881"
+    },
+    "Stage 1/1: Initializing probe request...": {
+      "t": "階段 1/1：正在初始化探測請求...",
+      "h": "78ecd758"
+    },
+    "Standalone (standalone)": {
+      "t": "單機獨立 (standalone)",
+      "h": "c02c127c"
+    },
+    "Standalone Window": {
+      "t": "獨立視窗",
+      "h": "9a43330e"
+    },
+    "Standard": {
+      "t": "標準版",
+      "h": "0016ab68"
+    },
+    "Standard 404 Response (404)": {
+      "t": "標準 404 回應 (404)",
+      "h": "a516fc6c"
+    },
+    "Standard Edition": {
+      "t": "標準版",
+      "h": "de7885fa"
+    },
+    "Standard Edition (Lean Baseline, all modules ≤ 240MB)": {
+      "t": "標準版（輕量基線，所有單模組 ≤ 240MB）",
+      "h": "8d0f3776"
+    },
+    "Standard Only": {
+      "t": "僅顯示標準版",
+      "h": "a08e38ea"
+    },
+    "Start": {
+      "t": "啟動",
+      "h": "0ae8097f"
+    },
+    "Start Compose stack immediately on umbramux-net": {
+      "t": "於 umbramux-net 立即啟動 Compose 堆疊",
+      "h": "88fe24f1"
+    },
+    "Start Port": {
+      "t": "起始埠",
+      "h": "6f538c9e"
+    },
+    "Start Stack": {
+      "t": "啟動堆疊",
+      "h": "47083b07"
+    },
+    "Start container immediately after deployment": {
+      "t": "部署完成後立即啟動容器",
+      "h": "fd02757f"
+    },
+    "State": {
+      "t": "狀態",
+      "h": "1deca496"
+    },
+    "Static Camouflage Site Templates (/srv/webroot)": {
+      "t": "靜態偽裝站範本庫 (/srv/webroot)",
+      "h": "f8806cdb"
+    },
+    "Static English Decoy Page (html)": {
+      "t": "純英文靜態偽裝頁 (html)",
+      "h": "4d41b816"
+    },
+    "Static Security Audit:": {
+      "t": "靜態安全審計：",
+      "h": "74c4aece"
+    },
+    "Status": {
+      "t": "狀態",
+      "h": "005ef20f"
+    },
+    "Stealth Paths, Anti-Leak Controls & Isolated Credentials": {
+      "t": "二級隱蔽路徑、防洩漏策略與隔離憑證",
+      "h": "952eb609"
+    },
+    "Stealth path and anti-leak policy updated": {
+      "t": "已更新隱蔽路徑與防洩漏策略",
+      "h": "647e7ebb"
+    },
+    "Step 1: Verify Current Administrator Password": {
+      "t": "步驟 1：驗證目前管理員密碼",
+      "h": "63da650c"
+    },
+    "Step 2: Scan the QR code with your authenticator app (or enter the Base32 secret manually), then enter the 6-digit code below.": {
+      "t": "步驟 2：以驗證器 App 掃描 QR Code（或手動輸入 Base32 密鑰），再輸入下方 6 位數驗證碼。",
+      "h": "2f1cc740"
+    },
+    "Stop": {
+      "t": "停止",
+      "h": "4b7f7705"
+    },
+    "Stop Stack": {
+      "t": "停止堆疊",
+      "h": "3fa2d531"
+    },
+    "Strict Mode Override:": {
+      "t": "嚴格模式覆寫：",
+      "h": "0d07804d"
+    },
+    "Strict Scan Blocked": {
+      "t": "嚴格掃描攔截",
+      "h": "cf424e19"
+    },
+    "Strict Security Scan Mode": {
+      "t": "嚴格安全掃描模式",
+      "h": "2162de9e"
+    },
+    "Strict Validate": {
+      "t": "嚴格語法校驗",
+      "h": "7f6b46fa"
+    },
+    "Strict scan mode requires explicit critical-risk override confirmation": {
+      "t": "嚴格掃描模式下，必須勾選明確覆寫確認才可部署嚴重風險範本",
+      "h": "343abc82"
+    },
+    "Strict security scan mode enabled": {
+      "t": "已啟用嚴格安全掃描模式",
+      "h": "0bc806d7"
+    },
+    "Strict security scan mode set to advisory": {
+      "t": "嚴格安全掃描模式已改為僅提醒",
+      "h": "c3a3732a"
+    },
+    "Strictly isolated from the Root API Key; rotating it does not affect panel login or API access.": {
+      "t": "與 Root API Key 嚴格隔離；輪換此 Token 不會影響面板登入或 API 權限。",
+      "h": "23350c53"
+    },
+    "Subscription Token (sub_token)": {
+      "t": "獨立訂閱權杖 (sub_token)",
+      "h": "b1a06cea"
+    },
+    "Subscription token rotated": {
+      "t": "已輪換訂閱 Token",
+      "h": "bae3c934"
+    },
+    "Summary": {
+      "t": "摘要",
+      "h": "414eb5b3"
+    },
+    "Summary of 3 safe diagnostic checks; full JSON payload is available below.": {
+      "t": "3 項安全體檢結果摘要；完整原始 JSON 可於下方展開。",
+      "h": "0495f49c"
+    },
+    "Suspicious Hits": {
+      "t": "可疑命中次數",
+      "h": "bc21f68c"
+    },
+    "Suspicious Source IP": {
+      "t": "可疑來源 IP",
+      "h": "1ebbd1a8"
+    },
+    "Switch": {
+      "t": "切換",
+      "h": "d9f3d991"
+    },
+    "Switch App & Runtime Edition back to Standard? Existing running containers are not deleted.": {
+      "t": "確定將應用與執行環境切回標準版？現有運行中的容器不會被刪除。",
+      "h": "4ce43d62"
+    },
+    "Switch Back to Proxy Standard": {
+      "t": "切回代理標準版",
+      "h": "5046a5a2"
+    },
+    "Switch Now": {
+      "t": "立即切換",
+      "h": "82cfc64d"
+    },
+    "Switch VPS": {
+      "t": "切換 VPS",
+      "h": "0ddb689a"
+    },
+    "Switch Web UI immediately to default en-US if a language is unreadable.": {
+      "t": "若切換後介面難以辨識，可一鍵切回預設英文。",
+      "h": "2b08e8d6"
+    },
+    "Switch to Full Custom Mode": {
+      "t": "切換至全自訂模式",
+      "h": "de2db0bd"
+    },
+    "Switch to Local VPS": {
+      "t": "切換回本機 VPS",
+      "h": "a841aa8a"
+    },
+    "Switched App & Runtime Edition to Standard": {
+      "t": "已將應用與執行環境切回標準版",
+      "h": "759a6f4d"
+    },
+    "Switched Web UI to English (en-US)": {
+      "t": "已將 Web UI 切換為英文 (en-US)",
+      "h": "457b86d8"
+    },
+    "Switched to Proxy Standard Edition": {
+      "t": "已切換為代理標準版",
+      "h": "7eb58ea0"
+    },
+    "Syncing external store sources...": {
+      "t": "正在同步外部商店來源...",
+      "h": "197b5f8c"
+    },
+    "System": {
+      "t": "跟隨系統",
+      "h": "8f3184bc"
+    },
+    "System Config Doctor": {
+      "t": "系統設定健康診斷 (Config Doctor)",
+      "h": "9f84c4c9"
+    },
+    "System Default (Follow OS)": {
+      "t": "跟隨系統（預設）",
+      "h": "366f5c55"
+    },
+    "System en-US reference template written to custom.json": {
+      "t": "已將系統英文參考範本寫入 custom.json",
+      "h": "e18a7ae8"
+    },
+    "TCP BBR + fq tuning applied": {
+      "t": "已套用 TCP BBR + fq 網路調優",
+      "h": "d313dc04"
+    },
+    "TCP BBR Congestion Control": {
+      "t": "TCP BBR 壅塞控制",
+      "h": "1a1f775c"
+    },
+    "TCPing 443 (Port Reachability)": {
+      "t": "TCPing 443（端口可達性）",
+      "h": "b6449fc8"
+    },
+    "TLS & Fallback": {
+      "t": "TLS 與回落",
+      "h": "e5de31ee"
+    },
+    "TLS / Security": {
+      "t": "TLS / 安全",
+      "h": "adec5f67"
+    },
+    "TLS Cert": {
+      "t": "TLS 憑證",
+      "h": "ca6da418"
+    },
+    "TLS Cert Domain (blank = match SNI)": {
+      "t": "TLS 憑證域名（留空比對 SNI）",
+      "h": "3c5fe7c3"
+    },
+    "TLS Cert Domain (blank = same as domain above)": {
+      "t": "TLS 憑證域名（留空同上方域名）",
+      "h": "91f13d1f"
+    },
+    "TLS Certificate Domain (from certs/)": {
+      "t": "TLS 憑證網域（來自 certs/）",
+      "h": "3b293110"
+    },
+    "TLS Domain / SNI Hostname": {
+      "t": "TLS 域名 / SNI 主機名",
+      "h": "6ab15678"
+    },
+    "TLS SNI Domain": {
+      "t": "TLS SNI 域名",
+      "h": "07ce6446"
+    },
+    "TLS SNI Hostname": {
+      "t": "TLS SNI 主機名",
+      "h": "b3f27ac7"
+    },
+    "TLS certificate actions available via Tab 04.": {
+      "t": "TLS 憑證操作請前往 04 埠路由分頁。",
+      "h": "ab52f0ec"
+    },
+    "Tag": {
+      "t": "標籤 (Tag)",
+      "h": "f8835433"
+    },
+    "Tags": {
+      "t": "標籤",
+      "h": "76bda0c0"
+    },
+    "Tags (comma-separated)": {
+      "t": "標籤（逗號分隔）",
+      "h": "69a6be10"
+    },
+    "Target Address (e.g. my-app:8080 or https://example.org)": {
+      "t": "目標位址（例如 my-app:8080 或 https://example.org）",
+      "h": "d20de6c1"
+    },
+    "Target Address (e.g. my-app:8080)": {
+      "t": "目標位址（例如 my-app:8080）",
+      "h": "4f254307"
+    },
+    "Target Address (e.g. vvr-xray-xx or my-app:8080)": {
+      "t": "目標位址（例如 vvr-xray-xx 或 my-app:8080）",
+      "h": "cc6f691c"
+    },
+    "Target Address:": {
+      "t": "目標位址：",
+      "h": "1c648c56"
+    },
+    "Target Host / Group": {
+      "t": "目標主機 / 群組",
+      "h": "82429e30"
+    },
+    "Target Kernel": {
+      "t": "目標內核",
+      "h": "373c7b2d"
+    },
+    "Target Module": {
+      "t": "目標模組",
+      "h": "6770cef0"
+    },
+    "Target Port": {
+      "t": "目標埠",
+      "h": "3b661243"
+    },
+    "Target Selector": {
+      "t": "目標選擇器",
+      "h": "ba04b7ad"
+    },
+    "Target Selector (all, tag:name, or comma IDs)": {
+      "t": "目標選擇器（all、tag:名稱 或逗號分隔 ID）",
+      "h": "c88d31ec"
+    },
+    "Target Type": {
+      "t": "目標類型",
+      "h": "9667a3b0"
+    },
+    "Template / Inactive": {
+      "t": "範本 / 未啟用",
+      "h": "574973c3"
+    },
+    "Test multi-domain / wildcard cert resolution (e.g. api.v2.example.com)": {
+      "t": "測試多網域 / 萬用字元憑證解析（例如 api.v2.example.com）",
+      "h": "145b8a52"
+    },
+    "Text Contrast": {
+      "t": "文字對比",
+      "h": "085ee658"
+    },
+    "Theme": {
+      "t": "外觀",
+      "h": "4eaf7c92"
+    },
+    "Third-Party App Store Security & Liability Notice": {
+      "t": "第三方應用商店安全與免責聲明",
+      "h": "3ca5931c"
+    },
+    "Third-Party App Store Sources & Safety Policy": {
+      "t": "第三方應用商店來源與安全策略",
+      "h": "97d7fc31"
+    },
+    "Third-Party Store": {
+      "t": "第三方商店",
+      "h": "c7a987ba"
+    },
+    "Third-party disclaimer accepted": {
+      "t": "已同意第三方安全免責聲明",
+      "h": "2a677c2b"
+    },
+    "This port serves the Umbramux control deck and API directly. To change port mode, 443 sync, or stealth paths, go to Tab 06 Settings.": {
+      "t": "此端口直接提供 Umbramux 控制面板與 API 服務；若要變更端口模式、443 共用或隱蔽路徑，請前往分頁 06 設定。",
+      "h": "5dfb2beb"
+    },
+    "Title": {
+      "t": "標題",
+      "h": "24d471a9"
+    },
+    "Token Label": {
+      "t": "權杖標籤",
+      "h": "9954537c"
+    },
+    "Too many attempts or setup expired; generate a fresh QR code": {
+      "t": "嘗試次數過多或設定已過期，請重新產生 QR 碼",
+      "h": "4206a604"
+    },
+    "Total Cached Images": {
+      "t": "已快取映像總數",
+      "h": "7f2ab48d"
+    },
+    "Traffic Behavior": {
+      "t": "流量行為",
+      "h": "ba2e1e44"
+    },
+    "Transactional Apply": {
+      "t": "交易式套用",
+      "h": "7ec79a52"
+    },
+    "Transport & Network": {
+      "t": "傳輸層與網路設定",
+      "h": "dac4f0f6"
+    },
+    "Transport / Fingerprint": {
+      "t": "傳輸層 / 指紋",
+      "h": "ec789a6f"
+    },
+    "Transport Network": {
+      "t": "傳輸網路協議",
+      "h": "4dc24bb4"
+    },
+    "Trigger status and remediation advice for each check": {
+      "t": "各項檢測觸發狀態與加固建議",
+      "h": "76f12caf"
+    },
+    "Two-Factor Auth 2FA (TOTP)": {
+      "t": "兩步驟驗證 2FA (TOTP)",
+      "h": "b77e159c"
+    },
+    "Two-Factor Authentication (2FA)": {
+      "t": "兩步驟驗證 (2FA)",
+      "h": "9fea67c7"
+    },
+    "Type command or click a Pre-fill preset above, then press Enter...": {
+      "t": "輸入指令或點擊上方預設指令，然後按 Enter...",
+      "h": "5466d0a1"
+    },
+    "UDP (Hysteria 2)": {
+      "t": "UDP (Hysteria 2)",
+      "h": "442cd04e"
+    },
+    "UDP Hop End Port": {
+      "t": "UDP 跳躍結束埠",
+      "h": "e8fb6b0d"
+    },
+    "UDP Hop Start Port": {
+      "t": "UDP 跳躍起始埠",
+      "h": "5829ce0a"
+    },
+    "UDP Port Hopping (Kernel NAT)": {
+      "t": "UDP 端口跳躍（Linux 內核 NAT）",
+      "h": "253a9085"
+    },
+    "UNLOCKED": {
+      "t": "已解鎖",
+      "h": "83f3021c"
+    },
+    "Umbramux Control Console": {
+      "t": "Umbramux 控制主控台",
+      "h": "e7158fa4"
+    },
+    "Umbramux Manifest (umbramux-v1)": {
+      "t": "Umbramux 清單 (umbramux-v1)",
+      "h": "30a0ca0d"
+    },
+    "Umbramux Version": {
+      "t": "Umbramux 版本",
+      "h": "34353e2c"
+    },
+    "Unbound": {
+      "t": "未綁定",
+      "h": "fc0b173a"
+    },
+    "Unified Cache": {
+      "t": "統一快取總覽",
+      "h": "823d73eb"
+    },
+    "Unified hub for built-in starter templates, guarded third-party app stores, custom stack composer with kernel supplement, and download mirror settings.": {
+      "t": "整合內建精選範本、安全把關的第三方商店、強化版自訂選擇單與補全內核、以及映像加速與來源設定。",
+      "h": "4f1a23ec"
+    },
+    "Uninstall": {
+      "t": "卸載",
+      "h": "83e71839"
+    },
+    "Unique Suspect IPs": {
+      "t": "獨立可疑 IP 數",
+      "h": "aecf4859"
+    },
+    "Unix socket fallback (unix_socket)": {
+      "t": "Unix Socket 回落 (unix_socket)",
+      "h": "76a33eeb"
+    },
+    "Unlock": {
+      "t": "解鎖",
+      "h": "9c799975"
+    },
+    "Unlock & Delete": {
+      "t": "解鎖並刪除",
+      "h": "03217306"
+    },
+    "Unlock / Lock Higher Privilege Commands (Server SSH / 9-Section Menu)": {
+      "t": "解鎖 / 鎖定高權限指令（伺服器 SSH / 9 區選單）",
+      "h": "47efa3ea"
+    },
+    "Unlock App & Runtime Full Edition (independent from Tab 02 Proxy Edition)? Images remain lazy-pulled on demand.": {
+      "t": "確定解鎖應用與執行環境完整版（獨立於 02 代理分頁）？映像檔仍維持按需拉取。",
+      "h": "0016501b"
+    },
+    "Unlock Full": {
+      "t": "解鎖完整版",
+      "h": "1d7e4c4a"
+    },
+    "Unlock Proxy Full Edition": {
+      "t": "解鎖代理全內核版",
+      "h": "5457e5e0"
+    },
+    "Unlock Tier 2 (Docker Exec):": {
+      "t": "解鎖第 2 層（容器執行）：",
+      "h": "d6450001"
+    },
+    "Unlock Tier 3 (Host Root):": {
+      "t": "解鎖第 3 層（宿主機 Root）：",
+      "h": "98f48587"
+    },
+    "Unlocked App & Runtime Full Edition": {
+      "t": "已解鎖應用全內核版",
+      "h": "0c2a16f4"
+    },
+    "Unmatched Fallback (mux / raw)": {
+      "t": "未命中規則回落動作（mux / raw）",
+      "h": "22c595f0"
+    },
+    "Unmatched Traffic": {
+      "t": "未命中流量",
+      "h": "71bfe96b"
+    },
+    "Unreachable": {
+      "t": "無法連線",
+      "h": "69a3b391"
+    },
+    "Update Password": {
+      "t": "修改登入密碼",
+      "h": "ad705ecd"
+    },
+    "Update Remote Token": {
+      "t": "更新遠端 Token",
+      "h": "bb987ffb"
+    },
+    "Updated route rule and synced outer router": {
+      "t": "已更新路由規則並同步表層路由器",
+      "h": "2f9539e6"
+    },
+    "Upgrade App & Runtime to Full": {
+      "t": "升級應用全內核版",
+      "h": "18ba6b90"
+    },
+    "Upgrade Edition to Full": {
+      "t": "一鍵升級至完整增強版",
+      "h": "0da2ba13"
+    },
+    "Upgraded stack builder & on-demand kernel supplement": {
+      "t": "升級版自訂選擇單與按需補全內核工具",
+      "h": "b7acd73f"
+    },
+    "Upgraded to Full Enhanced Edition": {
+      "t": "已升級至完整增強版",
+      "h": "88c81e8d"
+    },
+    "Upload Custom Cert": {
+      "t": "上傳自訂憑證",
+      "h": "ce2af07b"
+    },
+    "Upload Custom Domain or IP Certificate": {
+      "t": "上傳自訂域名或 IP 憑證",
+      "h": "6c2289d8"
+    },
+    "Upload Wallpaper": {
+      "t": "上傳背景圖片",
+      "h": "dc5020e2"
+    },
+    "Use 5 Quick Templates": {
+      "t": "改用 5 項快速範本",
+      "h": "b4a6c613"
+    },
+    "Use your web login password (not the 48-char Root API Key or subscription token)": {
+      "t": "請輸入 Web 登入密碼（切勿貼入 48 碼 Root API Key 或訂閱 Token）",
+      "h": "e827da41"
+    },
+    "Used exclusively for Multi-VPS and CLI automation. Stored hashed on disk (never paste into the Web login password field).": {
+      "t": "專供多 VPS 節點串接與 CLI 自動化使用，磁碟僅存雜湊值（切勿貼入 Web 登入密碼欄）。",
+      "h": "c38a5b5e"
+    },
+    "Used when no rule above matches": {
+      "t": "當上方無任何規則比對成功時使用",
+      "h": "33e60cdb"
+    },
+    "Uses non-Anycast targets (avoids 223.5.5.5 edge illusion)": {
+      "t": "使用非 Anycast 目標（避免 223.5.5.5 邊緣節點誤判）",
+      "h": "43590941"
+    },
+    "V2RayN / Base64": {
+      "t": "V2RayN / Base64",
+      "h": "78e54845"
+    },
+    "VLESS Encryption (none or PQC string)": {
+      "t": "VLESS 加密（none 或後量子 PQC 字串）",
+      "h": "f311d938"
+    },
+    "VPS Diagnostics [80]": {
+      "t": "VPS 網路體檢 [80]",
+      "h": "373626d0"
+    },
+    "Validate": {
+      "t": "語法校驗",
+      "h": "7a98446b"
+    },
+    "Validate & Apply": {
+      "t": "校驗並套用",
+      "h": "f8ae6d81"
+    },
+    "Validate & Reload": {
+      "t": "校驗並重載",
+      "h": "02a9eae6"
+    },
+    "Validate & Save": {
+      "t": "校驗並儲存",
+      "h": "2e01b4ba"
+    },
+    "Value": {
+      "t": "值",
+      "h": "d147f96a"
+    },
+    "Verify & Enable 2FA": {
+      "t": "驗證並啟用 2FA",
+      "h": "b0b2ecd2"
+    },
+    "Version / Build": {
+      "t": "版本 / 建置日期",
+      "h": "449d2d92"
+    },
+    "Vertical Policy": {
+      "t": "垂直控制策略",
+      "h": "7cd1f8fb"
+    },
+    "View 443 Mind-Map": {
+      "t": "檢視 443 拓撲圖",
+      "h": "0181c22c"
+    },
+    "View Schema": {
+      "t": "檢視 Schema",
+      "h": "2a6139c3"
+    },
+    "View in Tab 04": {
+      "t": "於分頁 04 檢視",
+      "h": "0bec8fb8"
+    },
+    "WS/gRPC": {
+      "t": "WS/gRPC",
+      "h": "44578ca4"
+    },
+    "Wallpaper removed": {
+      "t": "已移除背景圖片",
+      "h": "35455e69"
+    },
+    "Wallpaper uploaded successfully": {
+      "t": "背景圖片上傳成功",
+      "h": "bee93dbc"
+    },
+    "Warm": {
+      "t": "暖色調",
+      "h": "04a11b58"
+    },
+    "Web & Runtime": {
+      "t": "網站與執行環境",
+      "h": "d6bf7eb3"
+    },
+    "Web Ingress (Single Select)": {
+      "t": "網站入口反代（單選）",
+      "h": "2fa553a1"
+    },
+    "Web Login Password": {
+      "t": "Web 登入密碼",
+      "h": "708f46b9"
+    },
+    "Web Stacks & Docker Containers": {
+      "t": "應用堆疊與 Docker 容器",
+      "h": "98e83170"
+    },
+    "Web UI": {
+      "t": "Web 介面",
+      "h": "ea037271"
+    },
+    "Web UI Entry Path": {
+      "t": "管理介面路徑",
+      "h": "0e53eef0"
+    },
+    "Web UI Language (ui_language)": {
+      "t": "Web UI 面板語言 (ui_language)",
+      "h": "2021d5cd"
+    },
+    "Web stacks (Tab 03) and external/sandbox Docker apps (Tab 05) stay strictly separated": {
+      "t": "應用堆疊（分頁 03）與外部／空白沙盒容器（分頁 05）嚴格分離管理",
+      "h": "9d2ff40e"
+    },
+    "Web2 & DB": {
+      "t": "Web2 與資料庫",
+      "h": "be067f63"
+    },
+    "WebSocket Path / gRPC ServiceName": {
+      "t": "WebSocket 路徑 / gRPC 服務名",
+      "h": "36096866"
+    },
+    "WebStack": {
+      "t": "網站堆疊",
+      "h": "b21e746b"
+    },
+    "What This Console Does": {
+      "t": "主控台功能說明",
+      "h": "b1255585"
+    },
+    "Working Directory (optional)": {
+      "t": "工作目錄（選填）",
+      "h": "cb0eac86"
+    },
+    "XHTTP Mode": {
+      "t": "XHTTP 傳輸模式",
+      "h": "dc4fdaf2"
+    },
+    "XHTTP Path / gRPC ServiceName": {
+      "t": "XHTTP 路徑 / gRPC 服務名",
+      "h": "3ddf41d9"
+    },
+    "XTLS Flow Control": {
+      "t": "XTLS 流控模式",
+      "h": "03255351"
+    },
+    "You must confirm the HIGH/CRITICAL risk acknowledgement checkbox": {
+      "t": "部署高風險／嚴重風險範本前，必須勾選風險確認方塊",
+      "h": "22c5d88e"
+    },
+    "Your browser default language differs from the current panel language. Switch now?": {
+      "t": "偵測到您的瀏覽器預設語言與目前面板語言不一致，是否立即切換？",
+      "h": "768b9c2f"
+    },
+    "Zero-Dep File Path Map (umbramux rescue)": {
+      "t": "零依賴磁碟路徑地圖 (umbramux rescue)",
+      "h": "d83a5d9d"
+    },
+    "chrome (recommended)": {
+      "t": "chrome（推薦）",
+      "h": "4f28bcc5"
+    },
+    "dns (DNS API challenge - required for wildcards)": {
+      "t": "dns（DNS API 驗證 — 萬用字元必填）",
+      "h": "97ae2945"
+    },
+    "drop — Silent drop": {
+      "t": "drop — 靜默丟棄",
+      "h": "0284e740"
+    },
+    "host containers": {
+      "t": "宿主機容器",
+      "h": "f5a78129"
+    },
+    "hybrid — GUI rules + custom snippets": {
+      "t": "hybrid — 介面規則 ＋ 自訂片段",
+      "h": "8817caf3"
+    },
+    "managed — Compiled from ordered GUI rules": {
+      "t": "managed — 由介面規則自動編譯",
+      "h": "643b3c9c"
+    },
+    "mid-nginx.conf Preview": {
+      "t": "mid-nginx.conf 設定預覽",
+      "h": "c4d6d830"
+    },
+    "online probe needed": {
+      "t": "需線上探測",
+      "h": "1b34ac55"
+    },
+    "raw_override — Full manual nginx.conf": {
+      "t": "raw_override — 完全手動 nginx.conf",
+      "h": "c616c80b"
+    },
+    "standalone (temporary port 80 listener)": {
+      "t": "standalone（暫時監聽 80 埠驗證）",
+      "h": "3ee5bc4b"
+    },
+    "uTLS Fingerprint": {
+      "t": "uTLS 指紋偽裝",
+      "h": "0551499d"
+    },
+    "umbramux-features Execution Error": {
+      "t": "umbramux-features 執行異常",
+      "h": "87bb20bc"
+    },
+    "webroot (port 80 static directory)": {
+      "t": "webroot（80 埠靜態目錄驗證）",
+      "h": "9b5265be"
+    },
+    "← Active Ports": {
+      "t": "← 返回活躍端口",
+      "h": "b0fe2b5b"
+    },
+    "← Back to 5 Templates": {
+      "t": "← 返回 5 項範本",
+      "h": "81a33fe3"
+    },
+    "↑ Higher Priority": {
+      "t": "↑ 提高優先級",
+      "h": "6733d20d"
+    },
+    "▾ Hide More & Legacy Kernels": {
+      "t": "▾ 收合更多與舊版內核",
+      "h": "b35aea47"
+    }
+  },
+  "prefixes": [
+    [
+      "Port Topology (",
+      "端口拓撲 ("
+    ],
+    [
+      "TLS Cert Manager (",
+      "TLS 憑證管理 ("
+    ],
+    [
+      "Mid-Nginx Sites (",
+      "Mid-Nginx 站點 ("
+    ],
+    [
+      "NAT Hopping (",
+      "NAT 端口跳躍 ("
+    ],
+    [
+      "Active Probes (",
+      "主動探測 ("
+    ],
+    [
+      "Expert (",
+      "專家模式 ("
+    ],
+    [
+      "Identities & Quota (",
+      "身份與月流量 ("
+    ],
+    [
+      "03 Web & Runtime (",
+      "03 應用與執行 ("
+    ],
+    [
+      "03 App & Runtime (",
+      "03 應用與執行 ("
+    ],
+    [
+      "05 Docker & Sandbox (",
+      "05 Docker 與沙盒 ("
+    ],
+    [
+      "Deployed Proxy Kernels (",
+      "已部署代理內核 ("
+    ],
+    [
+      "Exported Nodes & Multi-Client Subscriptions (",
+      "已匯出節點與多客戶端訂閱 ("
+    ],
+    [
+      "Deployed App & Web Stacks (",
+      "已部署應用與網站堆疊 ("
+    ],
+    [
+      "Standalone Web & Runtime Containers (",
+      "獨立網站與執行環境容器 ("
+    ],
+    [
+      "Built-In Minimal Official Templates (",
+      "內建最小官方範本 ("
+    ],
+    [
+      "Deployed Template Apps (",
+      "已部署範本應用 ("
+    ],
+    [
+      "Deployed Third-Party Apps (",
+      "已部署第三方應用 ("
+    ],
+    [
+      "External Community Store Catalog (",
+      "外部社群商店目錄 ("
+    ],
+    [
+      "Auto-Detected Environment Variables (",
+      "自動偵測到的環境變數 ("
+    ],
+    [
+      "Active Third-Party Download Sources (",
+      "已啟用的第三方下載源 ("
+    ],
+    [
+      "Single-Module Standalone Catalog (",
+      "單模組獨立建立目錄 ("
+    ],
+    [
+      "Standard Baseline (",
+      "標準版基礎快取 ("
+    ],
+    [
+      "Full Extensions (",
+      "完整版擴展快取 ("
+    ],
+    [
+      "Pull Selected (",
+      "拉取所選元件 ("
+    ],
+    [
+      "All Host Docker Containers (",
+      "宿主機所有 Docker 容器 ("
+    ],
+    [
+      "Local Docker Images (",
+      "本機 Docker 映像 ("
+    ],
+    [
+      "External Imports, App Store & Blank Linux Sandboxes (",
+      "外部匯入、應用商店與空白 Linux 沙盒 ("
+    ],
+    [
+      "External Imports & Blank Linux Sandboxes (",
+      "外部匯入與空白 Linux 沙盒 ("
+    ],
+    [
+      "All (",
+      "全部 ("
+    ],
+    [
+      "Clear (",
+      "清除 ("
+    ],
+    [
+      "Loading (",
+      "載入中 ("
+    ],
+    [
+      "Syntax Check: ",
+      "語法檢查："
+    ],
+    [
+      "Deploy Template: ",
+      "部署範本："
+    ],
+    [
+      "Template Deployed: ",
+      "範本已部署："
+    ],
+    [
+      "Deploy Third-Party App: ",
+      "部署第三方應用："
+    ],
+    [
+      "Third-Party App Deployed: ",
+      "第三方應用已部署："
+    ],
+    [
+      "Stack Preview: ",
+      "堆疊預覽："
+    ],
+    [
+      "Stack Built: ",
+      "堆疊已建置："
+    ],
+    [
+      "Build Complete: ",
+      "建置完成："
+    ],
+    [
+      "Create Instance: ",
+      "建立實例："
+    ],
+    [
+      "Runtime Build Result: ",
+      "執行環境建置結果："
+    ],
+    [
+      "Node Export: ",
+      "節點匯出："
+    ],
+    [
+      "Unable to reach target server (",
+      "無法連線至目標伺服器 ("
+    ],
+    [
+      "Quick Add Hop Range to ",
+      "快速新增跳躍埠段至 "
+    ],
+    [
+      "Deployed template: ",
+      "已部署範本："
+    ],
+    [
+      "Deployed third-party app: ",
+      "已部署第三方應用："
+    ],
+    [
+      "Template deploy failed: ",
+      "範本部署失敗："
+    ],
+    [
+      "Third-party deploy failed: ",
+      "第三方應用部署失敗："
+    ],
+    [
+      "Scan failed: ",
+      "掃描失敗："
+    ],
+    [
+      "Build failed: ",
+      "建置失敗："
+    ],
+    [
+      "Deploy failed: ",
+      "部署失敗："
+    ],
+    [
+      "Delete failed: ",
+      "刪除失敗："
+    ],
+    [
+      "Save failed: ",
+      "儲存失敗："
+    ],
+    [
+      "Create failed: ",
+      "建立失敗："
+    ],
+    [
+      "Restart failed: ",
+      "重啟失敗："
+    ],
+    [
+      "Pull failed: ",
+      "拉取失敗："
+    ],
+    [
+      "Supplement pull failed: ",
+      "補全拉取失敗："
+    ],
+    [
+      "Remote fetch failed: ",
+      "遠端拉取失敗："
+    ],
+    [
+      "Fetch & scan failed: ",
+      "拉取與掃描失敗："
+    ],
+    [
+      "Catalog sync failed: ",
+      "目錄同步失敗："
+    ],
+    [
+      "Update source failed: ",
+      "更新來源失敗："
+    ],
+    [
+      "Removed instance: ",
+      "已移除實例："
+    ],
+    [
+      "Removed web stack: ",
+      "已移除應用堆疊："
+    ],
+    [
+      "Removed store source: ",
+      "已移除商店來源："
+    ],
+    [
+      "Added custom store source: ",
+      "已新增自訂商店來源："
+    ],
+    [
+      "Switched active server to: ",
+      "已切換目標伺服器至："
+    ],
+    [
+      "Applied stack preset: ",
+      "已套用堆疊組合："
+    ],
+    [
+      "Created and started instance: ",
+      "已建立並啟動實例："
+    ],
+    [
+      "Created instance: ",
+      "已建立實例："
+    ],
+    [
+      "Image pulled: ",
+      "已拉取映像："
+    ],
+    [
+      "Image removed: ",
+      "已移除映像："
+    ],
+    [
+      "Services (",
+      "服務清單 ("
+    ],
+    [
+      "Images (",
+      "映像清單 ("
+    ],
+    [
+      "Detected ENV Vars (",
+      "偵測到的環境變數 ("
+    ],
+    [
+      "Enabled source: ",
+      "已啟用來源："
+    ],
+    [
+      "Disabled source: ",
+      "已停用來源："
+    ],
+    [
+      "Show Advanced Settings (",
+      "展開進階設定 ("
+    ],
+    [
+      "Select Proxy Kernel (",
+      "選擇代理內核 ("
+    ],
+    [
+      "Select Protocol & Endpoint (",
+      "選擇協議與連線端點 ("
+    ],
+    [
+      "Proxy Full & Legacy (",
+      "代理全內核與舊版 ("
+    ],
+    [
+      "Proxy Cache ",
+      "代理鏡像快取 "
+    ],
+    [
+      "App Cache ",
+      "應用鏡像快取 "
+    ],
+    [
+      "App Standard (",
+      "應用標準基線 ("
+    ],
+    [
+      "App Full Extensions (",
+      "應用全內核擴充 ("
+    ],
+    [
+      "Live Config Preview: ",
+      "即時設定預覽："
+    ],
+    [
+      "Exposure risk scorer error: ",
+      "暴露風險評分器錯誤："
+    ],
+    [
+      "Active Instances & Nodes (",
+      "運作實例與節點 ("
+    ],
+    [
+      "Active Proxy Instances (",
+      "運作中代理實例 ("
+    ],
+    [
+      "Kernel Manager (",
+      "內核管理 ("
+    ],
+    [
+      "More & Legacy Kernels (",
+      "更多與舊版內核 ("
+    ],
+    [
+      "▸ Show More & Legacy Kernels (",
+      "▸ 展開更多與舊版內核 ("
+    ],
+    [
+      "Active Proxy TLS & Fallback Bindings (",
+      "運作中代理 TLS 與回落綁定 ("
+    ],
+    [
+      "Proxy Kernels (",
+      "代理內核 ("
+    ],
+    [
+      "App & Runtime (",
+      "應用與執行環境 ("
+    ],
+    [
+      "Cached Only (",
+      "僅已快取 ("
+    ],
+    [
+      "Unified Docker Cache & Kernel Overview (",
+      "統一 Docker 快取與內核總覽 ("
+    ],
+    [
+      "Uninstalling module ",
+      "正在卸載模組 "
+    ],
+    [
+      "Removed cached image for ",
+      "已移除快取映像："
+    ],
+    [
+      "One-Step Proxy TLS & Fallback Bindings (",
+      "一鍵代理 TLS 與回落綁定 ("
+    ],
+    [
+      "Shared Camouflage Webroot Files (",
+      "共享偽裝站 Webroot 檔案 ("
+    ],
+    [
+      "Bind TLS & Fallback: ",
+      "綁定 TLS 與回落："
+    ],
+    [
+      "Users & Identities (",
+      "用戶與身分 ("
+    ],
+    [
+      "Edit Identity: ",
+      "編輯身分："
+    ],
+    [
+      "ACME issuance failed: ",
+      "ACME 簽發失敗："
+    ],
+    [
+      "AI bundle export failed: ",
+      "AI 診斷包匯出失敗："
+    ],
+    [
+      "Action failed: ",
+      "操作失敗："
+    ],
+    [
+      "Adapter not found for kernel: ",
+      "找不到內核適配器："
+    ],
+    [
+      "Add failed: ",
+      "新增失敗："
+    ],
+    [
+      "Add rule failed: ",
+      "新增規則失敗："
+    ],
+    [
+      "Applied custom language: ",
+      "已套用自訂語言："
+    ],
+    [
+      "Applied static camouflage template: ",
+      "已套用靜態偽裝站範本："
+    ],
+    [
+      "Apply failed: ",
+      "套用失敗："
+    ],
+    [
+      "Auto-fix failed: ",
+      "自動修復失敗："
+    ],
+    [
+      "Batch action failed: ",
+      "批次操作失敗："
+    ],
+    [
+      "Cannot enable identity: ",
+      "無法啟用身分："
+    ],
+    [
+      "Cert distribution failed: ",
+      "憑證分發失敗："
+    ],
+    [
+      "Check failed: ",
+      "檢查失敗："
+    ],
+    [
+      "Config update failed: ",
+      "設定更新失敗："
+    ],
+    [
+      "Container action failed: ",
+      "容器操作失敗："
+    ],
+    [
+      "Convert failed: ",
+      "轉換失敗："
+    ],
+    [
+      "Create sandbox failed: ",
+      "建立沙盒失敗："
+    ],
+    [
+      "Diff failed: ",
+      "差異比對失敗："
+    ],
+    [
+      "Disable failed: ",
+      "停用失敗："
+    ],
+    [
+      "Download failed: ",
+      "下載失敗："
+    ],
+    [
+      "Editing Managed Instance: ",
+      "編輯受管實例："
+    ],
+    [
+      "Enable BBR failed: ",
+      "啟用 BBR 失敗："
+    ],
+    [
+      "Execution failed: ",
+      "執行失敗："
+    ],
+    [
+      "Export failed: ",
+      "匯出失敗："
+    ],
+    [
+      "External probe failed: ",
+      "外部探測失敗："
+    ],
+    [
+      "Failed to add hopping rule: ",
+      "新增跳躍規則失敗："
+    ],
+    [
+      "Failed to add source: ",
+      "新增來源失敗："
+    ],
+    [
+      "Failed to apply custom language: ",
+      "套用自訂語言失敗："
+    ],
+    [
+      "Failed to generate QR: ",
+      "產生 QR 碼失敗："
+    ],
+    [
+      "Failed to generate share link: ",
+      "產生分享連結失敗："
+    ],
+    [
+      "Failed to load AI Guide: ",
+      "載入 AI 手冊失敗："
+    ],
+    [
+      "Failed to load custom language library: ",
+      "載入自訂語言庫失敗："
+    ],
+    [
+      "Failed to load file content: ",
+      "載入檔案內容失敗："
+    ],
+    [
+      "Failed to load file: ",
+      "載入檔案失敗："
+    ],
+    [
+      "Failed to load identities: ",
+      "載入身分清單失敗："
+    ],
+    [
+      "Failed to load instance config: ",
+      "載入實例設定失敗："
+    ],
+    [
+      "Failed to load proxy kernel catalog: ",
+      "載入代理內核目錄失敗："
+    ],
+    [
+      "Failed to load quick templates: ",
+      "載入快捷範本失敗："
+    ],
+    [
+      "Failed to load sandbox catalog: ",
+      "載入沙盒目錄失敗："
+    ],
+    [
+      "Failed to load scoped tokens: ",
+      "載入受限權杖失敗："
+    ],
+    [
+      "Failed to load snapshots: ",
+      "載入快照清單失敗："
+    ],
+    [
+      "Failed to load unified cache overview: ",
+      "載入統一快取總覽失敗："
+    ],
+    [
+      "Failed to open Escape Hatch: ",
+      "開啟逃生艙失敗："
+    ],
+    [
+      "Failed to prepare Compose deploy wizard: ",
+      "準備 Compose 部署精靈失敗："
+    ],
+    [
+      "Failed to remove source: ",
+      "移除來源失敗："
+    ],
+    [
+      "Failed to update disclaimer state: ",
+      "更新免責聲明狀態失敗："
+    ],
+    [
+      "Failed to update strict scan mode: ",
+      "更新嚴格掃描模式失敗："
+    ],
+    [
+      "Fleet apply halted: ",
+      "叢集套用已中止："
+    ],
+    [
+      "Hardening applied: ",
+      "加固已套用："
+    ],
+    [
+      "Hardening failed: ",
+      "加固失敗："
+    ],
+    [
+      "Import failed: ",
+      "匯入失敗："
+    ],
+    [
+      "Imported Compose stack: ",
+      "已匯入 Compose 堆疊："
+    ],
+    [
+      "Imported and started Compose stack: ",
+      "已匯入並啟動 Compose 堆疊："
+    ],
+    [
+      "Imported and started external app: ",
+      "已匯入並啟動外部應用："
+    ],
+    [
+      "Imported external app: ",
+      "已匯入外部應用："
+    ],
+    [
+      "Invalid JSON payload: ",
+      "無效的 JSON 載荷："
+    ],
+    [
+      "Invalid JSON: ",
+      "無效的 JSON："
+    ],
+    [
+      "Kickoff prompt failed: ",
+      "產生啟動提示詞失敗："
+    ],
+    [
+      "Mode switch failed: ",
+      "模式切換失敗："
+    ],
+    [
+      "Overview diagnostic failed: ",
+      "總覽診斷失敗："
+    ],
+    [
+      "Password update failed: ",
+      "密碼更新失敗："
+    ],
+    [
+      "Ping failed: ",
+      "Ping 測試失敗："
+    ],
+    [
+      "Policy update failed: ",
+      "策略更新失敗："
+    ],
+    [
+      "Poll failed: ",
+      "輪詢失敗："
+    ],
+    [
+      "Preview failed: ",
+      "預覽失敗："
+    ],
+    [
+      "Probe failed: ",
+      "探測失敗："
+    ],
+    [
+      "Promote failed: ",
+      "提升優先級失敗："
+    ],
+    [
+      "Proxy edition update failed: ",
+      "代理版本規模更新失敗："
+    ],
+    [
+      "Prune failed: ",
+      "清理失敗："
+    ],
+    [
+      "Query failed: ",
+      "查詢失敗："
+    ],
+    [
+      "Regeneration failed: ",
+      "重新產生失敗："
+    ],
+    [
+      "Remove custom source failed: ",
+      "移除自訂來源失敗："
+    ],
+    [
+      "Remove failed: ",
+      "移除失敗："
+    ],
+    [
+      "Removed container: ",
+      "已移除容器："
+    ],
+    [
+      "Renewal failed: ",
+      "續簽失敗："
+    ],
+    [
+      "Reorder failed: ",
+      "排序更新失敗："
+    ],
+    [
+      "Reset failed: ",
+      "重置失敗："
+    ],
+    [
+      "Resolve failed: ",
+      "解析失敗："
+    ],
+    [
+      "Restore failed: ",
+      "還原失敗："
+    ],
+    [
+      "Revoke failed: ",
+      "撤銷失敗："
+    ],
+    [
+      "Rollback failed: ",
+      "回滾失敗："
+    ],
+    [
+      "Rotation failed: ",
+      "輪換失敗："
+    ],
+    [
+      "SQLite import failed: ",
+      "SQLite 匯入失敗："
+    ],
+    [
+      "Save custom source failed: ",
+      "儲存自訂來源失敗："
+    ],
+    [
+      "Save theme failed: ",
+      "儲存主題失敗："
+    ],
+    [
+      "Schema load failed: ",
+      "載入 Schema 失敗："
+    ],
+    [
+      "Snapshot failed: ",
+      "建立快照失敗："
+    ],
+    [
+      "Spec export failed: ",
+      "匯出規格失敗："
+    ],
+    [
+      "Speedtest failed: ",
+      "測速失敗："
+    ],
+    [
+      "Subscription aggregation failed: ",
+      "訂閱彙整失敗："
+    ],
+    [
+      "Switch failed: ",
+      "切換失敗："
+    ],
+    [
+      "TLS bind failed: ",
+      "TLS 綁定失敗："
+    ],
+    [
+      "Template not found: ",
+      "找不到範本："
+    ],
+    [
+      "Template reset failed: ",
+      "範本重置失敗："
+    ],
+    [
+      "Token creation failed: ",
+      "建立權杖失敗："
+    ],
+    [
+      "Trace failed: ",
+      "路由追蹤失敗："
+    ],
+    [
+      "Uninstall failed: ",
+      "解除安裝失敗："
+    ],
+    [
+      "Unlock check failed: ",
+      "解鎖檢測失敗："
+    ],
+    [
+      "Unlock failed: ",
+      "解鎖失敗："
+    ],
+    [
+      "Update failed: ",
+      "更新失敗："
+    ],
+    [
+      "Update rule failed: ",
+      "更新規則失敗："
+    ],
+    [
+      "Upgrade failed: ",
+      "升級失敗："
+    ],
+    [
+      "Username update failed: ",
+      "帳號更新失敗："
+    ],
+    [
+      "Username updated to: ",
+      "帳號已更新為："
+    ],
+    [
+      "Validation failed: ",
+      "校驗失敗："
+    ],
+    [
+      "Verification failed: ",
+      "驗證失敗："
+    ],
+    [
+      "Wallpaper upload failed: ",
+      "桌布上傳失敗："
+    ]
+  ],
+  "regex": [
+    [
+      "^CPU Usage \\((\\d+) cores\\)$",
+      "CPU 使用率 ($1 核心)"
+    ],
+    [
+      "^Memory \\((.+)\\)$",
+      "記憶體 ($1)"
+    ],
+    [
+      "^Disk \\((.+)\\)$",
+      "磁碟 ($1)"
+    ],
+    [
+      "^Active Ports \\((.+)\\)$",
+      "活躍端口 ($1)"
+    ],
+    [
+      "^All Ports \\((.+)\\)$",
+      "全部端口 ($1)"
+    ],
+    [
+      "^Port (\\d+)\\/(TCP|UDP) Mind-Map$",
+      "端口 $1/$2 連線拓撲圖"
+    ],
+    [
+      "^(\\d+) policies$",
+      "$1 條策略"
+    ],
+    [
+      "^(\\d+) active$",
+      "$1 個運作中"
+    ],
+    [
+      "^(\\d+) on$",
+      "$1 個啟用"
+    ],
+    [
+      "^(\\d+) External Source\\(s\\)$",
+      "$1 個外部來源"
+    ],
+    [
+      "^Cache (\\d+)\\/(\\d+)$",
+      "快取 $1/$2"
+    ],
+    [
+      "^(\\d+)\\/(\\d+) running$",
+      "$1/$2 運作中"
+    ],
+    [
+      "^Pulling module (.+)\\.\\.\\.$",
+      "正在拉取模組 $1..."
+    ],
+    [
+      "^Pulling (\\d+) selected module\\(s\\)\\.\\.\\.$",
+      "正在拉取所選 $1 個模組..."
+    ],
+    [
+      "^Fetching & scanning (.+)\\.\\.\\.$",
+      "正在拉取並掃描 $1..."
+    ],
+    [
+      "^Saved custom source for (.+)$",
+      "已儲存 $1 的自訂來源"
+    ],
+    [
+      "^Removed custom source for (.+)$",
+      "已移除 $1 的自訂來源"
+    ],
+    [
+      "^(\\d+) / (\\d+) pts · Low Risk \\(Green\\)$",
+      "$1 / $2 分 · 低風險（綠燈）"
+    ],
+    [
+      "^(\\d+) / (\\d+) pts · Moderate Risk \\(Yellow - Caution During Sensitive Periods\\)$",
+      "$1 / $2 分 · 中度風險（黃燈・敏感時期請留意）"
+    ],
+    [
+      "^(\\d+) / (\\d+) pts · High Risk \\(Orange - Hardening Recommended\\)$",
+      "$1 / $2 分 · 高風險（橘燈・建議盡速加固）"
+    ],
+    [
+      "^(\\d+) / (\\d+) pts · Critical Risk \\(Red - Immediate Hardening Required\\)$",
+      "$1 / $2 分 · 極高風險（紅燈・請立即加固）"
+    ],
+    [
+      "^0 pts ✓$",
+      "0 分 ✓"
+    ],
+    [
+      "^\\+(\\d+) pts$",
+      "+$1 分"
+    ],
+    [
+      "^(\\d+) proxies · (\\d+) nodes · (\\d+) identities$",
+      "$1 個代理 · $2 個節點 · $3 個身分"
+    ],
+    [
+      "^\\s*/ 100 probe score$",
+      " / 100 探測強度"
+    ],
+    [
+      "^\\s*host containers$",
+      " 個宿主機容器"
+    ],
+    [
+      "^Docker ONLINE$",
+      "Docker 線上"
+    ],
+    [
+      "^Docker OFFLINE$",
+      "Docker 離線"
+    ]
+  ]
+}

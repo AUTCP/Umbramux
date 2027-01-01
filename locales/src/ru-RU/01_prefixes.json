@@ -1,0 +1,848 @@
+{
+  "prefixes": [
+    [
+      "Port Topology (",
+      "Топология портов ("
+    ],
+    [
+      "TLS Cert Manager (",
+      "Менеджер сертификатов TLS ("
+    ],
+    [
+      "Mid-Nginx Sites (",
+      "Сайты mid-nginx ("
+    ],
+    [
+      "NAT Hopping (",
+      "NAT-прыжки ("
+    ],
+    [
+      "Active Probes (",
+      "Активные зонды ("
+    ],
+    [
+      "Expert (",
+      "Эксперт ("
+    ],
+    [
+      "Identities & Quota (",
+      "Клиенты и квоты ("
+    ],
+    [
+      "03 Web & Runtime (",
+      "03 Веб и среды ("
+    ],
+    [
+      "03 App & Runtime (",
+      "03 Приложения и среды ("
+    ],
+    [
+      "05 Docker & Sandbox (",
+      "05 Docker и песочница ("
+    ],
+    [
+      "Deployed Proxy Kernels (",
+      "Развёрнутые прокси-ядра ("
+    ],
+    [
+      "Exported Nodes & Multi-Client Subscriptions (",
+      "Экспортированные узлы и мультиклиентские подписки ("
+    ],
+    [
+      "Deployed App & Web Stacks (",
+      "Развёрнутые приложения и веб-стеки ("
+    ],
+    [
+      "Standalone Web & Runtime Containers (",
+      "Отдельные веб-контейнеры и среды ("
+    ],
+    [
+      "Built-In Minimal Official Templates (",
+      "Встроенные минимальные официальные шаблоны ("
+    ],
+    [
+      "Deployed Template Apps (",
+      "Развёрнутые шаблонные приложения ("
+    ],
+    [
+      "Deployed Third-Party Apps (",
+      "Развёрнутые сторонние приложения ("
+    ],
+    [
+      "External Community Store Catalog (",
+      "Каталог внешнего магазина сообщества ("
+    ],
+    [
+      "Auto-Detected Environment Variables (",
+      "Автообнаруженные переменные окружения ("
+    ],
+    [
+      "Active Third-Party Download Sources (",
+      "Активные сторонние источники загрузки ("
+    ],
+    [
+      "Single-Module Standalone Catalog (",
+      "Каталог автономных одиночных модулей ("
+    ],
+    [
+      "Standard Baseline (",
+      "Стандартная база ("
+    ],
+    [
+      "Full Extensions (",
+      "Полные расширения ("
+    ],
+    [
+      "Pull Selected (",
+      "Скачать выбранное ("
+    ],
+    [
+      "All Host Docker Containers (",
+      "Все контейнеры Docker на хосте ("
+    ],
+    [
+      "Local Docker Images (",
+      "Локальные образы Docker ("
+    ],
+    [
+      "External Imports, App Store & Blank Linux Sandboxes (",
+      "Внешний импорт, магазин приложений и чистые песочницы Linux ("
+    ],
+    [
+      "External Imports & Blank Linux Sandboxes (",
+      "Внешний импорт и чистые песочницы Linux ("
+    ],
+    [
+      "All (",
+      "Все ("
+    ],
+    [
+      "Clear (",
+      "Очистить ("
+    ],
+    [
+      "Loading (",
+      "Загрузка ("
+    ],
+    [
+      "Syntax Check: ",
+      "Проверка синтаксиса: "
+    ],
+    [
+      "Deploy Template: ",
+      "Развернуть шаблон: "
+    ],
+    [
+      "Template Deployed: ",
+      "Шаблон развёрнут: "
+    ],
+    [
+      "Deploy Third-Party App: ",
+      "Развернуть стороннее приложение: "
+    ],
+    [
+      "Third-Party App Deployed: ",
+      "Стороннее приложение развёрнуто: "
+    ],
+    [
+      "Stack Preview: ",
+      "Предпросмотр стека: "
+    ],
+    [
+      "Stack Built: ",
+      "Стек собран: "
+    ],
+    [
+      "Build Complete: ",
+      "Сборка завершена: "
+    ],
+    [
+      "Create Instance: ",
+      "Создать экземпляр: "
+    ],
+    [
+      "Runtime Build Result: ",
+      "Результат сборки среды: "
+    ],
+    [
+      "Node Export: ",
+      "Экспорт узла: "
+    ],
+    [
+      "Unable to reach target server (",
+      "Не удаётся подключиться к целевому серверу ("
+    ],
+    [
+      "Quick Add Hop Range to ",
+      "Быстро добавить диапазон прыжков для "
+    ],
+    [
+      "Deployed template: ",
+      "Шаблон развёрнут: "
+    ],
+    [
+      "Deployed third-party app: ",
+      "Стороннее приложение развёрнуто: "
+    ],
+    [
+      "Template deploy failed: ",
+      "Сбой развёртывания шаблона: "
+    ],
+    [
+      "Third-party deploy failed: ",
+      "Сбой развёртывания стороннего приложения: "
+    ],
+    [
+      "Scan failed: ",
+      "Сбой сканирования: "
+    ],
+    [
+      "Build failed: ",
+      "Сбой сборки: "
+    ],
+    [
+      "Deploy failed: ",
+      "Сбой развёртывания: "
+    ],
+    [
+      "Delete failed: ",
+      "Сбой удаления: "
+    ],
+    [
+      "Save failed: ",
+      "Сбой сохранения: "
+    ],
+    [
+      "Create failed: ",
+      "Сбой создания: "
+    ],
+    [
+      "Restart failed: ",
+      "Сбой перезапуска: "
+    ],
+    [
+      "Pull failed: ",
+      "Сбой загрузки образа: "
+    ],
+    [
+      "Supplement pull failed: ",
+      "Сбой доустановки модуля: "
+    ],
+    [
+      "Remote fetch failed: ",
+      "Сбой удалённой загрузки: "
+    ],
+    [
+      "Fetch & scan failed: ",
+      "Сбой загрузки и сканирования: "
+    ],
+    [
+      "Catalog sync failed: ",
+      "Сбой синхронизации каталога: "
+    ],
+    [
+      "Update source failed: ",
+      "Сбой обновления источника: "
+    ],
+    [
+      "Removed instance: ",
+      "Экземпляр удалён: "
+    ],
+    [
+      "Removed web stack: ",
+      "Веб-стек удалён: "
+    ],
+    [
+      "Removed store source: ",
+      "Источник магазина удалён: "
+    ],
+    [
+      "Added custom store source: ",
+      "Добавлен источник магазина: "
+    ],
+    [
+      "Switched active server to: ",
+      "Активный сервер переключён на: "
+    ],
+    [
+      "Applied stack preset: ",
+      "Применён пресет стека: "
+    ],
+    [
+      "Created and started instance: ",
+      "Экземпляр создан и запущен: "
+    ],
+    [
+      "Created instance: ",
+      "Экземпляр создан: "
+    ],
+    [
+      "Image pulled: ",
+      "Образ загружен: "
+    ],
+    [
+      "Image removed: ",
+      "Образ удалён: "
+    ],
+    [
+      "Services (",
+      "Службы ("
+    ],
+    [
+      "Images (",
+      "Образы ("
+    ],
+    [
+      "Detected ENV Vars (",
+      "Обнаруженные ENV ("
+    ],
+    [
+      "Enabled source: ",
+      "Источник включён: "
+    ],
+    [
+      "Disabled source: ",
+      "Источник отключён: "
+    ],
+    [
+      "Show Advanced Settings (",
+      "Показать расширенные настройки ("
+    ],
+    [
+      "Select Proxy Kernel (",
+      "Выбрать ядро прокси ("
+    ],
+    [
+      "Select Protocol & Endpoint (",
+      "Выбрать протокол и конечную точку ("
+    ],
+    [
+      "Proxy Full & Legacy (",
+      "Прокси (полный и устаревшие) ("
+    ],
+    [
+      "Proxy Cache ",
+      "Кэш прокси "
+    ],
+    [
+      "App Cache ",
+      "Кэш приложений "
+    ],
+    [
+      "App Standard (",
+      "Стандартные приложения ("
+    ],
+    [
+      "App Full Extensions (",
+      "Полные расширения приложений ("
+    ],
+    [
+      "Live Config Preview: ",
+      "Предпросмотр конфигурации: "
+    ],
+    [
+      "Exposure risk scorer error: ",
+      "Ошибка оценки риска раскрытия: "
+    ],
+    [
+      "Active Instances & Nodes (",
+      "Активные экземпляры и узлы ("
+    ],
+    [
+      "Active Proxy Instances (",
+      "Активные экземпляры прокси ("
+    ],
+    [
+      "Kernel Manager (",
+      "Менеджер ядер ("
+    ],
+    [
+      "More & Legacy Kernels (",
+      "Другие и устаревшие ядра ("
+    ],
+    [
+      "▸ Show More & Legacy Kernels (",
+      "▸ Показать другие и устаревшие ядра ("
+    ],
+    [
+      "Active Proxy TLS & Fallback Bindings (",
+      "Активные привязки TLS и Fallback для прокси ("
+    ],
+    [
+      "Proxy Kernels (",
+      "Ядра прокси ("
+    ],
+    [
+      "App & Runtime (",
+      "Приложения и среда выполнения ("
+    ],
+    [
+      "Cached Only (",
+      "Только кэшированные ("
+    ],
+    [
+      "Unified Docker Cache & Kernel Overview (",
+      "Единый обзор кэша Docker и ядер ("
+    ],
+    [
+      "Uninstalling module ",
+      "Удаление модуля "
+    ],
+    [
+      "Removed cached image for ",
+      "Удалён кэшированный образ для "
+    ],
+    [
+      "One-Step Proxy TLS & Fallback Bindings (",
+      "Привязки TLS и Fallback для прокси в один шаг ("
+    ],
+    [
+      "Shared Camouflage Webroot Files (",
+      "Общие файлы маскировки webroot ("
+    ],
+    [
+      "Bind TLS & Fallback: ",
+      "Привязать TLS и Fallback: "
+    ],
+    [
+      "Users & Identities (",
+      "Пользователи и профили ("
+    ],
+    [
+      "Edit Identity: ",
+      "Редактировать профиль: "
+    ],
+    [
+      "ACME issuance failed: ",
+      "Ошибка выпуска ACME: "
+    ],
+    [
+      "AI bundle export failed: ",
+      "Ошибка экспорта пакета ИИ: "
+    ],
+    [
+      "Action failed: ",
+      "Ошибка действия: "
+    ],
+    [
+      "Adapter not found for kernel: ",
+      "Адаптер для ядра не найден: "
+    ],
+    [
+      "Add failed: ",
+      "Ошибка добавления: "
+    ],
+    [
+      "Add rule failed: ",
+      "Ошибка добавления правила: "
+    ],
+    [
+      "Applied custom language: ",
+      "Применён пользовательский язык: "
+    ],
+    [
+      "Applied static camouflage template: ",
+      "Применён статический шаблон маскировки: "
+    ],
+    [
+      "Apply failed: ",
+      "Ошибка применения: "
+    ],
+    [
+      "Auto-fix failed: ",
+      "Ошибка автоисправления: "
+    ],
+    [
+      "Batch action failed: ",
+      "Ошибка пакетного действия: "
+    ],
+    [
+      "Cannot enable identity: ",
+      "Не удалось включить профиль: "
+    ],
+    [
+      "Cert distribution failed: ",
+      "Ошибка распространения сертификата: "
+    ],
+    [
+      "Check failed: ",
+      "Ошибка проверки: "
+    ],
+    [
+      "Config update failed: ",
+      "Ошибка обновления конфигурации: "
+    ],
+    [
+      "Container action failed: ",
+      "Ошибка действия с контейнером: "
+    ],
+    [
+      "Convert failed: ",
+      "Ошибка преобразования: "
+    ],
+    [
+      "Create sandbox failed: ",
+      "Ошибка создания песочницы: "
+    ],
+    [
+      "Diff failed: ",
+      "Ошибка сравнения (diff): "
+    ],
+    [
+      "Disable failed: ",
+      "Ошибка отключения: "
+    ],
+    [
+      "Download failed: ",
+      "Ошибка загрузки: "
+    ],
+    [
+      "Editing Managed Instance: ",
+      "Редактирование управляемого экземпляра: "
+    ],
+    [
+      "Enable BBR failed: ",
+      "Ошибка включения BBR: "
+    ],
+    [
+      "Execution failed: ",
+      "Ошибка выполнения: "
+    ],
+    [
+      "Export failed: ",
+      "Ошибка экспорта: "
+    ],
+    [
+      "External probe failed: ",
+      "Ошибка внешней проверки: "
+    ],
+    [
+      "Failed to add hopping rule: ",
+      "Не удалось добавить правило смены портов: "
+    ],
+    [
+      "Failed to add source: ",
+      "Не удалось добавить источник: "
+    ],
+    [
+      "Failed to apply custom language: ",
+      "Не удалось применить пользовательский язык: "
+    ],
+    [
+      "Failed to generate QR: ",
+      "Не удалось создать QR: "
+    ],
+    [
+      "Failed to generate share link: ",
+      "Не удалось создать ссылку для отправки: "
+    ],
+    [
+      "Failed to load AI Guide: ",
+      "Не удалось загрузить руководство по ИИ: "
+    ],
+    [
+      "Failed to load custom language library: ",
+      "Не удалось загрузить библиотеку пользовательских языков: "
+    ],
+    [
+      "Failed to load file content: ",
+      "Не удалось загрузить содержимое файла: "
+    ],
+    [
+      "Failed to load file: ",
+      "Не удалось загрузить файл: "
+    ],
+    [
+      "Failed to load identities: ",
+      "Не удалось загрузить профили: "
+    ],
+    [
+      "Failed to load instance config: ",
+      "Не удалось загрузить конфигурацию экземпляра: "
+    ],
+    [
+      "Failed to load proxy kernel catalog: ",
+      "Не удалось загрузить каталог ядер прокси: "
+    ],
+    [
+      "Failed to load quick templates: ",
+      "Не удалось загрузить быстрые шаблоны: "
+    ],
+    [
+      "Failed to load sandbox catalog: ",
+      "Не удалось загрузить каталог песочниц: "
+    ],
+    [
+      "Failed to load scoped tokens: ",
+      "Не удалось загрузить ограниченные токены: "
+    ],
+    [
+      "Failed to load snapshots: ",
+      "Не удалось загрузить снимки: "
+    ],
+    [
+      "Failed to load unified cache overview: ",
+      "Не удалось загрузить единый обзор кэша: "
+    ],
+    [
+      "Failed to open Escape Hatch: ",
+      "Не удалось открыть Escape Hatch: "
+    ],
+    [
+      "Failed to prepare Compose deploy wizard: ",
+      "Не удалось подготовить мастер развёртывания Compose: "
+    ],
+    [
+      "Failed to remove source: ",
+      "Не удалось удалить источник: "
+    ],
+    [
+      "Failed to update disclaimer state: ",
+      "Не удалось обновить статус уведомления: "
+    ],
+    [
+      "Failed to update strict scan mode: ",
+      "Не удалось обновить режим строгой проверки: "
+    ],
+    [
+      "Fleet apply halted: ",
+      "Применение к флоту остановлено: "
+    ],
+    [
+      "Hardening applied: ",
+      "Усиление защиты применено: "
+    ],
+    [
+      "Hardening failed: ",
+      "Ошибка усиления защиты: "
+    ],
+    [
+      "Import failed: ",
+      "Ошибка импорта: "
+    ],
+    [
+      "Imported Compose stack: ",
+      "Импортирован стек Compose: "
+    ],
+    [
+      "Imported and started Compose stack: ",
+      "Импортирован и запущен стек Compose: "
+    ],
+    [
+      "Imported and started external app: ",
+      "Импортировано и запущено внешнее приложение: "
+    ],
+    [
+      "Imported external app: ",
+      "Импортировано внешнее приложение: "
+    ],
+    [
+      "Invalid JSON payload: ",
+      "Некорректные данные JSON: "
+    ],
+    [
+      "Invalid JSON: ",
+      "Некорректный JSON: "
+    ],
+    [
+      "Kickoff prompt failed: ",
+      "Ошибка стартового запроса: "
+    ],
+    [
+      "Mode switch failed: ",
+      "Ошибка переключения режима: "
+    ],
+    [
+      "Overview diagnostic failed: ",
+      "Ошибка обзорной диагностики: "
+    ],
+    [
+      "Password update failed: ",
+      "Ошибка обновления пароля: "
+    ],
+    [
+      "Ping failed: ",
+      "Ошибка пинга: "
+    ],
+    [
+      "Policy update failed: ",
+      "Ошибка обновления политики: "
+    ],
+    [
+      "Poll failed: ",
+      "Ошибка опроса: "
+    ],
+    [
+      "Preview failed: ",
+      "Ошибка предпросмотра: "
+    ],
+    [
+      "Probe failed: ",
+      "Ошибка проверки: "
+    ],
+    [
+      "Promote failed: ",
+      "Ошибка повышения: "
+    ],
+    [
+      "Proxy edition update failed: ",
+      "Ошибка обновления редакции прокси: "
+    ],
+    [
+      "Prune failed: ",
+      "Ошибка очистки: "
+    ],
+    [
+      "Query failed: ",
+      "Ошибка запроса: "
+    ],
+    [
+      "Regeneration failed: ",
+      "Ошибка повторной генерации: "
+    ],
+    [
+      "Remove custom source failed: ",
+      "Ошибка удаления пользовательского источника: "
+    ],
+    [
+      "Remove failed: ",
+      "Ошибка удаления: "
+    ],
+    [
+      "Removed container: ",
+      "Удалён контейнер: "
+    ],
+    [
+      "Renewal failed: ",
+      "Ошибка продления: "
+    ],
+    [
+      "Reorder failed: ",
+      "Ошибка изменения порядка: "
+    ],
+    [
+      "Reset failed: ",
+      "Ошибка сброса: "
+    ],
+    [
+      "Resolve failed: ",
+      "Ошибка разрешения: "
+    ],
+    [
+      "Restore failed: ",
+      "Ошибка восстановления: "
+    ],
+    [
+      "Revoke failed: ",
+      "Ошибка отзыва: "
+    ],
+    [
+      "Rollback failed: ",
+      "Ошибка отката: "
+    ],
+    [
+      "Rotation failed: ",
+      "Ошибка ротации: "
+    ],
+    [
+      "SQLite import failed: ",
+      "Ошибка импорта SQLite: "
+    ],
+    [
+      "Save custom source failed: ",
+      "Ошибка сохранения пользовательского источника: "
+    ],
+    [
+      "Save theme failed: ",
+      "Ошибка сохранения темы: "
+    ],
+    [
+      "Schema load failed: ",
+      "Ошибка загрузки схемы: "
+    ],
+    [
+      "Snapshot failed: ",
+      "Ошибка создания снимка: "
+    ],
+    [
+      "Spec export failed: ",
+      "Ошибка экспорта спецификации: "
+    ],
+    [
+      "Speedtest failed: ",
+      "Ошибка теста скорости: "
+    ],
+    [
+      "Subscription aggregation failed: ",
+      "Ошибка объединения подписок: "
+    ],
+    [
+      "Switch failed: ",
+      "Ошибка переключения: "
+    ],
+    [
+      "TLS bind failed: ",
+      "Ошибка привязки TLS: "
+    ],
+    [
+      "Template not found: ",
+      "Шаблон не найден: "
+    ],
+    [
+      "Template reset failed: ",
+      "Ошибка сброса шаблона: "
+    ],
+    [
+      "Token creation failed: ",
+      "Ошибка создания токена: "
+    ],
+    [
+      "Trace failed: ",
+      "Ошибка трассировки: "
+    ],
+    [
+      "Uninstall failed: ",
+      "Ошибка удаления: "
+    ],
+    [
+      "Unlock check failed: ",
+      "Ошибка проверки разблокировки: "
+    ],
+    [
+      "Unlock failed: ",
+      "Ошибка разблокировки: "
+    ],
+    [
+      "Update failed: ",
+      "Ошибка обновления: "
+    ],
+    [
+      "Update rule failed: ",
+      "Ошибка обновления правила: "
+    ],
+    [
+      "Upgrade failed: ",
+      "Ошибка обновления версии: "
+    ],
+    [
+      "Username update failed: ",
+      "Ошибка обновления имени пользователя: "
+    ],
+    [
+      "Username updated to: ",
+      "Имя пользователя обновлено на: "
+    ],
+    [
+      "Validation failed: ",
+      "Ошибка проверки данных: "
+    ],
+    [
+      "Verification failed: ",
+      "Ошибка верификации: "
+    ],
+    [
+      "Wallpaper upload failed: ",
+      "Ошибка загрузки обоев: "
+    ]
+  ]
+}

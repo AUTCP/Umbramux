@@ -1,0 +1,888 @@
+{
+  "phrases": {
+    "Prune Result": {
+      "t": "Результат очистки",
+      "h": "796dda94"
+    },
+    "Prune Unused": {
+      "t": "Очистить неиспользуемое",
+      "h": "bbb8a52b"
+    },
+    "Prune all unused dangling Docker images?": {
+      "t": "Удалить все неиспользуемые висячие образы Docker?",
+      "h": "c5ab0d65"
+    },
+    "Prune complete": {
+      "t": "Очистка завершена",
+      "h": "58880e52"
+    },
+    "Public ASN unavailable (offline mode or lookup timed out; unscored)": {
+      "t": "Публичный ASN недоступен (офлайн-режим или таймаут запроса; без оценки)",
+      "h": "e6203331"
+    },
+    "Public IP & Live Throughput": {
+      "t": "Публичный IP и живой трафик",
+      "h": "10830bdf"
+    },
+    "Pull Image": {
+      "t": "Скачать образ",
+      "h": "26cc8f6f"
+    },
+    "Pull Now": {
+      "t": "Скачать сейчас",
+      "h": "f03cd07a"
+    },
+    "Pulling image...": {
+      "t": "Загрузка образа...",
+      "h": "52c32bc7"
+    },
+    "QR / URI": {
+      "t": "QR / URI",
+      "h": "575dc451"
+    },
+    "QUIC Max Idle Timeout": {
+      "t": "Максимальный таймаут простоя QUIC",
+      "h": "d47062a6"
+    },
+    "Quick Actions & 3-Block Status": {
+      "t": "Быстрые действия и статус 3 блоков",
+      "h": "8b48004a"
+    },
+    "Quick English (en-US)": {
+      "t": "Быстрый английский (en-US)",
+      "h": "c85e40cd"
+    },
+    "Quick English Channel": {
+      "t": "Канал быстрого английского",
+      "h": "6e42ff07"
+    },
+    "Quick Lock to Standard:": {
+      "t": "Быстрая блокировка на Standard:",
+      "h": "f34279ed"
+    },
+    "Quick Pick Instance for Fallback": {
+      "t": "Быстрый выбор экземпляра для резервного переключения",
+      "h": "61b80ff7"
+    },
+    "Quick Proxy Templates (5 Single-Protocol)": {
+      "t": "Быстрые шаблоны прокси (5 однопротокольных)",
+      "h": "41c325cc"
+    },
+    "Quick Single-Protocol Templates (5)": {
+      "t": "Быстрые шаблоны с одним протоколом (5)",
+      "h": "aea7de16"
+    },
+    "Quick Templates (5)": {
+      "t": "Быстрые шаблоны (5)",
+      "h": "7e4f746d"
+    },
+    "Quota Alert": {
+      "t": "Оповещение о квоте",
+      "h": "ec074855"
+    },
+    "REALITY Camouflage SNI": {
+      "t": "SNI маскировки REALITY",
+      "h": "645dfa1d"
+    },
+    "REALITY Handshake Target (host:port)": {
+      "t": "Цель рукопожатия REALITY (host:port)",
+      "h": "2f3470a9"
+    },
+    "REALITY L4 Raw Passthrough (No X.509 Cert Required)": {
+      "t": "Сквозной L4-проброс REALITY (сертификат X.509 не нужен)",
+      "h": "3a67895a"
+    },
+    "REALITY Parameters (No X.509 Cert Required)": {
+      "t": "Параметры REALITY (сертификат X.509 не нужен)",
+      "h": "d8641f5a"
+    },
+    "REALITY SNI Target Inspector (TLS 1.3 + H2)": {
+      "t": "Инспектор целевого SNI для REALITY (TLS 1.3 + H2)",
+      "h": "725e1d66"
+    },
+    "REALITY Short IDs (hex, comma-separated)": {
+      "t": "REALITY Short IDs (hex, через запятую)",
+      "h": "a7af0464"
+    },
+    "REALITY SpiderX Path": {
+      "t": "Путь REALITY SpiderX",
+      "h": "dfa4e3e3"
+    },
+    "RPRX 6-Dimension Exposure Breakdown (Lower Is Safer)": {
+      "t": "6-мерная детализация риска RPRX (чем ниже, тем безопаснее)",
+      "h": "179abeb5"
+    },
+    "RPRX Exposure Score (Offline Baseline)": {
+      "t": "Оценка уязвимости RPRX (офлайн-база)",
+      "h": "0e939201"
+    },
+    "RPRX Security & BBR": {
+      "t": "Безопасность RPRX и BBR",
+      "h": "61ad72cd"
+    },
+    "Random High Port (HTTPS enforced)": {
+      "t": "Случайный высокий порт (строгий HTTPS)",
+      "h": "36b20cd3"
+    },
+    "Raw URIs": {
+      "t": "Исходные URI",
+      "h": "e1a8bc98"
+    },
+    "Reachable Probes": {
+      "t": "Доступные пробы",
+      "h": "8603f5ab"
+    },
+    "Read Error": {
+      "t": "Ошибка чтения",
+      "h": "a23593af"
+    },
+    "Real-time container stdout/stderr stream (closes automatically when modal closes)": {
+      "t": "Поток stdout/stderr контейнера в реальном времени (закрывается автоматически при закрытии окна)",
+      "h": "3b154903"
+    },
+    "Rebind 2FA": {
+      "t": "Перепривязать 2FA",
+      "h": "df8e2938"
+    },
+    "Rebinding 2FA requires your current 6-digit code or a recovery code": {
+      "t": "Для перепривязки 2FA требуется текущий 6-значный код или код восстановления",
+      "h": "8395588f"
+    },
+    "Recommendations": {
+      "t": "Рекомендации",
+      "h": "7e9ff507"
+    },
+    "Reconnect": {
+      "t": "Переподключиться",
+      "h": "cf289b06"
+    },
+    "Reconnect Stream": {
+      "t": "Переподключить поток",
+      "h": "70d1e12a"
+    },
+    "Redacted AI Bundle": {
+      "t": "Обезличенный AI-пакет",
+      "h": "5d809c57"
+    },
+    "Redacted AI Diagnostic Bundle": {
+      "t": "Обезличенный диагностический AI-пакет",
+      "h": "8d650b2c"
+    },
+    "Redaction Mode": {
+      "t": "Режим обезличивания",
+      "h": "9264c5f1"
+    },
+    "Reference docker-compose.yml": {
+      "t": "Эталонный docker-compose.yml",
+      "h": "4871de1b"
+    },
+    "Refresh": {
+      "t": "Обновить",
+      "h": "0815aad4"
+    },
+    "Refresh Catalog": {
+      "t": "Обновить каталог",
+      "h": "7760ff83"
+    },
+    "Refresh Graph": {
+      "t": "Обновить граф",
+      "h": "53f5c950"
+    },
+    "Refresh Tier": {
+      "t": "Обновить уровень",
+      "h": "dae33cc0"
+    },
+    "Regenerate 8 Recovery Codes": {
+      "t": "Перегенерировать 8 кодов восстановления",
+      "h": "1162947c"
+    },
+    "Regenerate Codes": {
+      "t": "Пересоздать коды",
+      "h": "5ae3f27d"
+    },
+    "Regenerated 8 recovery codes": {
+      "t": "8 кодов восстановления перегенерированы",
+      "h": "87a1645a"
+    },
+    "Region Note (optional)": {
+      "t": "Примечание к региону (необязательно)",
+      "h": "d3e29822"
+    },
+    "Regional Latency Chart (sorted fastest to slowest):": {
+      "t": "График региональной задержки (от самой быстрой к самой медленной):",
+      "h": "0c639d6e"
+    },
+    "Reject Unknown SNI Handshakes": {
+      "t": "Отклонять рукопожатия с неизвестным SNI",
+      "h": "46db0cea"
+    },
+    "Relative File Path": {
+      "t": "Относительный путь к файлу",
+      "h": "a65c9c4c"
+    },
+    "Reload": {
+      "t": "Перезагрузить",
+      "h": "1a43a2ac"
+    },
+    "Reload Custom Locale": {
+      "t": "Перезагрузить свой язык",
+      "h": "9833ffcf"
+    },
+    "Reload container immediately after saving": {
+      "t": "Перезагрузить контейнер сразу после сохранения",
+      "h": "5fcd95fb"
+    },
+    "Remote API URL": {
+      "t": "Удалённый API URL",
+      "h": "48802eaa"
+    },
+    "Remote Panel URL (include port, omit /p-xxx)": {
+      "t": "Удалённый URL панели (с портом, без /p-xxx)",
+      "h": "6c5d3ad7"
+    },
+    "Remote Panel URL (omit /p-xxx)": {
+      "t": "URL удалённой панели (без /p-xxx)",
+      "h": "6905fe58"
+    },
+    "Remote Root API Key (blank keeps existing on edit)": {
+      "t": "Удалённый корневой API-ключ (пусто = сохранить текущий при редактировании)",
+      "h": "63cda2eb"
+    },
+    "Remove": {
+      "t": "Удалить",
+      "h": "21a5901d"
+    },
+    "Remove Wallpaper": {
+      "t": "Удалить обои",
+      "h": "de626eef"
+    },
+    "Remove this certificate record from the cert store?": {
+      "t": "Удалить эту запись сертификата из хранилища сертификатов?",
+      "h": "00711700"
+    },
+    "Removed": {
+      "t": "Удалено",
+      "h": "70a26e7b"
+    },
+    "Repo ↗": {
+      "t": "Репозиторий ↗",
+      "h": "f15703a4"
+    },
+    "Repository": {
+      "t": "Репозиторий",
+      "h": "e763c8b5"
+    },
+    "Required Before Enabling Sources": {
+      "t": "Требуется перед включением источников",
+      "h": "a5057be3"
+    },
+    "Required:": {
+      "t": "Обязательно:",
+      "h": "6504f60e"
+    },
+    "Rescan Folder": {
+      "t": "Пересканировать папку",
+      "h": "a9415b2f"
+    },
+    "Rescue, Doctor & Spec": {
+      "t": "Восстановление, Doctor и Spec",
+      "h": "c7452750"
+    },
+    "Reset": {
+      "t": "Сброс",
+      "h": "0ac8a560"
+    },
+    "Reset Cycle": {
+      "t": "Сбросить цикл",
+      "h": "f1f4f3fe"
+    },
+    "Reset Day (1-28)": {
+      "t": "День сброса (1–28)",
+      "h": "6735c83d"
+    },
+    "Reset Default": {
+      "t": "Сбросить по умолчанию",
+      "h": "782fae1d"
+    },
+    "Reset config files to module defaults (an automatic snapshot is taken first)?": {
+      "t": "Сбросить файлы конфигурации к значениям модуля по умолчанию (сначала будет создан автоматический снимок)?",
+      "h": "baf1e115"
+    },
+    "Reset this identity's monthly counters (previous totals will be archived)?": {
+      "t": "Сбросить месячные счётчики этой учётной записи (предыдущие итоги будут архивированы)?",
+      "h": "a15e403f"
+    },
+    "Reset to Default (en-US) & Standard Menu": {
+      "t": "Сбросить на en-US и стандартное меню",
+      "h": "07716c9b"
+    },
+    "Reset to System": {
+      "t": "Сбросить к системным",
+      "h": "f465b312"
+    },
+    "Reset to default config": {
+      "t": "Сбросить к конфигурации по умолчанию",
+      "h": "8c57deb2"
+    },
+    "Reset to default language: English (en-US)": {
+      "t": "Язык сброшен на стандартный: English (en-US)",
+      "h": "21cbc19d"
+    },
+    "Resolve Cert": {
+      "t": "Проверить сертификат",
+      "h": "d7faf5d7"
+    },
+    "Restart": {
+      "t": "Перезапуск",
+      "h": "2f44ed8c"
+    },
+    "Restart All": {
+      "t": "Перезапустить всё",
+      "h": "8c6dba3f"
+    },
+    "Restart all enabled container instances on the active VPS?": {
+      "t": "Перезапустить все включённые экземпляры контейнеров на активном VPS?",
+      "h": "94e97003"
+    },
+    "Restore Managed": {
+      "t": "Восстановить управляемый",
+      "h": "cf6008b0"
+    },
+    "Retry": {
+      "t": "Повторить",
+      "h": "8036af59"
+    },
+    "Reuse Cert Center Host (blank = auto / self-signed)": {
+      "t": "Повторно использовать хост центра сертификатов (пусто = авто / самоподписанный)",
+      "h": "d273e9f5"
+    },
+    "Reverse Control Scope": {
+      "t": "Область обратного управления",
+      "h": "98782054"
+    },
+    "Review Disclaimer": {
+      "t": "Прочесть отказ от ответственности",
+      "h": "21321424"
+    },
+    "Revoke": {
+      "t": "Отозвать",
+      "h": "2219c453"
+    },
+    "Revoke & Disable All": {
+      "t": "Отозвать и отключить всё",
+      "h": "efb1264e"
+    },
+    "Revoke third-party disclaimer and automatically disable all external app store sources?": {
+      "t": "Отозвать отказ от ответственности за сторонние приложения и автоматически отключить все внешние источники магазина приложений?",
+      "h": "05803d25"
+    },
+    "Revoke this scoped token immediately?": {
+      "t": "Немедленно отозвать этот ограниченный токен?",
+      "h": "0003a801"
+    },
+    "Revoked": {
+      "t": "Отозвано",
+      "h": "e58fe295"
+    },
+    "Rewrite Host Header on Proxy Masquerade": {
+      "t": "Перезаписывать заголовок Host при маскировке прокси",
+      "h": "577a4c79"
+    },
+    "Role": {
+      "t": "Роль",
+      "h": "902b7e39"
+    },
+    "Rollback": {
+      "t": "Откатить",
+      "h": "769c309d"
+    },
+    "Rolled back to snapshot": {
+      "t": "Откат к снимку выполнен",
+      "h": "7a25cb79"
+    },
+    "Root API Key (Shown Once)": {
+      "t": "Root API Key (показывается один раз)",
+      "h": "ab38bae7"
+    },
+    "Root Path / Decoy Response (decoy_mode)": {
+      "t": "Корневой путь / ответ-приманка (decoy_mode)",
+      "h": "bad76439"
+    },
+    "Root Proxy (/ directly to first runtime)": {
+      "t": "Корневой прокси (/ напрямую к первому рантайму)",
+      "h": "ae676d1e"
+    },
+    "Rotate & Reveal Once": {
+      "t": "Сменить и показать один раз",
+      "h": "d8af6702"
+    },
+    "Rotate & Reveal Root API Key (Once)": {
+      "t": "Перевыпустить и показать Root API Key (один раз)",
+      "h": "e11cf918"
+    },
+    "Rotate Sub Token": {
+      "t": "Сменить токен подписки",
+      "h": "37671841"
+    },
+    "Route rule not found": {
+      "t": "Правило маршрутизации не найдено",
+      "h": "d4538ed1"
+    },
+    "Routing & Egress ACL": {
+      "t": "Маршрутизация и исходящие ACL",
+      "h": "a0b5bd2e"
+    },
+    "Rule Name": {
+      "t": "Имя правила",
+      "h": "3026a1e2"
+    },
+    "Rule deleted": {
+      "t": "Правило удалено",
+      "h": "2baf129e"
+    },
+    "Run": {
+      "t": "Запустить",
+      "h": "8d57e66a"
+    },
+    "Run Aggregate & Preview first.": {
+      "t": "Сначала выполните «Агрегировать и предпросмотр».",
+      "h": "dbf3b461"
+    },
+    "Run Cloudflare international speedtest? Free endpoints have bandwidth ceilings and consume ~90MB+ of VPS data.": {
+      "t": "Запустить международный тест скорости Cloudflare? Бесплатные эндпоинты имеют ограничения пропускной способности и расходуют ~90 МБ+ трафика VPS.",
+      "h": "cbd1b8bc"
+    },
+    "Run Global Probe": {
+      "t": "Запустить глобальную проверку",
+      "h": "2c6cb9ef"
+    },
+    "Run Ookla international speedtest? This consumes significant VPS data.": {
+      "t": "Запустить международный тест скорости Ookla? Это расходует значительный объём трафика VPS.",
+      "h": "ba6113af"
+    },
+    "Run Overview (~12-25s)": {
+      "t": "Запустить обзор (~12–25 с)",
+      "h": "a465f05c"
+    },
+    "Run Safe Auto-Fix": {
+      "t": "Запустить безопасное автоисправление",
+      "h": "2e23c288"
+    },
+    "Run Selected Checks": {
+      "t": "Запустить выбранные проверки",
+      "h": "e3a0f53c"
+    },
+    "Run at least one command first, or use Copy AI Kickoff Prompt.": {
+      "t": "Сначала выполните хотя бы одну команду или используйте «Копировать стартовый AI-промпт».",
+      "h": "0232a54d"
+    },
+    "Running": {
+      "t": "Запущено",
+      "h": "452925ec"
+    },
+    "Running containerized build...": {
+      "t": "Выполняется сборка в контейнере...",
+      "h": "e00071e9"
+    },
+    "Running diagnostic...": {
+      "t": "Выполняется диагностика...",
+      "h": "884cab97"
+    },
+    "Runs 3 safe checks sequentially:": {
+      "t": "Последовательно выполняет 3 безопасные проверки:",
+      "h": "3bf1d756"
+    },
+    "Runtimes": {
+      "t": "Рантаймы",
+      "h": "8ee606a8"
+    },
+    "SNI / Cert Domain": {
+      "t": "SNI / домен сертификата",
+      "h": "69814168"
+    },
+    "SNI Rule": {
+      "t": "Правило SNI",
+      "h": "d4dd6f63"
+    },
+    "SSH CLI Language (cli_language)": {
+      "t": "Язык SSH CLI (cli_language)",
+      "h": "fe6b42d9"
+    },
+    "SSH Rescue: um-ui -> [30] -> [5] or umbramux sys setting theme reset": {
+      "t": "Восстановление по SSH: um-ui -\u003e [30] -\u003e [5] или umbramux sys setting theme reset",
+      "h": "f528171c"
+    },
+    "Safe UI mode (?safe_ui=1): GPU effects & custom theme bypassed.": {
+      "t": "Безопасный режим UI (?safe_ui=1): эффекты GPU и пользовательская тема отключены.",
+      "h": "94ddf2bc"
+    },
+    "Salamander Obfs Password (optional)": {
+      "t": "Пароль обфускации Salamander (необязательно)",
+      "h": "5a93f08d"
+    },
+    "Salamander Password (blank = auto)": {
+      "t": "Пароль Salamander (пусто = авто)",
+      "h": "c940e6bd"
+    },
+    "Sandbox Name (blank = auto)": {
+      "t": "Имя песочницы (пусто = авто)",
+      "h": "7bf5c866"
+    },
+    "Save": {
+      "t": "Сохранить",
+      "h": "4d2d5d68"
+    },
+    "Save & Update Config": {
+      "t": "Сохранить и обновить конфигурацию",
+      "h": "09a062b7"
+    },
+    "Save & Verify Connection": {
+      "t": "Сохранить и проверить связь",
+      "h": "506f01d1"
+    },
+    "Save (Auto Snapshot)": {
+      "t": "Сохранить (автоснимок)",
+      "h": "8b718a7c"
+    },
+    "Save .env": {
+      "t": "Сохранить .env",
+      "h": "246035e5"
+    },
+    "Save Appearance": {
+      "t": "Сохранить оформление",
+      "h": "6c44235a"
+    },
+    "Save Binding": {
+      "t": "Сохранить привязку",
+      "h": "a8a930a9"
+    },
+    "Save Changes": {
+      "t": "Сохранить изменения",
+      "h": "174a0119"
+    },
+    "Save Edition & Mirror": {
+      "t": "Сохранить редакцию и зеркало",
+      "h": "300df1db"
+    },
+    "Save Expert Settings": {
+      "t": "Сохранить экспертные настройки",
+      "h": "7cfcf335"
+    },
+    "Save File": {
+      "t": "Сохранить файл",
+      "h": "662c310e"
+    },
+    "Save Panel Config (restart umbramux-portd / umbramux-core if listener changes)": {
+      "t": "Сохранить конфигурацию панели (перезапустите umbramux-portd / umbramux-core при изменении слушателя)",
+      "h": "820c498d"
+    },
+    "Save Policy": {
+      "t": "Сохранить политику",
+      "h": "12ed5962"
+    },
+    "Save Port Policy": {
+      "t": "Сохранить политику порта",
+      "h": "ab935033"
+    },
+    "Save Stealth & Anti-Leak Policy": {
+      "t": "Сохранить политику скрытности и защиты от утечек",
+      "h": "2b399665"
+    },
+    "Save these 8 one-time recovery codes now. They are shown only once (each code works once).": {
+      "t": "Сохраните эти 8 одноразовых кодов восстановления прямо сейчас. Они показываются только один раз (каждый код работает один раз).",
+      "h": "af2ee2fe"
+    },
+    "Saved .env variables": {
+      "t": "Переменные .env сохранены",
+      "h": "2e7047bc"
+    },
+    "Saved Presets:": {
+      "t": "Сохранённые пресеты:",
+      "h": "8700fc4e"
+    },
+    "Saved and created pre-edit snapshot": {
+      "t": "Сохранено и создан снимок перед правкой",
+      "h": "a7646745"
+    },
+    "Saved edition and image registry mirror settings": {
+      "t": "Настройки редакции и зеркала реестра сохранены",
+      "h": "da3e2e95"
+    },
+    "Saved independent Proxy / App edition and image mirror settings": {
+      "t": "Сохранены независимые настройки изданий Proxy / App и зеркала образов",
+      "h": "4eabdf5e"
+    },
+    "Scan Compose Security": {
+      "t": "Проверить безопасность Compose",
+      "h": "214a9b4a"
+    },
+    "Scan Result:": {
+      "t": "Результат сканирования:",
+      "h": "ee8271e1"
+    },
+    "Scope": {
+      "t": "Область",
+      "h": "63e6658b"
+    },
+    "Scoped Tokens": {
+      "t": "Ограниченные токены",
+      "h": "33f3af5d"
+    },
+    "Scoped or Root API Token": {
+      "t": "Ограниченный или корневой API-токен",
+      "h": "bd3d643f"
+    },
+    "Scoped token revoked": {
+      "t": "Ограниченный токен отозван",
+      "h": "fd8c8b6a"
+    },
+    "Scoring methodology inspired by RPRX & the XTLS community.": {
+      "t": "Методология оценки вдохновлена RPRX и сообществом XTLS.",
+      "h": "ed30f3b5"
+    },
+    "Search": {
+      "t": "Поиск",
+      "h": "c646a2c9"
+    },
+    "Search apps by name or keyword...": {
+      "t": "Поиск приложений по имени или ключевому слову...",
+      "h": "86fdd893"
+    },
+    "Search name, email, ext ID, tag...": {
+      "t": "Поиск по имени, email, ext ID, тегу...",
+      "h": "d457bc4e"
+    },
+    "Secondary & Legacy": {
+      "t": "Вторичные и устаревшие",
+      "h": "6c9de806"
+    },
+    "Section": {
+      "t": "Раздел",
+      "h": "2d877b6c"
+    },
+    "Security & Live Audit": {
+      "t": "Безопасность и живой аудит",
+      "h": "af822de6"
+    },
+    "Security Audit & BBR": {
+      "t": "Аудит безопасности и BBR",
+      "h": "367bc8f4"
+    },
+    "Security Mode": {
+      "t": "Режим безопасности",
+      "h": "4da2adde"
+    },
+    "Security Note:": {
+      "t": "Примечание по безопасности:",
+      "h": "d70ed199"
+    },
+    "Security, TLS & Camouflage": {
+      "t": "Безопасность, TLS и маскировка",
+      "h": "ef8dd94e"
+    },
+    "Select 3rd-Party Essentials": {
+      "t": "Выбрать основные сторонние",
+      "h": "8015c1b8"
+    },
+    "Select Download Sources to Activate Third-Party Store": {
+      "t": "Выберите источники загрузки для активации стороннего магазина",
+      "h": "acb95152"
+    },
+    "Select Missing Standard": {
+      "t": "Выбрать недостающие стандартные",
+      "h": "8136f53e"
+    },
+    "Select Overwrite Actions": {
+      "t": "Выбрать действия перезаписи",
+      "h": "0d0e1577"
+    },
+    "Select Primary Proxy Kernel": {
+      "t": "Выберите основное прокси-ядро",
+      "h": "5b05cf14"
+    },
+    "Select Protocol & Endpoint": {
+      "t": "Выберите протокол и точку входа",
+      "h": "8a28a8ea"
+    },
+    "Select a PNG, JPEG, or WebP image first": {
+      "t": "Сначала выберите изображение PNG, JPEG или WebP",
+      "h": "2b0c1a67"
+    },
+    "Select a local certificate first.": {
+      "t": "Сначала выберите локальный сертификат.",
+      "h": "bc8ea4d2"
+    },
+    "Select a module and enter a custom Docker image ref or HTTPS URL": {
+      "t": "Выберите модуль и введите ссылку на пользовательский образ Docker или HTTPS URL",
+      "h": "4123ac68"
+    },
+    "Select at least one module to pull": {
+      "t": "Выберите хотя бы один модуль для загрузки",
+      "h": "93d2059d"
+    },
+    "Select at least one overwrite option, or go back to change port/SNI": {
+      "t": "Выберите хотя бы один параметр перезаписи или вернитесь, чтобы изменить порт/SNI",
+      "h": "24cc7e70"
+    },
+    "Select at least one puzzle piece above": {
+      "t": "Выберите хотя бы один элемент выше",
+      "h": "c2e9dbca"
+    },
+    "Select your preferred sign-in language and monochrome theme.": {
+      "t": "Выберите предпочитаемый язык входа и монохромную тему.",
+      "h": "90b81bcb"
+    },
+    "Selected fallback mode requires a target address or instance ID": {
+      "t": "Выбранный резервный режим требует целевой адрес или ID экземпляра",
+      "h": "fbd41b56"
+    },
+    "Self-Signed": {
+      "t": "Самоподписанный",
+      "h": "3184853a"
+    },
+    "Send": {
+      "t": "Отправить",
+      "h": "f28e14cf"
+    },
+    "Server": {
+      "t": "Сервер",
+      "h": "6d7302f2"
+    },
+    "Server Domain or IP (blank = auto)": {
+      "t": "Домен сервера или IP (пусто = авто)",
+      "h": "ff3d995f"
+    },
+    "Server Domain or Public IP (blank = auto)": {
+      "t": "Домен сервера или публичный IP (пусто = авто)",
+      "h": "809214c0"
+    },
+    "Server removed": {
+      "t": "Сервер удалён",
+      "h": "e17f9e82"
+    },
+    "Server-Side Return-to-CN & Private Traffic Blocking": {
+      "t": "Серверная блокировка возвратного трафика в CN и приватного трафика",
+      "h": "8111e373"
+    },
+    "Session Expired or Unauthorized": {
+      "t": "Сеанс истек или нет доступа",
+      "h": "ed02f4c7"
+    },
+    "Shadowrocket": {
+      "t": "Shadowrocket",
+      "h": "cec7b2c9"
+    },
+    "Shared with VVT fallback & NaiveProxy file_server camouflage": {
+      "t": "Общий с резервным переходом VVT и маскировкой NaiveProxy file_server",
+      "h": "52d8ef2d"
+    },
+    "Shell Command (Bash-first; Enter executes)": {
+      "t": "Команда оболочки (приоритет Bash; Enter — выполнить)",
+      "h": "bcb1115f"
+    },
+    "Shell: Auto (bash/sh)": {
+      "t": "Оболочка: Авто (bash/sh)",
+      "h": "90d71e83"
+    },
+    "Shell: bash": {
+      "t": "Оболочка: bash",
+      "h": "c7623545"
+    },
+    "Shell: sh": {
+      "t": "Оболочка: sh",
+      "h": "650b3838"
+    },
+    "Short note about this external source": {
+      "t": "Краткое примечание об этом внешнем источнике",
+      "h": "a25e853a"
+    },
+    "Show": {
+      "t": "Показать",
+      "h": "29742e5c"
+    },
+    "Show Advanced Settings": {
+      "t": "Показать расширенные настройки",
+      "h": "029171df"
+    },
+    "Show Raw JSON": {
+      "t": "Показать сырой JSON",
+      "h": "b339a178"
+    },
+    "Shows only active, listening, or policy-configured ports. Click any port card to enter Layer 2's left-to-right connected mind-map.": {
+      "t": "Показывает только активные, прослушиваемые или настроенные политикой порты. Нажмите на любую карточку порта, чтобы перейти к связанной карте на уровне 2.",
+      "h": "5bd9407f"
+    },
+    "Sign In": {
+      "t": "Войти",
+      "h": "749b9803"
+    },
+    "Sign Out": {
+      "t": "Выйти",
+      "h": "28c4a4d0"
+    },
+    "Signatures": {
+      "t": "Подписи",
+      "h": "30f3a55a"
+    },
+    "Silent drop (drop)": {
+      "t": "Тихий сброс (drop)",
+      "h": "02d7cafb"
+    },
+    "Sing-box JSON": {
+      "t": "Sing-box JSON",
+      "h": "847c7b0c"
+    },
+    "Single-Thread Down": {
+      "t": "Однопоточная загрузка",
+      "h": "353e5488"
+    },
+    "Single-Thread Up": {
+      "t": "Однопоточная выгрузка",
+      "h": "03040621"
+    },
+    "Size": {
+      "t": "Размер",
+      "h": "a6478e7c"
+    },
+    "Snapshot ID": {
+      "t": "ID снимка",
+      "h": "d6224efa"
+    },
+    "Snapshot created": {
+      "t": "Снимок создан",
+      "h": "9ef49de1"
+    },
+    "Snapshot note (e.g. pre-edit backup)": {
+      "t": "Примечание к снимку (напр., резервная копия перед правкой)",
+      "h": "6710e472"
+    },
+    "Snapshots & Rollback": {
+      "t": "Снимки и откат",
+      "h": "bfb8d93c"
+    },
+    "Solid": {
+      "t": "Сплошной",
+      "h": "56fbec94"
+    },
+    "Source ID": {
+      "t": "ID источника",
+      "h": "e492eb35"
+    },
+    "Source ID and HTTPS URL are required": {
+      "t": "Требуются ID источника и HTTPS URL",
+      "h": "7c546d43"
+    },
+    "Source Kernel": {
+      "t": "Исходное ядро",
+      "h": "a3d651bd"
+    },
+    "Stack Name (blank = auto)": {
+      "t": "Имя стека (пусто = авто)",
+      "h": "d456c881"
+    },
+    "Stage 1/1: Initializing probe request...": {
+      "t": "Этап 1/1: Инициализация запроса проверки...",
+      "h": "78ecd758"
+    }
+  }
+}

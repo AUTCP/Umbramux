@@ -1,0 +1,848 @@
+{
+  "prefixes": [
+    [
+      "Port Topology (",
+      "Port टोपोलॉजी ("
+    ],
+    [
+      "TLS Cert Manager (",
+      "TLS प्रमाणपत्र प्रबंधक ("
+    ],
+    [
+      "Mid-Nginx Sites (",
+      "Mid-Nginx साइट्स ("
+    ],
+    [
+      "NAT Hopping (",
+      "NAT Hopping ("
+    ],
+    [
+      "Active Probes (",
+      "सक्रिय Probes ("
+    ],
+    [
+      "Expert (",
+      "विशेषज्ञ ("
+    ],
+    [
+      "Identities & Quota (",
+      "पहचान और कोटा ("
+    ],
+    [
+      "03 Web & Runtime (",
+      "03 Web और Runtime ("
+    ],
+    [
+      "03 App & Runtime (",
+      "03 ऐप और Runtime ("
+    ],
+    [
+      "05 Docker & Sandbox (",
+      "05 Docker और Sandbox ("
+    ],
+    [
+      "Deployed Proxy Kernels (",
+      "तैनात Proxy Kernel ("
+    ],
+    [
+      "Exported Nodes & Multi-Client Subscriptions (",
+      "एक्सपोर्ट किए गए नोड्स और मल्टी-क्लाइंट सब्सक्रिप्शन ("
+    ],
+    [
+      "Deployed App & Web Stacks (",
+      "तैनात ऐप और Web Stack ("
+    ],
+    [
+      "Standalone Web & Runtime Containers (",
+      "स्टैंडअलोन Web और Runtime Container ("
+    ],
+    [
+      "Built-In Minimal Official Templates (",
+      "अंतर्निहित न्यूनतम आधिकारिक टेम्प्लेट ("
+    ],
+    [
+      "Deployed Template Apps (",
+      "तैनात टेम्प्लेट ऐप्स ("
+    ],
+    [
+      "Deployed Third-Party Apps (",
+      "तैनात तृतीय-पक्ष ऐप्स ("
+    ],
+    [
+      "External Community Store Catalog (",
+      "बाहरी समुदाय स्टोर कैटलॉग ("
+    ],
+    [
+      "Auto-Detected Environment Variables (",
+      "स्वतः पता चले एनवायरनमेंट वेरिएबल्स ("
+    ],
+    [
+      "Active Third-Party Download Sources (",
+      "सक्रिय तृतीय-पक्ष डाउनलोड स्रोत ("
+    ],
+    [
+      "Single-Module Standalone Catalog (",
+      "सिंगल-मॉड्यूल स्टैंडअलोन कैटलॉग ("
+    ],
+    [
+      "Standard Baseline (",
+      "Standard बेसलाइन ("
+    ],
+    [
+      "Full Extensions (",
+      "Full एक्सटेंशन ("
+    ],
+    [
+      "Pull Selected (",
+      "चयनित पुल करें ("
+    ],
+    [
+      "All Host Docker Containers (",
+      "सभी Host Docker Container ("
+    ],
+    [
+      "Local Docker Images (",
+      "स्थानीय Docker Images ("
+    ],
+    [
+      "External Imports, App Store & Blank Linux Sandboxes (",
+      "बाहरी इम्पोर्ट, ऐप स्टोर और खाली Linux Sandbox ("
+    ],
+    [
+      "External Imports & Blank Linux Sandboxes (",
+      "बाहरी इम्पोर्ट और खाली Linux Sandbox ("
+    ],
+    [
+      "All (",
+      "सभी ("
+    ],
+    [
+      "Clear (",
+      "साफ करें ("
+    ],
+    [
+      "Loading (",
+      "लोड हो रहा है ("
+    ],
+    [
+      "Syntax Check: ",
+      "सिंटैक्स जांच: "
+    ],
+    [
+      "Deploy Template: ",
+      "टेम्प्लेट तैनात करें: "
+    ],
+    [
+      "Template Deployed: ",
+      "टेम्प्लेट तैनात हो गया: "
+    ],
+    [
+      "Deploy Third-Party App: ",
+      "तृतीय-पक्ष ऐप तैनात करें: "
+    ],
+    [
+      "Third-Party App Deployed: ",
+      "तृतीय-पक्ष ऐप तैनात हो गया: "
+    ],
+    [
+      "Stack Preview: ",
+      "Stack पूर्वावलोकन: "
+    ],
+    [
+      "Stack Built: ",
+      "Stack बिल्ड हो गया: "
+    ],
+    [
+      "Build Complete: ",
+      "बिल्ड पूर्ण: "
+    ],
+    [
+      "Create Instance: ",
+      "इंस्टेंस बनाएं: "
+    ],
+    [
+      "Runtime Build Result: ",
+      "Runtime बिल्ड परिणाम: "
+    ],
+    [
+      "Node Export: ",
+      "नोड एक्सपोर्ट: "
+    ],
+    [
+      "Unable to reach target server (",
+      "लक्ष्य सर्वर तक नहीं पहुंच सके ("
+    ],
+    [
+      "Quick Add Hop Range to ",
+      "त्वरित Hop रेंज जोड़ें: "
+    ],
+    [
+      "Deployed template: ",
+      "तैनात टेम्प्लेट: "
+    ],
+    [
+      "Deployed third-party app: ",
+      "तैनात तृतीय-पक्ष ऐप: "
+    ],
+    [
+      "Template deploy failed: ",
+      "टेम्प्लेट तैनाती विफल: "
+    ],
+    [
+      "Third-party deploy failed: ",
+      "तृतीय-पक्ष तैनाती विफल: "
+    ],
+    [
+      "Scan failed: ",
+      "स्कैन विफल: "
+    ],
+    [
+      "Build failed: ",
+      "बिल्ड विफल: "
+    ],
+    [
+      "Deploy failed: ",
+      "तैनाती विफल: "
+    ],
+    [
+      "Delete failed: ",
+      "हटाना विफल: "
+    ],
+    [
+      "Save failed: ",
+      "सहेजना विफल: "
+    ],
+    [
+      "Create failed: ",
+      "निर्माण विफल: "
+    ],
+    [
+      "Restart failed: ",
+      "पुनः प्रारंभ विफल: "
+    ],
+    [
+      "Pull failed: ",
+      "पुल विफल: "
+    ],
+    [
+      "Supplement pull failed: ",
+      "पूरक पुल विफल: "
+    ],
+    [
+      "Remote fetch failed: ",
+      "रिमोट फ़ेच विफल: "
+    ],
+    [
+      "Fetch & scan failed: ",
+      "फ़ेच और स्कैन विफल: "
+    ],
+    [
+      "Catalog sync failed: ",
+      "कैटलॉग सिंक विफल: "
+    ],
+    [
+      "Update source failed: ",
+      "स्रोत अपडेट विफल: "
+    ],
+    [
+      "Removed instance: ",
+      "इंस्टेंस हटाया गया: "
+    ],
+    [
+      "Removed web stack: ",
+      "Web Stack हटाया गया: "
+    ],
+    [
+      "Removed store source: ",
+      "स्टोर स्रोत हटाया गया: "
+    ],
+    [
+      "Added custom store source: ",
+      "कस्टम स्टोर स्रोत जोड़ा गया: "
+    ],
+    [
+      "Switched active server to: ",
+      "सक्रिय सर्वर बदला गया: "
+    ],
+    [
+      "Applied stack preset: ",
+      "Stack प्रीसेट लागू किया गया: "
+    ],
+    [
+      "Created and started instance: ",
+      "इंस्टेंस बनाया और शुरू किया गया: "
+    ],
+    [
+      "Created instance: ",
+      "इंस्टेंस बनाया गया: "
+    ],
+    [
+      "Image pulled: ",
+      "Image पुल हुई: "
+    ],
+    [
+      "Image removed: ",
+      "Image हटाई गई: "
+    ],
+    [
+      "Services (",
+      "सेवाएं ("
+    ],
+    [
+      "Images (",
+      "Images ("
+    ],
+    [
+      "Detected ENV Vars (",
+      "पता चले ENV वेरिएबल्स ("
+    ],
+    [
+      "Enabled source: ",
+      "स्रोत सक्षम किया गया: "
+    ],
+    [
+      "Disabled source: ",
+      "स्रोत अक्षम किया गया: "
+    ],
+    [
+      "Show Advanced Settings (",
+      "उन्नत सेटिंग्स दिखाएँ ("
+    ],
+    [
+      "Select Proxy Kernel (",
+      "प्रॉक्सी कर्नेल चुनें ("
+    ],
+    [
+      "Select Protocol & Endpoint (",
+      "प्रोटोकॉल और एंडपॉइंट चुनें ("
+    ],
+    [
+      "Proxy Full & Legacy (",
+      "Proxy Full और लेगेसी ("
+    ],
+    [
+      "Proxy Cache ",
+      "प्रॉक्सी कैश "
+    ],
+    [
+      "App Cache ",
+      "ऐप कैश "
+    ],
+    [
+      "App Standard (",
+      "App Standard ("
+    ],
+    [
+      "App Full Extensions (",
+      "App Full एक्सटेंशन ("
+    ],
+    [
+      "Live Config Preview: ",
+      "लाइव कॉन्फ़िग पूर्वावलोकन: "
+    ],
+    [
+      "Exposure risk scorer error: ",
+      "एक्सपोज़र जोखिम स्कोरर त्रुटि: "
+    ],
+    [
+      "Active Instances & Nodes (",
+      "सक्रिय इंस्टेंस और नोड ("
+    ],
+    [
+      "Active Proxy Instances (",
+      "सक्रिय प्रॉक्सी इंस्टेंस ("
+    ],
+    [
+      "Kernel Manager (",
+      "कर्नेल प्रबंधक ("
+    ],
+    [
+      "More & Legacy Kernels (",
+      "अतिरिक्त और लेगेसी कर्नेल ("
+    ],
+    [
+      "▸ Show More & Legacy Kernels (",
+      "▸ अतिरिक्त और लेगेसी कर्नेल दिखाएँ ("
+    ],
+    [
+      "Active Proxy TLS & Fallback Bindings (",
+      "सक्रिय प्रॉक्सी TLS और फ़ॉलबैक बाइंडिंग ("
+    ],
+    [
+      "Proxy Kernels (",
+      "प्रॉक्सी कर्नेल ("
+    ],
+    [
+      "App & Runtime (",
+      "ऐप और रनटाइम ("
+    ],
+    [
+      "Cached Only (",
+      "केवल कैश्ड ("
+    ],
+    [
+      "Unified Docker Cache & Kernel Overview (",
+      "एकीकृत Docker कैश और कर्नेल अवलोकन ("
+    ],
+    [
+      "Uninstalling module ",
+      "मॉड्यूल अनइंस्टॉल किया जा रहा है "
+    ],
+    [
+      "Removed cached image for ",
+      "कैश्ड इमेज हटाई गई: "
+    ],
+    [
+      "One-Step Proxy TLS & Fallback Bindings (",
+      "एक-चरणीय प्रॉक्सी TLS और फ़ॉलबैक बाइंडिंग ("
+    ],
+    [
+      "Shared Camouflage Webroot Files (",
+      "साझा कैमोफ़्लाज वेब्रूट फ़ाइलें ("
+    ],
+    [
+      "Bind TLS & Fallback: ",
+      "TLS और फ़ॉलबैक बाइंड करें: "
+    ],
+    [
+      "Users & Identities (",
+      "उपयोगकर्ता और पहचान ("
+    ],
+    [
+      "Edit Identity: ",
+      "पहचान संपादित करें: "
+    ],
+    [
+      "ACME issuance failed: ",
+      "ACME जारी करना विफल: "
+    ],
+    [
+      "AI bundle export failed: ",
+      "AI बंडल निर्यात विफल: "
+    ],
+    [
+      "Action failed: ",
+      "क्रिया विफल: "
+    ],
+    [
+      "Adapter not found for kernel: ",
+      "कर्नेल के लिए अडैप्टर नहीं मिला: "
+    ],
+    [
+      "Add failed: ",
+      "जोड़ना विफल: "
+    ],
+    [
+      "Add rule failed: ",
+      "नियम जोड़ना विफल: "
+    ],
+    [
+      "Applied custom language: ",
+      "कस्टम भाषा लागू की गई: "
+    ],
+    [
+      "Applied static camouflage template: ",
+      "स्थिर कैमोफ़्लाज टेम्पलेट लागू किया गया: "
+    ],
+    [
+      "Apply failed: ",
+      "लागू करना विफल: "
+    ],
+    [
+      "Auto-fix failed: ",
+      "ऑटो-फ़िक्स विफल: "
+    ],
+    [
+      "Batch action failed: ",
+      "बैच क्रिया विफल: "
+    ],
+    [
+      "Cannot enable identity: ",
+      "पहचान सक्षम नहीं की जा सकती: "
+    ],
+    [
+      "Cert distribution failed: ",
+      "सर्टिफ़िकेट वितरण विफल: "
+    ],
+    [
+      "Check failed: ",
+      "जाँच विफल: "
+    ],
+    [
+      "Config update failed: ",
+      "कॉन्फ़िग अपडेट विफल: "
+    ],
+    [
+      "Container action failed: ",
+      "कंटेनर क्रिया विफल: "
+    ],
+    [
+      "Convert failed: ",
+      "रूपांतरण विफल: "
+    ],
+    [
+      "Create sandbox failed: ",
+      "सैंडबॉक्स बनाना विफल: "
+    ],
+    [
+      "Diff failed: ",
+      "अंतर (Diff) विफल: "
+    ],
+    [
+      "Disable failed: ",
+      "अक्षम करना विफल: "
+    ],
+    [
+      "Download failed: ",
+      "डाउनलोड विफल: "
+    ],
+    [
+      "Editing Managed Instance: ",
+      "प्रबंधित इंस्टेंस संपादित किया जा रहा है: "
+    ],
+    [
+      "Enable BBR failed: ",
+      "BBR सक्षम करना विफल: "
+    ],
+    [
+      "Execution failed: ",
+      "निष्पादन विफल: "
+    ],
+    [
+      "Export failed: ",
+      "निर्यात विफल: "
+    ],
+    [
+      "External probe failed: ",
+      "बाहरी प्रोब विफल: "
+    ],
+    [
+      "Failed to add hopping rule: ",
+      "हॉपिंग नियम जोड़ने में विफल: "
+    ],
+    [
+      "Failed to add source: ",
+      "स्रोत जोड़ने में विफल: "
+    ],
+    [
+      "Failed to apply custom language: ",
+      "कस्टम भाषा लागू करने में विफल: "
+    ],
+    [
+      "Failed to generate QR: ",
+      "QR उत्पन्न करने में विफल: "
+    ],
+    [
+      "Failed to generate share link: ",
+      "शेयर लिंक उत्पन्न करने में विफल: "
+    ],
+    [
+      "Failed to load AI Guide: ",
+      "AI गाइड लोड करने में विफल: "
+    ],
+    [
+      "Failed to load custom language library: ",
+      "कस्टम भाषा लाइब्रेरी लोड करने में विफल: "
+    ],
+    [
+      "Failed to load file content: ",
+      "फ़ाइल सामग्री लोड करने में विफल: "
+    ],
+    [
+      "Failed to load file: ",
+      "फ़ाइल लोड करने में विफल: "
+    ],
+    [
+      "Failed to load identities: ",
+      "पहचान लोड करने में विफल: "
+    ],
+    [
+      "Failed to load instance config: ",
+      "इंस्टेंस कॉन्फ़िग लोड करने में विफल: "
+    ],
+    [
+      "Failed to load proxy kernel catalog: ",
+      "प्रॉक्सी कर्नेल कैटलॉग लोड करने में विफल: "
+    ],
+    [
+      "Failed to load quick templates: ",
+      "त्वरित टेम्पलेट लोड करने में विफल: "
+    ],
+    [
+      "Failed to load sandbox catalog: ",
+      "सैंडबॉक्स कैटलॉग लोड करने में विफल: "
+    ],
+    [
+      "Failed to load scoped tokens: ",
+      "स्कोप्ड टोकन लोड करने में विफल: "
+    ],
+    [
+      "Failed to load snapshots: ",
+      "स्नैपशॉट लोड करने में विफल: "
+    ],
+    [
+      "Failed to load unified cache overview: ",
+      "एकीकृत कैश अवलोकन लोड करने में विफल: "
+    ],
+    [
+      "Failed to open Escape Hatch: ",
+      "Escape Hatch खोलने में विफल: "
+    ],
+    [
+      "Failed to prepare Compose deploy wizard: ",
+      "Compose डिप्लॉय विज़ार्ड तैयार करने में विफल: "
+    ],
+    [
+      "Failed to remove source: ",
+      "स्रोत हटाने में विफल: "
+    ],
+    [
+      "Failed to update disclaimer state: ",
+      "अस्वीकरण स्थिति अपडेट करने में विफल: "
+    ],
+    [
+      "Failed to update strict scan mode: ",
+      "सख्त स्कैन मोड अपडेट करने में विफल: "
+    ],
+    [
+      "Fleet apply halted: ",
+      "फ़्लीट लागू करना रोका गया: "
+    ],
+    [
+      "Hardening applied: ",
+      "हार्डनिंग लागू की गई: "
+    ],
+    [
+      "Hardening failed: ",
+      "हार्डनिंग विफल: "
+    ],
+    [
+      "Import failed: ",
+      "आयात विफल: "
+    ],
+    [
+      "Imported Compose stack: ",
+      "Compose स्टैक आयात किया गया: "
+    ],
+    [
+      "Imported and started Compose stack: ",
+      "Compose स्टैक आयात कर शुरू किया गया: "
+    ],
+    [
+      "Imported and started external app: ",
+      "बाहरी ऐप आयात कर शुरू किया गया: "
+    ],
+    [
+      "Imported external app: ",
+      "बाहरी ऐप आयात किया गया: "
+    ],
+    [
+      "Invalid JSON payload: ",
+      "अमान्य JSON पेलोड: "
+    ],
+    [
+      "Invalid JSON: ",
+      "अमान्य JSON: "
+    ],
+    [
+      "Kickoff prompt failed: ",
+      "किकऑफ़ प्रॉम्प्ट विफल: "
+    ],
+    [
+      "Mode switch failed: ",
+      "मोड स्विच विफल: "
+    ],
+    [
+      "Overview diagnostic failed: ",
+      "अवलोकन डायग्नोस्टिक विफल: "
+    ],
+    [
+      "Password update failed: ",
+      "पासवर्ड अपडेट विफल: "
+    ],
+    [
+      "Ping failed: ",
+      "पिंग विफल: "
+    ],
+    [
+      "Policy update failed: ",
+      "नीति अपडेट विफल: "
+    ],
+    [
+      "Poll failed: ",
+      "पोल विफल: "
+    ],
+    [
+      "Preview failed: ",
+      "पूर्वावलोकन विफल: "
+    ],
+    [
+      "Probe failed: ",
+      "प्रोब विफल: "
+    ],
+    [
+      "Promote failed: ",
+      "प्रमोट विफल: "
+    ],
+    [
+      "Proxy edition update failed: ",
+      "प्रॉक्सी संस्करण अपडेट विफल: "
+    ],
+    [
+      "Prune failed: ",
+      "प्रून (सफ़ाई) विफल: "
+    ],
+    [
+      "Query failed: ",
+      "क्वेरी विफल: "
+    ],
+    [
+      "Regeneration failed: ",
+      "पुनर्निर्माण विफल: "
+    ],
+    [
+      "Remove custom source failed: ",
+      "कस्टम स्रोत हटाना विफल: "
+    ],
+    [
+      "Remove failed: ",
+      "हटाना विफल: "
+    ],
+    [
+      "Removed container: ",
+      "कंटेनर हटाया गया: "
+    ],
+    [
+      "Renewal failed: ",
+      "नवीनीकरण विफल: "
+    ],
+    [
+      "Reorder failed: ",
+      "पुनर्क्रम विफल: "
+    ],
+    [
+      "Reset failed: ",
+      "रीसेट विफल: "
+    ],
+    [
+      "Resolve failed: ",
+      "समाधान विफल: "
+    ],
+    [
+      "Restore failed: ",
+      "पुनर्स्थापना विफल: "
+    ],
+    [
+      "Revoke failed: ",
+      "निरस्त करना विफल: "
+    ],
+    [
+      "Rollback failed: ",
+      "रोलबैक विफल: "
+    ],
+    [
+      "Rotation failed: ",
+      "रोटेशन विफल: "
+    ],
+    [
+      "SQLite import failed: ",
+      "SQLite आयात विफल: "
+    ],
+    [
+      "Save custom source failed: ",
+      "कस्टम स्रोत सहेजना विफल: "
+    ],
+    [
+      "Save theme failed: ",
+      "थीम सहेजना विफल: "
+    ],
+    [
+      "Schema load failed: ",
+      "स्कीमा लोड विफल: "
+    ],
+    [
+      "Snapshot failed: ",
+      "स्नैपशॉट विफल: "
+    ],
+    [
+      "Spec export failed: ",
+      "स्पेक निर्यात विफल: "
+    ],
+    [
+      "Speedtest failed: ",
+      "स्पीडटेस्ट विफल: "
+    ],
+    [
+      "Subscription aggregation failed: ",
+      "सदस्यता एकत्रीकरण विफल: "
+    ],
+    [
+      "Switch failed: ",
+      "स्विच विफल: "
+    ],
+    [
+      "TLS bind failed: ",
+      "TLS बाइंड विफल: "
+    ],
+    [
+      "Template not found: ",
+      "टेम्पलेट नहीं मिला: "
+    ],
+    [
+      "Template reset failed: ",
+      "टेम्पलेट रीसेट विफल: "
+    ],
+    [
+      "Token creation failed: ",
+      "टोकन निर्माण विफल: "
+    ],
+    [
+      "Trace failed: ",
+      "ट्रेस विफल: "
+    ],
+    [
+      "Uninstall failed: ",
+      "अनइंस्टॉल विफल: "
+    ],
+    [
+      "Unlock check failed: ",
+      "अनलॉक जाँच विफल: "
+    ],
+    [
+      "Unlock failed: ",
+      "अनलॉक विफल: "
+    ],
+    [
+      "Update failed: ",
+      "अपडेट विफल: "
+    ],
+    [
+      "Update rule failed: ",
+      "नियम अपडेट विफल: "
+    ],
+    [
+      "Upgrade failed: ",
+      "अपग्रेड विफल: "
+    ],
+    [
+      "Username update failed: ",
+      "उपयोगकर्ता नाम अपडेट विफल: "
+    ],
+    [
+      "Username updated to: ",
+      "उपयोगकर्ता नाम अपडेट किया गया: "
+    ],
+    [
+      "Validation failed: ",
+      "सत्यापन विफल: "
+    ],
+    [
+      "Verification failed: ",
+      "प्रमाणीकरण विफल: "
+    ],
+    [
+      "Wallpaper upload failed: ",
+      "वॉलपेपर अपलोड विफल: "
+    ]
+  ]
+}

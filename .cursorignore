@@ -1,0 +1,6 @@
+locales/*.json
+!locales/en-US.json
+!locales/zh-CN.json
+!locales/zh-TW.json
+docs/i18n/
+dist/

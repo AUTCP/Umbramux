@@ -1,0 +1,960 @@
+{
+  "phrases": {
+    "Run Overview (~12-25s)": {
+      "t": "一括概要診断を実行（約 12–25 秒）",
+      "h": "a465f05c"
+    },
+    "Run Safe Auto-Fix": {
+      "t": "安全自動修復を実行",
+      "h": "2e23c288"
+    },
+    "Run Selected Checks": {
+      "t": "選択した検査を実行",
+      "h": "e3a0f53c"
+    },
+    "Run at least one command first, or use Copy AI Kickoff Prompt.": {
+      "t": "まず少なくとも 1 つのコマンドを実行するか、「AI 開始プロンプトをコピー」を使用してください。",
+      "h": "0232a54d"
+    },
+    "Running": {
+      "t": "稼働中",
+      "h": "452925ec"
+    },
+    "Running containerized build...": {
+      "t": "コンテナ化ビルドを実行中...",
+      "h": "e00071e9"
+    },
+    "Running diagnostic...": {
+      "t": "診断を実行中...",
+      "h": "884cab97"
+    },
+    "Runs 3 safe checks sequentially:": {
+      "t": "3 つの安全なチェックを順次実行します:",
+      "h": "3bf1d756"
+    },
+    "Runtimes": {
+      "t": "ランタイム",
+      "h": "8ee606a8"
+    },
+    "SNI / Cert Domain": {
+      "t": "SNI / 証明書ドメイン",
+      "h": "69814168"
+    },
+    "SNI Rule": {
+      "t": "SNI ルール",
+      "h": "d4dd6f63"
+    },
+    "SSH CLI Language (cli_language)": {
+      "t": "SSH CLI 言語 (cli_language)",
+      "h": "fe6b42d9"
+    },
+    "SSH Rescue: um-ui -> [30] -> [5] or umbramux sys setting theme reset": {
+      "t": "SSH レスキュー: um-ui -\u003e [30] -\u003e [5] または umbramux sys setting theme reset",
+      "h": "f528171c"
+    },
+    "Safe UI mode (?safe_ui=1): GPU effects & custom theme bypassed.": {
+      "t": "セーフ UI モード (?safe_ui=1): GPU 効果とカスタムテーマがバイパスされます。",
+      "h": "94ddf2bc"
+    },
+    "Salamander Obfs Password (optional)": {
+      "t": "Salamander 難読化パスワード（任意）",
+      "h": "5a93f08d"
+    },
+    "Salamander Password (blank = auto)": {
+      "t": "Salamander パスワード（空欄 = 自動）",
+      "h": "c940e6bd"
+    },
+    "Sandbox Name (blank = auto)": {
+      "t": "サンドボックス名（空欄で自動）",
+      "h": "7bf5c866"
+    },
+    "Save": {
+      "t": "保存",
+      "h": "4d2d5d68"
+    },
+    "Save & Update Config": {
+      "t": "保存して設定を更新",
+      "h": "09a062b7"
+    },
+    "Save & Verify Connection": {
+      "t": "保存して接続検証",
+      "h": "506f01d1"
+    },
+    "Save (Auto Snapshot)": {
+      "t": "保存（自動スナップショット）",
+      "h": "8b718a7c"
+    },
+    "Save .env": {
+      "t": ".env を保存",
+      "h": "246035e5"
+    },
+    "Save Appearance": {
+      "t": "外観を保存",
+      "h": "6c44235a"
+    },
+    "Save Binding": {
+      "t": "バインディングを保存",
+      "h": "a8a930a9"
+    },
+    "Save Changes": {
+      "t": "変更を保存",
+      "h": "174a0119"
+    },
+    "Save Edition & Mirror": {
+      "t": "エディション・ミラーを保存",
+      "h": "300df1db"
+    },
+    "Save Expert Settings": {
+      "t": "エキスパート設定を保存",
+      "h": "7cfcf335"
+    },
+    "Save File": {
+      "t": "ファイルを保存",
+      "h": "662c310e"
+    },
+    "Save Panel Config (restart umbramux-portd / umbramux-core if listener changes)": {
+      "t": "パネル設定を保存（リスナー変更時は umbramux-portd / umbramux-core を再起動）",
+      "h": "820c498d"
+    },
+    "Save Policy": {
+      "t": "ポリシーを保存",
+      "h": "12ed5962"
+    },
+    "Save Port Policy": {
+      "t": "ポートポリシーを保存",
+      "h": "ab935033"
+    },
+    "Save Stealth & Anti-Leak Policy": {
+      "t": "ステルス・漏洩防止ポリシーを保存",
+      "h": "2b399665"
+    },
+    "Save these 8 one-time recovery codes now. They are shown only once (each code works once).": {
+      "t": "これら 8 個のワンタイム復旧コードを今すぐ保存してください。表示は一度だけです（各コードは 1 回限り有効）。",
+      "h": "af2ee2fe"
+    },
+    "Saved .env variables": {
+      "t": ".env 変数を保存しました",
+      "h": "2e7047bc"
+    },
+    "Saved Presets:": {
+      "t": "保存済みプリセット:",
+      "h": "8700fc4e"
+    },
+    "Saved and created pre-edit snapshot": {
+      "t": "保存し、編集前スナップショットを作成しました",
+      "h": "a7646745"
+    },
+    "Saved edition and image registry mirror settings": {
+      "t": "エディションとイメージレジストリミラー設定を保存しました",
+      "h": "da3e2e95"
+    },
+    "Saved independent Proxy / App edition and image mirror settings": {
+      "t": "独立したプロキシ / アプリエディションおよびイメージミラー設定を保存しました",
+      "h": "4eabdf5e"
+    },
+    "Scan Compose Security": {
+      "t": "Compose セキュリティスキャン実行",
+      "h": "214a9b4a"
+    },
+    "Scan Result:": {
+      "t": "スキャン結果:",
+      "h": "ee8271e1"
+    },
+    "Scope": {
+      "t": "スコープ",
+      "h": "63e6658b"
+    },
+    "Scoped Tokens": {
+      "t": "スコープ付きトークン",
+      "h": "33f3af5d"
+    },
+    "Scoped or Root API Token": {
+      "t": "スコープ付きまたはルート API トークン",
+      "h": "bd3d643f"
+    },
+    "Scoped token revoked": {
+      "t": "スコープ付きトークンを失効しました",
+      "h": "fd8c8b6a"
+    },
+    "Scoring methodology inspired by RPRX & the XTLS community.": {
+      "t": "スコアリング手法は RPRX および XTLS コミュニティに着想を得ています。",
+      "h": "ed30f3b5"
+    },
+    "Search": {
+      "t": "検索",
+      "h": "c646a2c9"
+    },
+    "Search apps by name or keyword...": {
+      "t": "アプリ名・キーワードで検索...",
+      "h": "86fdd893"
+    },
+    "Search name, email, ext ID, tag...": {
+      "t": "名前、メール、外部 ID、タグを検索...",
+      "h": "d457bc4e"
+    },
+    "Secondary & Legacy": {
+      "t": "サブ・旧カーネル",
+      "h": "6c9de806"
+    },
+    "Section": {
+      "t": "セクション",
+      "h": "2d877b6c"
+    },
+    "Security & Live Audit": {
+      "t": "セキュリティ・リアルタイム監査",
+      "h": "af822de6"
+    },
+    "Security Audit & BBR": {
+      "t": "セキュリティ監査 \u0026 BBR",
+      "h": "367bc8f4"
+    },
+    "Security Mode": {
+      "t": "セキュリティモード",
+      "h": "4da2adde"
+    },
+    "Security Note:": {
+      "t": "セキュリティ注記:",
+      "h": "d70ed199"
+    },
+    "Security, TLS & Camouflage": {
+      "t": "セキュリティ、TLS \u0026 偽装",
+      "h": "ef8dd94e"
+    },
+    "Select 3rd-Party Essentials": {
+      "t": "サードパーティ必須項目を選択",
+      "h": "8015c1b8"
+    },
+    "Select Download Sources to Activate Third-Party Store": {
+      "t": "サードパーティストアを有効化するダウンロードソースを選択",
+      "h": "acb95152"
+    },
+    "Select Missing Standard": {
+      "t": "不足している Standard を選択",
+      "h": "8136f53e"
+    },
+    "Select Overwrite Actions": {
+      "t": "上書き操作を選択",
+      "h": "0d0e1577"
+    },
+    "Select Primary Proxy Kernel": {
+      "t": "1. 主力プロキシカーネルを選択",
+      "h": "5b05cf14"
+    },
+    "Select Protocol & Endpoint": {
+      "t": "2. プロトコル・エンドポイントを選択",
+      "h": "8a28a8ea"
+    },
+    "Select a PNG, JPEG, or WebP image first": {
+      "t": "先にPNG、JPEG、またはWebP画像を選択してください",
+      "h": "2b0c1a67"
+    },
+    "Select a local certificate first.": {
+      "t": "先にローカル証明書を選択してください。",
+      "h": "bc8ea4d2"
+    },
+    "Select a module and enter a custom Docker image ref or HTTPS URL": {
+      "t": "モジュールを選択し、カスタム Docker イメージ参照または HTTPS URL を入力してください",
+      "h": "4123ac68"
+    },
+    "Select at least one module to pull": {
+      "t": "プルするモジュールを少なくとも 1 つ選択してください",
+      "h": "93d2059d"
+    },
+    "Select at least one overwrite option, or go back to change port/SNI": {
+      "t": "少なくとも1つの上書きオプションを選択するか、戻ってポート/SNIを変更してください",
+      "h": "24cc7e70"
+    },
+    "Select at least one puzzle piece above": {
+      "t": "上記のパズルピースを少なくとも 1 つ選択してください",
+      "h": "c2e9dbca"
+    },
+    "Select your preferred sign-in language and monochrome theme.": {
+      "t": "ご希望のサインイン言語とモノクロームテーマを選択してください。",
+      "h": "90b81bcb"
+    },
+    "Selected fallback mode requires a target address or instance ID": {
+      "t": "選択したフォールバックモードには、ターゲットアドレスまたはインスタンスIDが必要です",
+      "h": "fbd41b56"
+    },
+    "Self-Signed": {
+      "t": "自己署名",
+      "h": "3184853a"
+    },
+    "Send": {
+      "t": "送信",
+      "h": "f28e14cf"
+    },
+    "Server": {
+      "t": "サーバー",
+      "h": "6d7302f2"
+    },
+    "Server Domain or IP (blank = auto)": {
+      "t": "サーバードメインまたは IP（空欄で自動）",
+      "h": "ff3d995f"
+    },
+    "Server Domain or Public IP (blank = auto)": {
+      "t": "サーバードメインまたはパブリック IP（空欄で自動）",
+      "h": "809214c0"
+    },
+    "Server removed": {
+      "t": "サーバーを削除しました",
+      "h": "e17f9e82"
+    },
+    "Server-Side Return-to-CN & Private Traffic Blocking": {
+      "t": "サーバー側のCN向け戻り通信とプライベートトラフィックのブロック",
+      "h": "8111e373"
+    },
+    "Session Expired or Unauthorized": {
+      "t": "セッションの有効期限が切れたか、権限がありません",
+      "h": "ed02f4c7"
+    },
+    "Shadowrocket": {
+      "t": "Shadowrocket",
+      "h": "cec7b2c9"
+    },
+    "Shared with VVT fallback & NaiveProxy file_server camouflage": {
+      "t": "VVTフォールバックおよびNaiveProxy file_server偽装と共有",
+      "h": "52d8ef2d"
+    },
+    "Shell Command (Bash-first; Enter executes)": {
+      "t": "シェルコマンド（Bash 優先・Enter で実行）",
+      "h": "bcb1115f"
+    },
+    "Shell: Auto (bash/sh)": {
+      "t": "シェル: 自動 (bash/sh)",
+      "h": "90d71e83"
+    },
+    "Shell: bash": {
+      "t": "シェル: bash",
+      "h": "c7623545"
+    },
+    "Shell: sh": {
+      "t": "シェル: sh",
+      "h": "650b3838"
+    },
+    "Short note about this external source": {
+      "t": "この外部ソースに関する簡単なメモ",
+      "h": "a25e853a"
+    },
+    "Show": {
+      "t": "表示",
+      "h": "29742e5c"
+    },
+    "Show Advanced Settings": {
+      "t": "詳細設定を表示",
+      "h": "029171df"
+    },
+    "Show Raw JSON": {
+      "t": "生 JSON を表示",
+      "h": "b339a178"
+    },
+    "Shows only active, listening, or policy-configured ports. Click any port card to enter Layer 2's left-to-right connected mind-map.": {
+      "t": "有効・リッスン中・またはポリシー設定済みのポートのみを表示します。任意のポートカードをクリックして、レイヤー 2 の左から右への接続マインドマップを開けます。",
+      "h": "5bd9407f"
+    },
+    "Sign In": {
+      "t": "サインイン",
+      "h": "749b9803"
+    },
+    "Sign Out": {
+      "t": "サインアウト",
+      "h": "28c4a4d0"
+    },
+    "Signatures": {
+      "t": "シグネチャ",
+      "h": "30f3a55a"
+    },
+    "Silent drop (drop)": {
+      "t": "サイレント破棄 (drop)",
+      "h": "02d7cafb"
+    },
+    "Sing-box JSON": {
+      "t": "Sing-box JSON",
+      "h": "847c7b0c"
+    },
+    "Single-Thread Down": {
+      "t": "シングルスレッド下り",
+      "h": "353e5488"
+    },
+    "Single-Thread Up": {
+      "t": "シングルスレッド上り",
+      "h": "03040621"
+    },
+    "Size": {
+      "t": "サイズ",
+      "h": "a6478e7c"
+    },
+    "Snapshot ID": {
+      "t": "スナップショット ID",
+      "h": "d6224efa"
+    },
+    "Snapshot created": {
+      "t": "スナップショットを作成しました",
+      "h": "9ef49de1"
+    },
+    "Snapshot note (e.g. pre-edit backup)": {
+      "t": "スナップショットメモ（例: 編集前バックアップ）",
+      "h": "6710e472"
+    },
+    "Snapshots & Rollback": {
+      "t": "スナップショット・ロールバック",
+      "h": "bfb8d93c"
+    },
+    "Solid": {
+      "t": "単色",
+      "h": "56fbec94"
+    },
+    "Source ID": {
+      "t": "ソース ID",
+      "h": "e492eb35"
+    },
+    "Source ID and HTTPS URL are required": {
+      "t": "ソース ID と HTTPS URL は必須です",
+      "h": "7c546d43"
+    },
+    "Source Kernel": {
+      "t": "変換元カーネル",
+      "h": "a3d651bd"
+    },
+    "Stack Name (blank = auto)": {
+      "t": "スタック名（空欄で自動）",
+      "h": "d456c881"
+    },
+    "Stage 1/1: Initializing probe request...": {
+      "t": "ステージ 1/1: プローブリクエストを初期化中...",
+      "h": "78ecd758"
+    },
+    "Standalone (standalone)": {
+      "t": "スタンドアロン (standalone)",
+      "h": "c02c127c"
+    },
+    "Standalone Window": {
+      "t": "独立ウィンドウ",
+      "h": "9a43330e"
+    },
+    "Standard": {
+      "t": "標準",
+      "h": "0016ab68"
+    },
+    "Standard 404 Response (404)": {
+      "t": "標準 404 応答 (404)",
+      "h": "a516fc6c"
+    },
+    "Standard Edition": {
+      "t": "標準エディション",
+      "h": "de7885fa"
+    },
+    "Standard Edition (Lean Baseline, all modules ≤ 240MB)": {
+      "t": "標準エディション（軽量構成・全モジュール ≤ 240MB）",
+      "h": "8d0f3776"
+    },
+    "Standard Only": {
+      "t": "標準のみ",
+      "h": "a08e38ea"
+    },
+    "Start": {
+      "t": "起動",
+      "h": "0ae8097f"
+    },
+    "Start Compose stack immediately on umbramux-net": {
+      "t": "umbramux-net 上で Compose スタックを直ちに起動",
+      "h": "88fe24f1"
+    },
+    "Start Port": {
+      "t": "開始ポート",
+      "h": "6f538c9e"
+    },
+    "Start Stack": {
+      "t": "スタック起動",
+      "h": "47083b07"
+    },
+    "Start container immediately after deployment": {
+      "t": "配備後にコンテナを即時起動",
+      "h": "fd02757f"
+    },
+    "State": {
+      "t": "状態",
+      "h": "1deca496"
+    },
+    "Static Camouflage Site Templates (/srv/webroot)": {
+      "t": "静的カモフラージュサイトテンプレート (/srv/webroot)",
+      "h": "f8806cdb"
+    },
+    "Static English Decoy Page (html)": {
+      "t": "静的英語ダミーページ (html)",
+      "h": "4d41b816"
+    },
+    "Static Security Audit:": {
+      "t": "静的セキュリティ監査:",
+      "h": "74c4aece"
+    },
+    "Status": {
+      "t": "ステータス",
+      "h": "005ef20f"
+    },
+    "Stealth Paths, Anti-Leak Controls & Isolated Credentials": {
+      "t": "ステルスパス・漏洩対策・分離認証情報",
+      "h": "952eb609"
+    },
+    "Stealth path and anti-leak policy updated": {
+      "t": "ステルスパスと漏洩対策ポリシーを更新しました",
+      "h": "647e7ebb"
+    },
+    "Step 1: Verify Current Administrator Password": {
+      "t": "ステップ 1: 現在の管理者パスワードを検証",
+      "h": "63da650c"
+    },
+    "Step 2: Scan the QR code with your authenticator app (or enter the Base32 secret manually), then enter the 6-digit code below.": {
+      "t": "ステップ 2: 認証アプリで QR コードをスキャン（または Base32 シークレットを手動入力）し、下の 6 桁コードを入力してください。",
+      "h": "2f1cc740"
+    },
+    "Stop": {
+      "t": "停止",
+      "h": "4b7f7705"
+    },
+    "Stop Stack": {
+      "t": "スタック停止",
+      "h": "3fa2d531"
+    },
+    "Strict Mode Override:": {
+      "t": "厳格モードの上書き:",
+      "h": "0d07804d"
+    },
+    "Strict Scan Blocked": {
+      "t": "厳格スキャンでブロック",
+      "h": "cf424e19"
+    },
+    "Strict Security Scan Mode": {
+      "t": "厳格セキュリティスキャンモード",
+      "h": "2162de9e"
+    },
+    "Strict Validate": {
+      "t": "厳格検証",
+      "h": "7f6b46fa"
+    },
+    "Strict scan mode requires explicit critical-risk override confirmation": {
+      "t": "厳格スキャンモードには重大リスク上書きの明示的な確認が必要です",
+      "h": "343abc82"
+    },
+    "Strict security scan mode enabled": {
+      "t": "厳格セキュリティスキャンモードを有効化しました",
+      "h": "0bc806d7"
+    },
+    "Strict security scan mode set to advisory": {
+      "t": "厳格セキュリティスキャンモードを助言モードに設定しました",
+      "h": "c3a3732a"
+    },
+    "Strictly isolated from the Root API Key; rotating it does not affect panel login or API access.": {
+      "t": "ルート API キーとは完全に分離されており、ローテーションしてもパネルログインや API アクセスには影響しません。",
+      "h": "23350c53"
+    },
+    "Subscription Token (sub_token)": {
+      "t": "サブスクリプション Token (sub_token)",
+      "h": "b1a06cea"
+    },
+    "Subscription token rotated": {
+      "t": "サブスクリプション Token を更新しました",
+      "h": "bae3c934"
+    },
+    "Summary": {
+      "t": "概要",
+      "h": "414eb5b3"
+    },
+    "Summary of 3 safe diagnostic checks; full JSON payload is available below.": {
+      "t": "3 つの安全な診断チェックの概要です。完全な JSON ペイロードは下で確認できます。",
+      "h": "0495f49c"
+    },
+    "Suspicious Hits": {
+      "t": "不審ヒット数",
+      "h": "bc21f68c"
+    },
+    "Suspicious Source IP": {
+      "t": "不審発信元 IP",
+      "h": "1ebbd1a8"
+    },
+    "Switch": {
+      "t": "切替",
+      "h": "d9f3d991"
+    },
+    "Switch App & Runtime Edition back to Standard? Existing running containers are not deleted.": {
+      "t": "アプリ＆ランタイム エディションを標準に戻しますか？既存の実行中コンテナは削除されません。",
+      "h": "4ce43d62"
+    },
+    "Switch Back to Proxy Standard": {
+      "t": "プロキシ標準に戻す",
+      "h": "5046a5a2"
+    },
+    "Switch Now": {
+      "t": "今すぐ切り替える",
+      "h": "82cfc64d"
+    },
+    "Switch VPS": {
+      "t": "VPS 切替",
+      "h": "0ddb689a"
+    },
+    "Switch Web UI immediately to default en-US if a language is unreadable.": {
+      "t": "言語が読み取れない場合、Web UIをデフォルトのen-USに即座に切り替えます。",
+      "h": "2b08e8d6"
+    },
+    "Switch to Full Custom Mode": {
+      "t": "フルカスタムモードに切り替え",
+      "h": "de2db0bd"
+    },
+    "Switch to Local VPS": {
+      "t": "ローカル VPS へ切替",
+      "h": "a841aa8a"
+    },
+    "Switched App & Runtime Edition to Standard": {
+      "t": "アプリ＆ランタイム エディションを標準に切り替えました",
+      "h": "759a6f4d"
+    },
+    "Switched Web UI to English (en-US)": {
+      "t": "Web UIを英語 (en-US) に切り替えました",
+      "h": "457b86d8"
+    },
+    "Switched to Proxy Standard Edition": {
+      "t": "プロキシ標準エディションに切り替えました",
+      "h": "7eb58ea0"
+    },
+    "Syncing external store sources...": {
+      "t": "外部ストアソースを同期中...",
+      "h": "197b5f8c"
+    },
+    "System": {
+      "t": "システム",
+      "h": "8f3184bc"
+    },
+    "System Config Doctor": {
+      "t": "システム設定診断 (Config Doctor)",
+      "h": "9f84c4c9"
+    },
+    "System Default (Follow OS)": {
+      "t": "システムデフォルト (OSに従う)",
+      "h": "366f5c55"
+    },
+    "System en-US reference template written to custom.json": {
+      "t": "en-US 参照テンプレートを custom.json に書き出しました",
+      "h": "e18a7ae8"
+    },
+    "TCP BBR + fq tuning applied": {
+      "t": "TCP BBR + fq チューニングを適用しました",
+      "h": "d313dc04"
+    },
+    "TCP BBR Congestion Control": {
+      "t": "TCP BBR 輻輳制御",
+      "h": "1a1f775c"
+    },
+    "TCPing 443 (Port Reachability)": {
+      "t": "TCPing 443（ポート到達性）",
+      "h": "b6449fc8"
+    },
+    "TLS & Fallback": {
+      "t": "TLS \u0026 フォールバック",
+      "h": "e5de31ee"
+    },
+    "TLS / Security": {
+      "t": "TLS / セキュリティ",
+      "h": "adec5f67"
+    },
+    "TLS Cert": {
+      "t": "TLS 証明書",
+      "h": "ca6da418"
+    },
+    "TLS Cert Domain (blank = match SNI)": {
+      "t": "TLS 証明書ドメイン（空欄 = SNI に一致）",
+      "h": "3c5fe7c3"
+    },
+    "TLS Cert Domain (blank = same as domain above)": {
+      "t": "TLS 証明書ドメイン（空欄 = 上記ドメインと同じ）",
+      "h": "91f13d1f"
+    },
+    "TLS Certificate Domain (from certs/)": {
+      "t": "TLS証明書ドメイン (certs/ から)",
+      "h": "3b293110"
+    },
+    "TLS Domain / SNI Hostname": {
+      "t": "TLSドメイン / SNIホスト名",
+      "h": "6ab15678"
+    },
+    "TLS SNI Domain": {
+      "t": "TLS SNIドメイン",
+      "h": "07ce6446"
+    },
+    "TLS SNI Hostname": {
+      "t": "TLS SNIホスト名",
+      "h": "b3f27ac7"
+    },
+    "TLS certificate actions available via Tab 04.": {
+      "t": "TLS証明書の操作はタブ04から行えます。",
+      "h": "ab52f0ec"
+    },
+    "Tag": {
+      "t": "タグ (Tag)",
+      "h": "f8835433"
+    },
+    "Tags": {
+      "t": "タグ",
+      "h": "76bda0c0"
+    },
+    "Tags (comma-separated)": {
+      "t": "タグ (カンマ区切り)",
+      "h": "69a6be10"
+    },
+    "Target Address (e.g. my-app:8080 or https://example.org)": {
+      "t": "ターゲットアドレス (例: my-app:8080 または https://example.org)",
+      "h": "d20de6c1"
+    },
+    "Target Address (e.g. my-app:8080)": {
+      "t": "ターゲットアドレス (例: my-app:8080)",
+      "h": "4f254307"
+    },
+    "Target Address (e.g. vvr-xray-xx or my-app:8080)": {
+      "t": "ターゲットアドレス (例: vvr-xray-xx または my-app:8080)",
+      "h": "cc6f691c"
+    },
+    "Target Address:": {
+      "t": "宛先アドレス:",
+      "h": "1c648c56"
+    },
+    "Target Host / Group": {
+      "t": "ターゲットホスト / グループ",
+      "h": "82429e30"
+    },
+    "Target Kernel": {
+      "t": "変換先カーネル",
+      "h": "373c7b2d"
+    },
+    "Target Module": {
+      "t": "対象モジュール",
+      "h": "6770cef0"
+    },
+    "Target Port": {
+      "t": "対象ポート",
+      "h": "3b661243"
+    },
+    "Target Selector": {
+      "t": "ターゲットセレクター",
+      "h": "ba04b7ad"
+    },
+    "Target Selector (all, tag:name, or comma IDs)": {
+      "t": "ターゲットセレクター (all、tag:name、またはカンマ区切りのID)",
+      "h": "c88d31ec"
+    },
+    "Target Type": {
+      "t": "対象種別",
+      "h": "9667a3b0"
+    },
+    "Template / Inactive": {
+      "t": "テンプレート / 非アクティブ",
+      "h": "574973c3"
+    },
+    "Test multi-domain / wildcard cert resolution (e.g. api.v2.example.com)": {
+      "t": "マルチドメイン / ワイルドカード証明書の解決をテスト (例: api.v2.example.com)",
+      "h": "145b8a52"
+    },
+    "Text Contrast": {
+      "t": "テキストコントラスト",
+      "h": "085ee658"
+    },
+    "Theme": {
+      "t": "テーマ",
+      "h": "4eaf7c92"
+    },
+    "Third-Party App Store Security & Liability Notice": {
+      "t": "外部アプリストア セキュリティおよび免責事項",
+      "h": "3ca5931c"
+    },
+    "Third-Party App Store Sources & Safety Policy": {
+      "t": "外部アプリストアソース・安全ポリシー",
+      "h": "97d7fc31"
+    },
+    "Third-Party Store": {
+      "t": "外部ストア",
+      "h": "c7a987ba"
+    },
+    "Third-party disclaimer accepted": {
+      "t": "外部ストアの免責事項に同意しました",
+      "h": "2a677c2b"
+    },
+    "This port serves the Umbramux control deck and API directly. To change port mode, 443 sync, or stealth paths, go to Tab 06 Settings.": {
+      "t": "このポートは Umbramux コントロールデッキと API を直接提供しています。ポートモード・443 同期・ステルスパスの変更はタブ 06「設定」で行ってください。",
+      "h": "5dfb2beb"
+    },
+    "Title": {
+      "t": "タイトル",
+      "h": "24d471a9"
+    },
+    "Token Label": {
+      "t": "トークンラベル",
+      "h": "9954537c"
+    },
+    "Too many attempts or setup expired; generate a fresh QR code": {
+      "t": "試行回数が多すぎるか、セットアップの有効期限が切れました。新しいQRコードを生成してください",
+      "h": "4206a604"
+    },
+    "Total Cached Images": {
+      "t": "キャッシュ済み画像の合計",
+      "h": "7f2ab48d"
+    },
+    "Traffic Behavior": {
+      "t": "トラフィックの動作",
+      "h": "ba2e1e44"
+    },
+    "Transactional Apply": {
+      "t": "トランザクション適用",
+      "h": "7ec79a52"
+    },
+    "Transport & Network": {
+      "t": "トランスポート \u0026 ネットワーク",
+      "h": "dac4f0f6"
+    },
+    "Transport / Fingerprint": {
+      "t": "トランスポート / フィンガープリント",
+      "h": "ec789a6f"
+    },
+    "Transport Network": {
+      "t": "トランスポート方式",
+      "h": "4dc24bb4"
+    },
+    "Trigger status and remediation advice for each check": {
+      "t": "各チェックのトリガー状態と修復アドバイス",
+      "h": "76f12caf"
+    },
+    "Two-Factor Auth 2FA (TOTP)": {
+      "t": "二要素認証 2FA (TOTP)",
+      "h": "b77e159c"
+    },
+    "Two-Factor Authentication (2FA)": {
+      "t": "二要素認証 (2FA)",
+      "h": "9fea67c7"
+    },
+    "Type command or click a Pre-fill preset above, then press Enter...": {
+      "t": "コマンドを入力するか、上のプリセットをクリックしてEnterを押してください...",
+      "h": "5466d0a1"
+    },
+    "UDP (Hysteria 2)": {
+      "t": "UDP (Hysteria 2)",
+      "h": "442cd04e"
+    },
+    "UDP Hop End Port": {
+      "t": "UDP ホップ終了ポート",
+      "h": "e8fb6b0d"
+    },
+    "UDP Hop Start Port": {
+      "t": "UDP ホップ開始ポート",
+      "h": "5829ce0a"
+    },
+    "UDP Port Hopping (Kernel NAT)": {
+      "t": "UDP ポートホッピング（カーネル NAT）",
+      "h": "253a9085"
+    },
+    "UNLOCKED": {
+      "t": "ロック解除済み",
+      "h": "83f3021c"
+    },
+    "Umbramux Control Console": {
+      "t": "Umbramux コントロールコンソール",
+      "h": "e7158fa4"
+    },
+    "Umbramux Manifest (umbramux-v1)": {
+      "t": "Umbramux マニフェスト (umbramux-v1)",
+      "h": "30a0ca0d"
+    },
+    "Umbramux Version": {
+      "t": "Umbramux バージョン",
+      "h": "34353e2c"
+    },
+    "Unbound": {
+      "t": "未紐付け",
+      "h": "fc0b173a"
+    },
+    "Unified Cache": {
+      "t": "統合キャッシュ",
+      "h": "823d73eb"
+    },
+    "Unified hub for built-in starter templates, guarded third-party app stores, custom stack composer with kernel supplement, and download mirror settings.": {
+      "t": "組み込みスターターテンプレート、保護されたサードパーティアプリストア、カーネル補完機能付きカスタムスタックコンポーザー、およびダウンロードミラー設定の統合ハブ。",
+      "h": "4f1a23ec"
+    },
+    "Uninstall": {
+      "t": "アンインストール",
+      "h": "83e71839"
+    },
+    "Unique Suspect IPs": {
+      "t": "不審 IP 数",
+      "h": "aecf4859"
+    },
+    "Unix socket fallback (unix_socket)": {
+      "t": "Unix ソケットフォールバック (unix_socket)",
+      "h": "76a33eeb"
+    },
+    "Unlock": {
+      "t": "ロック解除",
+      "h": "9c799975"
+    },
+    "Unlock & Delete": {
+      "t": "ロック解除して削除",
+      "h": "03217306"
+    },
+    "Unlock / Lock Higher Privilege Commands (Server SSH / 9-Section Menu)": {
+      "t": "上位権限コマンドのロック解除 / ロック (サーバーSSH / 9セクションメニュー)",
+      "h": "47efa3ea"
+    },
+    "Unlock App & Runtime Full Edition (independent from Tab 02 Proxy Edition)? Images remain lazy-pulled on demand.": {
+      "t": "アプリ＆ランタイム フルエディションをロック解除しますか？（タブ02のプロキシエディションとは独立しています）画像は必要に応じてオンデマンドでプルされます。",
+      "h": "0016501b"
+    },
+    "Unlock Full": {
+      "t": "フル版をロック解除",
+      "h": "1d7e4c4a"
+    },
+    "Unlock Proxy Full Edition": {
+      "t": "プロキシ フルエディションをロック解除",
+      "h": "5457e5e0"
+    },
+    "Unlock Tier 2 (Docker Exec):": {
+      "t": "ティア2をロック解除 (Docker Exec):",
+      "h": "d6450001"
+    },
+    "Unlock Tier 3 (Host Root):": {
+      "t": "ティア3をロック解除 (ホストルート):",
+      "h": "98f48587"
+    },
+    "Unlocked App & Runtime Full Edition": {
+      "t": "アプリ＆ランタイム フルエディションをロック解除しました",
+      "h": "0c2a16f4"
+    },
+    "Unmatched Fallback (mux / raw)": {
+      "t": "不一致トラフィックのフォールバック (mux / raw)",
+      "h": "22c595f0"
+    },
+    "Unmatched Traffic": {
+      "t": "不一致トラフィック",
+      "h": "71bfe96b"
+    },
+    "Unreachable": {
+      "t": "到達不可",
+      "h": "69a3b391"
+    },
+    "Update Password": {
+      "t": "パスワードを更新",
+      "h": "ad705ecd"
+    },
+    "Update Remote Token": {
+      "t": "リモート Token 更新",
+      "h": "bb987ffb"
+    },
+    "Updated route rule and synced outer router": {
+      "t": "ルート規則を更新し、外部ルーターを同期しました",
+      "h": "2f9539e6"
+    },
+    "Upgrade App & Runtime to Full": {
+      "t": "アプリ＆ランタイムをフル版にアップグレード",
+      "h": "18ba6b90"
+    },
+    "Upgrade Edition to Full": {
+      "t": "フル拡張エディションへアップグレード",
+      "h": "0da2ba13"
+    }
+  }
+}

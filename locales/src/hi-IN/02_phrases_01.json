@@ -1,0 +1,784 @@
+{
+  "phrases": {
+    "+ 443 Site (mid-nginx)": {
+      "t": "+ 443 साइट (mid-nginx)",
+      "h": "7d0611fc"
+    },
+    "+ Add 443 Domain Site": {
+      "t": "+ 443 Domain साइट जोड़ें",
+      "h": "7deaf35b"
+    },
+    "+ Add First SNI / Domain Rule": {
+      "t": "+ पहला SNI / Domain नियम जोड़ें",
+      "h": "e0feb8c0"
+    },
+    "+ Add Port": {
+      "t": "+ Port जोड़ें",
+      "h": "89cf7a60"
+    },
+    "+ Add Route Rule": {
+      "t": "+ रूट नियम जोड़ें",
+      "h": "a124ef5a"
+    },
+    "+ Blank Linux Sandbox": {
+      "t": "+ खाली Linux Sandbox",
+      "h": "7b800029"
+    },
+    "+ Build Proxy": {
+      "t": "+ Proxy बनाएं",
+      "h": "4fda88ce"
+    },
+    "+ Build Proxy (Core Studio)": {
+      "t": "+ प्रॉक्सी बनाएं (Core Studio)",
+      "h": "14104488"
+    },
+    "+ Build Proxy (PassWall Mode)": {
+      "t": "+ Proxy बनाएं (PassWall मोड)",
+      "h": "29dee9dd"
+    },
+    "+ Create / Edit File": {
+      "t": "+ फ़ाइल बनाएं / संपादित करें",
+      "h": "3a542109"
+    },
+    "+ Full Custom Mode": {
+      "t": "+ पूर्ण कस्टम मोड",
+      "h": "117f60f1"
+    },
+    "+ Import Image": {
+      "t": "+ Image इम्पोर्ट करें",
+      "h": "1b59c52e"
+    },
+    "+ Issue ACME Cert": {
+      "t": "+ ACME प्रमाणपत्र जारी करें",
+      "h": "9087dd45"
+    },
+    "+ Launch Core Studio": {
+      "t": "+ Core Studio लॉन्च करें",
+      "h": "48380ed6"
+    },
+    "+ Open Proxy Configurator": {
+      "t": "+ प्रॉक्सी कॉन्फ़िगरेटर खोलें",
+      "h": "8159e3e3"
+    },
+    "+ Paste docker-compose.yml": {
+      "t": "+ docker-compose.yml पेस्ट करें",
+      "h": "84a95dbe"
+    },
+    "+ Upload Custom / IP Cert": {
+      "t": "+ कस्टम / IP प्रमाणपत्र अपलोड करें",
+      "h": "6689772a"
+    },
+    "/ 100 probe score": {
+      "t": "/ 100 प्रोब स्कोर",
+      "h": "f46490dd"
+    },
+    "0 (use 443 reverse proxy)": {
+      "t": "0 (443 रिवर्स प्रॉक्सी का उपयोग करें)",
+      "h": "73cf7ccc"
+    },
+    "0. No External TLS (localhost / CLI only)": {
+      "t": "0. कोई बाहरी TLS नहीं (केवल localhost / CLI)",
+      "h": "0f2b081b"
+    },
+    "02 Proxy Manager (Core Studio & Dedicated Proxy Kernels)": {
+      "t": "02 प्रॉक्सी प्रबंधक (Core Studio और समर्पित प्रॉक्सी कर्नेल)",
+      "h": "0e226215"
+    },
+    "02 Proxy Manager (Dedicated Proxy Kernels & Full Config Generation)": {
+      "t": "02 Proxy प्रबंधक (समर्पित Proxy Kernel और पूर्ण कॉन्फ़िग निर्माण)",
+      "h": "3a7891d9"
+    },
+    "03 App & Runtime Center": {
+      "t": "03 ऐप और Runtime केंद्र",
+      "h": "9b259dd2"
+    },
+    "04 Mid-Nginx L7 Routes →": {
+      "t": "04 Mid-Nginx L7 रूट्स →",
+      "h": "3e790da5"
+    },
+    "05 Docker & Sandbox": {
+      "t": "05 Docker और Sandbox",
+      "h": "1f2a237b"
+    },
+    "1. Choose Base Linux Distribution (OS & Package Manager)": {
+      "t": "1. बेस Linux डिस्ट्रीब्यूशन चुनें (OS और पैकेज प्रबंधक)",
+      "h": "33637476"
+    },
+    "1. Domain ACME Certificate": {
+      "t": "1. Domain ACME प्रमाणपत्र",
+      "h": "44f26473"
+    },
+    "1. IP Quality & Risk": {
+      "t": "1. IP गुणवत्ता और जोखिम",
+      "h": "6799092b"
+    },
+    "1. IP Quality (Native/Broadcast + BGP + Risk)": {
+      "t": "1. IP गुणवत्ता (नेटिव/ब्रॉडकास्ट + BGP + जोखिम)",
+      "h": "9cce2ece"
+    },
+    "1. Import 3x-ui / x-ui SQLite Database": {
+      "t": "1. 3x-ui / x-ui SQLite डेटाबेस इम्पोर्ट करें",
+      "h": "3dff18ea"
+    },
+    "1. Missing-Pack Fallback: If an external pack is missing or corrupted, Umbramux falls back automatically without blank screens or crashes.": {
+      "t": "1. मिसिंग-पैक फ़ॉलबैक: यदि कोई बाहरी पैक गायब या क्षतिग्रस्त है, तो Umbramux बिना खाली स्क्रीन या क्रैश के स्वचालित रूप से फ़ॉलबैक कर लेता है।",
+      "h": "bb3dc569"
+    },
+    "1. Template Apps": {
+      "t": "1. टेम्प्लेट ऐप्स",
+      "h": "a03d7414"
+    },
+    "2. 5-Level Guard: Isolated across File -> Surface (CLI/UI) -> 18 Module Scopes -> Per-Key/Regex -> FNV-1a src_hash Drift Check; an updated module falls back only within itself.": {
+      "t": "2. 5-स्तरीय सुरक्षा: फ़ाइल -\u003e सतह (CLI/UI) -\u003e 18 मॉड्यूल स्कोप -\u003e प्रति-कुंजी/Regex -\u003e FNV-1a src_hash ड्रिफ्ट जांच में अलग किया गया; अपडेट किया गया मॉड्यूल केवल अपने भीतर फ़ॉलबैक करता है।",
+      "h": "605d72e9"
+    },
+    "2. Cross-Kernel JSON Converter": {
+      "t": "2. क्रॉस-Kernel JSON कन्वर्टर",
+      "h": "146fca81"
+    },
+    "2. Global 8-Region External Probe (APAC + US/EU)": {
+      "t": "2. ग्लोबल 8-क्षेत्र बाहरी Probe (APAC + US/EU)",
+      "h": "130a558e"
+    },
+    "2. Global 8-Region Probe (TW/HK/JP/SG/KR/US/DE/GB)": {
+      "t": "2. वैश्विक 8-क्षेत्र प्रोब (TW/HK/JP/SG/KR/US/DE/GB)",
+      "h": "c7f94394"
+    },
+    "2. Select Pre-Installed Components (auto-filled below; freely editable)": {
+      "t": "2. पूर्व-इंस्टॉल घटक चुनें (नीचे स्वतः भरा गया; स्वतंत्र रूप से संपादन योग्य)",
+      "h": "c1fc3ecb"
+    },
+    "2. Self-Signed ECDSA (not for VVT)": {
+      "t": "2. Self-Signed ECDSA (VVT के लिए नहीं)",
+      "h": "bf28efdd"
+    },
+    "2. Third-Party Apps": {
+      "t": "2. तृतीय-पक्ष ऐप्स",
+      "h": "50ca7963"
+    },
+    "24h Connections": {
+      "t": "24 घंटे के कनेक्शन",
+      "h": "6f027750"
+    },
+    "2FA disabled": {
+      "t": "2FA अक्षम किया गया",
+      "h": "f5caf430"
+    },
+    "2FA enabled successfully": {
+      "t": "2FA सफलतापूर्वक सक्षम किया गया",
+      "h": "d75d52c2"
+    },
+    "3-Carrier Active Ping (Risky)": {
+      "t": "3-कैरियर सक्रिय पिंग (जोखिमपूर्ण)",
+      "h": "ca731fb4"
+    },
+    "3-Carrier Return Trace (Traceroute/ASN)": {
+      "t": "3-कैरियर रिटर्न ट्रेस (Traceroute/ASN)",
+      "h": "29e82af0"
+    },
+    "3. 10-Service Streaming & AI Unlocks": {
+      "t": "3. 10-सेवा स्ट्रीमिंग और AI अनलॉक",
+      "h": "8d0b9b8c"
+    },
+    "3. CA-Issued IP Certificate": {
+      "t": "3. CA-जारी IP प्रमाणपत्र",
+      "h": "421eb440"
+    },
+    "3. Chinese Fallback Chain: zh-TW falls back to built-in latest zh-CN first before en-US (and ms-MY -> id-ID -> en-US).": {
+      "t": "3. चीनी फ़ॉलबैक श्रृंखला: zh-TW पहले en-US से पहले अंतर्निहित नवीनतम zh-CN पर फ़ॉलबैक करता है (और ms-MY -\u003e id-ID -\u003e en-US)।",
+      "h": "ac20aa98"
+    },
+    "3. Custom Composer & Supplement": {
+      "t": "3. कस्टम कंपोज़र और पूरक",
+      "h": "fd4301dc"
+    },
+    "3. Streaming & AI Service Unlock Check (Local Direct)": {
+      "t": "3. स्ट्रीमिंग और AI सेवा अनलॉक जाँच (स्थानीय डायरेक्ट)",
+      "h": "dbfd77e0"
+    },
+    "3x-ui / v2 Migration": {
+      "t": "3x-ui / v2 माइग्रेशन",
+      "h": "58f50556"
+    },
+    "3x-ui / v2ray Legacy Migration": {
+      "t": "3x-ui / v2ray लेगेसी माइग्रेशन",
+      "h": "d5f6da65"
+    },
+    "4. Dual-Track System: Track 1 (Built-in · Latest) embeds en-US, zh-CN & zh-TW synced every release; Track 2 (Plugin · compatible) bundles external plugins frozen between major syncs and guarded automatically.": {
+      "t": "4. डुअल-ट्रैक सिस्टम: ट्रैक 1 (अंतर्निहित · नवीनतम) प्रत्येक रिलीज़ के साथ सिंक किए गए en-US, zh-CN और zh-TW को एम्बेड करता है; ट्रैक 2 (प्लगइन · संगत) प्रमुख सिंक के बीच स्थिर बाहरी प्लगइन्स को बंडल करता है और स्वचालित रूप से सुरक्षित रखता है।",
+      "h": "869c7731"
+    },
+    "4. International Speedtest (High Traffic Usage)": {
+      "t": "4. अंतर्राष्ट्रीय स्पीडटेस्ट (उच्च ट्रैफ़िक उपयोग)",
+      "h": "6e61f085"
+    },
+    "4. Runtime & Sources": {
+      "t": "4. Runtime और स्रोत",
+      "h": "a5ecb74b"
+    },
+    "443 HTTPS Subdomain": {
+      "t": "443 HTTPS Subdomain",
+      "h": "be0fa411"
+    },
+    "443 Ready": {
+      "t": "443 तैयार",
+      "h": "4b0cb715"
+    },
+    "5 Minimal Single-Protocol Templates": {
+      "t": "5 न्यूनतम सिंगल-प्रोटोकॉल टेम्प्लेट",
+      "h": "2e26a2c7"
+    },
+    "5-Level Locale Guard": {
+      "t": "5-स्तरीय भाषा सुरक्षा (Locale Guard)",
+      "h": "cd5a91ce"
+    },
+    "5. High-Risk: China 3-Carrier Unicast Probes": {
+      "t": "5. उच्च जोखिम: चीन 3-कैरियर Unicast Probe",
+      "h": "4a2f8b11"
+    },
+    "6 Probe Signature Counters": {
+      "t": "6 Probe सिग्नेचर काउंटर",
+      "h": "da4433d6"
+    },
+    "6-Digit Code or Recovery Code": {
+      "t": "6-अंकीय कोड या रिकवरी कोड",
+      "h": "d2662743"
+    },
+    "6-Digit TOTP Code": {
+      "t": "6-अंकीय TOTP कोड",
+      "h": "90916733"
+    },
+    "6-Dimension Exposure Risk Breakdown (Lower Is Safer)": {
+      "t": "6-आयामी एक्सपोज़र जोखिम विश्लेषण (कम होना अधिक सुरक्षित है)",
+      "h": "2c42866c"
+    },
+    "A diagnostic test is already running": {
+      "t": "एक डायग्नोस्टिक परीक्षण पहले से चल रहा है",
+      "h": "e59482e4"
+    },
+    "A diagnostic test is currently running; please wait": {
+      "t": "एक डायग्नोस्टिक परीक्षण वर्तमान में चल रहा है; कृपया प्रतीक्षा करें",
+      "h": "3126d6c8"
+    },
+    "ACME certificate issued": {
+      "t": "ACME प्रमाणपत्र जारी हो गया",
+      "h": "4c135c45"
+    },
+    "AI Control Manual (AI_GUIDE.md)": {
+      "t": "AI नियंत्रण मैनुअल (AI_GUIDE.md)",
+      "h": "0fcfe4c3"
+    },
+    "AI Copy-Paste Relay Loop (Works with Any Web AI)": {
+      "t": "AI कॉपी-पेस्ट रिले लूप (किसी भी वेब AI के साथ कार्य करता है)",
+      "h": "0c7e35c4"
+    },
+    "AI Guide": {
+      "t": "AI गाइड",
+      "h": "6347bff3"
+    },
+    "ALPN Hint (optional, e.g. h2,http/1.1)": {
+      "t": "ALPN संकेत (वैकल्पिक, उदा. h2,http/1.1)",
+      "h": "c202e3e1"
+    },
+    "Accept Disclaimer & Unlock Store Sources": {
+      "t": "अस्वीकरण स्वीकार करें और स्टोर स्रोत अनलॉक करें",
+      "h": "7541cd2d"
+    },
+    "Action": {
+      "t": "कार्रवाई",
+      "h": "0a77a91f"
+    },
+    "Action Needed": {
+      "t": "कार्रवाई आवश्यक",
+      "h": "fdee146c"
+    },
+    "Actions": {
+      "t": "कार्रवाइयां",
+      "h": "e65fb504"
+    },
+    "Active": {
+      "t": "सक्रिय",
+      "h": "1f89134f"
+    },
+    "Active Probe Intensity": {
+      "t": "सक्रिय Probe तीव्रता",
+      "h": "9725e388"
+    },
+    "Active VPS": {
+      "t": "सक्रिय VPS",
+      "h": "f4a40f60"
+    },
+    "Add & Apply": {
+      "t": "जोड़ें और लागू करें",
+      "h": "a5120662"
+    },
+    "Add / Update": {
+      "t": "जोड़ें / अपडेट करें",
+      "h": "73307c2a"
+    },
+    "Add Custom Store Source": {
+      "t": "कस्टम स्टोर स्रोत जोड़ें",
+      "h": "ed9e9c87"
+    },
+    "Add Custom Store URL (Sub-tab 4)": {
+      "t": "कस्टम स्टोर URL जोड़ें (उप-टैब 4)",
+      "h": "bdd52300"
+    },
+    "Add Custom Third-Party Store Source (HTTPS Only)": {
+      "t": "कस्टम तृतीय-पक्ष स्टोर स्रोत जोड़ें (केवल HTTPS)",
+      "h": "0687b951"
+    },
+    "Add Hopping Rule": {
+      "t": "Hopping नियम जोड़ें",
+      "h": "9b7c18db"
+    },
+    "Add Kernel NAT Port-Hopping Rule": {
+      "t": "Kernel NAT Port-Hopping नियम जोड़ें",
+      "h": "6a037d63"
+    },
+    "Add Mid-Nginx Multi-Domain HTTPS Site": {
+      "t": "Mid-Nginx मल्टी-Domain HTTPS साइट जोड़ें",
+      "h": "9e42d497"
+    },
+    "Add Remote Umbramux Server": {
+      "t": "रिमोट Umbramux सर्वर जोड़ें",
+      "h": "d9a509ba"
+    },
+    "Add Rule": {
+      "t": "नियम जोड़ें",
+      "h": "5c14c342"
+    },
+    "Additional Domains / Wildcard SANs (comma-separated, optional)": {
+      "t": "अतिरिक्त Domain / Wildcard SAN (कॉमा से अलग, वैकल्पिक)",
+      "h": "43fa4da1"
+    },
+    "Additional Domains / Wildcard or IP SANs (comma-separated, optional)": {
+      "t": "अतिरिक्त डोमेन / वाइल्डकार्ड या IP SANs (कॉमा से अलग, वैकल्पिक)",
+      "h": "4a3adefb"
+    },
+    "Address & Port": {
+      "t": "पता और पोर्ट",
+      "h": "cb55c7a0"
+    },
+    "Admin & Network Utils": {
+      "t": "एडमिन और नेटवर्क उपयोगिताएँ",
+      "h": "4b335445"
+    },
+    "Administrator Credentials": {
+      "t": "एडमिनिस्ट्रेटर क्रेडेंशियल",
+      "h": "ae1eb578"
+    },
+    "Administrator Password": {
+      "t": "एडमिनिस्ट्रेटर पासवर्ड",
+      "h": "b81a5083"
+    },
+    "Administrator Username": {
+      "t": "व्यवस्थापक उपयोगकर्ता नाम",
+      "h": "336c868a"
+    },
+    "Aether — Essay No. 1887": {
+      "t": "Aether — Essay No. 1887",
+      "h": "ad280e4a"
+    },
+    "Aggregate nodes from local + remote VPS hosts into one unified client subscription file.": {
+      "t": "स्थानीय + दूरस्थ VPS होस्ट के नोड्स को एक एकीकृत क्लाइंट सब्सक्रिप्शन फ़ाइल में एकत्रित करें।",
+      "h": "a78d7deb"
+    },
+    "All Pieces": {
+      "t": "सभी घटक",
+      "h": "f5cad067"
+    },
+    "All TLS/REALITY nodes run on port 443 with valid SNI configuration": {
+      "t": "सभी TLS/REALITY नोड्स मान्य SNI कॉन्फ़िगरेशन के साथ पोर्ट 443 पर चलते हैं",
+      "h": "1b6f28fd"
+    },
+    "All configs, certificates, and container links are healthy.": {
+      "t": "सभी कॉन्फ़िग, प्रमाणपत्र और Container लिंक स्वस्थ हैं।",
+      "h": "e6c8bf71"
+    },
+    "All scopes healthy": {
+      "t": "सभी स्कोप स्वस्थ हैं",
+      "h": "84708bf4"
+    },
+    "Allow Source CIDRs (comma-separated)": {
+      "t": "स्रोत CIDRs को अनुमति दें (अल्पविराम से अलग)",
+      "h": "9ec3b878"
+    },
+    "Allow self-signed certificate for lab testing (not recommended for public 443)": {
+      "t": "लैब परीक्षण के लिए स्व-हस्ताक्षरित प्रमाणपत्र की अनुमति दें (सार्वजनिक 443 के लिए अनुशंसित नहीं)",
+      "h": "345f9b1a"
+    },
+    "Allowed Host Whitelist (comma-separated, blank = any)": {
+      "t": "अनुमत होस्ट श्वेतसूची (अल्पविराम से अलग, खाली = कोई भी)",
+      "h": "8ab2968d"
+    },
+    "Also switch edition to Full": {
+      "t": "संस्करण को भी Full पर स्विच करें",
+      "h": "8df537fe"
+    },
+    "Also unlock App & Runtime Full": {
+      "t": "App \u0026 Runtime Full को भी अनलॉक करें",
+      "h": "f7e50a94"
+    },
+    "Announcements": {
+      "t": "घोषणाएं",
+      "h": "3f2266eb"
+    },
+    "Any": {
+      "t": "कोई भी",
+      "h": "8eb61aed"
+    },
+    "AnyTLS Password (blank = auto)": {
+      "t": "AnyTLS पासवर्ड (खाली = स्वतः)",
+      "h": "32204032"
+    },
+    "App & Runtime": {
+      "t": "ऐप और Runtime",
+      "h": "dd5230ca"
+    },
+    "App & Runtime Edition & Cache": {
+      "t": "App \u0026 Runtime संस्करण और कैश",
+      "h": "f1dc3580"
+    },
+    "App & Runtime Edition (Tab 03)": {
+      "t": "App \u0026 Runtime संस्करण (टैब 03)",
+      "h": "ac6a7013"
+    },
+    "App & Runtime Full": {
+      "t": "App \u0026 Runtime Full",
+      "h": "2ac68227"
+    },
+    "App & Runtime Full (C++/Rust/PHP, MariaDB/Postgres/MySQL, HAProxy/Apache)": {
+      "t": "App \u0026 Runtime Full (C++/Rust/PHP, MariaDB/Postgres/MySQL, HAProxy/Apache)",
+      "h": "73c0e5dc"
+    },
+    "App & Runtime Full (Compilers & Full DBs)": {
+      "t": "App \u0026 Runtime Full (कंपाइलर और पूर्ण डेटाबेस)",
+      "h": "cb1ab784"
+    },
+    "App & Runtime Standard": {
+      "t": "App \u0026 Runtime Standard",
+      "h": "66ffa50f"
+    },
+    "App Full Active (Switch to Std)": {
+      "t": "App Full सक्रिय (Standard पर स्विच करें)",
+      "h": "d6447f86"
+    },
+    "App Standard (Nginx/Caddy, Python/Node/Go/Bash, Redis)": {
+      "t": "App Standard (Nginx/Caddy, Python/Node/Go/Bash, Redis)",
+      "h": "266bc84e"
+    },
+    "App Store · 3rd-Party": {
+      "t": "ऐप स्टोर · तृतीय-पक्ष",
+      "h": "c6095fa2"
+    },
+    "App Store · Built-in": {
+      "t": "ऐप स्टोर · अंतर्निहित",
+      "h": "7de6da2c"
+    },
+    "Appearance Studio": {
+      "t": "स्वरूप स्टूडियो",
+      "h": "f80a840b"
+    },
+    "Appearance reset to System Default": {
+      "t": "स्वरूप सिस्टम डिफ़ॉल्ट पर रीसेट किया गया",
+      "h": "32ffdb53"
+    },
+    "Appearance settings saved": {
+      "t": "स्वरूप सेटिंग्स सहेजी गईं",
+      "h": "5eae3bcb"
+    },
+    "Apply": {
+      "t": "लागू करें",
+      "h": "ca77bbdb"
+    },
+    "Apply & Hot Reload": {
+      "t": "लागू करें और तुरंत रीलोड करें",
+      "h": "3495152f"
+    },
+    "Apply Across Fleet": {
+      "t": "संपूर्ण फ़्लीट पर लागू करें",
+      "h": "81b24afc"
+    },
+    "Apply Kernel NAT": {
+      "t": "Kernel NAT लागू करें",
+      "h": "7fa58ce3"
+    },
+    "Apply Languages": {
+      "t": "भाषाएं लागू करें",
+      "h": "e830512c"
+    },
+    "Apply as Camouflage Index": {
+      "t": "छद्म मुख्य पृष्ठ के रूप में लागू करें",
+      "h": "6403a3db"
+    },
+    "Apply this core/v1 spec? (An automatic rollback snapshot is created first.)": {
+      "t": "क्या यह core/v1 विनिर्देश लागू करें? (पहले एक स्वचालित रोलबैक स्नैपशॉट बनाया जाएगा।)",
+      "h": "950b46ef"
+    },
+    "Apply to Linux Kernel": {
+      "t": "Linux Kernel पर लागू करें",
+      "h": "0b28795b"
+    },
+    "Architecture": {
+      "t": "आर्किटेक्चर",
+      "h": "590c76e2"
+    },
+    "Authentication & Identity": {
+      "t": "प्रमाणीकरण और पहचान",
+      "h": "660f89b3"
+    },
+    "Auto Contrast": {
+      "t": "ऑटो कंट्रास्ट",
+      "h": "9f7fa7c0"
+    },
+    "Auto-Generated WireGuard Peers": {
+      "t": "स्वतः जनित WireGuard पीयर",
+      "h": "20c08779"
+    },
+    "Auto-bind HTTPS subdomain via Tab 04 Port 443 (mid-nginx)": {
+      "t": "टैब 04 Port 443 (mid-nginx) द्वारा HTTPS Subdomain स्वतः बाइंड करें",
+      "h": "4bfe2b92"
+    },
+    "Auto-detect host IP": {
+      "t": "होस्ट IP स्वतः पहचानें",
+      "h": "a66d6b55"
+    },
+    "Auto-detect host IP if blank": {
+      "t": "खाली होने पर होस्ट IP स्वतः पहचानें",
+      "h": "027f34b2"
+    },
+    "Auto-filled if blank": {
+      "t": "खाली होने पर स्वतः भरा जाएगा",
+      "h": "ab047f3a"
+    },
+    "Auto-generated if blank": {
+      "t": "खाली होने पर स्वतः जनरेट होगा",
+      "h": "d08b4afb"
+    },
+    "Auto-match SNI certificate if blank": {
+      "t": "खाली होने पर SNI प्रमाणपत्र स्वतः मिलाएँ",
+      "h": "67870caa"
+    },
+    "Auto-match TLS Cert Manager": {
+      "t": "TLS Cert Manager स्वतः मिलाएँ",
+      "h": "1653ff30"
+    },
+    "Average Loss": {
+      "t": "औसत पैकेट हानि",
+      "h": "5952dd47"
+    },
+    "Average RTT": {
+      "t": "औसत RTT",
+      "h": "848ba3de"
+    },
+    "BGP Route & ASN": {
+      "t": "BGP रूट और ASN",
+      "h": "9e4a8bd3"
+    },
+    "Back": {
+      "t": "वापस",
+      "h": "c2954bc2"
+    },
+    "Back to Language Settings": {
+      "t": "भाषा सेटिंग्स पर वापस जाएं",
+      "h": "9bd66178"
+    },
+    "Back to Parameters": {
+      "t": "पैरामीटर पर वापस जाएँ",
+      "h": "1080fbb5"
+    },
+    "Back to Workshop": {
+      "t": "वर्कशॉप पर वापस जाएँ",
+      "h": "106cf110"
+    },
+    "Backbone Classification": {
+      "t": "बैकबोन वर्गीकरण",
+      "h": "7e428d9c"
+    },
+    "Backend Target": {
+      "t": "बैकएंड लक्ष्य",
+      "h": "ff7b4a60"
+    },
+    "Base OS / Image": {
+      "t": "बेस OS / Image",
+      "h": "24ab7b66"
+    },
+    "Bind 443 Domain": {
+      "t": "443 Domain बाइंड करें",
+      "h": "70b7f6dd"
+    },
+    "Bind 443 HTTPS": {
+      "t": "443 HTTPS बाइंड करें",
+      "h": "658e0246"
+    },
+    "Bind 443 HTTPS Domain (optional)": {
+      "t": "443 HTTPS Domain बाइंड करें (वैकल्पिक)",
+      "h": "e5535a75"
+    },
+    "Bind TLS & Fallback": {
+      "t": "TLS और फ़ॉलबैक बाइंड करें",
+      "h": "f176e365"
+    },
+    "Bind to 443": {
+      "t": "443 से बाइंड करें",
+      "h": "18d32e9a"
+    },
+    "Blank = local VPS public IP": {
+      "t": "खाली = स्थानीय VPS सार्वजनिक IP",
+      "h": "d3358d38"
+    },
+    "Blank = local host IP": {
+      "t": "खाली = स्थानीय होस्ट IP",
+      "h": "68ac2fc2"
+    },
+    "Blank uses image default ENTRYPOINT/CMD": {
+      "t": "खाली रखने पर इमेज के डिफ़ॉल्ट ENTRYPOINT/CMD का उपयोग होगा",
+      "h": "eef3694c"
+    },
+    "Block CN & private egress (anti-return ACL)": {
+      "t": "CN और निजी इग्रेस ब्लॉक करें (एंटी-रिटर्न ACL)",
+      "h": "e4f68b55"
+    },
+    "Blocked (In Use)": {
+      "t": "अवरुद्ध (उपयोग में)",
+      "h": "74117b9e"
+    },
+    "Blocked by Strict Scan Mode": {
+      "t": "सख्त स्कैन मोड द्वारा अवरुद्ध",
+      "h": "808063d1"
+    },
+    "Both": {
+      "t": "दोनों",
+      "h": "516318c2"
+    },
+    "Bound Targets": {
+      "t": "बाइंड किए गए लक्ष्य",
+      "h": "7a1be555"
+    },
+    "Browser Language Detected": {
+      "t": "ब्राउज़र भाषा पहचानी गई",
+      "h": "4f85ebcf"
+    },
+    "Build": {
+      "t": "बिल्ड करें",
+      "h": "95967543"
+    },
+    "Build Docker Stack": {
+      "t": "Docker Stack बिल्ड करें",
+      "h": "4a167e3d"
+    },
+    "Build in Core Studio": {
+      "t": "Core Studio में बनाएं",
+      "h": "a4b1a739"
+    },
+    "Build via PassWall": {
+      "t": "PassWall द्वारा बनाएं",
+      "h": "1b0badcc"
+    },
+    "Building full AI Kickoff Prompt...": {
+      "t": "पूर्ण AI किकऑफ़ प्रॉम्प्ट तैयार हो रहा है...",
+      "h": "8124639f"
+    },
+    "Built-in Static Camouflage Site Templates (/srv/webroot)": {
+      "t": "अंतर्निहित स्थैतिक छद्मवेश साइट टेम्पलेट (/srv/webroot)",
+      "h": "471d3fc9"
+    },
+    "Built-in artistic demo page. For high-stealth deployments, use a custom static site instead.": {
+      "t": "अंतर्निहित कलात्मक डेमो पृष्ठ। उच्च-गोपनीयता परिनियोजन के लिए इसके बजाय एक कस्टम स्थैतिक साइट का उपयोग करें।",
+      "h": "68ebbccb"
+    },
+    "C/C++ Build Toolchain": {
+      "t": "C/C++ बिल्ड टूलचेन",
+      "h": "74683865"
+    },
+    "CPU / Mem / NetIO": {
+      "t": "CPU / मेमोरी / NetIO",
+      "h": "c20b8afb"
+    },
+    "Cached": {
+      "t": "Cache में सहेजा गया",
+      "h": "2c905533"
+    },
+    "Cached Only": {
+      "t": "केवल Cache में",
+      "h": "87a206a3"
+    },
+    "Camouflage / TLS SNI Domain": {
+      "t": "छद्म / TLS SNI Domain",
+      "h": "8605cf3b"
+    },
+    "Camouflage Site Mode": {
+      "t": "छद्मवेश साइट मोड",
+      "h": "bd53403b"
+    },
+    "Camouflage Upstream URL": {
+      "t": "छद्मवेश अपस्ट्रीम URL",
+      "h": "9d7291cb"
+    },
+    "Cancel": {
+      "t": "रद्द करें",
+      "h": "35afca3b"
+    },
+    "Cancel Edit": {
+      "t": "संपादन रद्द करें",
+      "h": "a04d0ad5"
+    },
+    "Carrier (Unicast Target)": {
+      "t": "कैरियर (Unicast लक्ष्य)",
+      "h": "179ee9cc"
+    },
+    "CasaOS Compatible (casaos-v1)": {
+      "t": "CasaOS संगत (casaos-v1)",
+      "h": "c5d0f1d0"
+    },
+    "CasaOS x-casaos": {
+      "t": "CasaOS x-casaos",
+      "h": "07177b90"
+    },
+    "CasaOS x-casaos Detected": {
+      "t": "CasaOS x-casaos का पता चला",
+      "h": "a25dfa9e"
+    },
+    "Catalog Format": {
+      "t": "कैटलॉग प्रारूप",
+      "h": "394774cb"
+    },
+    "Certificate Chain PEM (fullchain.pem)": {
+      "t": "प्रमाणपत्र श्रृंखला PEM (fullchain.pem)",
+      "h": "67fc8ab2"
+    },
+    "Certificate imported into shared store": {
+      "t": "प्रमाणपत्र साझा स्टोर में इम्पोर्ट किया गया",
+      "h": "fc06c4e6"
+    },
+    "Challenge Mode": {
+      "t": "चुनौती मोड",
+      "h": "a1396981"
+    },
+    "Challenge Mode (IP certs require standalone or webroot on port 80)": {
+      "t": "चैलेंज मोड (IP प्रमाणपत्रों के लिए पोर्ट 80 पर standalone या webroot आवश्यक है)",
+      "h": "ba7f7efd"
+    },
+    "Change Administrator Username": {
+      "t": "एडमिनिस्ट्रेटर उपयोगकर्ता नाम बदलें",
+      "h": "63ee7d94"
+    },
+    "Change Username": {
+      "t": "उपयोगकर्ता नाम बदलें",
+      "h": "8f31d94f"
+    },
+    "Check": {
+      "t": "जांचें",
+      "h": "592c8de7"
+    },
+    "Check (Cached)": {
+      "t": "जाँचें (कैश्ड)",
+      "h": "e1deaadc"
+    },
+    "Check Conflicts & Build": {
+      "t": "टकराव जांचें और बिल्ड करें",
+      "h": "74d01d72"
+    }
+  }
+}

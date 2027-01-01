@@ -1,0 +1,260 @@
+{
+  "phrases": {
+    "Upgraded stack builder & on-demand kernel supplement": {
+      "t": "拡張スタックビルダー \u0026 オンデマンドカーネル補完",
+      "h": "b7acd73f"
+    },
+    "Upgraded to Full Enhanced Edition": {
+      "t": "Full 拡張エディションにアップグレードしました",
+      "h": "88c81e8d"
+    },
+    "Upload Custom Cert": {
+      "t": "カスタム証明書アップロード",
+      "h": "ce2af07b"
+    },
+    "Upload Custom Domain or IP Certificate": {
+      "t": "カスタムドメインまたは IP 証明書をアップロード",
+      "h": "6c2289d8"
+    },
+    "Upload Wallpaper": {
+      "t": "壁紙をアップロード",
+      "h": "dc5020e2"
+    },
+    "Use 5 Quick Templates": {
+      "t": "5 種クイックテンプレートを使用",
+      "h": "b4a6c613"
+    },
+    "Use your web login password (not the 48-char Root API Key or subscription token)": {
+      "t": "Webログインパスワードを使用してください（48文字のルートAPIキーやサブスクリプショントークンではありません）",
+      "h": "e827da41"
+    },
+    "Used exclusively for Multi-VPS and CLI automation. Stored hashed on disk (never paste into the Web login password field).": {
+      "t": "マルチ VPS および CLI 自動化専用です。ディスク上にはハッシュ化して保存されます（Web ログインのパスワード欄には絶対に入力しないでください）。",
+      "h": "c38a5b5e"
+    },
+    "Used when no rule above matches": {
+      "t": "上記のルールがいずれも一致しない場合に使用されます",
+      "h": "33e60cdb"
+    },
+    "Uses non-Anycast targets (avoids 223.5.5.5 edge illusion)": {
+      "t": "非Anycastターゲットを使用します (223.5.5.5のエッジ錯覚を回避)",
+      "h": "43590941"
+    },
+    "V2RayN / Base64": {
+      "t": "V2RayN / Base64",
+      "h": "78e54845"
+    },
+    "VLESS Encryption (none or PQC string)": {
+      "t": "VLESS暗号化 (none または PQC 文字列)",
+      "h": "f311d938"
+    },
+    "VPS Diagnostics [80]": {
+      "t": "VPS 診断 [80]",
+      "h": "373626d0"
+    },
+    "Validate": {
+      "t": "検証",
+      "h": "7a98446b"
+    },
+    "Validate & Apply": {
+      "t": "検証して適用",
+      "h": "f8ae6d81"
+    },
+    "Validate & Reload": {
+      "t": "検証して再読込",
+      "h": "02a9eae6"
+    },
+    "Validate & Save": {
+      "t": "検証して保存",
+      "h": "2e01b4ba"
+    },
+    "Value": {
+      "t": "値",
+      "h": "d147f96a"
+    },
+    "Verify & Enable 2FA": {
+      "t": "検証して 2FA を有効化",
+      "h": "b0b2ecd2"
+    },
+    "Version / Build": {
+      "t": "バージョン / ビルド",
+      "h": "449d2d92"
+    },
+    "Vertical Policy": {
+      "t": "垂直ポリシー",
+      "h": "7cd1f8fb"
+    },
+    "View 443 Mind-Map": {
+      "t": "443 マインドマップを表示",
+      "h": "0181c22c"
+    },
+    "View Schema": {
+      "t": "Schema を表示",
+      "h": "2a6139c3"
+    },
+    "View in Tab 04": {
+      "t": "タブ 04 で表示",
+      "h": "0bec8fb8"
+    },
+    "WS/gRPC": {
+      "t": "WS/gRPC",
+      "h": "44578ca4"
+    },
+    "Wallpaper removed": {
+      "t": "壁紙を削除しました",
+      "h": "35455e69"
+    },
+    "Wallpaper uploaded successfully": {
+      "t": "壁紙を正常にアップロードしました",
+      "h": "bee93dbc"
+    },
+    "Warm": {
+      "t": "ウォーム",
+      "h": "04a11b58"
+    },
+    "Web & Runtime": {
+      "t": "Web・ランタイム",
+      "h": "d6bf7eb3"
+    },
+    "Web Ingress (Single Select)": {
+      "t": "Web イングレス（単一選択）",
+      "h": "2fa553a1"
+    },
+    "Web Login Password": {
+      "t": "Webログインパスワード",
+      "h": "708f46b9"
+    },
+    "Web Stacks & Docker Containers": {
+      "t": "Web スタック・Docker コンテナ",
+      "h": "98e83170"
+    },
+    "Web UI": {
+      "t": "Web UI",
+      "h": "ea037271"
+    },
+    "Web UI Entry Path": {
+      "t": "Web UI 入口パス",
+      "h": "0e53eef0"
+    },
+    "Web UI Language (ui_language)": {
+      "t": "Web UI 言語 (ui_language)",
+      "h": "2021d5cd"
+    },
+    "Web stacks (Tab 03) and external/sandbox Docker apps (Tab 05) stay strictly separated": {
+      "t": "Web スタック（タブ 03）と外部 / サンドボックス Docker アプリ（タブ 05）は厳格に分離されています",
+      "h": "9d2ff40e"
+    },
+    "Web2 & DB": {
+      "t": "Web2・DB",
+      "h": "be067f63"
+    },
+    "WebSocket Path / gRPC ServiceName": {
+      "t": "WebSocket パス / gRPC ServiceName",
+      "h": "36096866"
+    },
+    "WebStack": {
+      "t": "WebStack",
+      "h": "b21e746b"
+    },
+    "What This Console Does": {
+      "t": "このコンソールでできること",
+      "h": "b1255585"
+    },
+    "Working Directory (optional)": {
+      "t": "作業ディレクトリ（任意）",
+      "h": "cb0eac86"
+    },
+    "XHTTP Mode": {
+      "t": "XHTTPモード",
+      "h": "dc4fdaf2"
+    },
+    "XHTTP Path / gRPC ServiceName": {
+      "t": "XHTTPパス / gRPC ServiceName",
+      "h": "3ddf41d9"
+    },
+    "XTLS Flow Control": {
+      "t": "XTLSフロー制御",
+      "h": "03255351"
+    },
+    "You must confirm the HIGH/CRITICAL risk acknowledgement checkbox": {
+      "t": "HIGH/CRITICAL リスク確認チェックボックスにチェックを入れてください",
+      "h": "22c5d88e"
+    },
+    "Your browser default language differs from the current panel language. Switch now?": {
+      "t": "ブラウザのデフォルト言語が現在のパネル言語と異なります。今すぐ切り替えますか？",
+      "h": "768b9c2f"
+    },
+    "Zero-Dep File Path Map (umbramux rescue)": {
+      "t": "ゼロ依存ファイルパスマップ (umbramux rescue)",
+      "h": "d83a5d9d"
+    },
+    "chrome (recommended)": {
+      "t": "chrome（推奨）",
+      "h": "4f28bcc5"
+    },
+    "dns (DNS API challenge - required for wildcards)": {
+      "t": "dns（DNS API チャレンジ - ワイルドカードに必須）",
+      "h": "97ae2945"
+    },
+    "drop — Silent drop": {
+      "t": "drop — サイレント破棄",
+      "h": "0284e740"
+    },
+    "host containers": {
+      "t": "ホストコンテナ",
+      "h": "f5a78129"
+    },
+    "hybrid — GUI rules + custom snippets": {
+      "t": "hybrid — GUI ルール + カスタムスニペット",
+      "h": "8817caf3"
+    },
+    "managed — Compiled from ordered GUI rules": {
+      "t": "managed — GUI ルールから自動生成",
+      "h": "643b3c9c"
+    },
+    "mid-nginx.conf Preview": {
+      "t": "mid-nginx.conf プレビュー",
+      "h": "c4d6d830"
+    },
+    "online probe needed": {
+      "t": "オンラインプローブ必要",
+      "h": "1b34ac55"
+    },
+    "raw_override — Full manual nginx.conf": {
+      "t": "raw_override — 完全手動 nginx.conf",
+      "h": "c616c80b"
+    },
+    "standalone (temporary port 80 listener)": {
+      "t": "standalone（一時的なポート 80 リスナー）",
+      "h": "3ee5bc4b"
+    },
+    "uTLS Fingerprint": {
+      "t": "uTLS フィンガープリント",
+      "h": "0551499d"
+    },
+    "umbramux-features Execution Error": {
+      "t": "umbramux-features 実行エラー",
+      "h": "87bb20bc"
+    },
+    "webroot (port 80 static directory)": {
+      "t": "webroot（ポート 80 静的ディレクトリ）",
+      "h": "9b5265be"
+    },
+    "← Active Ports": {
+      "t": "← 稼働ポート一覧へ",
+      "h": "b0fe2b5b"
+    },
+    "← Back to 5 Templates": {
+      "t": "← 5 種テンプレートに戻る",
+      "h": "81a33fe3"
+    },
+    "↑ Higher Priority": {
+      "t": "↑ 優先度を上げる",
+      "h": "6733d20d"
+    },
+    "▾ Hide More & Legacy Kernels": {
+      "t": "▾ その他＆レガシーカーネルを非表示",
+      "h": "b35aea47"
+    }
+  }
+}

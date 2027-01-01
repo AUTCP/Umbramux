@@ -1,0 +1,1044 @@
+{
+  "phrases": {
+    "Import Compose Stack": {
+      "t": "Compose-Stack importieren",
+      "h": "c49ced98"
+    },
+    "Import External Docker Image": {
+      "t": "Externes Docker-Image importieren",
+      "h": "3deb9e68"
+    },
+    "Independent Subscription Path (sub_path)": {
+      "t": "Unabhängiger Abonnementpfad (sub_path)",
+      "h": "d1a03b6c"
+    },
+    "Infrastructure / IP Reputation": {
+      "t": "Infrastruktur- / IP-Reputation",
+      "h": "2a93b187"
+    },
+    "Ingress": {
+      "t": "Ingress",
+      "h": "70240878"
+    },
+    "Ingress Interface (optional)": {
+      "t": "Ingress-Schnittstelle (optional)",
+      "h": "225e0bc6"
+    },
+    "Ingress Route Strategy": {
+      "t": "Ingress-Routenstrategie",
+      "h": "4909d472"
+    },
+    "Initial Packages (pre-filled from components above; add or remove freely)": {
+      "t": "Anfangspakete (aus obigen Komponenten vorausgefüllt; frei hinzufüg- oder entfernbar)",
+      "h": "306e3ab2"
+    },
+    "Inject Egress Block (-40)": {
+      "t": "Egress-Block einfügen (-40)",
+      "h": "199ce56c"
+    },
+    "Injected Database Connection Variables": {
+      "t": "Eingefügte Datenbank-Verbindungsvariablen",
+      "h": "864141cb"
+    },
+    "Inline Exec": {
+      "t": "Inline-Ausführung",
+      "h": "d70a8735"
+    },
+    "Inspect & Deploy": {
+      "t": "Prüfen \u0026 bereitstellen",
+      "h": "6855b160"
+    },
+    "Inspect Map": {
+      "t": "Karte untersuchen",
+      "h": "bfbc4b41"
+    },
+    "Inspect local Docker image cache vs. Standard/Full catalog. Supplement individual missing kernels or databases on demand without switching to Full or reinstalling.": {
+      "t": "Lokalen Docker-Image-Cache mit dem Standard-/Full-Katalog abgleichen. Fehlende Kernel oder Datenbanken bei Bedarf einzeln nachladen, ohne auf Full umzustellen oder neu zu installieren.",
+      "h": "6ee00bb6"
+    },
+    "Install": {
+      "t": "Installieren",
+      "h": "b50cbd40"
+    },
+    "Instance": {
+      "t": "Instanz",
+      "h": "055831b2"
+    },
+    "Instance ID": {
+      "t": "Instanz-ID",
+      "h": "b222e42b"
+    },
+    "Instance name already exists; enable Docker overwrite or rename the instance": {
+      "t": "Instanzname existiert bereits; Docker-Überschreibung aktivieren oder Instanz umbenennen",
+      "h": "6219753d"
+    },
+    "Instances": {
+      "t": "Instanzen",
+      "h": "2ad652d3"
+    },
+    "Interactive Easter Egg (Not an active interface language)": {
+      "t": "Interaktives Easter Egg (keine aktive Oberflächensprache)",
+      "h": "7917d802"
+    },
+    "Interactive Keys:": {
+      "t": "Interaktive Tasten:",
+      "h": "0e5f4d11"
+    },
+    "Interactive Topology": {
+      "t": "Interaktive Topologie",
+      "h": "50370ba0"
+    },
+    "Interface": {
+      "t": "Schnittstelle",
+      "h": "7d000dd0"
+    },
+    "Interface MTU (0 = auto)": {
+      "t": "Schnittstellen-MTU (0 = automatisch)",
+      "h": "67eae0c1"
+    },
+    "Interface Theme (Appearance)": {
+      "t": "Oberflächen-Theme (Darstellung)",
+      "h": "b5caeb62"
+    },
+    "Internal Container Port (umbramux-net)": {
+      "t": "Interner Container-Port (umbramux-net)",
+      "h": "8177ebf0"
+    },
+    "Internal HTTP fallback (internal_http)": {
+      "t": "Internes HTTP-Fallback (internal_http)",
+      "h": "271120f7"
+    },
+    "Internal Port": {
+      "t": "Interner Port",
+      "h": "7361aa1b"
+    },
+    "Internal Service Port (for Tab 04 443 binding, default 8080)": {
+      "t": "Interner Service-Port (für Tab 04 443-Bindung, Standard 8080)",
+      "h": "c0901cf0"
+    },
+    "Internal VPN Subnet": {
+      "t": "Internes VPN-Subnetz",
+      "h": "8760edcd"
+    },
+    "Internal Web UI Port": {
+      "t": "Interner Web-UI-Port",
+      "h": "e4821ab7"
+    },
+    "Invalid JSON": {
+      "t": "Ungültiges JSON",
+      "h": "152abda2"
+    },
+    "Invariant: one domain on a given port maps to exactly one backend": {
+      "t": "Invariante: Eine Domain auf einem Port verweist auf genau ein Backend",
+      "h": "99915d3b"
+    },
+    "Issue ACME": {
+      "t": "ACME ausstellen",
+      "h": "a2e97ee6"
+    },
+    "Issue ACME Cert": {
+      "t": "ACME-Zertifikat ausstellen",
+      "h": "1929119c"
+    },
+    "Issue Certificate": {
+      "t": "Zertifikat ausstellen",
+      "h": "b33fa177"
+    },
+    "Issue Let's Encrypt / ZeroSSL ACME Certificate": {
+      "t": "Let's Encrypt / ZeroSSL ACME-Zertifikat ausstellen",
+      "h": "6378e5b4"
+    },
+    "Issue Scoped Token": {
+      "t": "Bereichsbezogenes Token ausstellen",
+      "h": "019726f5"
+    },
+    "Issuing ACME certificate...": {
+      "t": "ACME-Zertifikat wird ausgestellt...",
+      "h": "9a4ae402"
+    },
+    "JSON Envelope": {
+      "t": "JSON-Umschlag",
+      "h": "e95efe91"
+    },
+    "Keep Current": {
+      "t": "Aktuelle beibehalten",
+      "h": "8a9fbc9d"
+    },
+    "Kernel": {
+      "t": "Kernel",
+      "h": "0ff98bf8"
+    },
+    "Kernel & Component Supplement Assistant": {
+      "t": "Assistent für Kernel- \u0026 Komponentenergänzung",
+      "h": "cd364444"
+    },
+    "Kernel & Module Uninstall Result": {
+      "t": "Ergebnis der Kernel- \u0026 Modul-Deinstallation",
+      "h": "01fe2361"
+    },
+    "Kernel & Runtime Edition": {
+      "t": "Kernel- \u0026 Laufzeitedition",
+      "h": "50bc03c0"
+    },
+    "Kernel Edition (Lazy-Pull)": {
+      "t": "Kernel-Edition (Lazy-Pull)",
+      "h": "a114a00b"
+    },
+    "Kernel Manager": {
+      "t": "Kernel-Manager",
+      "h": "b3869317"
+    },
+    "Kernel Manager (Install / Uninstall)": {
+      "t": "Kernel-Manager (Installieren / Deinstallieren)",
+      "h": "ddffd7a8"
+    },
+    "Kernel NAT Hop": {
+      "t": "Kernel-NAT-Hop",
+      "h": "19619528"
+    },
+    "Kernel State": {
+      "t": "Kernel-Status",
+      "h": "cd3d1a2d"
+    },
+    "Kernel Supplement Pull Result": {
+      "t": "Ergebnis des Kernel-Nachladens",
+      "h": "9ebfbda7"
+    },
+    "Key": {
+      "t": "Schlüssel",
+      "h": "cd1ac90c"
+    },
+    "L4 SNI Pass": {
+      "t": "L4-SNI-Durchleitung",
+      "h": "b132faca"
+    },
+    "Language": {
+      "t": "Sprache",
+      "h": "9a73db9b"
+    },
+    "Language & Appearance": {
+      "t": "Sprache \u0026 Darstellung",
+      "h": "47d4c995"
+    },
+    "Language & Theme": {
+      "t": "Sprache \u0026 Theme",
+      "h": "264fbd50"
+    },
+    "Language Pack (A–Z)": {
+      "t": "Sprachpaket (A–Z)",
+      "h": "648b7be3"
+    },
+    "Language Runtimes (Multi Select)": {
+      "t": "Sprach-Laufzeitumgebungen (Mehrfachauswahl)",
+      "h": "ab832cbe"
+    },
+    "Last Seen": {
+      "t": "Zuletzt gesehen",
+      "h": "bb68a138"
+    },
+    "Launch Core Studio": {
+      "t": "Core Studio starten",
+      "h": "1db9ce15"
+    },
+    "Launch Core Studio Modal": {
+      "t": "Core Studio-Modal starten",
+      "h": "afe821e8"
+    },
+    "Launch PassWall Builder": {
+      "t": "PassWall-Baukasten öffnen",
+      "h": "a4942320"
+    },
+    "Layer": {
+      "t": "Ebene",
+      "h": "afdc1b96"
+    },
+    "Least-Privilege Scoped Tokens (AI & Automation)": {
+      "t": "Bereichsbezogene Tokens mit minimalen Rechten (KI \u0026 Automatisierung)",
+      "h": "14f87f30"
+    },
+    "Legacy Protocol Converter & 3x-ui / v2 Migration": {
+      "t": "Legacy-Protokollkonverter \u0026 3x-ui / v2 Migration",
+      "h": "4ac7d3ef"
+    },
+    "Level-2 Submenu": {
+      "t": "Untermenü Ebene 2",
+      "h": "e2a38817"
+    },
+    "Light": {
+      "t": "Hell",
+      "h": "8ad2f8cf"
+    },
+    "Light (Monochrome)": {
+      "t": "Hell (Monochrom)",
+      "h": "c83abd09"
+    },
+    "Light Base": {
+      "t": "Helle Basis",
+      "h": "81e692f0"
+    },
+    "Light Text": {
+      "t": "Heller Text",
+      "h": "62450886"
+    },
+    "Listening": {
+      "t": "Lauscht",
+      "h": "1dd4ab8a"
+    },
+    "Live Interactive PTY": {
+      "t": "Interaktives Live-PTY",
+      "h": "4427783c"
+    },
+    "Live Logs": {
+      "t": "Live-Protokolle",
+      "h": "aae601fe"
+    },
+    "Live Logs (SSE)": {
+      "t": "Live-Protokolle (SSE)",
+      "h": "fe5be86e"
+    },
+    "Live Wiring:": {
+      "t": "Live-Verkabelung:",
+      "h": "bccd1733"
+    },
+    "Load High-Risk Sample": {
+      "t": "Hochrisiko-Beispiel laden",
+      "h": "59c0fced"
+    },
+    "Load Local core/v1": {
+      "t": "Lokale core/v1 laden",
+      "h": "0566ff6f"
+    },
+    "Load Safe Sample": {
+      "t": "Sicheres Beispiel laden",
+      "h": "936ef3b8"
+    },
+    "Load or paste a core/v1 JSON spec first.": {
+      "t": "Zuerst eine core/v1-JSON-Spezifikation laden oder einfügen.",
+      "h": "075a047a"
+    },
+    "Loading Control Console...": {
+      "t": "Steuerkonsole wird geladen...",
+      "h": "4ae2391f"
+    },
+    "Loading...": {
+      "t": "Wird geladen...",
+      "h": "17b11033"
+    },
+    "Local Certificate": {
+      "t": "Lokales Zertifikat",
+      "h": "2998c85f"
+    },
+    "Local panel fallback (panel_backend)": {
+      "t": "Lokales Panel-Fallback (panel_backend)",
+      "h": "9995f2f0"
+    },
+    "Locale Engine & Dual-Track Guide": {
+      "t": "Sprach-Engine \u0026 Dual-Track-Leitfaden",
+      "h": "be9d599f"
+    },
+    "Localhost Only (127.0.0.1)": {
+      "t": "Nur Localhost (127.0.0.1)",
+      "h": "01dd81d4"
+    },
+    "Location & Origin": {
+      "t": "Standort \u0026 Herkunft",
+      "h": "4996493e"
+    },
+    "Lock Domain & Apply": {
+      "t": "Domain sperren \u0026 anwenden",
+      "h": "a26c7d7c"
+    },
+    "Lock Panel to Localhost (-50)": {
+      "t": "Panel an Localhost sperren (-50)",
+      "h": "6d3c5291"
+    },
+    "Locked": {
+      "t": "Gesperrt",
+      "h": "406a5eb3"
+    },
+    "Locked Domain / SNI": {
+      "t": "Gesperrte Domain / SNI",
+      "h": "e11b1dd4"
+    },
+    "Logs": {
+      "t": "Protokolle",
+      "h": "51a96da6"
+    },
+    "Low GPU": {
+      "t": "Niedrige GPU-Last",
+      "h": "a9991703"
+    },
+    "Low Risk (Green)": {
+      "t": "Niedriges Risiko (Grün)",
+      "h": "8d9e259a"
+    },
+    "Manage Hopping": {
+      "t": "Hopping verwalten",
+      "h": "d082b21d"
+    },
+    "Manage Kernel Images →": {
+      "t": "Kernel-Images verwalten →",
+      "h": "14691b89"
+    },
+    "Manage Mid-Nginx": {
+      "t": "Mid-Nginx verwalten",
+      "h": "c52ec281"
+    },
+    "Manage Proxies": {
+      "t": "Proxys verwalten",
+      "h": "996d23e6"
+    },
+    "Manage Store Sources": {
+      "t": "Store-Quellen verwalten",
+      "h": "d715fed5"
+    },
+    "Manage port-hopping rules": {
+      "t": "Port-Hopping-Regeln verwalten",
+      "h": "ac7c1124"
+    },
+    "Managed Agent (agent)": {
+      "t": "Verwalteter Agent (agent)",
+      "h": "775f541f"
+    },
+    "Manual Secret (Base32)": {
+      "t": "Manuelles Geheimnis (Base32)",
+      "h": "8e67ca28"
+    },
+    "Masquerade HTTP Status Code": {
+      "t": "Tarnungs-HTTP-Statuscode",
+      "h": "c29d085a"
+    },
+    "Masquerade Mode": {
+      "t": "Tarnungsmodus",
+      "h": "2d8e68ba"
+    },
+    "Masquerade Upstream URL": {
+      "t": "Tarnungs-Upstream-URL",
+      "h": "5b6550f9"
+    },
+    "Master Endpoint (optional for agents)": {
+      "t": "Master-Endpunkt (optional für Agents)",
+      "h": "07de475e"
+    },
+    "Match Domain / SNI (*.single / **.multi)": {
+      "t": "Domain-/SNI-Abgleich (*.single / **.multi)",
+      "h": "ec9b30f0"
+    },
+    "Max Download Bandwidth (Mbps, 0 = auto)": {
+      "t": "Max. Download-Bandbreite (Mbps, 0 = automatisch)",
+      "h": "a422722d"
+    },
+    "Max Upload Bandwidth (Mbps, 0 = auto)": {
+      "t": "Max. Upload-Bandbreite (Mbps, 0 = automatisch)",
+      "h": "079649b2"
+    },
+    "Mid-Nginx Upstream:": {
+      "t": "Mid-Nginx-Upstream:",
+      "h": "7f1d49d9"
+    },
+    "Mid-Nginx camouflage site (mid_nginx)": {
+      "t": "Mid-Nginx-Tarnwebsite (mid_nginx)",
+      "h": "61f0c86f"
+    },
+    "Mid-Nginx site created and bound to 443 SNI lock": {
+      "t": "mid-nginx-Site erstellt und an 443-SNI-Sperre gebunden",
+      "h": "e0164745"
+    },
+    "Mid-Nginx site removed": {
+      "t": "mid-nginx-Site entfernt",
+      "h": "d7956ffb"
+    },
+    "Mind-Map": {
+      "t": "Topologie-Karte",
+      "h": "c82e16b2"
+    },
+    "Mind-Map →": {
+      "t": "Topologie-Karte →",
+      "h": "96751b74"
+    },
+    "Minimal Built-In Template Slots (5 Official Upstream Images)": {
+      "t": "Minimale integrierte Vorlagen-Slots (5 offizielle Upstream-Images)",
+      "h": "f2b8dd05"
+    },
+    "Minimum TLS Version": {
+      "t": "Minimale TLS-Version",
+      "h": "5b5091f2"
+    },
+    "Mirror applies to Docker Hub images; ghcr.io and lscr.io remain direct unless overridden per module below.": {
+      "t": "Der Mirror gilt für Docker-Hub-Images; ghcr.io und lscr.io bleiben direkt, sofern sie unten nicht pro Modul überschrieben werden.",
+      "h": "48e108d7"
+    },
+    "Missing Only": {
+      "t": "Nur fehlende",
+      "h": "02289bd7"
+    },
+    "Mode & Fallback": {
+      "t": "Modus \u0026 Fallback",
+      "h": "385ed6b6"
+    },
+    "Mode 1: direct — Single container binds host port directly": {
+      "t": "Modus 1: direct — Einzelner Container bindet den Host-Port direkt",
+      "h": "4d6d278c"
+    },
+    "Mode 2: mux — 1-to-1 domain SNI/Host router + independent fallback": {
+      "t": "Modus 2: mux — 1-zu-1 Domain-SNI/Host-Router + unabhängiges Fallback",
+      "h": "99b8d9d4"
+    },
+    "Mode 3: Expert Nginx Config Override": {
+      "t": "Modus 3: Experten-Überschreibung der Nginx-Konfiguration",
+      "h": "84f58ebf"
+    },
+    "Mode 3: raw — Custom expert Nginx snippet": {
+      "t": "Modus 3: raw — Eigenes Experten-Nginx-Snippet",
+      "h": "05d8ed1b"
+    },
+    "Mode A: Preset Mode (6)": {
+      "t": "Modus A: Voreinstellungsmodus (6)",
+      "h": "ec723d72"
+    },
+    "Mode B: Full Custom Mode": {
+      "t": "Modus B: Vollständiger benutzerdefinierter Modus",
+      "h": "6f4aa449"
+    },
+    "Moderate Risk (Yellow - Caution During Sensitive Periods)": {
+      "t": "Mittleres Risiko (Gelb - Vorsicht in sensiblen Zeiträumen)",
+      "h": "ed00de87"
+    },
+    "Module": {
+      "t": "Modul",
+      "h": "c4fc60bd"
+    },
+    "Module ID": {
+      "t": "Modul-ID",
+      "h": "cf3c732a"
+    },
+    "Monochrome Theme": {
+      "t": "Monochromes Theme",
+      "h": "3cd3f455"
+    },
+    "Monochrome theme follows system": {
+      "t": "Monochromes Theme folgt System",
+      "h": "b1498da8"
+    },
+    "Monthly Quota (GB)": {
+      "t": "Monatliches Kontingent (GB)",
+      "h": "879ecaaa"
+    },
+    "Monthly Quota (GB, 0 = unlimited)": {
+      "t": "Monatskontingent (GB, 0 = unbegrenzt)",
+      "h": "36de9804"
+    },
+    "Monthly Reset Day (1-28)": {
+      "t": "Monatlicher Rücksetztag (1–28)",
+      "h": "d3b919d6"
+    },
+    "Monthly Usage / Quota": {
+      "t": "Monatsverbrauch / Kontingent",
+      "h": "4a8b72d0"
+    },
+    "Monthly usage reset and archived": {
+      "t": "Monatsverbrauch zurückgesetzt und archiviert",
+      "h": "e45b949f"
+    },
+    "Multi-Thread Down (4x)": {
+      "t": "Multi-Thread Down (4x)",
+      "h": "8f3df1ee"
+    },
+    "Multi-VPS Server Manager": {
+      "t": "Multi-VPS-Servermanager",
+      "h": "c5182c30"
+    },
+    "Multi-VPS Vertical Control & Fleet Topology": {
+      "t": "Vertikale Multi-VPS-Steuerung \u0026 Flottentopologie",
+      "h": "bc54fa1a"
+    },
+    "NAT Hop": {
+      "t": "NAT-Hop",
+      "h": "39532393"
+    },
+    "Name": {
+      "t": "Name",
+      "h": "0fe07306"
+    },
+    "Never triggers high-risk CN probes or heavy bandwidth speedtests automatically.": {
+      "t": "Löst niemals automatisch riskante CN-Probes oder intensive Bandbreiten-Speedtests aus.",
+      "h": "68255814"
+    },
+    "New Username (3-32 chars: letters, digits, . _ -)": {
+      "t": "Neuer Benutzername (3–32 Zeichen: Buchstaben, Ziffern, . _ -)",
+      "h": "d9bd8e1f"
+    },
+    "New password (min 6 chars)": {
+      "t": "Neues Passwort (mind. 6 Zeichen)",
+      "h": "f93ba4c8"
+    },
+    "No Docker containers found on host": {
+      "t": "Keine Docker-Container auf dem Host gefunden",
+      "h": "e4bdccdf"
+    },
+    "No Routing Branches": {
+      "t": "Keine Routing-Verzweigungen",
+      "h": "72a6c6c4"
+    },
+    "No TLS certificates registered yet": {
+      "t": "Noch keine TLS-Zertifikate registriert",
+      "h": "7c458ba5"
+    },
+    "No active ports with bound services yet. Click \"+ Add Port\" or reveal idle default ports (443 / 80).": {
+      "t": "Noch keine aktiven Ports mit gebundenen Diensten. Klicken Sie auf \"+ Port hinzufügen\" oder blenden Sie inaktive Standardports (443 / 80) ein.",
+      "h": "223bedbb"
+    },
+    "No active proxy core instances yet (new blueprints block CN return traffic by default)": {
+      "t": "Noch keine aktiven Proxy-Core-Instanzen vorhanden (neue Blaupausen blockieren CN-Rückverkehr standardmäßig)",
+      "h": "7d4c31c1"
+    },
+    "No active proxy instances deployed yet": {
+      "t": "Noch keine aktiven Proxy-Instanzen bereitgestellt",
+      "h": "e1d994d4"
+    },
+    "No auto HTTP reverse-proxy routes (static or worker-only stack)": {
+      "t": "Keine automatischen HTTP-Reverse-Proxy-Routen (statischer oder reiner Worker-Stack)",
+      "h": "7594f119"
+    },
+    "No bound domains or containers yet": {
+      "t": "Noch keine gebundenen Domains oder Container",
+      "h": "15cc5e92"
+    },
+    "No cert needed": {
+      "t": "Kein Zertifikat erforderlich",
+      "h": "8c5be09d"
+    },
+    "No command output yet.": {
+      "t": "Noch keine Befehlsausgabe.",
+      "h": "6a30b218"
+    },
+    "No custom module overrides configured (using upstream defaults or global mirror)": {
+      "t": "Keine benutzerdefinierten Modul-Überschreibungen konfiguriert (Upstream-Standards oder globaler Spiegel werden verwendet)",
+      "h": "09fec7cd"
+    },
+    "No domain locks active": {
+      "t": "Keine aktiven Domain-Sperren",
+      "h": "f07779a4"
+    },
+    "No elevated host privileges or sensitive mounts detected.": {
+      "t": "Keine erhöhten Host-Rechte oder sensiblen Mounts erkannt.",
+      "h": "447ddcff"
+    },
+    "No elevated permission or host-exposure findings detected.": {
+      "t": "Keine erhöhten Berechtigungen oder Host-Expositionsbefunde erkannt.",
+      "h": "28a0f2ca"
+    },
+    "No entries found.": {
+      "t": "Keine Einträge gefunden.",
+      "h": "f29ef988"
+    },
+    "No exportable node records yet": {
+      "t": "Noch keine exportierbaren Knoteneinträge",
+      "h": "afe64884"
+    },
+    "No external store sources are enabled yet. Toggle an optional preset source below or add your own custom HTTPS catalog URL in Sub-tab 4.": {
+      "t": "Es sind noch keine externen Store-Quellen aktiviert. Schalten Sie unten eine optionale Voreinstellungsquelle ein oder fügen Sie in Unter-Tab 4 Ihre eigene HTTPS-Katalog-URL hinzu.",
+      "h": "21ebae5f"
+    },
+    "No files in /srv/webroot yet. Apply a template above or create index.html.": {
+      "t": "Noch keine Dateien in /srv/webroot vorhanden. Wenden Sie oben eine Vorlage an oder erstellen Sie index.html.",
+      "h": "dd4f11b1"
+    },
+    "No high-risk probe sources in the last 24h": {
+      "t": "Keine hochriskanten Probe-Quellen in den letzten 24 Std.",
+      "h": "36c33090"
+    },
+    "No hopping rules targeting this port yet.": {
+      "t": "Noch keine Hopping-Regeln für diesen Port.",
+      "h": "fb149cee"
+    },
+    "No local certificates": {
+      "t": "Keine lokalen Zertifikate",
+      "h": "7bb784f7"
+    },
+    "No local images found": {
+      "t": "Keine lokalen Images gefunden",
+      "h": "6d773f01"
+    },
+    "No matching applications found in enabled sources. Try Refresh Catalog, broaden your search, or paste a direct Compose URL below.": {
+      "t": "Keine passenden Anwendungen in den aktivierten Quellen gefunden. Versuchen Sie Katalog aktualisieren, erweitern Sie Ihre Suche oder fügen Sie unten eine direkte Compose-URL ein.",
+      "h": "5f595daf"
+    },
+    "No matching cached modules": {
+      "t": "Keine passenden zwischengespeicherten Module",
+      "h": "d6910adc"
+    },
+    "No matching client identities. Create one below or adjust search/status filters.": {
+      "t": "Keine passenden Client-Identitäten. Unten eine erstellen oder Such-/Statusfilter anpassen.",
+      "h": "5e0bf069"
+    },
+    "No modules selected.": {
+      "t": "Keine Module ausgewählt.",
+      "h": "2ab5427a"
+    },
+    "No port-hopping rules configured": {
+      "t": "Keine Port-Hopping-Regeln konfiguriert",
+      "h": "4bc5b908"
+    },
+    "No probe data returned": {
+      "t": "Keine Sondierungsdaten erhalten",
+      "h": "385b3dbf"
+    },
+    "No proxy kernels available": {
+      "t": "Keine Proxy-Kernel verfügbar",
+      "h": "ef390247"
+    },
+    "No proxy nodes configured yet": {
+      "t": "Noch keine Proxy-Knoten konfiguriert",
+      "h": "de6dca3f"
+    },
+    "No public SSH source IPs detected (local or non-SSH environment)": {
+      "t": "Keine öffentlichen SSH-Quell-IPs erkannt (lokale oder Nicht-SSH-Umgebung)",
+      "h": "fc86f106"
+    },
+    "No scoped tokens created yet.": {
+      "t": "Noch keine bereichsbezogenen Tokens erstellt.",
+      "h": "e56b8f24"
+    },
+    "No snapshots yet": {
+      "t": "Noch keine Snapshots",
+      "h": "47bb8b61"
+    },
+    "No spec snapshots yet": {
+      "t": "Noch keine Spec-Snapshots",
+      "h": "0a6a7a12"
+    },
+    "No structural changes detected.": {
+      "t": "Keine strukturellen Änderungen erkannt.",
+      "h": "2a08a088"
+    },
+    "No user custom locale files detected yet.": {
+      "t": "Noch keine eigenen Sprachdateien erkannt.",
+      "h": "2611b6f7"
+    },
+    "Node / Instance Name (blank = auto)": {
+      "t": "Knoten- / Instanzname (leer = automatisch)",
+      "h": "68b226dd"
+    },
+    "Node Name (blank = auto)": {
+      "t": "Knotenname (leer = auto)",
+      "h": "9158a1bb"
+    },
+    "Node Region Tag (optional)": {
+      "t": "Knoten-Regions-Tag (optional)",
+      "h": "376e7876"
+    },
+    "Node Role (node_role)": {
+      "t": "Knotenrolle (node_role)",
+      "h": "9312541f"
+    },
+    "Node Tag": {
+      "t": "Knoten-Tag",
+      "h": "c81c731d"
+    },
+    "Node removed": {
+      "t": "Knoten entfernt",
+      "h": "380c828d"
+    },
+    "None": {
+      "t": "Keine",
+      "h": "304ff7fb"
+    },
+    "Not Installed": {
+      "t": "Nicht installiert",
+      "h": "f2eeef0c"
+    },
+    "Note": {
+      "t": "Hinweis",
+      "h": "1440c15d"
+    },
+    "One-Click VPS Health Overview (Pass / Fail Summary)": {
+      "t": "Ein-Klick-VPS-Zustandsübersicht (Bestanden / Fehlgeschlagen)",
+      "h": "c6bf6a57"
+    },
+    "One-Shot Bash": {
+      "t": "Einmaliges Bash",
+      "h": "a1e67ee0"
+    },
+    "Ookla Speedtest": {
+      "t": "Ookla-Speedtest",
+      "h": "78265024"
+    },
+    "Open 5 Quick Templates": {
+      "t": "5 Schnellvorlagen öffnen",
+      "h": "0156dd36"
+    },
+    "Open Core Studio": {
+      "t": "Core Studio öffnen",
+      "h": "b73c2b86"
+    },
+    "Open Custom Composer": {
+      "t": "Eigenen Composer öffnen",
+      "h": "2f0d7c92"
+    },
+    "Open Custom PassWall Builder": {
+      "t": "PassWall-Baukasten öffnen",
+      "h": "b36f312a"
+    },
+    "Open Mid-Nginx Manager": {
+      "t": "mid-nginx-Manager öffnen",
+      "h": "4e5fd68d"
+    },
+    "Open Migration Tools": {
+      "t": "Migrationstools öffnen",
+      "h": "3f74ddf6"
+    },
+    "Open More & Legacy Kernels (8)": {
+      "t": "Weitere \u0026 Legacy-Kernel öffnen (8)",
+      "h": "bf6f96b2"
+    },
+    "Open Pop-out Console Window ↗": {
+      "t": "Separates Konsolenfenster öffnen ↗",
+      "h": "bf0c17ff"
+    },
+    "Open Port Topology": {
+      "t": "Port-Topologie öffnen",
+      "h": "31d7da11"
+    },
+    "Open Source Settings": {
+      "t": "Quelleneinstellungen öffnen",
+      "h": "e94c752f"
+    },
+    "Open TLS Manager": {
+      "t": "TLS-Manager öffnen",
+      "h": "f7584a1f"
+    },
+    "Open Tab 06 Settings": {
+      "t": "Tab 06 Einstellungen öffnen",
+      "h": "9d611009"
+    },
+    "Open Web UI ↗": {
+      "t": "Web UI öffnen ↗",
+      "h": "ba882d2a"
+    },
+    "Open in Tab 03": {
+      "t": "In Tab 03 öffnen",
+      "h": "0c05ef64"
+    },
+    "Operational Exposure": {
+      "t": "Betriebsexposition",
+      "h": "94e11f3c"
+    },
+    "Option 1: Overwrite & remove conflicting Docker container/instance": {
+      "t": "Option 1: In Konflikt stehenden Docker-Container/Instanz überschreiben \u0026 entfernen",
+      "h": "a58c48a5"
+    },
+    "Optional Component umbramux-features Not Installed": {
+      "t": "Optionale Komponente umbramux-features nicht installiert",
+      "h": "a42031aa"
+    },
+    "Optional core/v1 JSON Payload (for config check / diff / apply)": {
+      "t": "Optionale core/v1-JSON-Payload (für Config-Check / Diff / Apply)",
+      "h": "59c279af"
+    },
+    "Optional remote node_id": {
+      "t": "Optionale Remote-node_id",
+      "h": "d7765559"
+    },
+    "Optional: Apply Camouflage Site Template to /srv/webroot": {
+      "t": "Optional: Tarnwebsite-Vorlage auf /srv/webroot anwenden",
+      "h": "fb8a72ec"
+    },
+    "Or deploy a proxy in Tab 02 to auto-wire": {
+      "t": "Oder in Tab 02 einen Proxy bereitstellen, um automatisch zu verkabeln",
+      "h": "c007c1dc"
+    },
+    "Ordered route rule added": {
+      "t": "Geordnete Routing-Regel hinzugefügt",
+      "h": "e37bb83d"
+    },
+    "Outer Port Manager v3 (Host Go)": {
+      "t": "Externer Port-Manager v3 (Host Go)",
+      "h": "3c521398"
+    },
+    "Over-Quota Policy": {
+      "t": "Richtlinie bei Überschreitung",
+      "h": "9ea4995c"
+    },
+    "Overview": {
+      "t": "Übersicht",
+      "h": "6a494fba"
+    },
+    "Overview (One-Click Check)": {
+      "t": "Übersicht (Ein-Klick-Prüfung)",
+      "h": "42db0252"
+    },
+    "Overview diagnostic complete": {
+      "t": "Übersichtsdiagnose abgeschlossen",
+      "h": "8a95bfa0"
+    },
+    "Owner": {
+      "t": "Eigentümer",
+      "h": "9b22be74"
+    },
+    "Package Status": {
+      "t": "Paketstatus",
+      "h": "bc05ff83"
+    },
+    "Padding Profile": {
+      "t": "Padding-Profil",
+      "h": "ece36dbf"
+    },
+    "Panel": {
+      "t": "Panel",
+      "h": "a17337e5"
+    },
+    "Panel & Cert Center": {
+      "t": "Panel \u0026 Zertifikatszentrum",
+      "h": "b53a02fc"
+    },
+    "Panel Entry Path (panel_path)": {
+      "t": "Panel-Einstiegspfad (panel_path)",
+      "h": "a7babe3b"
+    },
+    "Panel Exposure Mode, Edition & Locale": {
+      "t": "Panel-Modus, Edition \u0026 Sprache",
+      "h": "d690d42f"
+    },
+    "Panel HTTPS Domain (required for 443 sync or ACME)": {
+      "t": "Panel-HTTPS-Domain (erforderlich für 443-Sync oder ACME)",
+      "h": "18e00622"
+    },
+    "Panel Mode": {
+      "t": "Panel-Modus",
+      "h": "ace1cc78"
+    },
+    "Panel TLS Certificate Tier": {
+      "t": "Panel-TLS-Zertifikatsstufe",
+      "h": "4cf00e95"
+    },
+    "Panel bound strictly to 127.0.0.1 (access via SSH tunnel or encrypted proxy)": {
+      "t": "Panel strikt an 127.0.0.1 gebunden (Zugriff über SSH-Tunnel oder verschlüsselten Proxy)",
+      "h": "2c2ca04f"
+    },
+    "Panel bound strictly to loopback address": {
+      "t": "Panel strikt an Loopback-Adresse gebunden",
+      "h": "5af4b03f"
+    },
+    "Panel hardening applied; restart umbramux-portd / umbramux-core to apply new listener": {
+      "t": "Panel-Härtung angewendet; umbramux-portd / umbramux-core neu starten, um den neuen Listener zu übernehmen",
+      "h": "9ef0230e"
+    },
+    "Panel running in port_443_sync mode (loopback listener behind port 443 HTTPS)": {
+      "t": "Panel läuft im Modus port_443_sync (Loopback-Listener hinter Port 443 HTTPS)",
+      "h": "c500c10c"
+    },
+    "Parse & Import Nodes": {
+      "t": "Knoten parsen \u0026 importieren",
+      "h": "ca0a9962"
+    },
+    "Pass": {
+      "t": "Bestanden",
+      "h": "e25b9d38"
+    },
+    "PassWall-Style Primary Proxy Builder": {
+      "t": "Primärer Proxy-Baukasten im PassWall-Stil",
+      "h": "d1f096a1"
+    },
+    "PassWall-style primary proxy builder + 5 single-protocol quick templates": {
+      "t": "PassWall-ähnlicher Primär-Proxy-Builder + 5 Einzelprotokoll-Schnellvorlagen",
+      "h": "2ddf2bd0"
+    },
+    "Password updated; other sessions signed out": {
+      "t": "Passwort aktualisiert; andere Sitzungen wurden abgemeldet",
+      "h": "035b8a91"
+    },
+    "Paste Full docker-compose.yml": {
+      "t": "Vollständige docker-compose.yml einfügen",
+      "h": "0742a7d2"
+    },
+    "Paste Source JSON": {
+      "t": "Quell-JSON einfügen",
+      "h": "f768a8e5"
+    },
+    "Paste Third-Party docker-compose.yml": {
+      "t": "Drittanbieter-docker-compose.yml einfügen",
+      "h": "aa811441"
+    },
+    "Paste a docker-compose.yml first": {
+      "t": "Zuerst eine docker-compose.yml einfügen",
+      "h": "e3c5b876"
+    },
+    "Paste and scan a Compose YAML first": {
+      "t": "Zuerst ein Compose-YAML einfügen und scannen",
+      "h": "8b6cb4d2"
+    },
+    "Path": {
+      "t": "Pfad",
+      "h": "eb66e456"
+    },
+    "Peer (Sibling Node)": {
+      "t": "Peer (Nachbarknoten)",
+      "h": "75780fca"
+    },
+    "Peer AllowedIPs (Full or Split Tunnel)": {
+      "t": "Peer-AllowedIPs (Full- oder Split-Tunnel)",
+      "h": "cf2d44c4"
+    },
+    "Peer Caller ID (for reverse policy)": {
+      "t": "Peer-Caller-ID (für Reverse-Richtlinie)",
+      "h": "c8d23b27"
+    },
+    "Peer DNS Servers": {
+      "t": "Peer-DNS-Server",
+      "h": "c98f1eaa"
+    },
+    "Peer policy updated": {
+      "t": "Peer-Richtlinie aktualisiert",
+      "h": "55494066"
+    },
+    "Penalty": {
+      "t": "Abzug",
+      "h": "63768e36"
+    },
+    "Per-Module Custom Image / Download URLs (CustomCoreURLs)": {
+      "t": "Modulbezogene benutzerdefinierte Image-/Download-URLs (CustomCoreURLs)",
+      "h": "2a8fae59"
+    },
+    "Performance, QUIC & Sniffing": {
+      "t": "Leistung, QUIC \u0026 Sniffing",
+      "h": "f6f848bb"
+    },
+    "Permission Scope": {
+      "t": "Berechtigungsumfang",
+      "h": "eb8bfc62"
+    },
+    "Persistent Keepalive (seconds)": {
+      "t": "Persistentes Keepalive (Sekunden)",
+      "h": "6cb9d092"
+    },
+    "Pick Internal Container": {
+      "t": "Internen Container auswählen",
+      "h": "8dab66e6"
+    },
+    "Pick umbramux-net Container": {
+      "t": "umbramux-net-Container auswählen",
+      "h": "b71bb558"
+    },
+    "Ping": {
+      "t": "Ping",
+      "h": "7fb7f0a9"
+    },
+    "Pinned Image Tag": {
+      "t": "Fixiertes Image-Tag",
+      "h": "18ae8a96"
+    },
+    "Pinned Tag": {
+      "t": "Fixiertes Tag",
+      "h": "12d2851b"
+    },
+    "Plaintext HTTP Admin Panel Exposure": {
+      "t": "Klartext-HTTP-Admin-Panel-Exposition",
+      "h": "9d6129ce"
+    },
+    "Please enter administrator password": {
+      "t": "Bitte Administratorpasswort eingeben",
+      "h": "4d4cfac1"
+    }
+  }
+}

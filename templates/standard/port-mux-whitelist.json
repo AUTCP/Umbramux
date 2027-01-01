@@ -1,0 +1,18 @@
+{
+  "port": 443,
+  "protocol": "tcp",
+  "mode": "mux",
+  "default_action": "drop",
+  "default_target": "",
+  "rules": [
+    {
+      "id": "rule-edge-origin",
+      "name": "edge-origin",
+      "enabled": true,
+      "sni": "origin.example.com",
+      "cert_domain": "origin.example.com",
+      "target_type": "instance",
+      "target": "origin-service"
+    }
+  ]
+}

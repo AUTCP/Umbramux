@@ -1,0 +1,9 @@
+{
+  "panel_mode": "random_high_port",
+  "panel_tls_tier": "self_signed",
+  "panel_tls_domain": "",
+  "panel_path": "/p-replace-random",
+  "sub_path": "/s-replace-random",
+  "allowed_hosts": [],
+  "decoy_mode": "html"
+}

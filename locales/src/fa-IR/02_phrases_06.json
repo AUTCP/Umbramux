@@ -1,0 +1,472 @@
+{
+  "phrases": {
+    "Template / Inactive": {
+      "t": "قالب / غیرفعال",
+      "h": "574973c3"
+    },
+    "Test multi-domain / wildcard cert resolution (e.g. api.v2.example.com)": {
+      "t": "آزمایش شناسایی گواهی چنددامنه‌ای / wildcard (مثلاً api.v2.example.com)",
+      "h": "145b8a52"
+    },
+    "Text Contrast": {
+      "t": "کنتراست متن",
+      "h": "085ee658"
+    },
+    "Theme": {
+      "t": "پوسته",
+      "h": "4eaf7c92"
+    },
+    "Third-Party App Store Security & Liability Notice": {
+      "t": "اعلان امنیت و مسئولیت فروشگاه برنامه شخص ثالث",
+      "h": "3ca5931c"
+    },
+    "Third-Party App Store Sources & Safety Policy": {
+      "t": "منابع فروشگاه برنامه شخص ثالث و سیاست ایمنی",
+      "h": "97d7fc31"
+    },
+    "Third-Party Store": {
+      "t": "فروشگاه شخص ثالث",
+      "h": "c7a987ba"
+    },
+    "Third-party disclaimer accepted": {
+      "t": "سلب مسئولیت شخص ثالث پذیرفته شد",
+      "h": "2a677c2b"
+    },
+    "This port serves the Umbramux control deck and API directly. To change port mode, 443 sync, or stealth paths, go to Tab 06 Settings.": {
+      "t": "این پورت مستقیماً پنل کنترل و API سرویس Umbramux را ارائه می‌دهد. برای تغییر حالت پورت، همگام‌سازی 443 یا مسیرهای مخفی به برگه 06 تنظیمات بروید.",
+      "h": "5dfb2beb"
+    },
+    "Title": {
+      "t": "عنوان",
+      "h": "24d471a9"
+    },
+    "Token Label": {
+      "t": "برچسب توکن",
+      "h": "9954537c"
+    },
+    "Too many attempts or setup expired; generate a fresh QR code": {
+      "t": "تلاش‌های بیش از حد یا انقضای راه‌اندازی؛ یک کد QR جدید تولید کنید",
+      "h": "4206a604"
+    },
+    "Total Cached Images": {
+      "t": "مجموع تصاویر کش‌شده",
+      "h": "7f2ab48d"
+    },
+    "Traffic Behavior": {
+      "t": "رفتار ترافیک",
+      "h": "ba2e1e44"
+    },
+    "Transactional Apply": {
+      "t": "اعمال تراکنشی",
+      "h": "7ec79a52"
+    },
+    "Transport & Network": {
+      "t": "انتقال و شبکه",
+      "h": "dac4f0f6"
+    },
+    "Transport / Fingerprint": {
+      "t": "انتقال / اثر انگشت",
+      "h": "ec789a6f"
+    },
+    "Transport Network": {
+      "t": "شبکه انتقال",
+      "h": "4dc24bb4"
+    },
+    "Trigger status and remediation advice for each check": {
+      "t": "وضعیت رخداد و توصیه اصلاحی برای هر بررسی",
+      "h": "76f12caf"
+    },
+    "Two-Factor Auth 2FA (TOTP)": {
+      "t": "احراز هویت دومرحله‌ای 2FA (TOTP)",
+      "h": "b77e159c"
+    },
+    "Two-Factor Authentication (2FA)": {
+      "t": "احراز هویت دومرحله‌ای (2FA)",
+      "h": "9fea67c7"
+    },
+    "Type command or click a Pre-fill preset above, then press Enter...": {
+      "t": "دستور را تایپ کنید یا روی یکی از پیش‌تنظیم‌های پرکردن خودکار بالا کلیک کنید، سپس Enter را بزنید...",
+      "h": "5466d0a1"
+    },
+    "UDP (Hysteria 2)": {
+      "t": "UDP (Hysteria 2)",
+      "h": "442cd04e"
+    },
+    "UDP Hop End Port": {
+      "t": "پورت پایان پرش UDP",
+      "h": "e8fb6b0d"
+    },
+    "UDP Hop Start Port": {
+      "t": "پورت شروع پرش UDP",
+      "h": "5829ce0a"
+    },
+    "UDP Port Hopping (Kernel NAT)": {
+      "t": "پرش پورت UDP (NAT هسته)",
+      "h": "253a9085"
+    },
+    "UNLOCKED": {
+      "t": "باز شده",
+      "h": "83f3021c"
+    },
+    "Umbramux Control Console": {
+      "t": "کنسول کنترل Umbramux",
+      "h": "e7158fa4"
+    },
+    "Umbramux Manifest (umbramux-v1)": {
+      "t": "مانیفست Umbramux (umbramux-v1)",
+      "h": "30a0ca0d"
+    },
+    "Umbramux Version": {
+      "t": "نسخه Umbramux",
+      "h": "34353e2c"
+    },
+    "Unbound": {
+      "t": "متصل‌نشده",
+      "h": "fc0b173a"
+    },
+    "Unified Cache": {
+      "t": "کش یکپارچه",
+      "h": "823d73eb"
+    },
+    "Unified hub for built-in starter templates, guarded third-party app stores, custom stack composer with kernel supplement, and download mirror settings.": {
+      "t": "مرکز یکپارچه برای قالب‌های آغازین داخلی، فروشگاه‌های محافظت‌شده شخص ثالث، سازنده استک سفارشی با تکمیل هسته و تنظیمات آینه دانلود.",
+      "h": "4f1a23ec"
+    },
+    "Uninstall": {
+      "t": "حذف نصب",
+      "h": "83e71839"
+    },
+    "Unique Suspect IPs": {
+      "t": "IPهای مشکوک یکتا",
+      "h": "aecf4859"
+    },
+    "Unix socket fallback (unix_socket)": {
+      "t": "مسیر جایگزین سوکت یونیکس (unix_socket)",
+      "h": "76a33eeb"
+    },
+    "Unlock": {
+      "t": "باز کردن قفل",
+      "h": "9c799975"
+    },
+    "Unlock & Delete": {
+      "t": "باز کردن قفل و حذف",
+      "h": "03217306"
+    },
+    "Unlock / Lock Higher Privilege Commands (Server SSH / 9-Section Menu)": {
+      "t": "باز کردن / قفل کردن دستورات با سطح دسترسی بالاتر (SSH سرور / منوی ۹ بخشی)",
+      "h": "47efa3ea"
+    },
+    "Unlock App & Runtime Full Edition (independent from Tab 02 Proxy Edition)? Images remain lazy-pulled on demand.": {
+      "t": "ویرایش کامل برنامه و محیط اجرا باز شود (مستقل از ویرایش پروکسی تب ۰۲)؟ تصاویر همچنان در صورت نیاز دریافت (lazy-pull) می‌شوند.",
+      "h": "0016501b"
+    },
+    "Unlock Full": {
+      "t": "باز کردن نسخه کامل",
+      "h": "1d7e4c4a"
+    },
+    "Unlock Proxy Full Edition": {
+      "t": "باز کردن ویرایش کامل پروکسی",
+      "h": "5457e5e0"
+    },
+    "Unlock Tier 2 (Docker Exec):": {
+      "t": "باز کردن سطح ۲ (Docker Exec):",
+      "h": "d6450001"
+    },
+    "Unlock Tier 3 (Host Root):": {
+      "t": "باز کردن سطح ۳ (Host Root):",
+      "h": "98f48587"
+    },
+    "Unlocked App & Runtime Full Edition": {
+      "t": "ویرایش کامل برنامه و محیط اجرا باز شد",
+      "h": "0c2a16f4"
+    },
+    "Unmatched Fallback (mux / raw)": {
+      "t": "مسیر جایگزین ترافیک تطبیق‌نیافته (mux / raw)",
+      "h": "22c595f0"
+    },
+    "Unmatched Traffic": {
+      "t": "ترافیک تطبیق‌نیافته",
+      "h": "71bfe96b"
+    },
+    "Unreachable": {
+      "t": "خارج از دسترس",
+      "h": "69a3b391"
+    },
+    "Update Password": {
+      "t": "به‌روزرسانی گذرواژه",
+      "h": "ad705ecd"
+    },
+    "Update Remote Token": {
+      "t": "به‌روزرسانی توکن راه دور",
+      "h": "bb987ffb"
+    },
+    "Updated route rule and synced outer router": {
+      "t": "قانون مسیریابی به‌روزرسانی و مسیریاب بیرونی همگام‌سازی شد",
+      "h": "2f9539e6"
+    },
+    "Upgrade App & Runtime to Full": {
+      "t": "ارتقای برنامه و محیط اجرا به نسخه کامل",
+      "h": "18ba6b90"
+    },
+    "Upgrade Edition to Full": {
+      "t": "ارتقای نسخه به کامل (Full)",
+      "h": "0da2ba13"
+    },
+    "Upgraded stack builder & on-demand kernel supplement": {
+      "t": "سازنده ارتقایافته استک و تکمیل هسته به درخواست",
+      "h": "b7acd73f"
+    },
+    "Upgraded to Full Enhanced Edition": {
+      "t": "به نسخه کامل پیشرفته ارتقا یافت",
+      "h": "88c81e8d"
+    },
+    "Upload Custom Cert": {
+      "t": "بارگذاری گواهی سفارشی",
+      "h": "ce2af07b"
+    },
+    "Upload Custom Domain or IP Certificate": {
+      "t": "بارگذاری گواهی سفارشی دامنه یا IP",
+      "h": "6c2289d8"
+    },
+    "Upload Wallpaper": {
+      "t": "بارگذاری تصویر پس‌زمینه",
+      "h": "dc5020e2"
+    },
+    "Use 5 Quick Templates": {
+      "t": "استفاده از ۵ قالب سریع",
+      "h": "b4a6c613"
+    },
+    "Use your web login password (not the 48-char Root API Key or subscription token)": {
+      "t": "از رمز عبور ورود وب خود استفاده کنید (نه کلید ۴۸ کاراکتری Root API یا توکن اشتراک)",
+      "h": "e827da41"
+    },
+    "Used exclusively for Multi-VPS and CLI automation. Stored hashed on disk (never paste into the Web login password field).": {
+      "t": "منحصراً برای مدیریت چند VPS و خودکارسازی CLI استفاده می‌شود و به شکل هش‌شده روی دیسک ذخیره می‌گردد (هرگز در کادر گذرواژه ورود وب وارد نکنید).",
+      "h": "c38a5b5e"
+    },
+    "Used when no rule above matches": {
+      "t": "زمانی استفاده می‌شود که هیچ‌یک از قوانین بالا مطابقت نداشته باشند",
+      "h": "33e60cdb"
+    },
+    "Uses non-Anycast targets (avoids 223.5.5.5 edge illusion)": {
+      "t": "از اهداف غیر Anycast استفاده می‌کند (از خطای لبه 223.5.5.5 جلوگیری می‌کند)",
+      "h": "43590941"
+    },
+    "V2RayN / Base64": {
+      "t": "V2RayN / Base64",
+      "h": "78e54845"
+    },
+    "VLESS Encryption (none or PQC string)": {
+      "t": "رمزگذاری VLESS (none یا رشته PQC)",
+      "h": "f311d938"
+    },
+    "VPS Diagnostics [80]": {
+      "t": "عیب‌یابی VPS [80]",
+      "h": "373626d0"
+    },
+    "Validate": {
+      "t": "اعتبارسنجی",
+      "h": "7a98446b"
+    },
+    "Validate & Apply": {
+      "t": "اعتبارسنجی و اعمال",
+      "h": "f8ae6d81"
+    },
+    "Validate & Reload": {
+      "t": "اعتبارسنجی و بارگذاری مجدد",
+      "h": "02a9eae6"
+    },
+    "Validate & Save": {
+      "t": "اعتبارسنجی و ذخیره",
+      "h": "2e01b4ba"
+    },
+    "Value": {
+      "t": "مقدار",
+      "h": "d147f96a"
+    },
+    "Verify & Enable 2FA": {
+      "t": "تأیید و فعال‌سازی 2FA",
+      "h": "b0b2ecd2"
+    },
+    "Version / Build": {
+      "t": "نسخه / ساخت",
+      "h": "449d2d92"
+    },
+    "Vertical Policy": {
+      "t": "سیاست عمودی",
+      "h": "7cd1f8fb"
+    },
+    "View 443 Mind-Map": {
+      "t": "مشاهده نقشه ذهنی 443",
+      "h": "0181c22c"
+    },
+    "View Schema": {
+      "t": "مشاهده شمای داده",
+      "h": "2a6139c3"
+    },
+    "View in Tab 04": {
+      "t": "مشاهده در برگه 04",
+      "h": "0bec8fb8"
+    },
+    "WS/gRPC": {
+      "t": "WS/gRPC",
+      "h": "44578ca4"
+    },
+    "Wallpaper removed": {
+      "t": "تصویر پس‌زمینه حذف شد",
+      "h": "35455e69"
+    },
+    "Wallpaper uploaded successfully": {
+      "t": "تصویر پس‌زمینه با موفقیت بارگذاری شد",
+      "h": "bee93dbc"
+    },
+    "Warm": {
+      "t": "گرم",
+      "h": "04a11b58"
+    },
+    "Web & Runtime": {
+      "t": "وب و محیط اجرا",
+      "h": "d6bf7eb3"
+    },
+    "Web Ingress (Single Select)": {
+      "t": "ورودی وب (انتخاب تکی)",
+      "h": "2fa553a1"
+    },
+    "Web Login Password": {
+      "t": "رمز عبور ورود وب",
+      "h": "708f46b9"
+    },
+    "Web Stacks & Docker Containers": {
+      "t": "استک‌های وب و کانتینرهای Docker",
+      "h": "98e83170"
+    },
+    "Web UI": {
+      "t": "رابط وب UI",
+      "h": "ea037271"
+    },
+    "Web UI Entry Path": {
+      "t": "مسیر ورودی Web UI",
+      "h": "0e53eef0"
+    },
+    "Web UI Language (ui_language)": {
+      "t": "زبان Web UI (ui_language)",
+      "h": "2021d5cd"
+    },
+    "Web stacks (Tab 03) and external/sandbox Docker apps (Tab 05) stay strictly separated": {
+      "t": "استک‌های وب (برگه 03) و برنامه‌های خارجی/سندباکس Docker (برگه 05) کاملاً جدا از هم مدیریت می‌شوند",
+      "h": "9d2ff40e"
+    },
+    "Web2 & DB": {
+      "t": "Web2 و پایگاه‌داده",
+      "h": "be067f63"
+    },
+    "WebSocket Path / gRPC ServiceName": {
+      "t": "مسیر WebSocket / نام سرویس gRPC",
+      "h": "36096866"
+    },
+    "WebStack": {
+      "t": "WebStack",
+      "h": "b21e746b"
+    },
+    "What This Console Does": {
+      "t": "کاربرد این کنسول چیست",
+      "h": "b1255585"
+    },
+    "Working Directory (optional)": {
+      "t": "پوشه کاری (اختیاری)",
+      "h": "cb0eac86"
+    },
+    "XHTTP Mode": {
+      "t": "حالت XHTTP",
+      "h": "dc4fdaf2"
+    },
+    "XHTTP Path / gRPC ServiceName": {
+      "t": "مسیر XHTTP / ServiceName مربوط به gRPC",
+      "h": "3ddf41d9"
+    },
+    "XTLS Flow Control": {
+      "t": "کنترل جریان XTLS",
+      "h": "03255351"
+    },
+    "You must confirm the HIGH/CRITICAL risk acknowledgement checkbox": {
+      "t": "باید کادر تأیید ریسک بالا/بحرانی (HIGH/CRITICAL) را علامت بزنید",
+      "h": "22c5d88e"
+    },
+    "Your browser default language differs from the current panel language. Switch now?": {
+      "t": "زبان پیش‌فرض مرورگر شما با زبان فعلی پنل متفاوت است. اکنون تغییر دهید؟",
+      "h": "768b9c2f"
+    },
+    "Zero-Dep File Path Map (umbramux rescue)": {
+      "t": "نقشه مسیر فایل‌های بدون وابستگی (umbramux rescue)",
+      "h": "d83a5d9d"
+    },
+    "chrome (recommended)": {
+      "t": "chrome (پیشنهادی)",
+      "h": "4f28bcc5"
+    },
+    "dns (DNS API challenge - required for wildcards)": {
+      "t": "dns (چالش DNS API — الزامی برای دامنه‌های عام)",
+      "h": "97ae2945"
+    },
+    "drop — Silent drop": {
+      "t": "drop — حذف بی‌صدا",
+      "h": "0284e740"
+    },
+    "host containers": {
+      "t": "کانتینرهای میزبان",
+      "h": "f5a78129"
+    },
+    "hybrid — GUI rules + custom snippets": {
+      "t": "hybrid — قوانین گرافیکی + قطعات سفارشی",
+      "h": "8817caf3"
+    },
+    "managed — Compiled from ordered GUI rules": {
+      "t": "managed — کامپایل‌شده از قوانین مرتب گرافیکی",
+      "h": "643b3c9c"
+    },
+    "mid-nginx.conf Preview": {
+      "t": "پیش‌نمایش mid-nginx.conf",
+      "h": "c4d6d830"
+    },
+    "online probe needed": {
+      "t": "نیازمند بررسی آنلاین",
+      "h": "1b34ac55"
+    },
+    "raw_override — Full manual nginx.conf": {
+      "t": "raw_override — فایل دستی کامل nginx.conf",
+      "h": "c616c80b"
+    },
+    "standalone (temporary port 80 listener)": {
+      "t": "standalone (شنونده موقت پورت 80)",
+      "h": "3ee5bc4b"
+    },
+    "uTLS Fingerprint": {
+      "t": "اثر انگشت uTLS",
+      "h": "0551499d"
+    },
+    "umbramux-features Execution Error": {
+      "t": "خطای اجرای umbramux-features",
+      "h": "87bb20bc"
+    },
+    "webroot (port 80 static directory)": {
+      "t": "webroot (پوشه ایستای پورت 80)",
+      "h": "9b5265be"
+    },
+    "← Active Ports": {
+      "t": "→ پورت‌های فعال",
+      "h": "b0fe2b5b"
+    },
+    "← Back to 5 Templates": {
+      "t": "→ بازگشت به ۵ قالب",
+      "h": "81a33fe3"
+    },
+    "↑ Higher Priority": {
+      "t": "↑ اولویت بالاتر",
+      "h": "6733d20d"
+    },
+    "▾ Hide More & Legacy Kernels": {
+      "t": "▾ پنهان کردن کرنل‌های بیشتر و قدیمی",
+      "h": "b35aea47"
+    }
+  }
+}

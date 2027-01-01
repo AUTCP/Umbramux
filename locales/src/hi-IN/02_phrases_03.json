@@ -1,0 +1,860 @@
+{
+  "phrases": {
+    "End Port": {
+      "t": "अंतिम Port",
+      "h": "2b6365b9"
+    },
+    "Enter 6-Digit Code from App": {
+      "t": "ऐप से 6-अंकीय कोड दर्ज करें",
+      "h": "c44fe51f"
+    },
+    "Enter a 443 HTTPS subdomain or uncheck 443 auto-bind": {
+      "t": "443 HTTPS सबडोमेन दर्ज करें या 443 ऑटो-बाइंड अनचेक करें",
+      "h": "64b7c870"
+    },
+    "Enter a command first.": {
+      "t": "पहले एक कमांड दर्ज करें।",
+      "h": "800f46fd"
+    },
+    "Enter an HTTPS docker-compose.yml URL first": {
+      "t": "पहले एक HTTPS docker-compose.yml URL दर्ज करें",
+      "h": "76f32c11"
+    },
+    "Enter current administrator password": {
+      "t": "वर्तमान व्यवस्थापक पासवर्ड दर्ज करें",
+      "h": "e0b899c6"
+    },
+    "Enter current password": {
+      "t": "वर्तमान पासवर्ड दर्ज करें",
+      "h": "677b9851"
+    },
+    "Enter current password and a new password of at least 6 characters": {
+      "t": "वर्तमान पासवर्ड और कम से कम 6 अक्षरों का नया पासवर्ड दर्ज करें",
+      "h": "ff0d37d9"
+    },
+    "Enter current password and a new username of at least 3 characters": {
+      "t": "वर्तमान पासवर्ड और कम से कम 3 अक्षरों का नया उपयोगकर्ता नाम दर्ज करें",
+      "h": "ac4dc007"
+    },
+    "Enter current web login password": {
+      "t": "वर्तमान वेब लॉगिन पासवर्ड दर्ज करें",
+      "h": "6e37be00"
+    },
+    "Enter panel password": {
+      "t": "पैनल पासवर्ड दर्ज करें",
+      "h": "10d895c0"
+    },
+    "Enter password and current 6-digit code": {
+      "t": "पासवर्ड और वर्तमान 6-अंकीय कोड दर्ज करें",
+      "h": "9134d0a9"
+    },
+    "Enter password and verification code": {
+      "t": "पासवर्ड और सत्यापन कोड दर्ज करें",
+      "h": "9ff40343"
+    },
+    "Enter the 6-digit code": {
+      "t": "6-अंकीय कोड दर्ज करें",
+      "h": "fdf4a3a5"
+    },
+    "Enter the 6-digit code from your authenticator app or a one-time recovery code.": {
+      "t": "अपने ऑथेंटिकेटर ऐप से 6-अंकीय कोड या एक बार उपयोग होने वाला रिकवरी कोड दर्ज करें।",
+      "h": "7fad9b04"
+    },
+    "Entry Port": {
+      "t": "प्रवेश पोर्ट",
+      "h": "36bf121a"
+    },
+    "Environment Variables": {
+      "t": "एनवायरनमेंट वेरिएबल्स",
+      "h": "41f1822b"
+    },
+    "Environment Variables (KEY=VALUE per line)": {
+      "t": "एनवायरनमेंट वेरिएबल्स (प्रति पंक्ति KEY=VALUE)",
+      "h": "e4a44f5c"
+    },
+    "Environment Variables (KEY=VALUE per line, optional)": {
+      "t": "एनवायरनमेंट वेरिएबल्स (प्रति पंक्ति KEY=VALUE, वैकल्पिक)",
+      "h": "ec5c2d04"
+    },
+    "Error": {
+      "t": "त्रुटि",
+      "h": "f38d9cf1"
+    },
+    "Escape Hatch": {
+      "t": "आपातकालीन विकल्प",
+      "h": "d01ebd10"
+    },
+    "Execute": {
+      "t": "निष्पादित करें",
+      "h": "26c0a538"
+    },
+    "Executing": {
+      "t": "निष्पादित किया जा रहा है",
+      "h": "b08f21d3"
+    },
+    "Expert Nginx Snippet (Mode 3 raw only)": {
+      "t": "विशेषज्ञ Nginx स्निपेट (केवल मोड 3 raw)",
+      "h": "93c32309"
+    },
+    "Expert gateway settings saved": {
+      "t": "विशेषज्ञ गेटवे सेटिंग्स सहेजी गईं",
+      "h": "c1a21a37"
+    },
+    "Expires": {
+      "t": "समाप्ति तिथि",
+      "h": "c7aa0523"
+    },
+    "Expiry Date (blank keeps/clear)": {
+      "t": "समाप्ति तिथि (खाली रखने पर यथावत/हट जाएगा)",
+      "h": "13bca6eb"
+    },
+    "Expiry Date (optional)": {
+      "t": "समाप्ति तिथि (वैकल्पिक)",
+      "h": "53c1aabd"
+    },
+    "Explanation & Remediation": {
+      "t": "व्याख्या और समाधान",
+      "h": "9ccfc33f"
+    },
+    "Export": {
+      "t": "एक्सपोर्ट करें",
+      "h": "e86349d3"
+    },
+    "Export Current": {
+      "t": "वर्तमान एक्सपोर्ट करें",
+      "h": "39a61706"
+    },
+    "Exported core/v1 spec": {
+      "t": "core/v1 स्पेक एक्सपोर्ट किया गया",
+      "h": "6712ba3e"
+    },
+    "Exposure Risk Score (Offline Baseline)": {
+      "t": "एक्सपोज़र जोखिम स्कोर (ऑफ़लाइन बेसलाइन)",
+      "h": "d0306426"
+    },
+    "Extended Cores (Proxy Full Edition)": {
+      "t": "विस्तारित कोर (Proxy Full Edition)",
+      "h": "42d7cf8e"
+    },
+    "External Port": {
+      "t": "बाहरी पोर्ट",
+      "h": "942f45d9"
+    },
+    "External Port (blank = default)": {
+      "t": "बाहरी पोर्ट (खाली = डिफ़ॉल्ट)",
+      "h": "4cd599ca"
+    },
+    "External Sync ID": {
+      "t": "बाहरी सिंक आईडी",
+      "h": "824ffeaa"
+    },
+    "External Sync ID (optional)": {
+      "t": "बाहरी सिंक आईडी (वैकल्पिक)",
+      "h": "14bc59b9"
+    },
+    "External app entry not found": {
+      "t": "बाहरी ऐप प्रविष्टि नहीं मिली",
+      "h": "52e6a178"
+    },
+    "External language pack downloaded": {
+      "t": "बाहरी भाषा पैक डाउनलोड हो गया",
+      "h": "7f56a57a"
+    },
+    "External panel disabled (headless_cli mode); zero web attack surface": {
+      "t": "बाहरी पैनल अक्षम है (headless_cli मोड); वेब हमले की सतह शून्य",
+      "h": "8c9c1546"
+    },
+    "External site fallback (external_site)": {
+      "t": "बाहरी साइट फ़ॉलबैक (external_site)",
+      "h": "f91bba77"
+    },
+    "External store catalog updated": {
+      "t": "बाहरी स्टोर कैटलॉग अपडेट हो गया",
+      "h": "1aef3a9f"
+    },
+    "External store sources, disclaimer gate & Compose scanner": {
+      "t": "बाहरी स्टोर स्रोत, अस्वीकरण गेट और Compose स्कैनर",
+      "h": "2e83bc01"
+    },
+    "Extract Commands": {
+      "t": "कमांड निकालें",
+      "h": "d6b2af68"
+    },
+    "Fallback": {
+      "t": "फ़ॉलबैक",
+      "h": "5e8479db"
+    },
+    "Fallback Destination": {
+      "t": "फ़ॉलबैक गंतव्य",
+      "h": "20fed0db"
+    },
+    "Fallback Target": {
+      "t": "फ़ॉलबैक लक्ष्य",
+      "h": "c6355d54"
+    },
+    "Fallback Target (for non-proxy probes)": {
+      "t": "फ़ॉलबैक लक्ष्य (गैर-प्रॉक्सी प्रोब के लिए)",
+      "h": "90381a8f"
+    },
+    "Fallback Target (instance ID / host:port / sock)": {
+      "t": "फ़ॉलबैक लक्ष्य (इंस्टेंस ID / host:port / sock)",
+      "h": "640882f0"
+    },
+    "Fastest Region": {
+      "t": "सबसे तेज़ क्षेत्र",
+      "h": "11c95633"
+    },
+    "Fetch, Scan & Deploy": {
+      "t": "फ़ेच, स्कैन और तैनात करें",
+      "h": "e6234e6f"
+    },
+    "Fetching remote Compose via SSRF-safe client...": {
+      "t": "SSRF-सुरक्षित क्लाइंट के माध्यम से रिमोट Compose प्राप्त किया जा रहा है...",
+      "h": "6d4524f6"
+    },
+    "Field": {
+      "t": "फ़ील्ड",
+      "h": "0fb83d07"
+    },
+    "File Content": {
+      "t": "फ़ाइल सामग्री",
+      "h": "09d716be"
+    },
+    "File path is required": {
+      "t": "फ़ाइल पथ आवश्यक है",
+      "h": "13a34197"
+    },
+    "File server / blog": {
+      "t": "फ़ाइल सर्वर / ब्लॉग",
+      "h": "cafee6e9"
+    },
+    "Files": {
+      "t": "फ़ाइलें",
+      "h": "e71d1b30"
+    },
+    "Files / Logs": {
+      "t": "फ़ाइलें / Log",
+      "h": "bd810e4c"
+    },
+    "Fill": {
+      "t": "भरें",
+      "h": "32184168"
+    },
+    "First-Boot Init Script /workspace/init.sh (optional, runs once)": {
+      "t": "प्रथम-बूट इनिट स्क्रिप्ट /workspace/init.sh (वैकल्पिक, एक बार चलता है)",
+      "h": "d4712e37"
+    },
+    "Flag alert only (alert)": {
+      "t": "केवल अलर्ट चिह्नित करें (alert)",
+      "h": "ef5c7f20"
+    },
+    "Fleet Batch core/v1 Provisioning (Auto-Rollback on Partial Failure)": {
+      "t": "फ़्लीट बैच core/v1 प्रोविज़निंग (आंशिक विफलता पर ऑटो-रोलबैक)",
+      "h": "4ff98d72"
+    },
+    "Fleet Dry-Run": {
+      "t": "फ़्लीट ड्राई-रन",
+      "h": "b4d0f26e"
+    },
+    "Fleet Subscriptions": {
+      "t": "फ़्लीट सब्सक्रिप्शन",
+      "h": "a2452c4d"
+    },
+    "Force (-f)": {
+      "t": "बलपूर्वक (-f)",
+      "h": "71f8c032"
+    },
+    "Force Refresh": {
+      "t": "बलपूर्वक रीफ्रेश करें",
+      "h": "d6e98cf7"
+    },
+    "Force Remove": {
+      "t": "बलपूर्वक हटाएं",
+      "h": "05210e3c"
+    },
+    "Full": {
+      "t": "पूर्ण",
+      "h": "7fa5ff5c"
+    },
+    "Full Custom Mode": {
+      "t": "पूर्ण कस्टम मोड",
+      "h": "b00d8cea"
+    },
+    "Full Edition Active": {
+      "t": "Full Edition सक्रिय है",
+      "h": "26a61304"
+    },
+    "Full Enhanced Edition": {
+      "t": "Full उन्नत Edition",
+      "h": "f17040a0"
+    },
+    "Full Enhanced Edition (C++/Rust/PHP, MariaDB/PostgreSQL/MySQL & Legacy)": {
+      "t": "पूर्ण उन्नत संस्करण (C++/Rust/PHP, MariaDB/PostgreSQL/MySQL और पुराने)",
+      "h": "16e2033b"
+    },
+    "Full Interactive PTY via SSH (zero sshd; ideal for apt / nano / interactive scripts)": {
+      "t": "SSH द्वारा पूर्ण इंटरैक्टिव PTY (बिना sshd; apt / nano / इंटरैक्टिव स्क्रिप्ट हेतु आदर्श)",
+      "h": "bdeb5ed6"
+    },
+    "Full Kernel Edition": {
+      "t": "Full Kernel Edition",
+      "h": "5f5ac843"
+    },
+    "Full raw nginx.conf (raw_override mode; validated with nginx -t on apply)": {
+      "t": "पूर्ण कच्चा nginx.conf (raw_override मोड; लागू करने पर nginx -t से सत्यापित)",
+      "h": "08f081ba"
+    },
+    "Generate / Reset Server Template": {
+      "t": "सर्वर टेम्प्लेट बनाएं / रीसेट करें",
+      "h": "5b3d580b"
+    },
+    "Generate QR Code & Secret": {
+      "t": "QR Code और सीक्रेट बनाएं",
+      "h": "11085bc0"
+    },
+    "Generated Ingress Config": {
+      "t": "जनरेट किया गया इनग्रेस कॉन्फ़िग",
+      "h": "a4467735"
+    },
+    "Generated Reverse-Proxy Routes": {
+      "t": "जनरेट किए गए रिवर्स-प्रॉक्सी रूट्स",
+      "h": "334b0fc1"
+    },
+    "Git & Diagnostics": {
+      "t": "Git और निदान",
+      "h": "4fee0805"
+    },
+    "GitHub Repository": {
+      "t": "GitHub रिपॉजिटरी",
+      "h": "dd0fcee6"
+    },
+    "Global Config Mode": {
+      "t": "ग्लोबल कॉन्फ़िग मोड",
+      "h": "4a766c6f"
+    },
+    "Global Proxy Identities (Scale-Ready Repository)": {
+      "t": "वैश्विक प्रॉक्सी पहचान (स्केल-रेडी रिपॉजिटरी)",
+      "h": "186b7f47"
+    },
+    "Global restart completed": {
+      "t": "संपूर्ण पुनः प्रारंभ पूर्ण हुआ",
+      "h": "f3c31c20"
+    },
+    "Go to Proxy Configurator": {
+      "t": "Proxy Configurator पर जाएँ",
+      "h": "c0d90359"
+    },
+    "Gradient": {
+      "t": "ग्रेडिएंट",
+      "h": "993c73c5"
+    },
+    "Guarded": {
+      "t": "संरक्षित",
+      "h": "230c6f0f"
+    },
+    "HTTP Path Prefix": {
+      "t": "HTTP पथ उपसर्ग",
+      "h": "60f8a144"
+    },
+    "HTTP Path Prefix (optional)": {
+      "t": "HTTP पथ उपसर्ग (वैकल्पिक)",
+      "h": "76bb193b"
+    },
+    "HTTPS Catalog URL": {
+      "t": "HTTPS कैटलॉग URL",
+      "h": "c536a330"
+    },
+    "Headless CLI (Web UI disabled)": {
+      "t": "हेडलेस CLI (Web UI अक्षम)",
+      "h": "16c34783"
+    },
+    "Hidden Easter Egg (7-Tap Version Trigger)": {
+      "t": "छिपा हुआ ईस्टर एग (7-टैप संस्करण ट्रिगर)",
+      "h": "08f536a4"
+    },
+    "Hide": {
+      "t": "छिपाएँ",
+      "h": "e10c7bcd"
+    },
+    "Hide Advanced Settings": {
+      "t": "उन्नत सेटिंग्स छिपाएँ",
+      "h": "422c2616"
+    },
+    "Hide Client IP (hide_ip)": {
+      "t": "क्लाइंट IP छिपाएँ (hide_ip)",
+      "h": "a3fbc4b6"
+    },
+    "Hide Preview": {
+      "t": "पूर्वावलोकन छिपाएँ",
+      "h": "254746e1"
+    },
+    "Hide Proxy Via Header (hide_via)": {
+      "t": "प्रॉक्सी Via हेडर छिपाएँ (hide_via)",
+      "h": "8f772dac"
+    },
+    "Hierarchy Role": {
+      "t": "पदानुक्रम भूमिका",
+      "h": "99020da8"
+    },
+    "High GPU": {
+      "t": "उच्च GPU",
+      "h": "4e96b87f"
+    },
+    "High Risk (Orange - Hardening Recommended)": {
+      "t": "उच्च जोखिम (नारंगी - हार्डनिंग की अनुशंसा)",
+      "h": "7ec4acbb"
+    },
+    "High-Scrutiny Datacenter ASN Reputation": {
+      "t": "उच्च-निगरानी डेटासेंटर ASN प्रतिष्ठा",
+      "h": "128f5c2f"
+    },
+    "History": {
+      "t": "इतिहास",
+      "h": "7d96597f"
+    },
+    "Hits": {
+      "t": "हिट्स",
+      "h": "cae549bb"
+    },
+    "Hop End Port": {
+      "t": "Hop अंतिम Port",
+      "h": "42aa3d60"
+    },
+    "Hop Range": {
+      "t": "Hop रेंज",
+      "h": "a825842d"
+    },
+    "Hop Start Port": {
+      "t": "Hop प्रारंभ Port",
+      "h": "56de5a47"
+    },
+    "Hopping rule added": {
+      "t": "Hopping नियम जोड़ा गया",
+      "h": "c1b67c98"
+    },
+    "Hopping rule deleted": {
+      "t": "Hopping नियम हटाया गया",
+      "h": "7569b273"
+    },
+    "Hops / RTT": {
+      "t": "हॉप्स / RTT",
+      "h": "594a70ea"
+    },
+    "Host .db Path": {
+      "t": "Host .db पथ",
+      "h": "e70d6b5e"
+    },
+    "How to Run the AI Text-Relay Loop (No API Key Required)": {
+      "t": "AI टेक्स्ट-रिले लूप कैसे चलाएँ (API कुंजी की आवश्यकता नहीं)",
+      "h": "e03fbc35"
+    },
+    "Human View": {
+      "t": "मानव दृश्य",
+      "h": "9396cb4f"
+    },
+    "Hybrid (/ static + /api/<lang>/ proxy)": {
+      "t": "हाइब्रिड (/ स्टैटिक + /api/\u003clang\u003e/ Proxy)",
+      "h": "e03c9435"
+    },
+    "Hysteria 2 Password (blank = auto)": {
+      "t": "Hysteria 2 पासवर्ड (खाली = स्वतः)",
+      "h": "e7a22362"
+    },
+    "I understand that third-party app store templates are unreviewed external code and accept full responsibility.": {
+      "t": "मैं समझता हूँ कि तृतीय-पक्ष ऐप स्टोर टेम्पलेट असमीक्षित बाहरी कोड हैं और मैं इसकी पूरी ज़िम्मेदारी लेता हूँ।",
+      "h": "8091d8ee"
+    },
+    "ICMP Ping (RTT + Loss)": {
+      "t": "ICMP पिंग (RTT + हानि)",
+      "h": "a174c305"
+    },
+    "ISP / Hosting Type": {
+      "t": "ISP / होस्टिंग प्रकार",
+      "h": "ab2892fc"
+    },
+    "Identity / Credential": {
+      "t": "पहचान / क्रेडेंशियल",
+      "h": "45e8f59b"
+    },
+    "Identity created and synced": {
+      "t": "पहचान बनाई और सिंक की गई",
+      "h": "4126cba8"
+    },
+    "Identity deleted": {
+      "t": "पहचान हटाई गई",
+      "h": "9bb09cb6"
+    },
+    "Identity updated": {
+      "t": "पहचान अपडेट की गई",
+      "h": "ca8817ec"
+    },
+    "Idle": {
+      "t": "निष्क्रिय",
+      "h": "45aa17b3"
+    },
+    "Ignore Client Bandwidth (force BBR)": {
+      "t": "क्लाइंट बैंडविड्थ अनदेखा करें (BBR बाध्य करें)",
+      "h": "53e7c613"
+    },
+    "Ignore Client Bandwidth (use BBR)": {
+      "t": "क्लाइंट बैंडविड्थ अनदेखा करें (BBR उपयोग करें)",
+      "h": "b44f3857"
+    },
+    "Image & Size": {
+      "t": "इमेज और आकार",
+      "h": "7066bbb9"
+    },
+    "Image exceeds 5 MB limit": {
+      "t": "इमेज 5 MB की सीमा से अधिक है",
+      "h": "ea2be974"
+    },
+    "Import Compose Stack": {
+      "t": "Compose Stack इम्पोर्ट करें",
+      "h": "c49ced98"
+    },
+    "Import External Docker Image": {
+      "t": "बाहरी Docker Image इम्पोर्ट करें",
+      "h": "3deb9e68"
+    },
+    "Independent Subscription Path (sub_path)": {
+      "t": "स्वतंत्र सब्सक्रिप्शन पथ (sub_path)",
+      "h": "d1a03b6c"
+    },
+    "Infrastructure / IP Reputation": {
+      "t": "अवसंरचना / IP प्रतिष्ठा",
+      "h": "2a93b187"
+    },
+    "Ingress": {
+      "t": "इनग्रेस",
+      "h": "70240878"
+    },
+    "Ingress Interface (optional)": {
+      "t": "इनग्रेस इंटरफ़ेस (वैकल्पिक)",
+      "h": "225e0bc6"
+    },
+    "Ingress Route Strategy": {
+      "t": "इनग्रेस रूट रणनीति",
+      "h": "4909d472"
+    },
+    "Initial Packages (pre-filled from components above; add or remove freely)": {
+      "t": "प्रारंभिक पैकेज (ऊपर के घटकों से पूर्व-भरे; स्वतंत्र रूप से जोड़ें या हटाएँ)",
+      "h": "306e3ab2"
+    },
+    "Inject Egress Block (-40)": {
+      "t": "बाहरी ट्रैफ़िक अवरोध जोड़ें (-40)",
+      "h": "199ce56c"
+    },
+    "Injected Database Connection Variables": {
+      "t": "इंजेक्ट किए गए डेटाबेस कनेक्शन चर",
+      "h": "864141cb"
+    },
+    "Inline Exec": {
+      "t": "इनलाइन निष्पादन",
+      "h": "d70a8735"
+    },
+    "Inspect & Deploy": {
+      "t": "जांचें और तैनात करें",
+      "h": "6855b160"
+    },
+    "Inspect Map": {
+      "t": "मानचित्र देखें",
+      "h": "bfbc4b41"
+    },
+    "Inspect local Docker image cache vs. Standard/Full catalog. Supplement individual missing kernels or databases on demand without switching to Full or reinstalling.": {
+      "t": "Standard/Full कैटलॉग की तुलना में स्थानीय Docker इमेज कैश की जाँच करें। Full पर स्विच किए बिना या पुनः इंस्टॉल किए बिना मांग पर व्यक्तिगत गुम कर्नेल या डेटाबेस जोड़ें।",
+      "h": "6ee00bb6"
+    },
+    "Install": {
+      "t": "इंस्टॉल करें",
+      "h": "b50cbd40"
+    },
+    "Instance": {
+      "t": "इंस्टेंस",
+      "h": "055831b2"
+    },
+    "Instance ID": {
+      "t": "इंस्टेंस आईडी",
+      "h": "b222e42b"
+    },
+    "Instance name already exists; enable Docker overwrite or rename the instance": {
+      "t": "इंस्टेंस नाम पहले से मौजूद है; Docker ओवरराइट सक्षम करें या इंस्टेंस का नाम बदलें",
+      "h": "6219753d"
+    },
+    "Instances": {
+      "t": "इंस्टेंस",
+      "h": "2ad652d3"
+    },
+    "Interactive Easter Egg (Not an active interface language)": {
+      "t": "इंटरैक्टिव ईस्टर एग (सक्रिय इंटरफ़ेस भाषा नहीं)",
+      "h": "7917d802"
+    },
+    "Interactive Keys:": {
+      "t": "इंटरैक्टिव कुंजियाँ:",
+      "h": "0e5f4d11"
+    },
+    "Interactive Topology": {
+      "t": "इंटरैक्टिव टोपोलॉजी",
+      "h": "50370ba0"
+    },
+    "Interface": {
+      "t": "इंटरफ़ेस",
+      "h": "7d000dd0"
+    },
+    "Interface MTU (0 = auto)": {
+      "t": "इंटरफ़ेस MTU (0 = auto)",
+      "h": "67eae0c1"
+    },
+    "Interface Theme (Appearance)": {
+      "t": "इंटरफ़ेस थीम (रूप-रंग)",
+      "h": "b5caeb62"
+    },
+    "Internal Container Port (umbramux-net)": {
+      "t": "आंतरिक कंटेनर पोर्ट (umbramux-net)",
+      "h": "8177ebf0"
+    },
+    "Internal HTTP fallback (internal_http)": {
+      "t": "आंतरिक HTTP फ़ॉलबैक (internal_http)",
+      "h": "271120f7"
+    },
+    "Internal Port": {
+      "t": "आंतरिक पोर्ट",
+      "h": "7361aa1b"
+    },
+    "Internal Service Port (for Tab 04 443 binding, default 8080)": {
+      "t": "आंतरिक सेवा पोर्ट (टैब 04 443 बाइंडिंग के लिए, डिफ़ॉल्ट 8080)",
+      "h": "c0901cf0"
+    },
+    "Internal VPN Subnet": {
+      "t": "आंतरिक VPN सबनेट",
+      "h": "8760edcd"
+    },
+    "Internal Web UI Port": {
+      "t": "आंतरिक वेब UI पोर्ट",
+      "h": "e4821ab7"
+    },
+    "Invalid JSON": {
+      "t": "अमान्य JSON",
+      "h": "152abda2"
+    },
+    "Invariant: one domain on a given port maps to exactly one backend": {
+      "t": "नियम: किसी दिए गए पोर्ट पर एक डोमेन ठीक एक बैकएंड से मैप होता है",
+      "h": "99915d3b"
+    },
+    "Issue ACME": {
+      "t": "ACME जारी करें",
+      "h": "a2e97ee6"
+    },
+    "Issue ACME Cert": {
+      "t": "ACME प्रमाणपत्र जारी करें",
+      "h": "1929119c"
+    },
+    "Issue Certificate": {
+      "t": "प्रमाणपत्र जारी करें",
+      "h": "b33fa177"
+    },
+    "Issue Let's Encrypt / ZeroSSL ACME Certificate": {
+      "t": "Let's Encrypt / ZeroSSL ACME प्रमाणपत्र जारी करें",
+      "h": "6378e5b4"
+    },
+    "Issue Scoped Token": {
+      "t": "स्कोप्ड टोकन जारी करें",
+      "h": "019726f5"
+    },
+    "Issuing ACME certificate...": {
+      "t": "ACME प्रमाणपत्र जारी हो रहा है...",
+      "h": "9a4ae402"
+    },
+    "JSON Envelope": {
+      "t": "JSON एनवेलप",
+      "h": "e95efe91"
+    },
+    "Keep Current": {
+      "t": "वर्तमान बनाए रखें",
+      "h": "8a9fbc9d"
+    },
+    "Kernel": {
+      "t": "कर्नेल",
+      "h": "0ff98bf8"
+    },
+    "Kernel & Component Supplement Assistant": {
+      "t": "Kernel और घटक पूरक सहायक",
+      "h": "cd364444"
+    },
+    "Kernel & Module Uninstall Result": {
+      "t": "कर्नेल और मॉड्यूल अनइंस्टॉल परिणाम",
+      "h": "01fe2361"
+    },
+    "Kernel & Runtime Edition": {
+      "t": "Kernel और Runtime Edition",
+      "h": "50bc03c0"
+    },
+    "Kernel Edition (Lazy-Pull)": {
+      "t": "Kernel Edition (ऑन-डिमांड पुल)",
+      "h": "a114a00b"
+    },
+    "Kernel Manager": {
+      "t": "कर्नेल प्रबंधक",
+      "h": "b3869317"
+    },
+    "Kernel Manager (Install / Uninstall)": {
+      "t": "कर्नेल प्रबंधक (इंस्टॉल / अनइंस्टॉल)",
+      "h": "ddffd7a8"
+    },
+    "Kernel NAT Hop": {
+      "t": "Kernel NAT Hop",
+      "h": "19619528"
+    },
+    "Kernel State": {
+      "t": "कर्नेल स्थिति",
+      "h": "cd3d1a2d"
+    },
+    "Kernel Supplement Pull Result": {
+      "t": "कर्नेल सप्लीमेंट पुल परिणाम",
+      "h": "9ebfbda7"
+    },
+    "Key": {
+      "t": "कुंजी",
+      "h": "cd1ac90c"
+    },
+    "L4 SNI Pass": {
+      "t": "L4 SNI Pass",
+      "h": "b132faca"
+    },
+    "Language": {
+      "t": "भाषा",
+      "h": "9a73db9b"
+    },
+    "Language & Appearance": {
+      "t": "भाषा और रूप-रंग",
+      "h": "47d4c995"
+    },
+    "Language & Theme": {
+      "t": "भाषा और थीम",
+      "h": "264fbd50"
+    },
+    "Language Pack (A–Z)": {
+      "t": "भाषा पैक (A–Z)",
+      "h": "648b7be3"
+    },
+    "Language Runtimes (Multi Select)": {
+      "t": "भाषा Runtime (बहु-चयन)",
+      "h": "ab832cbe"
+    },
+    "Last Seen": {
+      "t": "अंतिम बार देखा गया",
+      "h": "bb68a138"
+    },
+    "Launch Core Studio": {
+      "t": "Core Studio लॉन्च करें",
+      "h": "1db9ce15"
+    },
+    "Launch Core Studio Modal": {
+      "t": "Core Studio मोडल लॉन्च करें",
+      "h": "afe821e8"
+    },
+    "Launch PassWall Builder": {
+      "t": "PassWall बिल्डर खोलें",
+      "h": "a4942320"
+    },
+    "Layer": {
+      "t": "स्तर",
+      "h": "afdc1b96"
+    },
+    "Least-Privilege Scoped Tokens (AI & Automation)": {
+      "t": "न्यूनतम-विशेषाधिकार स्कोप्ड टोकन (AI और ऑटोमेशन)",
+      "h": "14f87f30"
+    },
+    "Legacy Protocol Converter & 3x-ui / v2 Migration": {
+      "t": "पुराना प्रोटोकॉल कन्वर्टर और 3x-ui / v2 माइग्रेशन",
+      "h": "4ac7d3ef"
+    },
+    "Level-2 Submenu": {
+      "t": "लेवल-2 सबमेनू",
+      "h": "e2a38817"
+    },
+    "Light": {
+      "t": "हल्का",
+      "h": "8ad2f8cf"
+    },
+    "Light (Monochrome)": {
+      "t": "हल्का (मोनोक्रोम)",
+      "h": "c83abd09"
+    },
+    "Light Base": {
+      "t": "हल्का आधार",
+      "h": "81e692f0"
+    },
+    "Light Text": {
+      "t": "हल्का टेक्स्ट",
+      "h": "62450886"
+    },
+    "Listening": {
+      "t": "सुन रहा है",
+      "h": "1dd4ab8a"
+    },
+    "Live Interactive PTY": {
+      "t": "लाइव इंटरैक्टिव PTY",
+      "h": "4427783c"
+    },
+    "Live Logs": {
+      "t": "लाइव Log",
+      "h": "aae601fe"
+    },
+    "Live Logs (SSE)": {
+      "t": "लाइव Log (SSE)",
+      "h": "fe5be86e"
+    },
+    "Live Wiring:": {
+      "t": "लाइव वायरिंग:",
+      "h": "bccd1733"
+    },
+    "Load High-Risk Sample": {
+      "t": "उच्च-जोखिम नमूना लोड करें",
+      "h": "59c0fced"
+    },
+    "Load Local core/v1": {
+      "t": "स्थानीय core/v1 लोड करें",
+      "h": "0566ff6f"
+    },
+    "Load Safe Sample": {
+      "t": "सुरक्षित नमूना लोड करें",
+      "h": "936ef3b8"
+    },
+    "Load or paste a core/v1 JSON spec first.": {
+      "t": "पहले कोई core/v1 JSON स्पेक लोड या पेस्ट करें।",
+      "h": "075a047a"
+    },
+    "Loading Control Console...": {
+      "t": "कंट्रोल कंसोल लोड हो रहा है...",
+      "h": "4ae2391f"
+    },
+    "Loading...": {
+      "t": "लोड हो रहा है...",
+      "h": "17b11033"
+    },
+    "Local Certificate": {
+      "t": "स्थानीय प्रमाणपत्र",
+      "h": "2998c85f"
+    },
+    "Local panel fallback (panel_backend)": {
+      "t": "स्थानीय Panel फ़ॉलबैक (panel_backend)",
+      "h": "9995f2f0"
+    },
+    "Locale Engine & Dual-Track Guide": {
+      "t": "लोकेल इंजन और डुअल-ट्रैक गाइड",
+      "h": "be9d599f"
+    },
+    "Localhost Only (127.0.0.1)": {
+      "t": "केवल Localhost (127.0.0.1)",
+      "h": "01dd81d4"
+    },
+    "Location & Origin": {
+      "t": "स्थान और मूल",
+      "h": "4996493e"
+    },
+    "Lock Domain & Apply": {
+      "t": "Domain लॉक करें और लागू करें",
+      "h": "a26c7d7c"
+    }
+  }
+}

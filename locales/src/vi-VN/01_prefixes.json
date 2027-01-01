@@ -1,0 +1,848 @@
+{
+  "prefixes": [
+    [
+      "Port Topology (",
+      "Sơ đồ cổng ("
+    ],
+    [
+      "TLS Cert Manager (",
+      "Quản lý chứng chỉ TLS ("
+    ],
+    [
+      "Mid-Nginx Sites (",
+      "Trang Mid-Nginx ("
+    ],
+    [
+      "NAT Hopping (",
+      "Nhảy cổng NAT ("
+    ],
+    [
+      "Active Probes (",
+      "Thăm dò chủ động ("
+    ],
+    [
+      "Expert (",
+      "Chuyên gia ("
+    ],
+    [
+      "Identities & Quota (",
+      "Định danh & Hạn mức ("
+    ],
+    [
+      "03 Web & Runtime (",
+      "03 Web & Runtime ("
+    ],
+    [
+      "03 App & Runtime (",
+      "03 Ứng dụng & Runtime ("
+    ],
+    [
+      "05 Docker & Sandbox (",
+      "05 Docker & Sandbox ("
+    ],
+    [
+      "Deployed Proxy Kernels (",
+      "Nhân Proxy đã triển khai ("
+    ],
+    [
+      "Exported Nodes & Multi-Client Subscriptions (",
+      "Nút đã xuất & Thuê bao đa ứng dụng ("
+    ],
+    [
+      "Deployed App & Web Stacks (",
+      "Ứng dụng & Web Stack đã triển khai ("
+    ],
+    [
+      "Standalone Web & Runtime Containers (",
+      "Container Web & Runtime độc lập ("
+    ],
+    [
+      "Built-In Minimal Official Templates (",
+      "Mẫu chính thức tối giản tích hợp ("
+    ],
+    [
+      "Deployed Template Apps (",
+      "Ứng dụng mẫu đã triển khai ("
+    ],
+    [
+      "Deployed Third-Party Apps (",
+      "Ứng dụng bên thứ ba đã triển khai ("
+    ],
+    [
+      "External Community Store Catalog (",
+      "Danh mục kho cộng đồng bên ngoài ("
+    ],
+    [
+      "Auto-Detected Environment Variables (",
+      "Biến môi trường tự phát hiện ("
+    ],
+    [
+      "Active Third-Party Download Sources (",
+      "Nguồn tải bên thứ ba đang bật ("
+    ],
+    [
+      "Single-Module Standalone Catalog (",
+      "Danh mục mô-đun đơn độc lập ("
+    ],
+    [
+      "Standard Baseline (",
+      "Cơ sở Standard ("
+    ],
+    [
+      "Full Extensions (",
+      "Mở rộng Full ("
+    ],
+    [
+      "Pull Selected (",
+      "Kéo mục đã chọn ("
+    ],
+    [
+      "All Host Docker Containers (",
+      "Tất cả Docker Container trên máy chủ ("
+    ],
+    [
+      "Local Docker Images (",
+      "Docker Image cục bộ ("
+    ],
+    [
+      "External Imports, App Store & Blank Linux Sandboxes (",
+      "Nhập ngoài, Kho ứng dụng & Linux Sandbox trống ("
+    ],
+    [
+      "External Imports & Blank Linux Sandboxes (",
+      "Nhập ngoài & Linux Sandbox trống ("
+    ],
+    [
+      "All (",
+      "Tất cả ("
+    ],
+    [
+      "Clear (",
+      "Xóa ("
+    ],
+    [
+      "Loading (",
+      "Đang tải ("
+    ],
+    [
+      "Syntax Check: ",
+      "Kiểm tra cú pháp: "
+    ],
+    [
+      "Deploy Template: ",
+      "Triển khai mẫu: "
+    ],
+    [
+      "Template Deployed: ",
+      "Đã triển khai mẫu: "
+    ],
+    [
+      "Deploy Third-Party App: ",
+      "Triển khai ứng dụng bên thứ ba: "
+    ],
+    [
+      "Third-Party App Deployed: ",
+      "Đã triển khai ứng dụng bên thứ ba: "
+    ],
+    [
+      "Stack Preview: ",
+      "Xem trước Stack: "
+    ],
+    [
+      "Stack Built: ",
+      "Đã dựng Stack: "
+    ],
+    [
+      "Build Complete: ",
+      "Biên dịch hoàn tất: "
+    ],
+    [
+      "Create Instance: ",
+      "Tạo phiên bản: "
+    ],
+    [
+      "Runtime Build Result: ",
+      "Kết quả dựng Runtime: "
+    ],
+    [
+      "Node Export: ",
+      "Xuất nút: "
+    ],
+    [
+      "Unable to reach target server (",
+      "Không thể kết nối máy chủ đích ("
+    ],
+    [
+      "Quick Add Hop Range to ",
+      "Thêm nhanh dải nhảy cổng tới "
+    ],
+    [
+      "Deployed template: ",
+      "Đã triển khai mẫu: "
+    ],
+    [
+      "Deployed third-party app: ",
+      "Đã triển khai ứng dụng bên thứ ba: "
+    ],
+    [
+      "Template deploy failed: ",
+      "Triển khai mẫu thất bại: "
+    ],
+    [
+      "Third-party deploy failed: ",
+      "Triển khai ứng dụng bên thứ ba thất bại: "
+    ],
+    [
+      "Scan failed: ",
+      "Quét thất bại: "
+    ],
+    [
+      "Build failed: ",
+      "Dựng thất bại: "
+    ],
+    [
+      "Deploy failed: ",
+      "Triển khai thất bại: "
+    ],
+    [
+      "Delete failed: ",
+      "Xóa thất bại: "
+    ],
+    [
+      "Save failed: ",
+      "Lưu thất bại: "
+    ],
+    [
+      "Create failed: ",
+      "Tạo thất bại: "
+    ],
+    [
+      "Restart failed: ",
+      "Khởi động lại thất bại: "
+    ],
+    [
+      "Pull failed: ",
+      "Kéo thất bại: "
+    ],
+    [
+      "Supplement pull failed: ",
+      "Kéo bổ sung thất bại: "
+    ],
+    [
+      "Remote fetch failed: ",
+      "Tải từ xa thất bại: "
+    ],
+    [
+      "Fetch & scan failed: ",
+      "Tải và quét thất bại: "
+    ],
+    [
+      "Catalog sync failed: ",
+      "Đồng bộ danh mục thất bại: "
+    ],
+    [
+      "Update source failed: ",
+      "Cập nhật nguồn thất bại: "
+    ],
+    [
+      "Removed instance: ",
+      "Đã xóa phiên bản: "
+    ],
+    [
+      "Removed web stack: ",
+      "Đã xóa web stack: "
+    ],
+    [
+      "Removed store source: ",
+      "Đã xóa nguồn kho: "
+    ],
+    [
+      "Added custom store source: ",
+      "Đã thêm nguồn kho tùy chỉnh: "
+    ],
+    [
+      "Switched active server to: ",
+      "Đã chuyển máy chủ hoạt động sang: "
+    ],
+    [
+      "Applied stack preset: ",
+      "Đã áp dụng mẫu stack: "
+    ],
+    [
+      "Created and started instance: ",
+      "Đã tạo và khởi chạy phiên bản: "
+    ],
+    [
+      "Created instance: ",
+      "Đã tạo phiên bản: "
+    ],
+    [
+      "Image pulled: ",
+      "Đã kéo image: "
+    ],
+    [
+      "Image removed: ",
+      "Đã xóa image: "
+    ],
+    [
+      "Services (",
+      "Dịch vụ ("
+    ],
+    [
+      "Images (",
+      "Image ("
+    ],
+    [
+      "Detected ENV Vars (",
+      "Biến ENV phát hiện ("
+    ],
+    [
+      "Enabled source: ",
+      "Đã bật nguồn: "
+    ],
+    [
+      "Disabled source: ",
+      "Đã tắt nguồn: "
+    ],
+    [
+      "Show Advanced Settings (",
+      "Hiện cài đặt nâng cao ("
+    ],
+    [
+      "Select Proxy Kernel (",
+      "Chọn nhân Proxy ("
+    ],
+    [
+      "Select Protocol & Endpoint (",
+      "Chọn giao thức & điểm cuối ("
+    ],
+    [
+      "Proxy Full & Legacy (",
+      "Proxy Full & kế thừa ("
+    ],
+    [
+      "Proxy Cache ",
+      "Bộ nhớ đệm Proxy "
+    ],
+    [
+      "App Cache ",
+      "Bộ nhớ đệm ứng dụng "
+    ],
+    [
+      "App Standard (",
+      "App Standard ("
+    ],
+    [
+      "App Full Extensions (",
+      "Tiện ích mở rộng App Full ("
+    ],
+    [
+      "Live Config Preview: ",
+      "Xem trước cấu hình trực tiếp: "
+    ],
+    [
+      "Exposure risk scorer error: ",
+      "Lỗi tính điểm rủi ro lộ diện: "
+    ],
+    [
+      "Active Instances & Nodes (",
+      "Phiên bản & nút đang hoạt động ("
+    ],
+    [
+      "Active Proxy Instances (",
+      "Phiên bản Proxy đang hoạt động ("
+    ],
+    [
+      "Kernel Manager (",
+      "Trình quản lý nhân ("
+    ],
+    [
+      "More & Legacy Kernels (",
+      "Nhân bổ sung & kế thừa ("
+    ],
+    [
+      "▸ Show More & Legacy Kernels (",
+      "▸ Hiện nhân bổ sung & kế thừa ("
+    ],
+    [
+      "Active Proxy TLS & Fallback Bindings (",
+      "Liên kết Proxy TLS & dự phòng đang hoạt động ("
+    ],
+    [
+      "Proxy Kernels (",
+      "Nhân Proxy ("
+    ],
+    [
+      "App & Runtime (",
+      "Ứng dụng & Runtime ("
+    ],
+    [
+      "Cached Only (",
+      "Chỉ đã lưu đệm ("
+    ],
+    [
+      "Unified Docker Cache & Kernel Overview (",
+      "Tổng quan bộ nhớ đệm Docker & nhân hợp nhất ("
+    ],
+    [
+      "Uninstalling module ",
+      "Đang gỡ cài đặt mô-đun "
+    ],
+    [
+      "Removed cached image for ",
+      "Đã xóa ảnh bộ nhớ đệm cho "
+    ],
+    [
+      "One-Step Proxy TLS & Fallback Bindings (",
+      "Liên kết Proxy TLS & dự phòng một bước ("
+    ],
+    [
+      "Shared Camouflage Webroot Files (",
+      "Tệp webroot ngụy trang dùng chung ("
+    ],
+    [
+      "Bind TLS & Fallback: ",
+      "Liên kết TLS & dự phòng: "
+    ],
+    [
+      "Users & Identities (",
+      "Người dùng & danh tính ("
+    ],
+    [
+      "Edit Identity: ",
+      "Chỉnh sửa danh tính: "
+    ],
+    [
+      "ACME issuance failed: ",
+      "Cấp phát ACME thất bại: "
+    ],
+    [
+      "AI bundle export failed: ",
+      "Xuất gói AI thất bại: "
+    ],
+    [
+      "Action failed: ",
+      "Thao tác thất bại: "
+    ],
+    [
+      "Adapter not found for kernel: ",
+      "Không tìm thấy bộ chuyển đổi cho nhân: "
+    ],
+    [
+      "Add failed: ",
+      "Thêm thất bại: "
+    ],
+    [
+      "Add rule failed: ",
+      "Thêm quy tắc thất bại: "
+    ],
+    [
+      "Applied custom language: ",
+      "Đã áp dụng ngôn ngữ tùy chỉnh: "
+    ],
+    [
+      "Applied static camouflage template: ",
+      "Đã áp dụng mẫu ngụy trang tĩnh: "
+    ],
+    [
+      "Apply failed: ",
+      "Áp dụng thất bại: "
+    ],
+    [
+      "Auto-fix failed: ",
+      "Tự động sửa thất bại: "
+    ],
+    [
+      "Batch action failed: ",
+      "Thao tác hàng loạt thất bại: "
+    ],
+    [
+      "Cannot enable identity: ",
+      "Không thể bật danh tính: "
+    ],
+    [
+      "Cert distribution failed: ",
+      "Phân phối chứng chỉ thất bại: "
+    ],
+    [
+      "Check failed: ",
+      "Kiểm tra thất bại: "
+    ],
+    [
+      "Config update failed: ",
+      "Cập nhật cấu hình thất bại: "
+    ],
+    [
+      "Container action failed: ",
+      "Thao tác container thất bại: "
+    ],
+    [
+      "Convert failed: ",
+      "Chuyển đổi thất bại: "
+    ],
+    [
+      "Create sandbox failed: ",
+      "Tạo sandbox thất bại: "
+    ],
+    [
+      "Diff failed: ",
+      "So sánh khác biệt thất bại: "
+    ],
+    [
+      "Disable failed: ",
+      "Tắt thất bại: "
+    ],
+    [
+      "Download failed: ",
+      "Tải xuống thất bại: "
+    ],
+    [
+      "Editing Managed Instance: ",
+      "Đang chỉnh sửa phiên bản được quản lý: "
+    ],
+    [
+      "Enable BBR failed: ",
+      "Bật BBR thất bại: "
+    ],
+    [
+      "Execution failed: ",
+      "Thực thi thất bại: "
+    ],
+    [
+      "Export failed: ",
+      "Xuất thất bại: "
+    ],
+    [
+      "External probe failed: ",
+      "Dò bên ngoài thất bại: "
+    ],
+    [
+      "Failed to add hopping rule: ",
+      "Không thể thêm quy tắc nhảy cổng: "
+    ],
+    [
+      "Failed to add source: ",
+      "Không thể thêm nguồn: "
+    ],
+    [
+      "Failed to apply custom language: ",
+      "Không thể áp dụng ngôn ngữ tùy chỉnh: "
+    ],
+    [
+      "Failed to generate QR: ",
+      "Không thể tạo mã QR: "
+    ],
+    [
+      "Failed to generate share link: ",
+      "Không thể tạo liên kết chia sẻ: "
+    ],
+    [
+      "Failed to load AI Guide: ",
+      "Không thể tải hướng dẫn AI: "
+    ],
+    [
+      "Failed to load custom language library: ",
+      "Không thể tải thư viện ngôn ngữ tùy chỉnh: "
+    ],
+    [
+      "Failed to load file content: ",
+      "Không thể tải nội dung tệp: "
+    ],
+    [
+      "Failed to load file: ",
+      "Không thể tải tệp: "
+    ],
+    [
+      "Failed to load identities: ",
+      "Không thể tải danh sách danh tính: "
+    ],
+    [
+      "Failed to load instance config: ",
+      "Không thể tải cấu hình phiên bản: "
+    ],
+    [
+      "Failed to load proxy kernel catalog: ",
+      "Không thể tải danh mục nhân Proxy: "
+    ],
+    [
+      "Failed to load quick templates: ",
+      "Không thể tải mẫu nhanh: "
+    ],
+    [
+      "Failed to load sandbox catalog: ",
+      "Không thể tải danh mục sandbox: "
+    ],
+    [
+      "Failed to load scoped tokens: ",
+      "Không thể tải token có phạm vi: "
+    ],
+    [
+      "Failed to load snapshots: ",
+      "Không thể tải ảnh chụp nhanh: "
+    ],
+    [
+      "Failed to load unified cache overview: ",
+      "Không thể tải tổng quan bộ nhớ đệm hợp nhất: "
+    ],
+    [
+      "Failed to open Escape Hatch: ",
+      "Không thể mở Escape Hatch: "
+    ],
+    [
+      "Failed to prepare Compose deploy wizard: ",
+      "Không thể chuẩn bị trình hướng dẫn triển khai Compose: "
+    ],
+    [
+      "Failed to remove source: ",
+      "Không thể xóa nguồn: "
+    ],
+    [
+      "Failed to update disclaimer state: ",
+      "Không thể cập nhật trạng thái tuyên bố miễn trừ: "
+    ],
+    [
+      "Failed to update strict scan mode: ",
+      "Không thể cập nhật chế độ quét nghiêm ngặt: "
+    ],
+    [
+      "Fleet apply halted: ",
+      "Áp dụng toàn cụm bị dừng: "
+    ],
+    [
+      "Hardening applied: ",
+      "Đã áp dụng tăng cường bảo mật: "
+    ],
+    [
+      "Hardening failed: ",
+      "Tăng cường bảo mật thất bại: "
+    ],
+    [
+      "Import failed: ",
+      "Nhập thất bại: "
+    ],
+    [
+      "Imported Compose stack: ",
+      "Đã nhập stack Compose: "
+    ],
+    [
+      "Imported and started Compose stack: ",
+      "Đã nhập và khởi động stack Compose: "
+    ],
+    [
+      "Imported and started external app: ",
+      "Đã nhập và khởi động ứng dụng bên ngoài: "
+    ],
+    [
+      "Imported external app: ",
+      "Đã nhập ứng dụng bên ngoài: "
+    ],
+    [
+      "Invalid JSON payload: ",
+      "Dữ liệu JSON không hợp lệ: "
+    ],
+    [
+      "Invalid JSON: ",
+      "JSON không hợp lệ: "
+    ],
+    [
+      "Kickoff prompt failed: ",
+      "Tạo lời nhắc khởi động thất bại: "
+    ],
+    [
+      "Mode switch failed: ",
+      "Chuyển chế độ thất bại: "
+    ],
+    [
+      "Overview diagnostic failed: ",
+      "Chẩn đoán tổng quan thất bại: "
+    ],
+    [
+      "Password update failed: ",
+      "Cập nhật mật khẩu thất bại: "
+    ],
+    [
+      "Ping failed: ",
+      "Ping thất bại: "
+    ],
+    [
+      "Policy update failed: ",
+      "Cập nhật chính sách thất bại: "
+    ],
+    [
+      "Poll failed: ",
+      "Truy vấn cập nhật thất bại: "
+    ],
+    [
+      "Preview failed: ",
+      "Xem trước thất bại: "
+    ],
+    [
+      "Probe failed: ",
+      "Dò thất bại: "
+    ],
+    [
+      "Promote failed: ",
+      "Thăng cấp thất bại: "
+    ],
+    [
+      "Proxy edition update failed: ",
+      "Cập nhật phiên bản Proxy thất bại: "
+    ],
+    [
+      "Prune failed: ",
+      "Dọn dẹp thất bại: "
+    ],
+    [
+      "Query failed: ",
+      "Truy vấn thất bại: "
+    ],
+    [
+      "Regeneration failed: ",
+      "Tạo lại thất bại: "
+    ],
+    [
+      "Remove custom source failed: ",
+      "Xóa nguồn tùy chỉnh thất bại: "
+    ],
+    [
+      "Remove failed: ",
+      "Xóa thất bại: "
+    ],
+    [
+      "Removed container: ",
+      "Đã xóa container: "
+    ],
+    [
+      "Renewal failed: ",
+      "Gia hạn thất bại: "
+    ],
+    [
+      "Reorder failed: ",
+      "Sắp xếp lại thất bại: "
+    ],
+    [
+      "Reset failed: ",
+      "Đặt lại thất bại: "
+    ],
+    [
+      "Resolve failed: ",
+      "Phân giải thất bại: "
+    ],
+    [
+      "Restore failed: ",
+      "Khôi phục thất bại: "
+    ],
+    [
+      "Revoke failed: ",
+      "Thu hồi thất bại: "
+    ],
+    [
+      "Rollback failed: ",
+      "Hoàn tác thất bại: "
+    ],
+    [
+      "Rotation failed: ",
+      "Xoay vòng thất bại: "
+    ],
+    [
+      "SQLite import failed: ",
+      "Nhập SQLite thất bại: "
+    ],
+    [
+      "Save custom source failed: ",
+      "Lưu nguồn tùy chỉnh thất bại: "
+    ],
+    [
+      "Save theme failed: ",
+      "Lưu giao diện thất bại: "
+    ],
+    [
+      "Schema load failed: ",
+      "Tải lược đồ thất bại: "
+    ],
+    [
+      "Snapshot failed: ",
+      "Tạo ảnh chụp nhanh thất bại: "
+    ],
+    [
+      "Spec export failed: ",
+      "Xuất đặc tả thất bại: "
+    ],
+    [
+      "Speedtest failed: ",
+      "Kiểm tra tốc độ thất bại: "
+    ],
+    [
+      "Subscription aggregation failed: ",
+      "Tổng hợp đăng ký thất bại: "
+    ],
+    [
+      "Switch failed: ",
+      "Chuyển đổi thất bại: "
+    ],
+    [
+      "TLS bind failed: ",
+      "Liên kết TLS thất bại: "
+    ],
+    [
+      "Template not found: ",
+      "Không tìm thấy mẫu: "
+    ],
+    [
+      "Template reset failed: ",
+      "Đặt lại mẫu thất bại: "
+    ],
+    [
+      "Token creation failed: ",
+      "Tạo token thất bại: "
+    ],
+    [
+      "Trace failed: ",
+      "Truy vết thất bại: "
+    ],
+    [
+      "Uninstall failed: ",
+      "Gỡ cài đặt thất bại: "
+    ],
+    [
+      "Unlock check failed: ",
+      "Kiểm tra mở khóa thất bại: "
+    ],
+    [
+      "Unlock failed: ",
+      "Mở khóa thất bại: "
+    ],
+    [
+      "Update failed: ",
+      "Cập nhật thất bại: "
+    ],
+    [
+      "Update rule failed: ",
+      "Cập nhật quy tắc thất bại: "
+    ],
+    [
+      "Upgrade failed: ",
+      "Nâng cấp thất bại: "
+    ],
+    [
+      "Username update failed: ",
+      "Cập nhật tên người dùng thất bại: "
+    ],
+    [
+      "Username updated to: ",
+      "Đã cập nhật tên người dùng thành: "
+    ],
+    [
+      "Validation failed: ",
+      "Xác thực thất bại: "
+    ],
+    [
+      "Verification failed: ",
+      "Xác minh thất bại: "
+    ],
+    [
+      "Wallpaper upload failed: ",
+      "Tải hình nền lên thất bại: "
+    ]
+  ]
+}

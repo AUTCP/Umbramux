@@ -1,0 +1,832 @@
+{
+  "phrases": {
+    "Check Conflicts & Deploy": {
+      "t": "टकराव जांचें और तैनात करें",
+      "h": "888213c9"
+    },
+    "Check Renewals": {
+      "t": "नवीनीकरण जांचें",
+      "h": "14308150"
+    },
+    "Check the acknowledgement box before accepting the third-party disclaimer": {
+      "t": "तृतीय-पक्ष अस्वीकरण स्वीकार करने से पहले स्वीकृति बॉक्स को चेक करें",
+      "h": "41043302"
+    },
+    "Child (Managed Node)": {
+      "t": "चाइल्ड (प्रबंधित नोड)",
+      "h": "03dcfe4d"
+    },
+    "Cipher Method": {
+      "t": "एन्क्रिप्शन विधि",
+      "h": "1fcb90b3"
+    },
+    "Clash / Mihomo YAML": {
+      "t": "Clash / Mihomo YAML",
+      "h": "27750165"
+    },
+    "Clear": {
+      "t": "साफ करें",
+      "h": "04a57fc2"
+    },
+    "Clear 429 Lock": {
+      "t": "429 लॉक हटाएं",
+      "h": "f258970a"
+    },
+    "Cleared all Web UI 429 login lockout counters": {
+      "t": "सभी Web UI 429 लॉगिन लॉकआउट काउंटर साफ कर दिए गए",
+      "h": "36764016"
+    },
+    "Click Load Local core/v1 or paste a core/v1 JSON spec...": {
+      "t": "स्थानीय core/v1 लोड करें पर क्लिक करें या core/v1 JSON विनिर्देश पेस्ट करें...",
+      "h": "ffddc83e"
+    },
+    "Click Show to reveal": {
+      "t": "दिखाने के लिए शो पर क्लिक करें",
+      "h": "4de9c692"
+    },
+    "Click any port card to open its connected mind-map": {
+      "t": "कनेक्टेड माइंड-मैप खोलने के लिए किसी भी पोर्ट कार्ड पर क्लिक करें",
+      "h": "7d2006f7"
+    },
+    "Click to edit fallback action or switch to silent drop": {
+      "t": "फ़ॉलबैक क्रिया संपादित करने या साइलेंट ड्रॉप पर स्विच करने के लिए क्लिक करें",
+      "h": "b94ba696"
+    },
+    "Click to switch direct / mux / raw mode": {
+      "t": "direct / mux / raw मोड बदलने के लिए क्लिक करें",
+      "h": "643415e4"
+    },
+    "Click to toggle IP visibility": {
+      "t": "IP दृश्यता टॉगल करने के लिए क्लिक करें",
+      "h": "b9a2a767"
+    },
+    "Client Config JSON (NaiveProxy / Portable):": {
+      "t": "क्लाइंट कॉन्फ़िग JSON (NaiveProxy / पोर्टेबल):",
+      "h": "9866e574"
+    },
+    "Client Fingerprint & Transport Hygiene": {
+      "t": "क्लाइंट फ़िंगरप्रिंट और ट्रांसपोर्ट स्वच्छता",
+      "h": "c96cae42"
+    },
+    "Client Format": {
+      "t": "क्लाइंट प्रारूप",
+      "h": "e3f4d1f9"
+    },
+    "Client Link Scheme": {
+      "t": "क्लाइंट लिंक स्कीम",
+      "h": "35fb57dd"
+    },
+    "Client fingerprint and transport parameters are compliant": {
+      "t": "क्लाइंट फ़िंगरप्रिंट और ट्रांसपोर्ट पैरामीटर अनुपालन में हैं",
+      "h": "2e9dda8d"
+    },
+    "Close": {
+      "t": "बंद करें",
+      "h": "cd86acc3"
+    },
+    "Close Window": {
+      "t": "विंडो बंद करें",
+      "h": "c8b458e9"
+    },
+    "Cloudflare Single/Multi Speedtest": {
+      "t": "Cloudflare सिंगल/मल्टी स्पीडटेस्ट",
+      "h": "12ca42ff"
+    },
+    "Color Temperature": {
+      "t": "रंग तापमान",
+      "h": "fdea6762"
+    },
+    "Combine ingress, language runtimes, and private databases with live cache awareness and one-click 443 HTTPS wiring.": {
+      "t": "लाइव कैश जागरूकता और एक-क्लिक 443 HTTPS वायरिंग के साथ इनग्रेस, भाषा रनटाइम और निजी डेटाबेस को संयोजित करें।",
+      "h": "fdb1842d"
+    },
+    "Command (Up/Down for history, Enter to run)": {
+      "t": "कमांड (इतिहास के लिए ऊपर/नीचे, चलाने के लिए Enter)",
+      "h": "36d0c954"
+    },
+    "Command executed cleanly": {
+      "t": "कमांड सफलतापूर्वक निष्पादित हुआ",
+      "h": "3226e949"
+    },
+    "Compiled nginx.conf Preview": {
+      "t": "कंपाइल किया गया nginx.conf पूर्वावलोकन",
+      "h": "9c608b1e"
+    },
+    "Component ID": {
+      "t": "घटक ID",
+      "h": "73baba5d"
+    },
+    "Component Name": {
+      "t": "घटक का नाम",
+      "h": "b9e52e43"
+    },
+    "Compose Static Security & Permission Scanner": {
+      "t": "Compose स्टैटिक सुरक्षा और अनुमति स्कैनर",
+      "h": "0a0b7a8e"
+    },
+    "Compose security scan completed": {
+      "t": "Compose सुरक्षा स्कैन पूर्ण हुआ",
+      "h": "de4d3b91"
+    },
+    "Composite Risk Score": {
+      "t": "समग्र जोखिम स्कोर",
+      "h": "64520c4d"
+    },
+    "Configure & Build": {
+      "t": "कॉन्फ़िगर करें और बनाएं",
+      "h": "a6e72925"
+    },
+    "Configure & Deploy": {
+      "t": "कॉन्फ़िगर करें और तैनात करें",
+      "h": "da7ab884"
+    },
+    "Configure 443/TCP Mux": {
+      "t": "443/TCP Mux कॉन्फ़िगर करें",
+      "h": "a086cd38"
+    },
+    "Configure NaiveProxy": {
+      "t": "NaiveProxy कॉन्फ़िगर करें",
+      "h": "c54a4e3e"
+    },
+    "Confirm & Build Stack": {
+      "t": "पुष्टि करें और Stack बिल्ड करें",
+      "h": "27809b6d"
+    },
+    "Confirm Change": {
+      "t": "परिवर्तन की पुष्टि करें",
+      "h": "6c729335"
+    },
+    "Confirm Disable": {
+      "t": "अक्षम करने की पुष्टि करें",
+      "h": "22b92ccb"
+    },
+    "Confirm Overwrite & Deploy": {
+      "t": "ओवरराइट की पुष्टि करें और तैनात करें",
+      "h": "1629373b"
+    },
+    "Confirm Rotation": {
+      "t": "रोटेशन की पुष्टि करें",
+      "h": "5696b7d7"
+    },
+    "Conflict Confirmation & Dual Overwrite": {
+      "t": "टकराव पुष्टि और दोहरा ओवरराइट",
+      "h": "c8bf5d15"
+    },
+    "Congestion Control": {
+      "t": "कंजेशन नियंत्रण",
+      "h": "f4c4de53"
+    },
+    "Connecting to log stream...": {
+      "t": "लॉग स्ट्रीम से कनेक्ट हो रहा है...",
+      "h": "92b94c80"
+    },
+    "Connecting...": {
+      "t": "कनेक्ट हो रहा है...",
+      "h": "c4d22f83"
+    },
+    "Console": {
+      "t": "कंसोल",
+      "h": "5edb76ca"
+    },
+    "Console Window": {
+      "t": "Console विंडो",
+      "h": "55574202"
+    },
+    "Console Window ↗": {
+      "t": "Console विंडो ↗",
+      "h": "e77eda6b"
+    },
+    "Console ↗": {
+      "t": "Console ↗",
+      "h": "1582d033"
+    },
+    "Consolidated Multi-VPS Node Subscription": {
+      "t": "समेकित मल्टी-VPS नोड सब्सक्रिप्शन",
+      "h": "5acc6470"
+    },
+    "Contact Email (optional)": {
+      "t": "संपर्क ईमेल (वैकल्पिक)",
+      "h": "cc11ce56"
+    },
+    "Container": {
+      "t": "Container",
+      "h": "b23d4718"
+    },
+    "Container Console": {
+      "t": "कंटेनर कंसोल",
+      "h": "f2e32511"
+    },
+    "Control Console": {
+      "t": "नियंत्रण कंसोल",
+      "h": "aebb6863"
+    },
+    "Control Console (Ctrl+K)": {
+      "t": "नियंत्रण कंसोल (Ctrl+K)",
+      "h": "0cab0c1b"
+    },
+    "Control Standard vs. Full catalog visibility and optional Docker Hub mirror prefix applied automatically during pulls and compose generation.": {
+      "t": "पुल और compose जनरेशन के दौरान स्वतः लागू होने वाले Standard बनाम Full कैटलॉग दृश्यता और वैकल्पिक Docker Hub मिरर उपसर्ग को नियंत्रित करें।",
+      "h": "520ccb9f"
+    },
+    "Controller Master (master)": {
+      "t": "नियंत्रक मास्टर (master)",
+      "h": "f9cec57a"
+    },
+    "Convert": {
+      "t": "रूपांतरित करें",
+      "h": "92e29218"
+    },
+    "Cool": {
+      "t": "कूल",
+      "h": "706a76dc"
+    },
+    "Copy": {
+      "t": "कॉपी करें",
+      "h": "658f3664"
+    },
+    "Copy All 8 Recovery Codes": {
+      "t": "सभी 8 रिकवरी कोड कॉपी करें",
+      "h": "7180dd94"
+    },
+    "Copy CLI": {
+      "t": "CLI कॉपी करें",
+      "h": "8531923e"
+    },
+    "Copy Cmd": {
+      "t": "कमांड कॉपी करें",
+      "h": "bc7f5c1c"
+    },
+    "Copy Docker": {
+      "t": "Docker कॉपी करें",
+      "h": "05468508"
+    },
+    "Copy JSON": {
+      "t": "JSON कॉपी करें",
+      "h": "e595bc8e"
+    },
+    "Copy Manual": {
+      "t": "मैनुअल कॉपी करें",
+      "h": "6cb9259a"
+    },
+    "Copy Output": {
+      "t": "आउटपुट कॉपी करें",
+      "h": "aa881981"
+    },
+    "Copy Raw JSON": {
+      "t": "रॉ JSON कॉपी करें",
+      "h": "b4914620"
+    },
+    "Copy Root API Key": {
+      "t": "Root API Key कॉपी करें",
+      "h": "5a84ec03"
+    },
+    "Copy Secret": {
+      "t": "सीक्रेट कॉपी करें",
+      "h": "effb6090"
+    },
+    "Copy Share URI": {
+      "t": "शेयर URI कॉपी करें",
+      "h": "3fccdcfd"
+    },
+    "Copy Token Now (Shown Once):": {
+      "t": "अभी टोकन कॉपी करें (एक बार दिखाया जाता है):",
+      "h": "fb2f2c70"
+    },
+    "Copy and store this Root API Key now. It will never be displayed again after closing this window.": {
+      "t": "इस रूट API कुंजी को अभी कॉपी करके सुरक्षित रखें। यह विंडो बंद करने के बाद दोबारा कभी नहीं दिखाई जाएगी।",
+      "h": "46f07e21"
+    },
+    "Copy for AI (Last 2 Turns)": {
+      "t": "AI के लिए कॉपी करें (पिछले 2 टर्न)",
+      "h": "14abd7e8"
+    },
+    "Copy otpauth URI": {
+      "t": "otpauth URI कॉपी करें",
+      "h": "68339c95"
+    },
+    "Core CLI & HTTPS": {
+      "t": "कोर CLI और HTTPS",
+      "h": "9117c823"
+    },
+    "Core Spec Snapshots (core/v1)": {
+      "t": "कोर स्पेक Snapshot (core/v1)",
+      "h": "e1a7682c"
+    },
+    "Core Studio": {
+      "t": "Core Studio",
+      "h": "5676b808"
+    },
+    "Core Studio (Multi-Core Proxy Configurator)": {
+      "t": "Core Studio (मल्टी-कोर प्रॉक्सी कॉन्फ़िगरेटर)",
+      "h": "a892bc77"
+    },
+    "Core Studio multi-core proxy builder + 5 single-protocol quick templates": {
+      "t": "Core Studio मल्टी-कोर प्रॉक्सी बिल्डर + 5 एकल-प्रोटोकॉल त्वरित टेम्पलेट",
+      "h": "24daf811"
+    },
+    "Core Studio — Multi-Core Proxy Builder": {
+      "t": "Core Studio — मल्टी-कोर प्रॉक्सी बिल्डर",
+      "h": "5f1d805e"
+    },
+    "Create": {
+      "t": "बनाएं",
+      "h": "990de47d"
+    },
+    "Create & Sync Kernel Config": {
+      "t": "बनाएं और Kernel कॉन्फ़िग सिंक करें",
+      "h": "5491d093"
+    },
+    "Create Advanced Slot": {
+      "t": "उन्नत स्लॉट बनाएं",
+      "h": "6bb8f1c7"
+    },
+    "Create Blank Linux Sandbox (Zero-sshd Script Container)": {
+      "t": "खाली Linux Sandbox बनाएं (बिना sshd स्क्रिप्ट Container)",
+      "h": "905267fa"
+    },
+    "Create Blank Sandbox": {
+      "t": "खाली Sandbox बनाएं",
+      "h": "9d302ad0"
+    },
+    "Create Client Identity": {
+      "t": "क्लाइंट पहचान बनाएं",
+      "h": "4b1806fa"
+    },
+    "Create External App": {
+      "t": "बाहरी ऐप बनाएं",
+      "h": "ec1968c7"
+    },
+    "Create Slot": {
+      "t": "स्लॉट बनाएं",
+      "h": "3530ebdb"
+    },
+    "Create Snapshot": {
+      "t": "Snapshot बनाएं",
+      "h": "d76cad1f"
+    },
+    "Create Standalone": {
+      "t": "स्टैंडअलोन बनाएं",
+      "h": "b61069c8"
+    },
+    "Created": {
+      "t": "निर्मित",
+      "h": "09de135b"
+    },
+    "Critical Risk (Red - Immediate Hardening Required)": {
+      "t": "गंभीर जोखिम (लाल - तत्काल सुरक्षा सुदृढ़ीकरण आवश्यक)",
+      "h": "a3d24f02"
+    },
+    "Curated official-image templates & deployed app cards": {
+      "t": "चयनित आधिकारिक-इमेज टेम्पलेट और तैनात ऐप कार्ड",
+      "h": "aa8443c7"
+    },
+    "Curated zero-bloat official upstream images with automatic umbramux-net isolation, mirror support, and one-click Tab 04 443 HTTPS subdomain or high-port publishing.": {
+      "t": "स्वचालित umbramux-net अलगाव, मिरर समर्थन, और एक-क्लिक टैब 04 443 HTTPS सबडोमेन या उच्च-पोर्ट प्रकाशन के साथ चयनित हल्की आधिकारिक अपस्ट्रीम इमेज।",
+      "h": "864ee895"
+    },
+    "Current 6-Digit Code or Recovery Code": {
+      "t": "वर्तमान 6-अंकीय कोड या रिकवरी कोड",
+      "h": "1cd43a3e"
+    },
+    "Current Administrator Password": {
+      "t": "वर्तमान एडमिनिस्ट्रेटर पासवर्ड",
+      "h": "1c77fa04"
+    },
+    "Current Edition & Docker Cache": {
+      "t": "वर्तमान Edition और Docker Cache",
+      "h": "7936d270"
+    },
+    "Current password": {
+      "t": "वर्तमान पासवर्ड",
+      "h": "8eedf1f3"
+    },
+    "Currently self-signed. For public websites or VVT nodes, upgrade to an ACME CA certificate.": {
+      "t": "वर्तमान में स्व-हस्ताक्षरित है। सार्वजनिक वेबसाइटों या VVT नोड्स के लिए, ACME CA प्रमाणपत्र पर अपग्रेड करें।",
+      "h": "a01a1de1"
+    },
+    "Custom": {
+      "t": "कस्टम",
+      "h": "9525b78e"
+    },
+    "Custom Command (optional, space-separated)": {
+      "t": "कस्टम कमांड (वैकल्पिक, स्पेस से अलग)",
+      "h": "a4430e80"
+    },
+    "Custom Docker Image Ref or HTTPS URL": {
+      "t": "कस्टम Docker इमेज संदर्भ या HTTPS URL",
+      "h": "b1e38003"
+    },
+    "Custom Image Ref / URL": {
+      "t": "कस्टम इमेज संदर्भ / URL",
+      "h": "4277c7ba"
+    },
+    "Custom Language Library [20]": {
+      "t": "कस्टम भाषा लाइब्रेरी [20]",
+      "h": "32d11dfb"
+    },
+    "Custom Language Library [Level 2]": {
+      "t": "कस्टम भाषा लाइब्रेरी [स्तर 2]",
+      "h": "2e217b55"
+    },
+    "Custom Mode B: Background Wallpaper (Mutually Exclusive w/ Gradient)": {
+      "t": "कस्टम मोड B: पृष्ठभूमि वॉलपेपर (ग्रेडिएंट के साथ परस्पर अनन्य)",
+      "h": "9af0a035"
+    },
+    "Custom Password / PSK (blank = auto)": {
+      "t": "कस्टम पासवर्ड / PSK (खाली = स्वतः)",
+      "h": "c576879b"
+    },
+    "Custom Stack Composer (Upgraded Puzzle Selector)": {
+      "t": "कस्टम Stack कंपोज़र (उन्नत पज़ल चयनकर्ता)",
+      "h": "f61a2214"
+    },
+    "Custom UUID (blank = auto)": {
+      "t": "कस्टम UUID (खाली = स्वतः)",
+      "h": "a460b378"
+    },
+    "Custom UUID / Password (blank = auto)": {
+      "t": "कस्टम UUID / पासवर्ड (खाली = स्वतः)",
+      "h": "e609d9c4"
+    },
+    "Customize in Mode B": {
+      "t": "मोड B में अनुकूलित करें",
+      "h": "c9fd9a3c"
+    },
+    "DNS API Env Vars (KEY=VALUE per line, dns mode only)": {
+      "t": "DNS API पर्यावरण चर (प्रति पंक्ति KEY=VALUE, केवल dns मोड)",
+      "h": "0b3a4afe"
+    },
+    "DNS Provider Code (dns mode only, e.g. dns_cf)": {
+      "t": "DNS प्रदाता कोड (केवल dns मोड, उदा. dns_cf)",
+      "h": "3e298714"
+    },
+    "DRIFT": {
+      "t": "DRIFT",
+      "h": "03893944"
+    },
+    "Dark": {
+      "t": "डार्क",
+      "h": "45570065"
+    },
+    "Dark (Monochrome)": {
+      "t": "डार्क (मोनोक्रोम)",
+      "h": "4caa9aab"
+    },
+    "Dark Base": {
+      "t": "डार्क बेस",
+      "h": "2e9141c2"
+    },
+    "Dark Text": {
+      "t": "गहरा टेक्स्ट",
+      "h": "74df6dc8"
+    },
+    "Database CLI Clients": {
+      "t": "डेटाबेस CLI क्लाइंट",
+      "h": "6b25bd4a"
+    },
+    "Databases & Addons (Internal Only)": {
+      "t": "डेटाबेस और ऐड-ऑन (केवल आंतरिक)",
+      "h": "c4b554ba"
+    },
+    "Days Left": {
+      "t": "शेष दिन",
+      "h": "718d8b4b"
+    },
+    "Declarative Core Spec (core/v1)": {
+      "t": "घोषणात्मक कोर स्पेक (core/v1)",
+      "h": "e4d1c7e5"
+    },
+    "Default Fallback Rule": {
+      "t": "डिफ़ॉल्ट फ़ॉलबैक नियम",
+      "h": "5fc80d46"
+    },
+    "Default Server IP (optional)": {
+      "t": "डिफ़ॉल्ट सर्वर IP (वैकल्पिक)",
+      "h": "7cc9ccdd"
+    },
+    "Default backend passthrough (default_backend)": {
+      "t": "डिफ़ॉल्ट बैकएंड पासथ्रू (default_backend)",
+      "h": "ed695859"
+    },
+    "Delete": {
+      "t": "हटाएं",
+      "h": "5797ea6a"
+    },
+    "Delete Port": {
+      "t": "Port हटाएं",
+      "h": "6da35019"
+    },
+    "Delete Stack": {
+      "t": "Stack हटाएं",
+      "h": "362db04e"
+    },
+    "Delete this Mid-Nginx site and release its 443 domain lock?": {
+      "t": "क्या यह Mid-Nginx साइट हटाएं और इसका 443 डोमेन लॉक जारी करें?",
+      "h": "989b44f9"
+    },
+    "Delete this identity and remove it from the proxy kernel?": {
+      "t": "क्या यह पहचान हटाएं और इसे प्रॉक्सी कर्नेल से निकालें?",
+      "h": "e7136f4d"
+    },
+    "Delete this node record?": {
+      "t": "क्या यह नोड रिकॉर्ड हटाएं?",
+      "h": "5fede700"
+    },
+    "Delete this remote server registration?": {
+      "t": "क्या यह दूरस्थ सर्वर पंजीकरण हटाएं?",
+      "h": "ebae75d9"
+    },
+    "Demo Only": {
+      "t": "केवल डेमो",
+      "h": "d5a6e604"
+    },
+    "Deny Source CIDRs (comma-separated)": {
+      "t": "स्रोत CIDRs अस्वीकार करें (अल्पविराम से अलग)",
+      "h": "eee0677f"
+    },
+    "Deploy Scanned Compose →": {
+      "t": "स्कैन किया गया Compose तैनात करें →",
+      "h": "6a045960"
+    },
+    "Deploy Template": {
+      "t": "टेम्प्लेट तैनात करें",
+      "h": "d780a11c"
+    },
+    "Deploy Third-Party App": {
+      "t": "तृतीय-पक्ष ऐप तैनात करें",
+      "h": "061fa579"
+    },
+    "Deployment complete": {
+      "t": "तैनाती पूर्ण हुई",
+      "h": "e3265111"
+    },
+    "Description (optional)": {
+      "t": "विवरण (वैकल्पिक)",
+      "h": "31e71764"
+    },
+    "Detail": {
+      "t": "विवरण",
+      "h": "344473b4"
+    },
+    "Detailed Tests (Individual Probes)": {
+      "t": "विस्तृत परीक्षण (व्यक्तिगत Probe)",
+      "h": "4b6d7251"
+    },
+    "Detected ASNs / Key Hops": {
+      "t": "पहचाने गए ASNs / मुख्य हॉप्स",
+      "h": "61ba6d34"
+    },
+    "Dev Status": {
+      "t": "विकास स्थिति",
+      "h": "ca1dbbbe"
+    },
+    "Diagnostics Component Error": {
+      "t": "निदान घटक त्रुटि",
+      "h": "85f749d6"
+    },
+    "Dimension": {
+      "t": "आयाम",
+      "h": "4254dc83"
+    },
+    "Direct Compose URL (compose-url)": {
+      "t": "प्रत्यक्ष Compose URL (compose-url)",
+      "h": "f175c6ca"
+    },
+    "Direct Host TCP Port (0 = internal only)": {
+      "t": "सीधा होस्ट TCP पोर्ट (0 = केवल आंतरिक)",
+      "h": "6aaa9645"
+    },
+    "Direct Mainland CN SSH Exposure": {
+      "t": "प्रत्यक्ष मुख्यभूमि CN SSH एक्सपोज़र",
+      "h": "5de44bc0"
+    },
+    "Direct Remote Compose URL (HTTPS / GitHub)": {
+      "t": "प्रत्यक्ष रिमोट Compose URL (HTTPS / GitHub)",
+      "h": "d6af887f"
+    },
+    "Direct TCP": {
+      "t": "सीधा TCP",
+      "h": "1ec2cacb"
+    },
+    "Direct Target Instance (Mode 1 only)": {
+      "t": "सीधा लक्ष्य इंस्टेंस (केवल मोड 1)",
+      "h": "8b9f9acd"
+    },
+    "Directory": {
+      "t": "निर्देशिका",
+      "h": "94226a28"
+    },
+    "Disable": {
+      "t": "अक्षम करें",
+      "h": "fe508d03"
+    },
+    "Disable 2FA": {
+      "t": "2FA अक्षम करें",
+      "h": "77fea9fc"
+    },
+    "Disable QUIC Path MTU Discovery": {
+      "t": "QUIC पाथ MTU डिस्कवरी अक्षम करें",
+      "h": "ad923794"
+    },
+    "Disable automatically (disable)": {
+      "t": "स्वतः अक्षम करें (disable)",
+      "h": "4be08d4d"
+    },
+    "Disabled": {
+      "t": "अक्षम",
+      "h": "bfce9925"
+    },
+    "Disclaimer Accepted": {
+      "t": "अस्वीकरण स्वीकृत",
+      "h": "61368bc7"
+    },
+    "Disclaimer Not Accepted": {
+      "t": "अस्वीकरण अस्वीकृत",
+      "h": "35f16284"
+    },
+    "Disclaimer revoked and all external sources disabled": {
+      "t": "अस्वीकरण वापस लिया गया और सभी बाहरी स्रोत अक्षम किए गए",
+      "h": "23dd0aad"
+    },
+    "Disclosure Level": {
+      "t": "प्रकटीकरण स्तर",
+      "h": "4bef5e1e"
+    },
+    "Disclosure to Peer": {
+      "t": "पीयर को प्रकटीकरण",
+      "h": "d79215a3"
+    },
+    "Disk Usage (system df)": {
+      "t": "डिस्क उपयोग (system df)",
+      "h": "6fb4d703"
+    },
+    "Display Name": {
+      "t": "प्रदर्शन नाम",
+      "h": "ce42c7ac"
+    },
+    "Distribute Shared / Wildcard TLS Certificate": {
+      "t": "साझा / वाइल्डकार्ड TLS प्रमाणपत्र वितरित करें",
+      "h": "785d7f1a"
+    },
+    "Docker & Sandbox": {
+      "t": "Docker और Sandbox",
+      "h": "6d8c4bd8"
+    },
+    "Docker Disk Usage (system df)": {
+      "t": "Docker डिस्क उपयोग (system df)",
+      "h": "4ffda789"
+    },
+    "Docker Image (image:tag)": {
+      "t": "Docker छवि (image:tag)",
+      "h": "9542a5ea"
+    },
+    "Docker Image Registry Mirror (blank = direct upstream)": {
+      "t": "Docker Image Registry Mirror (खाली = सीधा अपस्ट्रीम)",
+      "h": "8450ee8c"
+    },
+    "Domain (443 SNI Lock)": {
+      "t": "डोमेन (443 SNI लॉक)",
+      "h": "ba7544b0"
+    },
+    "Domain / Edition": {
+      "t": "डोमेन / संस्करण",
+      "h": "2d340dde"
+    },
+    "Domain / SAN / Wildcard": {
+      "t": "Domain / SAN / Wildcard",
+      "h": "fbda50e7"
+    },
+    "Domain or Public IP": {
+      "t": "डोमेन या सार्वजनिक IP",
+      "h": "27870dc4"
+    },
+    "Don't Ask Again": {
+      "t": "दोबारा न पूछें",
+      "h": "01086f44"
+    },
+    "Done": {
+      "t": "पूर्ण",
+      "h": "8dd31791"
+    },
+    "Download External Pack": {
+      "t": "बाहरी पैक डाउनलोड करें",
+      "h": "ab5adc59"
+    },
+    "Download File": {
+      "t": "फ़ाइल डाउनलोड करें",
+      "h": "42becb35"
+    },
+    "Download Full .tar.gz Backup": {
+      "t": "पूर्ण .tar.gz बैकअप डाउनलोड करें",
+      "h": "f8596a7c"
+    },
+    "Download en-US Reference Template": {
+      "t": "en-US संदर्भ टेम्प्लेट डाउनलोड करें",
+      "h": "433d6d04"
+    },
+    "Downloading external language pack...": {
+      "t": "बाहरी भाषा पैक डाउनलोड हो रहा है...",
+      "h": "c7422e09"
+    },
+    "Dry-run complete (no changes written)": {
+      "t": "पूर्वाभ्यास पूर्ण हुआ (कोई परिवर्तन नहीं लिखा गया)",
+      "h": "1f0e9fbb"
+    },
+    "Edit": {
+      "t": "संपादित करें",
+      "h": "c2c76cb1"
+    },
+    "Edit /srv/webroot File": {
+      "t": "/srv/webroot फ़ाइल संपादित करें",
+      "h": "d045b5aa"
+    },
+    "Edit Camouflage Webroot File": {
+      "t": "छद्मवेश वेबरूट फ़ाइल संपादित करें",
+      "h": "e3d2347d"
+    },
+    "Edit Config": {
+      "t": "कॉन्फ़िग संपादित करें",
+      "h": "bf5eff61"
+    },
+    "Edit Rule": {
+      "t": "नियम संपादित करें",
+      "h": "794b5bdd"
+    },
+    "Edit Target": {
+      "t": "लक्ष्य संपादित करें",
+      "h": "64ca2166"
+    },
+    "Edition Specification & Docker Image Mirror": {
+      "t": "Edition विनिर्देश और Docker Image Mirror",
+      "h": "ba339ea2"
+    },
+    "Edition tier, image mirror, custom core URLs & store URLs": {
+      "t": "संस्करण स्तर, इमेज मिरर, कस्टम कोर URL और स्टोर URL",
+      "h": "29a0488a"
+    },
+    "Edition updated with no images requested.": {
+      "t": "बिना किसी इमेज अनुरोध के संस्करण अपडेट किया गया।",
+      "h": "188d478d"
+    },
+    "Egress filter injected; restart affected proxy containers to apply": {
+      "t": "इग्रेस फ़िल्टर इंजेक्ट किया गया; लागू करने के लिए प्रभावित प्रॉक्सी कंटेनरों को पुनरारंभ करें",
+      "h": "26ca21b7"
+    },
+    "Elapsed 0s": {
+      "t": "बीता समय 0s",
+      "h": "22bbd570"
+    },
+    "Empty": {
+      "t": "खाली",
+      "h": "d1571f8e"
+    },
+    "Empty result (0 items).": {
+      "t": "खाली परिणाम (0 आइटम)।",
+      "h": "d764f316"
+    },
+    "Enable": {
+      "t": "सक्षम करें",
+      "h": "8614a9ee"
+    },
+    "Enable 0-RTT QUIC Handshake": {
+      "t": "0-RTT QUIC हैंडशेक सक्षम करें",
+      "h": "4f0462cc"
+    },
+    "Enable 2FA": {
+      "t": "2FA सक्षम करें",
+      "h": "fe751131"
+    },
+    "Enable HTTP/3 (UDP alongside direct TCP)": {
+      "t": "HTTP/3 सक्षम करें (प्रत्यक्ष TCP के साथ UDP)",
+      "h": "93a2e85c"
+    },
+    "Enable Padding in Client URI": {
+      "t": "क्लाइंट URI में पैडिंग सक्षम करें",
+      "h": "ffa3807f"
+    },
+    "Enable Self-Signed HTTPS (-50)": {
+      "t": "Self-Signed HTTPS सक्षम करें (-50)",
+      "h": "14afee63"
+    },
+    "Enable Source": {
+      "t": "स्रोत सक्षम करें",
+      "h": "4d191857"
+    },
+    "Enable TCP Fast Open (sockopt)": {
+      "t": "TCP फास्ट ओपन सक्षम करें (sockopt)",
+      "h": "a66f939b"
+    },
+    "Enable Traffic Sniffing": {
+      "t": "ट्रैफ़िक स्निफ़िंग सक्षम करें",
+      "h": "e0b3efe9"
+    },
+    "Enable Traffic Sniffing (HTTP/TLS/QUIC)": {
+      "t": "ट्रैफ़िक स्निफ़िंग सक्षम करें (HTTP/TLS/QUIC)",
+      "h": "7e2d6f29"
+    },
+    "Enabled": {
+      "t": "सक्षम",
+      "h": "9c86e43e"
+    }
+  }
+}

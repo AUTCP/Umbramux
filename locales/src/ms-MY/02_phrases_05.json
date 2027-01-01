@@ -1,0 +1,844 @@
+{
+  "phrases": {
+    "Single-Thread Down": {
+      "t": "Muat Turun Benang Tunggal",
+      "h": "353e5488"
+    },
+    "Single-Thread Up": {
+      "t": "Muat Naik Benang Tunggal",
+      "h": "03040621"
+    },
+    "Size": {
+      "t": "Saiz",
+      "h": "a6478e7c"
+    },
+    "Snapshot ID": {
+      "t": "ID Syot Kilat",
+      "h": "d6224efa"
+    },
+    "Snapshot created": {
+      "t": "Syot kilat dicipta",
+      "h": "9ef49de1"
+    },
+    "Snapshot note (e.g. pre-edit backup)": {
+      "t": "Nota syot kilat (cth. sandaran pra-suntingan)",
+      "h": "6710e472"
+    },
+    "Snapshots & Rollback": {
+      "t": "Syot Kilat \u0026 Undur Balik",
+      "h": "bfb8d93c"
+    },
+    "Solid": {
+      "t": "Pejal",
+      "h": "56fbec94"
+    },
+    "Source ID": {
+      "t": "ID Sumber",
+      "h": "e492eb35"
+    },
+    "Source ID and HTTPS URL are required": {
+      "t": "ID Sumber dan URL HTTPS diperlukan",
+      "h": "7c546d43"
+    },
+    "Source Kernel": {
+      "t": "Kernel Sumber",
+      "h": "a3d651bd"
+    },
+    "Stack Name (blank = auto)": {
+      "t": "Nama Tindanan (kosong = automatik)",
+      "h": "d456c881"
+    },
+    "Stage 1/1: Initializing probe request...": {
+      "t": "Peringkat 1/1: Memulakan permintaan kuar...",
+      "h": "78ecd758"
+    },
+    "Standalone (standalone)": {
+      "t": "Kendiri (standalone)",
+      "h": "c02c127c"
+    },
+    "Standalone Window": {
+      "t": "Tetingkap Kendiri",
+      "h": "9a43330e"
+    },
+    "Standard": {
+      "t": "Standard",
+      "h": "0016ab68"
+    },
+    "Standard 404 Response (404)": {
+      "t": "Respons 404 Piawai (404)",
+      "h": "a516fc6c"
+    },
+    "Standard Edition": {
+      "t": "Edisi Standard",
+      "h": "de7885fa"
+    },
+    "Standard Edition (Lean Baseline, all modules ≤ 240MB)": {
+      "t": "Edisi Standard (Asas Ringkas, semua modul ≤ 240MB)",
+      "h": "8d0f3776"
+    },
+    "Standard Only": {
+      "t": "Standard Sahaja",
+      "h": "a08e38ea"
+    },
+    "Start": {
+      "t": "Mula",
+      "h": "0ae8097f"
+    },
+    "Start Compose stack immediately on umbramux-net": {
+      "t": "Mulakan tindanan Compose serta-merta pada umbramux-net",
+      "h": "88fe24f1"
+    },
+    "Start Port": {
+      "t": "Port Mula",
+      "h": "6f538c9e"
+    },
+    "Start Stack": {
+      "t": "Mula Stack",
+      "h": "47083b07"
+    },
+    "Start container immediately after deployment": {
+      "t": "Mulakan bekas serta-merta selepas pelaksanaan",
+      "h": "fd02757f"
+    },
+    "State": {
+      "t": "Keadaan",
+      "h": "1deca496"
+    },
+    "Static Camouflage Site Templates (/srv/webroot)": {
+      "t": "Templat Tapak Penyamaran Statik (/srv/webroot)",
+      "h": "f8806cdb"
+    },
+    "Static English Decoy Page (html)": {
+      "t": "Halaman Umpan Statik Bahasa Inggeris (html)",
+      "h": "4d41b816"
+    },
+    "Static Security Audit:": {
+      "t": "Audit Keselamatan Statik:",
+      "h": "74c4aece"
+    },
+    "Status": {
+      "t": "Status",
+      "h": "005ef20f"
+    },
+    "Stealth Paths, Anti-Leak Controls & Isolated Credentials": {
+      "t": "Laluan Halimunan, Kawalan Anti-Bocor \u0026 Kelayakan Terasing",
+      "h": "952eb609"
+    },
+    "Stealth path and anti-leak policy updated": {
+      "t": "Laluan halimunan dan dasar anti-bocor dikemas kini",
+      "h": "647e7ebb"
+    },
+    "Step 1: Verify Current Administrator Password": {
+      "t": "Langkah 1: Sahkan Kata Laluan Pentadbir Semasa",
+      "h": "63da650c"
+    },
+    "Step 2: Scan the QR code with your authenticator app (or enter the Base32 secret manually), then enter the 6-digit code below.": {
+      "t": "Langkah 2: Imbas kod QR dengan aplikasi pengesah anda (atau masukkan rahsia Base32 secara manual), kemudian masukkan kod 6 digit di bawah.",
+      "h": "2f1cc740"
+    },
+    "Stop": {
+      "t": "Henti",
+      "h": "4b7f7705"
+    },
+    "Stop Stack": {
+      "t": "Henti Stack",
+      "h": "3fa2d531"
+    },
+    "Strict Mode Override:": {
+      "t": "Penggantian Mod Ketat:",
+      "h": "0d07804d"
+    },
+    "Strict Scan Blocked": {
+      "t": "Imbasan Ketat Disekat",
+      "h": "cf424e19"
+    },
+    "Strict Security Scan Mode": {
+      "t": "Mod Imbasan Keselamatan Ketat",
+      "h": "2162de9e"
+    },
+    "Strict Validate": {
+      "t": "Pengesahan Ketat",
+      "h": "7f6b46fa"
+    },
+    "Strict scan mode requires explicit critical-risk override confirmation": {
+      "t": "Mod imbasan ketat memerlukan pengesahan penggantian risiko kritikal yang jelas",
+      "h": "343abc82"
+    },
+    "Strict security scan mode enabled": {
+      "t": "Mod imbasan keselamatan ketat didayakan",
+      "h": "0bc806d7"
+    },
+    "Strict security scan mode set to advisory": {
+      "t": "Mod imbasan keselamatan ketat ditetapkan kepada nasihat",
+      "h": "c3a3732a"
+    },
+    "Strictly isolated from the Root API Key; rotating it does not affect panel login or API access.": {
+      "t": "Diasingkan secara ketat daripada Kunci API Root; memutarnya tidak menjejaskan log masuk panel atau akses API.",
+      "h": "23350c53"
+    },
+    "Subscription Token (sub_token)": {
+      "t": "Token Langganan (sub_token)",
+      "h": "b1a06cea"
+    },
+    "Subscription token rotated": {
+      "t": "Token langganan diputar",
+      "h": "bae3c934"
+    },
+    "Summary": {
+      "t": "Ringkasan",
+      "h": "414eb5b3"
+    },
+    "Summary of 3 safe diagnostic checks; full JSON payload is available below.": {
+      "t": "Ringkasan 3 semakan diagnostik selamat; muatan JSON penuh tersedia di bawah.",
+      "h": "0495f49c"
+    },
+    "Suspicious Hits": {
+      "t": "Padanan Mencurigakan",
+      "h": "bc21f68c"
+    },
+    "Suspicious Source IP": {
+      "t": "IP Sumber Mencurigakan",
+      "h": "1ebbd1a8"
+    },
+    "Switch": {
+      "t": "Tukar",
+      "h": "d9f3d991"
+    },
+    "Switch App & Runtime Edition back to Standard? Existing running containers are not deleted.": {
+      "t": "Tukar semula Edisi App \u0026 Runtime ke Standard? Kontena yang sedang berjalan tidak akan dipadamkan.",
+      "h": "4ce43d62"
+    },
+    "Switch Back to Proxy Standard": {
+      "t": "Tukar Semula ke Proxy Standard",
+      "h": "5046a5a2"
+    },
+    "Switch Now": {
+      "t": "Tukar Sekarang",
+      "h": "82cfc64d"
+    },
+    "Switch VPS": {
+      "t": "Tukar VPS",
+      "h": "0ddb689a"
+    },
+    "Switch Web UI immediately to default en-US if a language is unreadable.": {
+      "t": "Tukar Web UI serta-merta ke en-US lalai jika sesuatu bahasa tidak dapat dibaca.",
+      "h": "2b08e8d6"
+    },
+    "Switch to Full Custom Mode": {
+      "t": "Tukar ke Mod Tersuai Penuh",
+      "h": "de2db0bd"
+    },
+    "Switch to Local VPS": {
+      "t": "Tukar ke VPS Setempat",
+      "h": "a841aa8a"
+    },
+    "Switched App & Runtime Edition to Standard": {
+      "t": "Edisi App \u0026 Runtime ditukar ke Standard",
+      "h": "759a6f4d"
+    },
+    "Switched Web UI to English (en-US)": {
+      "t": "Web UI ditukar ke Bahasa Inggeris (en-US)",
+      "h": "457b86d8"
+    },
+    "Switched to Proxy Standard Edition": {
+      "t": "Ditukar ke Edisi Proxy Standard",
+      "h": "7eb58ea0"
+    },
+    "Syncing external store sources...": {
+      "t": "Menyegerakkan sumber gedung luaran...",
+      "h": "197b5f8c"
+    },
+    "System": {
+      "t": "Sistem",
+      "h": "8f3184bc"
+    },
+    "System Config Doctor": {
+      "t": "Doktor Konfigurasi Sistem",
+      "h": "9f84c4c9"
+    },
+    "System Default (Follow OS)": {
+      "t": "Lalai Sistem (Ikut OS)",
+      "h": "366f5c55"
+    },
+    "System en-US reference template written to custom.json": {
+      "t": "Templat rujukan en-US sistem ditulis ke custom.json",
+      "h": "e18a7ae8"
+    },
+    "TCP BBR + fq tuning applied": {
+      "t": "Penalaan TCP BBR + fq digunakan",
+      "h": "d313dc04"
+    },
+    "TCP BBR Congestion Control": {
+      "t": "Kawalan Kesesakan TCP BBR",
+      "h": "1a1f775c"
+    },
+    "TCPing 443 (Port Reachability)": {
+      "t": "TCPing 443 (Kebolehcapaian Port)",
+      "h": "b6449fc8"
+    },
+    "TLS & Fallback": {
+      "t": "TLS \u0026 Sandaran",
+      "h": "e5de31ee"
+    },
+    "TLS / Security": {
+      "t": "TLS / Keselamatan",
+      "h": "adec5f67"
+    },
+    "TLS Cert": {
+      "t": "Sijil TLS",
+      "h": "ca6da418"
+    },
+    "TLS Cert Domain (blank = match SNI)": {
+      "t": "Domain Sijil TLS (kosong = padan SNI)",
+      "h": "3c5fe7c3"
+    },
+    "TLS Cert Domain (blank = same as domain above)": {
+      "t": "Domain Sijil TLS (kosong = sama seperti domain di atas)",
+      "h": "91f13d1f"
+    },
+    "TLS Certificate Domain (from certs/)": {
+      "t": "Domain Sijil TLS (daripada certs/)",
+      "h": "3b293110"
+    },
+    "TLS Domain / SNI Hostname": {
+      "t": "Domain TLS / Nama Hos SNI",
+      "h": "6ab15678"
+    },
+    "TLS SNI Domain": {
+      "t": "Domain SNI TLS",
+      "h": "07ce6446"
+    },
+    "TLS SNI Hostname": {
+      "t": "Nama Hos SNI TLS",
+      "h": "b3f27ac7"
+    },
+    "TLS certificate actions available via Tab 04.": {
+      "t": "Tindakan sijil TLS tersedia melalui Tab 04.",
+      "h": "ab52f0ec"
+    },
+    "Tag": {
+      "t": "Tag",
+      "h": "f8835433"
+    },
+    "Tags": {
+      "t": "Tag",
+      "h": "76bda0c0"
+    },
+    "Tags (comma-separated)": {
+      "t": "Tag (dipisahkan koma)",
+      "h": "69a6be10"
+    },
+    "Target Address (e.g. my-app:8080 or https://example.org)": {
+      "t": "Alamat Sasaran (cth. my-app:8080 atau https://example.org)",
+      "h": "d20de6c1"
+    },
+    "Target Address (e.g. my-app:8080)": {
+      "t": "Alamat Sasaran (cth. my-app:8080)",
+      "h": "4f254307"
+    },
+    "Target Address (e.g. vvr-xray-xx or my-app:8080)": {
+      "t": "Alamat Sasaran (cth. vvr-xray-xx atau my-app:8080)",
+      "h": "cc6f691c"
+    },
+    "Target Address:": {
+      "t": "Alamat Sasaran:",
+      "h": "1c648c56"
+    },
+    "Target Host / Group": {
+      "t": "Hos Sasaran / Kumpulan",
+      "h": "82429e30"
+    },
+    "Target Kernel": {
+      "t": "Kernel Sasaran",
+      "h": "373c7b2d"
+    },
+    "Target Module": {
+      "t": "Modul Sasaran",
+      "h": "6770cef0"
+    },
+    "Target Port": {
+      "t": "Port Sasaran",
+      "h": "3b661243"
+    },
+    "Target Selector": {
+      "t": "Pemilih Sasaran",
+      "h": "ba04b7ad"
+    },
+    "Target Selector (all, tag:name, or comma IDs)": {
+      "t": "Pemilih Sasaran (all, tag:name atau ID dipisahkan koma)",
+      "h": "c88d31ec"
+    },
+    "Target Type": {
+      "t": "Jenis Sasaran",
+      "h": "9667a3b0"
+    },
+    "Template / Inactive": {
+      "t": "Templat / Tidak Aktif",
+      "h": "574973c3"
+    },
+    "Test multi-domain / wildcard cert resolution (e.g. api.v2.example.com)": {
+      "t": "Uji resolusi sijil berbilang domain / wildcard (cth. api.v2.example.com)",
+      "h": "145b8a52"
+    },
+    "Text Contrast": {
+      "t": "Kontras Teks",
+      "h": "085ee658"
+    },
+    "Theme": {
+      "t": "Tema",
+      "h": "4eaf7c92"
+    },
+    "Third-Party App Store Security & Liability Notice": {
+      "t": "Notis Keselamatan \u0026 Liabiliti Gedung Aplikasi Pihak Ketiga",
+      "h": "3ca5931c"
+    },
+    "Third-Party App Store Sources & Safety Policy": {
+      "t": "Sumber Gedung Aplikasi Pihak Ketiga \u0026 Dasar Keselamatan",
+      "h": "97d7fc31"
+    },
+    "Third-Party Store": {
+      "t": "Gedung Pihak Ketiga",
+      "h": "c7a987ba"
+    },
+    "Third-party disclaimer accepted": {
+      "t": "Penafian pihak ketiga diterima",
+      "h": "2a677c2b"
+    },
+    "This port serves the Umbramux control deck and API directly. To change port mode, 443 sync, or stealth paths, go to Tab 06 Settings.": {
+      "t": "Port ini menyediakan dek kawalan dan API Umbramux secara terus. Untuk menukar mod port, penyegerakan 443, atau laluan senyap, pergi ke Tab 06 Tetapan.",
+      "h": "5dfb2beb"
+    },
+    "Title": {
+      "t": "Tajuk",
+      "h": "24d471a9"
+    },
+    "Token Label": {
+      "t": "Label Token",
+      "h": "9954537c"
+    },
+    "Too many attempts or setup expired; generate a fresh QR code": {
+      "t": "Terlalu banyak percubaan atau persediaan tamat tempoh; jana kod QR baharu",
+      "h": "4206a604"
+    },
+    "Total Cached Images": {
+      "t": "Jumlah Imej Bercache",
+      "h": "7f2ab48d"
+    },
+    "Traffic Behavior": {
+      "t": "Tingkah Laku Trafik",
+      "h": "ba2e1e44"
+    },
+    "Transactional Apply": {
+      "t": "Guna Secara Transaksi",
+      "h": "7ec79a52"
+    },
+    "Transport & Network": {
+      "t": "Pengangkutan \u0026 Rangkaian",
+      "h": "dac4f0f6"
+    },
+    "Transport / Fingerprint": {
+      "t": "Pengangkutan / Cap Jari",
+      "h": "ec789a6f"
+    },
+    "Transport Network": {
+      "t": "Rangkaian Pengangkutan",
+      "h": "4dc24bb4"
+    },
+    "Trigger status and remediation advice for each check": {
+      "t": "Status pencetus dan nasihat pemulihan untuk setiap semakan",
+      "h": "76f12caf"
+    },
+    "Two-Factor Auth 2FA (TOTP)": {
+      "t": "Pengesahan Dua Faktor 2FA (TOTP)",
+      "h": "b77e159c"
+    },
+    "Two-Factor Authentication (2FA)": {
+      "t": "Pengesahan Dua Faktor (2FA)",
+      "h": "9fea67c7"
+    },
+    "Type command or click a Pre-fill preset above, then press Enter...": {
+      "t": "Taip arahan atau klik praset Pra-isi di atas, kemudian tekan Enter...",
+      "h": "5466d0a1"
+    },
+    "UDP (Hysteria 2)": {
+      "t": "UDP (Hysteria 2)",
+      "h": "442cd04e"
+    },
+    "UDP Hop End Port": {
+      "t": "Port Akhir Lompatan UDP",
+      "h": "e8fb6b0d"
+    },
+    "UDP Hop Start Port": {
+      "t": "Port Mula Lompatan UDP",
+      "h": "5829ce0a"
+    },
+    "UDP Port Hopping (Kernel NAT)": {
+      "t": "Lompatan Port UDP (NAT Kernel)",
+      "h": "253a9085"
+    },
+    "UNLOCKED": {
+      "t": "DIBUKA KUNCI",
+      "h": "83f3021c"
+    },
+    "Umbramux Control Console": {
+      "t": "Konsol Kawalan Umbramux",
+      "h": "e7158fa4"
+    },
+    "Umbramux Manifest (umbramux-v1)": {
+      "t": "Manifes Umbramux (umbramux-v1)",
+      "h": "30a0ca0d"
+    },
+    "Umbramux Version": {
+      "t": "Versi Umbramux",
+      "h": "34353e2c"
+    },
+    "Unbound": {
+      "t": "Tidak Terikat",
+      "h": "fc0b173a"
+    },
+    "Unified Cache": {
+      "t": "Cache Bersepadu",
+      "h": "823d73eb"
+    },
+    "Unified hub for built-in starter templates, guarded third-party app stores, custom stack composer with kernel supplement, and download mirror settings.": {
+      "t": "Hab bersepadu untuk templat permulaan bawaan, gedung aplikasi pihak ketiga terkawal, penggubah tindanan tersuai dengan tambahan kernel, dan tetapan cermin muat turun.",
+      "h": "4f1a23ec"
+    },
+    "Uninstall": {
+      "t": "Nyahpasang",
+      "h": "83e71839"
+    },
+    "Unique Suspect IPs": {
+      "t": "IP Disyaki Unik",
+      "h": "aecf4859"
+    },
+    "Unix socket fallback (unix_socket)": {
+      "t": "Sandaran Unix socket (unix_socket)",
+      "h": "76a33eeb"
+    },
+    "Unlock": {
+      "t": "Nyahkunci",
+      "h": "9c799975"
+    },
+    "Unlock & Delete": {
+      "t": "Nyahkunci \u0026 Padam",
+      "h": "03217306"
+    },
+    "Unlock / Lock Higher Privilege Commands (Server SSH / 9-Section Menu)": {
+      "t": "Buka / Kunci Arahan Keistimewaan Lebih Tinggi (SSH Pelayan / Menu 9 Bahagian)",
+      "h": "47efa3ea"
+    },
+    "Unlock App & Runtime Full Edition (independent from Tab 02 Proxy Edition)? Images remain lazy-pulled on demand.": {
+      "t": "Buka kunci Edisi Penuh App \u0026 Runtime (bebas daripada Edisi Proxy Tab 02)? Imej kekal ditarik atas permintaan.",
+      "h": "0016501b"
+    },
+    "Unlock Full": {
+      "t": "Buka Kunci Penuh",
+      "h": "1d7e4c4a"
+    },
+    "Unlock Proxy Full Edition": {
+      "t": "Buka Kunci Edisi Penuh Proxy",
+      "h": "5457e5e0"
+    },
+    "Unlock Tier 2 (Docker Exec):": {
+      "t": "Buka Kunci Tahap 2 (Docker Exec):",
+      "h": "d6450001"
+    },
+    "Unlock Tier 3 (Host Root):": {
+      "t": "Buka Kunci Tahap 3 (Host Root):",
+      "h": "98f48587"
+    },
+    "Unlocked App & Runtime Full Edition": {
+      "t": "Edisi Penuh App \u0026 Runtime Telah Dibuka Kunci",
+      "h": "0c2a16f4"
+    },
+    "Unmatched Fallback (mux / raw)": {
+      "t": "Sandaran Tidak Padan (mux / raw)",
+      "h": "22c595f0"
+    },
+    "Unmatched Traffic": {
+      "t": "Trafik Tidak Padan",
+      "h": "71bfe96b"
+    },
+    "Unreachable": {
+      "t": "Tidak Dapat Dicapai",
+      "h": "69a3b391"
+    },
+    "Update Password": {
+      "t": "Kemas Kini Kata Laluan",
+      "h": "ad705ecd"
+    },
+    "Update Remote Token": {
+      "t": "Kemas Kini Token Jauh",
+      "h": "bb987ffb"
+    },
+    "Updated route rule and synced outer router": {
+      "t": "Peraturan laluan dikemas kini dan penghala luar disegerakkan",
+      "h": "2f9539e6"
+    },
+    "Upgrade App & Runtime to Full": {
+      "t": "Naik Taraf App \u0026 Runtime ke Penuh",
+      "h": "18ba6b90"
+    },
+    "Upgrade Edition to Full": {
+      "t": "Naik Taraf Edisi ke Full",
+      "h": "0da2ba13"
+    },
+    "Upgraded stack builder & on-demand kernel supplement": {
+      "t": "Pembina tindanan yang dinaik taraf \u0026 tambahan kernel atas permintaan",
+      "h": "b7acd73f"
+    },
+    "Upgraded to Full Enhanced Edition": {
+      "t": "Dinaik taraf ke Edisi Full Dipertingkat",
+      "h": "88c81e8d"
+    },
+    "Upload Custom Cert": {
+      "t": "Muat Naik Sijil Tersuai",
+      "h": "ce2af07b"
+    },
+    "Upload Custom Domain or IP Certificate": {
+      "t": "Muat Naik Sijil Domain atau IP Tersuai",
+      "h": "6c2289d8"
+    },
+    "Upload Wallpaper": {
+      "t": "Muat Naik Kertas Dinding",
+      "h": "dc5020e2"
+    },
+    "Use 5 Quick Templates": {
+      "t": "Guna 5 Templat Pantas",
+      "h": "b4a6c613"
+    },
+    "Use your web login password (not the 48-char Root API Key or subscription token)": {
+      "t": "Gunakan kata laluan log masuk web anda (bukan Kunci API Root 48 aksara atau token langganan)",
+      "h": "e827da41"
+    },
+    "Used exclusively for Multi-VPS and CLI automation. Stored hashed on disk (never paste into the Web login password field).": {
+      "t": "Digunakan secara eksklusif untuk automasi Multi-VPS dan CLI. Disimpan secara dicincang pada cakera (jangan sekali-kali tampal ke dalam medan kata laluan log masuk Web).",
+      "h": "c38a5b5e"
+    },
+    "Used when no rule above matches": {
+      "t": "Digunakan apabila tiada peraturan di atas yang sepadan",
+      "h": "33e60cdb"
+    },
+    "Uses non-Anycast targets (avoids 223.5.5.5 edge illusion)": {
+      "t": "Menggunakan sasaran bukan Anycast (mengelakkan ilusi pinggir 223.5.5.5)",
+      "h": "43590941"
+    },
+    "V2RayN / Base64": {
+      "t": "V2RayN / Base64",
+      "h": "78e54845"
+    },
+    "VLESS Encryption (none or PQC string)": {
+      "t": "Penyulitan VLESS (none atau rentetan PQC)",
+      "h": "f311d938"
+    },
+    "VPS Diagnostics [80]": {
+      "t": "Diagnostik VPS [80]",
+      "h": "373626d0"
+    },
+    "Validate": {
+      "t": "Sahkan",
+      "h": "7a98446b"
+    },
+    "Validate & Apply": {
+      "t": "Sahkan \u0026 Guna",
+      "h": "f8ae6d81"
+    },
+    "Validate & Reload": {
+      "t": "Sahkan \u0026 Muat Semula",
+      "h": "02a9eae6"
+    },
+    "Validate & Save": {
+      "t": "Sahkan \u0026 Simpan",
+      "h": "2e01b4ba"
+    },
+    "Value": {
+      "t": "Nilai",
+      "h": "d147f96a"
+    },
+    "Verify & Enable 2FA": {
+      "t": "Sahkan \u0026 Dayakan 2FA",
+      "h": "b0b2ecd2"
+    },
+    "Version / Build": {
+      "t": "Versi / Binaan",
+      "h": "449d2d92"
+    },
+    "Vertical Policy": {
+      "t": "Dasar Menegak",
+      "h": "7cd1f8fb"
+    },
+    "View 443 Mind-Map": {
+      "t": "Lihat Peta 443",
+      "h": "0181c22c"
+    },
+    "View Schema": {
+      "t": "Lihat Skema",
+      "h": "2a6139c3"
+    },
+    "View in Tab 04": {
+      "t": "Lihat dalam Tab 04",
+      "h": "0bec8fb8"
+    },
+    "WS/gRPC": {
+      "t": "WS/gRPC",
+      "h": "44578ca4"
+    },
+    "Wallpaper removed": {
+      "t": "Kertas dinding dialih keluar",
+      "h": "35455e69"
+    },
+    "Wallpaper uploaded successfully": {
+      "t": "Kertas dinding berjaya dimuat naik",
+      "h": "bee93dbc"
+    },
+    "Warm": {
+      "t": "Hangat",
+      "h": "04a11b58"
+    },
+    "Web & Runtime": {
+      "t": "Web \u0026 Runtime",
+      "h": "d6bf7eb3"
+    },
+    "Web Ingress (Single Select)": {
+      "t": "Masukan Web (Pilihan Tunggal)",
+      "h": "2fa553a1"
+    },
+    "Web Login Password": {
+      "t": "Kata Laluan Log Masuk Web",
+      "h": "708f46b9"
+    },
+    "Web Stacks & Docker Containers": {
+      "t": "Web Stack \u0026 Kontena Docker",
+      "h": "98e83170"
+    },
+    "Web UI": {
+      "t": "Web UI",
+      "h": "ea037271"
+    },
+    "Web UI Entry Path": {
+      "t": "Laluan Masuk Web UI",
+      "h": "0e53eef0"
+    },
+    "Web UI Language (ui_language)": {
+      "t": "Bahasa Web UI (ui_language)",
+      "h": "2021d5cd"
+    },
+    "Web stacks (Tab 03) and external/sandbox Docker apps (Tab 05) stay strictly separated": {
+      "t": "Tindanan web (Tab 03) dan aplikasi Docker luaran/kotak pasir (Tab 05) kekal diasingkan secara ketat",
+      "h": "9d2ff40e"
+    },
+    "Web2 & DB": {
+      "t": "Web2 \u0026 DB",
+      "h": "be067f63"
+    },
+    "WebSocket Path / gRPC ServiceName": {
+      "t": "Laluan WebSocket / Nama Perkhidmatan gRPC",
+      "h": "36096866"
+    },
+    "WebStack": {
+      "t": "WebStack",
+      "h": "b21e746b"
+    },
+    "What This Console Does": {
+      "t": "Fungsi Konsol Ini",
+      "h": "b1255585"
+    },
+    "Working Directory (optional)": {
+      "t": "Direktori Kerja (pilihan)",
+      "h": "cb0eac86"
+    },
+    "XHTTP Mode": {
+      "t": "Mod XHTTP",
+      "h": "dc4fdaf2"
+    },
+    "XHTTP Path / gRPC ServiceName": {
+      "t": "Laluan XHTTP / gRPC ServiceName",
+      "h": "3ddf41d9"
+    },
+    "XTLS Flow Control": {
+      "t": "Kawalan Aliran XTLS",
+      "h": "03255351"
+    },
+    "You must confirm the HIGH/CRITICAL risk acknowledgement checkbox": {
+      "t": "Anda mesti mengesahkan kotak semak pengakuan risiko TINGGI/KRITIKAL",
+      "h": "22c5d88e"
+    },
+    "Your browser default language differs from the current panel language. Switch now?": {
+      "t": "Bahasa lalai pelayar anda berbeza daripada bahasa panel semasa. Tukar sekarang?",
+      "h": "768b9c2f"
+    },
+    "Zero-Dep File Path Map (umbramux rescue)": {
+      "t": "Peta Laluan Fail Tanpa Kebergantungan (umbramux rescue)",
+      "h": "d83a5d9d"
+    },
+    "chrome (recommended)": {
+      "t": "chrome (disyorkan)",
+      "h": "4f28bcc5"
+    },
+    "dns (DNS API challenge - required for wildcards)": {
+      "t": "dns (cabaran DNS API - diperlukan untuk wildcard)",
+      "h": "97ae2945"
+    },
+    "drop — Silent drop": {
+      "t": "drop — Gugur senyap",
+      "h": "0284e740"
+    },
+    "host containers": {
+      "t": "bekas hos",
+      "h": "f5a78129"
+    },
+    "hybrid — GUI rules + custom snippets": {
+      "t": "hybrid — Peraturan GUI + coretan tersuai",
+      "h": "8817caf3"
+    },
+    "managed — Compiled from ordered GUI rules": {
+      "t": "managed — Dikompil daripada peraturan GUI berurutan",
+      "h": "643b3c9c"
+    },
+    "mid-nginx.conf Preview": {
+      "t": "Pratonton mid-nginx.conf",
+      "h": "c4d6d830"
+    },
+    "online probe needed": {
+      "t": "ujian dalam talian diperlukan",
+      "h": "1b34ac55"
+    },
+    "raw_override — Full manual nginx.conf": {
+      "t": "raw_override — nginx.conf manual penuh",
+      "h": "c616c80b"
+    },
+    "standalone (temporary port 80 listener)": {
+      "t": "standalone (pendengar sementara port 80)",
+      "h": "3ee5bc4b"
+    },
+    "uTLS Fingerprint": {
+      "t": "Cap Jari uTLS",
+      "h": "0551499d"
+    },
+    "umbramux-features Execution Error": {
+      "t": "Ralat Pelaksanaan umbramux-features",
+      "h": "87bb20bc"
+    },
+    "webroot (port 80 static directory)": {
+      "t": "webroot (direktori statik port 80)",
+      "h": "9b5265be"
+    },
+    "← Active Ports": {
+      "t": "← Port Aktif",
+      "h": "b0fe2b5b"
+    },
+    "← Back to 5 Templates": {
+      "t": "← Kembali ke 5 Templat",
+      "h": "81a33fe3"
+    },
+    "↑ Higher Priority": {
+      "t": "↑ Keutamaan Lebih Tinggi",
+      "h": "6733d20d"
+    },
+    "▾ Hide More & Legacy Kernels": {
+      "t": "▾ Sembunyikan Kernel Lain \u0026 Legasi",
+      "h": "b35aea47"
+    }
+  }
+}

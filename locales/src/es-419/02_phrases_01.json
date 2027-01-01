@@ -1,0 +1,1008 @@
+{
+  "phrases": {
+    "+ 443 Site (mid-nginx)": {
+      "t": "+ Sitio 443 (mid-nginx)",
+      "h": "7d0611fc"
+    },
+    "+ Add 443 Domain Site": {
+      "t": "+ Agregar sitio de dominio 443",
+      "h": "7deaf35b"
+    },
+    "+ Add First SNI / Domain Rule": {
+      "t": "+ Agregar primera regla SNI / dominio",
+      "h": "e0feb8c0"
+    },
+    "+ Add Port": {
+      "t": "+ Agregar puerto",
+      "h": "89cf7a60"
+    },
+    "+ Add Route Rule": {
+      "t": "+ Agregar regla de ruta",
+      "h": "a124ef5a"
+    },
+    "+ Blank Linux Sandbox": {
+      "t": "+ Sandbox Linux vacío",
+      "h": "7b800029"
+    },
+    "+ Build Proxy": {
+      "t": "+ Construir proxy",
+      "h": "4fda88ce"
+    },
+    "+ Build Proxy (Core Studio)": {
+      "t": "+ Crear proxy (Core Studio)",
+      "h": "14104488"
+    },
+    "+ Build Proxy (PassWall Mode)": {
+      "t": "+ Construir proxy (modo PassWall)",
+      "h": "29dee9dd"
+    },
+    "+ Create / Edit File": {
+      "t": "+ Crear / Editar archivo",
+      "h": "3a542109"
+    },
+    "+ Full Custom Mode": {
+      "t": "+ Modo totalmente personalizado",
+      "h": "117f60f1"
+    },
+    "+ Import Image": {
+      "t": "+ Importar imagen",
+      "h": "1b59c52e"
+    },
+    "+ Issue ACME Cert": {
+      "t": "+ Emitir certificado ACME",
+      "h": "9087dd45"
+    },
+    "+ Launch Core Studio": {
+      "t": "+ Iniciar Core Studio",
+      "h": "48380ed6"
+    },
+    "+ Open Proxy Configurator": {
+      "t": "+ Abrir configurador de proxy",
+      "h": "8159e3e3"
+    },
+    "+ Paste docker-compose.yml": {
+      "t": "+ Pegar docker-compose.yml",
+      "h": "84a95dbe"
+    },
+    "+ Upload Custom / IP Cert": {
+      "t": "+ Subir certificado propio / IP",
+      "h": "6689772a"
+    },
+    "/ 100 probe score": {
+      "t": "/ 100 puntuación de sonda",
+      "h": "f46490dd"
+    },
+    "0 (use 443 reverse proxy)": {
+      "t": "0 (usar proxy inverso 443)",
+      "h": "73cf7ccc"
+    },
+    "0. No External TLS (localhost / CLI only)": {
+      "t": "0. Sin TLS externo (solo localhost / CLI)",
+      "h": "0f2b081b"
+    },
+    "02 Proxy Manager (Core Studio & Dedicated Proxy Kernels)": {
+      "t": "02 Administrador de proxy (Core Studio y kernels de proxy dedicados)",
+      "h": "0e226215"
+    },
+    "02 Proxy Manager (Dedicated Proxy Kernels & Full Config Generation)": {
+      "t": "02 Gestor de Proxy (núcleos dedicados y generación completa de config.)",
+      "h": "3a7891d9"
+    },
+    "03 App & Runtime Center": {
+      "t": "03 Centro de Apps y Entornos",
+      "h": "9b259dd2"
+    },
+    "04 Mid-Nginx L7 Routes →": {
+      "t": "04 Rutas L7 de Mid-Nginx →",
+      "h": "3e790da5"
+    },
+    "05 Docker & Sandbox": {
+      "t": "05 Docker y Sandbox",
+      "h": "1f2a237b"
+    },
+    "1. Choose Base Linux Distribution (OS & Package Manager)": {
+      "t": "1. Elija la distribución base de Linux (SO y gestor de paquetes)",
+      "h": "33637476"
+    },
+    "1. Domain ACME Certificate": {
+      "t": "1. Certificado ACME de dominio",
+      "h": "44f26473"
+    },
+    "1. IP Quality & Risk": {
+      "t": "1. Calidad de IP y riesgo",
+      "h": "6799092b"
+    },
+    "1. IP Quality (Native/Broadcast + BGP + Risk)": {
+      "t": "1. Calidad de IP (Nativa/Broadcast + BGP + Riesgo)",
+      "h": "9cce2ece"
+    },
+    "1. Import 3x-ui / x-ui SQLite Database": {
+      "t": "1. Importar base de datos SQLite de 3x-ui / x-ui",
+      "h": "3dff18ea"
+    },
+    "1. Missing-Pack Fallback: If an external pack is missing or corrupted, Umbramux falls back automatically without blank screens or crashes.": {
+      "t": "1. Respaldo por paquete faltante: si un paquete externo falta o está dañado, Umbramux recurre automáticamente al respaldo sin pantallas en blanco ni bloqueos.",
+      "h": "bb3dc569"
+    },
+    "1. Template Apps": {
+      "t": "1. Apps de plantilla",
+      "h": "a03d7414"
+    },
+    "2. 5-Level Guard: Isolated across File -> Surface (CLI/UI) -> 18 Module Scopes -> Per-Key/Regex -> FNV-1a src_hash Drift Check; an updated module falls back only within itself.": {
+      "t": "2. Protección de 5 niveles: aislada en Archivo -\u003e Superficie (CLI/UI) -\u003e 18 ámbitos de módulo -\u003e Por clave/Regex -\u003e Verificación de deriva src_hash FNV-1a; un módulo actualizado solo recurre al respaldo dentro de sí mismo.",
+      "h": "605d72e9"
+    },
+    "2. Cross-Kernel JSON Converter": {
+      "t": "2. Conversor JSON entre núcleos",
+      "h": "146fca81"
+    },
+    "2. Global 8-Region External Probe (APAC + US/EU)": {
+      "t": "2. Sonda externa global en 8 regiones (APAC + EE. UU./UE)",
+      "h": "130a558e"
+    },
+    "2. Global 8-Region Probe (TW/HK/JP/SG/KR/US/DE/GB)": {
+      "t": "2. Sonda global en 8 regiones (TW/HK/JP/SG/KR/US/DE/GB)",
+      "h": "c7f94394"
+    },
+    "2. Select Pre-Installed Components (auto-filled below; freely editable)": {
+      "t": "2. Seleccione componentes preinstalados (se completan abajo; editables)",
+      "h": "c1fc3ecb"
+    },
+    "2. Self-Signed ECDSA (not for VVT)": {
+      "t": "2. ECDSA autofirmado (no apto para VVT)",
+      "h": "bf28efdd"
+    },
+    "2. Third-Party Apps": {
+      "t": "2. Apps de terceros",
+      "h": "50ca7963"
+    },
+    "24h Connections": {
+      "t": "Conexiones en 24h",
+      "h": "6f027750"
+    },
+    "2FA disabled": {
+      "t": "2FA deshabilitada",
+      "h": "f5caf430"
+    },
+    "2FA enabled successfully": {
+      "t": "2FA habilitada correctamente",
+      "h": "d75d52c2"
+    },
+    "3-Carrier Active Ping (Risky)": {
+      "t": "Ping activo a 3 operadores (riesgoso)",
+      "h": "ca731fb4"
+    },
+    "3-Carrier Return Trace (Traceroute/ASN)": {
+      "t": "Traza de retorno de 3 operadores (Traceroute/ASN)",
+      "h": "29e82af0"
+    },
+    "3. 10-Service Streaming & AI Unlocks": {
+      "t": "3. Verificación de desbloqueo de 10 servicios de streaming e IA",
+      "h": "8d0b9b8c"
+    },
+    "3. CA-Issued IP Certificate": {
+      "t": "3. Certificado IP emitido por CA",
+      "h": "421eb440"
+    },
+    "3. Chinese Fallback Chain: zh-TW falls back to built-in latest zh-CN first before en-US (and ms-MY -> id-ID -> en-US).": {
+      "t": "3. Cadena de respaldo de chino: zh-TW recurre primero al último zh-CN integrado antes de en-US (y ms-MY -\u003e id-ID -\u003e en-US).",
+      "h": "ac20aa98"
+    },
+    "3. Custom Composer & Supplement": {
+      "t": "3. Compositor propio y complementos",
+      "h": "fd4301dc"
+    },
+    "3. Streaming & AI Service Unlock Check (Local Direct)": {
+      "t": "3. Verificación de desbloqueo de servicios de streaming e IA (local directo)",
+      "h": "dbfd77e0"
+    },
+    "3x-ui / v2 Migration": {
+      "t": "Migración 3x-ui / v2",
+      "h": "58f50556"
+    },
+    "3x-ui / v2ray Legacy Migration": {
+      "t": "Migración heredada 3x-ui / v2ray",
+      "h": "d5f6da65"
+    },
+    "4. Dual-Track System: Track 1 (Built-in · Latest) embeds en-US, zh-CN & zh-TW synced every release; Track 2 (Plugin · compatible) bundles external plugins frozen between major syncs and guarded automatically.": {
+      "t": "4. Sistema de doble pista: la Pista 1 (Integrado · Más reciente) incluye en-US, zh-CN y zh-TW sincronizados en cada versión; la Pista 2 (Complemento · compatible) agrupa complementos externos congelados entre sincronizaciones mayores y protegidos automáticamente.",
+      "h": "869c7731"
+    },
+    "4. International Speedtest (High Traffic Usage)": {
+      "t": "4. Prueba de velocidad internacional (alto consumo de tráfico)",
+      "h": "6e61f085"
+    },
+    "4. Runtime & Sources": {
+      "t": "4. Entornos y fuentes",
+      "h": "a5ecb74b"
+    },
+    "443 HTTPS Subdomain": {
+      "t": "Subdominio HTTPS 443",
+      "h": "be0fa411"
+    },
+    "443 Ready": {
+      "t": "443 listo",
+      "h": "4b0cb715"
+    },
+    "5 Minimal Single-Protocol Templates": {
+      "t": "5 plantillas mínimas de protocolo único",
+      "h": "2e26a2c7"
+    },
+    "5-Level Locale Guard": {
+      "t": "Protección de idioma de 5 niveles",
+      "h": "cd5a91ce"
+    },
+    "5. High-Risk: China 3-Carrier Unicast Probes": {
+      "t": "5. Alto riesgo: sondas unicast de 3 operadores de China",
+      "h": "4a2f8b11"
+    },
+    "6 Probe Signature Counters": {
+      "t": "6 contadores de firmas de sondeo",
+      "h": "da4433d6"
+    },
+    "6-Digit Code or Recovery Code": {
+      "t": "Código de 6 dígitos o código de recuperación",
+      "h": "d2662743"
+    },
+    "6-Digit TOTP Code": {
+      "t": "Código TOTP de 6 dígitos",
+      "h": "90916733"
+    },
+    "6-Dimension Exposure Risk Breakdown (Lower Is Safer)": {
+      "t": "Desglose del riesgo de exposición en 6 dimensiones (menor es más seguro)",
+      "h": "2c42866c"
+    },
+    "A diagnostic test is already running": {
+      "t": "Ya hay una prueba de diagnóstico en ejecución",
+      "h": "e59482e4"
+    },
+    "A diagnostic test is currently running; please wait": {
+      "t": "Se está ejecutando una prueba de diagnóstico; espere por favor",
+      "h": "3126d6c8"
+    },
+    "ACME certificate issued": {
+      "t": "Certificado ACME emitido",
+      "h": "4c135c45"
+    },
+    "AI Control Manual (AI_GUIDE.md)": {
+      "t": "Manual de control de IA (AI_GUIDE.md)",
+      "h": "0fcfe4c3"
+    },
+    "AI Copy-Paste Relay Loop (Works with Any Web AI)": {
+      "t": "Bucle de retransmisión de copiar y pegar para IA (funciona con cualquier IA web)",
+      "h": "0c7e35c4"
+    },
+    "AI Guide": {
+      "t": "Guía de IA",
+      "h": "6347bff3"
+    },
+    "ALPN Hint (optional, e.g. h2,http/1.1)": {
+      "t": "Sugerencia ALPN (opcional, p. ej., h2,http/1.1)",
+      "h": "c202e3e1"
+    },
+    "Accept Disclaimer & Unlock Store Sources": {
+      "t": "Aceptar aviso y desbloquear fuentes de tienda",
+      "h": "7541cd2d"
+    },
+    "Action": {
+      "t": "Acción",
+      "h": "0a77a91f"
+    },
+    "Action Needed": {
+      "t": "Requiere acción",
+      "h": "fdee146c"
+    },
+    "Actions": {
+      "t": "Acciones",
+      "h": "e65fb504"
+    },
+    "Active": {
+      "t": "Activo",
+      "h": "1f89134f"
+    },
+    "Active Probe Intensity": {
+      "t": "Intensidad de sondeo activo",
+      "h": "9725e388"
+    },
+    "Active VPS": {
+      "t": "VPS activo",
+      "h": "f4a40f60"
+    },
+    "Add & Apply": {
+      "t": "Agregar y aplicar",
+      "h": "a5120662"
+    },
+    "Add / Update": {
+      "t": "Agregar / actualizar",
+      "h": "73307c2a"
+    },
+    "Add Custom Store Source": {
+      "t": "Agregar fuente de tienda personalizada",
+      "h": "ed9e9c87"
+    },
+    "Add Custom Store URL (Sub-tab 4)": {
+      "t": "Agregar URL de tienda personalizada (Subpestaña 4)",
+      "h": "bdd52300"
+    },
+    "Add Custom Third-Party Store Source (HTTPS Only)": {
+      "t": "Agregar fuente de tienda de terceros personalizada (solo HTTPS)",
+      "h": "0687b951"
+    },
+    "Add Hopping Rule": {
+      "t": "Agregar regla de salto",
+      "h": "9b7c18db"
+    },
+    "Add Kernel NAT Port-Hopping Rule": {
+      "t": "Agregar regla de salto de puertos NAT del kernel",
+      "h": "6a037d63"
+    },
+    "Add Mid-Nginx Multi-Domain HTTPS Site": {
+      "t": "Agregar sitio HTTPS multidominio mid-nginx",
+      "h": "9e42d497"
+    },
+    "Add Remote Umbramux Server": {
+      "t": "Agregar servidor Umbramux remoto",
+      "h": "d9a509ba"
+    },
+    "Add Rule": {
+      "t": "Agregar regla",
+      "h": "5c14c342"
+    },
+    "Additional Domains / Wildcard SANs (comma-separated, optional)": {
+      "t": "Dominios adicionales / SAN comodín (separados por comas, opcional)",
+      "h": "43fa4da1"
+    },
+    "Additional Domains / Wildcard or IP SANs (comma-separated, optional)": {
+      "t": "Dominios adicionales / comodín o SAN de IP (separados por comas, opcional)",
+      "h": "4a3adefb"
+    },
+    "Address & Port": {
+      "t": "Dirección y puerto",
+      "h": "cb55c7a0"
+    },
+    "Admin & Network Utils": {
+      "t": "Utilidades de administración y red",
+      "h": "4b335445"
+    },
+    "Administrator Credentials": {
+      "t": "Credenciales de administrador",
+      "h": "ae1eb578"
+    },
+    "Administrator Password": {
+      "t": "Contraseña de administrador",
+      "h": "b81a5083"
+    },
+    "Administrator Username": {
+      "t": "Nombre de usuario del administrador",
+      "h": "336c868a"
+    },
+    "Aether — Essay No. 1887": {
+      "t": "Aether — Ensayo n.º 1887",
+      "h": "ad280e4a"
+    },
+    "Aggregate nodes from local + remote VPS hosts into one unified client subscription file.": {
+      "t": "Agregue nodos de hosts VPS locales y remotos en un único archivo de suscripción de cliente unificado.",
+      "h": "a78d7deb"
+    },
+    "All Pieces": {
+      "t": "Todas las piezas",
+      "h": "f5cad067"
+    },
+    "All TLS/REALITY nodes run on port 443 with valid SNI configuration": {
+      "t": "Todos los nodos TLS/REALITY se ejecutan en el puerto 443 con una configuración SNI válida",
+      "h": "1b6f28fd"
+    },
+    "All configs, certificates, and container links are healthy.": {
+      "t": "Todas las configuraciones, certificados y enlaces de contenedores están en buen estado.",
+      "h": "e6c8bf71"
+    },
+    "All scopes healthy": {
+      "t": "Todos los ámbitos están sanos",
+      "h": "84708bf4"
+    },
+    "Allow Source CIDRs (comma-separated)": {
+      "t": "Permitir CIDRs de origen (separados por comas)",
+      "h": "9ec3b878"
+    },
+    "Allow self-signed certificate for lab testing (not recommended for public 443)": {
+      "t": "Permitir certificado autofirmado para pruebas de laboratorio (no recomendado para el puerto público 443)",
+      "h": "345f9b1a"
+    },
+    "Allowed Host Whitelist (comma-separated, blank = any)": {
+      "t": "Lista blanca de hosts permitidos (separados por comas, en blanco = cualquiera)",
+      "h": "8ab2968d"
+    },
+    "Also switch edition to Full": {
+      "t": "Cambiar también la edición a Full",
+      "h": "8df537fe"
+    },
+    "Also unlock App & Runtime Full": {
+      "t": "Desbloquear también Aplicaciones y entorno de ejecución completo",
+      "h": "f7e50a94"
+    },
+    "Announcements": {
+      "t": "Anuncios",
+      "h": "3f2266eb"
+    },
+    "Any": {
+      "t": "Cualquiera",
+      "h": "8eb61aed"
+    },
+    "AnyTLS Password (blank = auto)": {
+      "t": "Contraseña de AnyTLS (en blanco = automática)",
+      "h": "32204032"
+    },
+    "App & Runtime": {
+      "t": "Apps y entornos",
+      "h": "dd5230ca"
+    },
+    "App & Runtime Edition & Cache": {
+      "t": "Edición y caché de Aplicaciones y entorno de ejecución",
+      "h": "f1dc3580"
+    },
+    "App & Runtime Edition (Tab 03)": {
+      "t": "Edición de Aplicaciones y entorno de ejecución (pestaña 03)",
+      "h": "ac6a7013"
+    },
+    "App & Runtime Full": {
+      "t": "Aplicaciones y entorno de ejecución completo",
+      "h": "2ac68227"
+    },
+    "App & Runtime Full (C++/Rust/PHP, MariaDB/Postgres/MySQL, HAProxy/Apache)": {
+      "t": "Aplicaciones y entorno de ejecución completo (C++/Rust/PHP, MariaDB/Postgres/MySQL, HAProxy/Apache)",
+      "h": "73c0e5dc"
+    },
+    "App & Runtime Full (Compilers & Full DBs)": {
+      "t": "Aplicaciones y entorno de ejecución completo (compiladores y bases de datos completas)",
+      "h": "cb1ab784"
+    },
+    "App & Runtime Standard": {
+      "t": "Aplicaciones y entorno de ejecución estándar",
+      "h": "66ffa50f"
+    },
+    "App Full Active (Switch to Std)": {
+      "t": "Aplicaciones completas activas (cambiar a Est.)",
+      "h": "d6447f86"
+    },
+    "App Standard (Nginx/Caddy, Python/Node/Go/Bash, Redis)": {
+      "t": "Aplicaciones estándar (Nginx/Caddy, Python/Node/Go/Bash, Redis)",
+      "h": "266bc84e"
+    },
+    "App Store · 3rd-Party": {
+      "t": "Tienda · Terceros",
+      "h": "c6095fa2"
+    },
+    "App Store · Built-in": {
+      "t": "Tienda · Integradas",
+      "h": "7de6da2c"
+    },
+    "Appearance Studio": {
+      "t": "Estudio de apariencia",
+      "h": "f80a840b"
+    },
+    "Appearance reset to System Default": {
+      "t": "Apariencia restablecida al valor predeterminado del sistema",
+      "h": "32ffdb53"
+    },
+    "Appearance settings saved": {
+      "t": "Configuración de apariencia guardada",
+      "h": "5eae3bcb"
+    },
+    "Apply": {
+      "t": "Aplicar",
+      "h": "ca77bbdb"
+    },
+    "Apply & Hot Reload": {
+      "t": "Aplicar y recargar en caliente",
+      "h": "3495152f"
+    },
+    "Apply Across Fleet": {
+      "t": "Aplicar en toda la flota",
+      "h": "81b24afc"
+    },
+    "Apply Kernel NAT": {
+      "t": "Aplicar NAT del kernel",
+      "h": "7fa58ce3"
+    },
+    "Apply Languages": {
+      "t": "Aplicar idiomas",
+      "h": "e830512c"
+    },
+    "Apply as Camouflage Index": {
+      "t": "Aplicar como portada de camuflaje",
+      "h": "6403a3db"
+    },
+    "Apply this core/v1 spec? (An automatic rollback snapshot is created first.)": {
+      "t": "¿Aplicar esta especificación core/v1? (Primero se crea una instantánea de reversión automática.)",
+      "h": "950b46ef"
+    },
+    "Apply to Linux Kernel": {
+      "t": "Aplicar al kernel de Linux",
+      "h": "0b28795b"
+    },
+    "Architecture": {
+      "t": "Arquitectura",
+      "h": "590c76e2"
+    },
+    "Authentication & Identity": {
+      "t": "Autenticación e identidad",
+      "h": "660f89b3"
+    },
+    "Auto Contrast": {
+      "t": "Contraste automático",
+      "h": "9f7fa7c0"
+    },
+    "Auto-Generated WireGuard Peers": {
+      "t": "Pares WireGuard generados automáticamente",
+      "h": "20c08779"
+    },
+    "Auto-bind HTTPS subdomain via Tab 04 Port 443 (mid-nginx)": {
+      "t": "Vincular automáticamente subdominio HTTPS mediante Pestaña 04 Puerto 443 (mid-nginx)",
+      "h": "4bfe2b92"
+    },
+    "Auto-detect host IP": {
+      "t": "Detectar automáticamente la IP del host",
+      "h": "a66d6b55"
+    },
+    "Auto-detect host IP if blank": {
+      "t": "Detectar automáticamente la IP del host si queda en blanco",
+      "h": "027f34b2"
+    },
+    "Auto-filled if blank": {
+      "t": "Se completa automáticamente si queda en blanco",
+      "h": "ab047f3a"
+    },
+    "Auto-generated if blank": {
+      "t": "Se genera automáticamente si queda en blanco",
+      "h": "d08b4afb"
+    },
+    "Auto-match SNI certificate if blank": {
+      "t": "Coincidir automáticamente con el certificado SNI si queda en blanco",
+      "h": "67870caa"
+    },
+    "Auto-match TLS Cert Manager": {
+      "t": "Coincidencia automática con el administrador de certificados TLS",
+      "h": "1653ff30"
+    },
+    "Average Loss": {
+      "t": "Pérdida promedio",
+      "h": "5952dd47"
+    },
+    "Average RTT": {
+      "t": "RTT promedio",
+      "h": "848ba3de"
+    },
+    "BGP Route & ASN": {
+      "t": "Ruta BGP y ASN",
+      "h": "9e4a8bd3"
+    },
+    "Back": {
+      "t": "Atrás",
+      "h": "c2954bc2"
+    },
+    "Back to Language Settings": {
+      "t": "Volver a ajustes de idioma",
+      "h": "9bd66178"
+    },
+    "Back to Parameters": {
+      "t": "Volver a parámetros",
+      "h": "1080fbb5"
+    },
+    "Back to Workshop": {
+      "t": "Volver al taller",
+      "h": "106cf110"
+    },
+    "Backbone Classification": {
+      "t": "Clasificación de red troncal",
+      "h": "7e428d9c"
+    },
+    "Backend Target": {
+      "t": "Destino backend",
+      "h": "ff7b4a60"
+    },
+    "Base OS / Image": {
+      "t": "SO base / imagen",
+      "h": "24ab7b66"
+    },
+    "Bind 443 Domain": {
+      "t": "Vincular dominio 443",
+      "h": "70b7f6dd"
+    },
+    "Bind 443 HTTPS": {
+      "t": "Vincular 443 HTTPS",
+      "h": "658e0246"
+    },
+    "Bind 443 HTTPS Domain (optional)": {
+      "t": "Vincular dominio HTTPS 443 (opcional)",
+      "h": "e5535a75"
+    },
+    "Bind TLS & Fallback": {
+      "t": "Enlazar TLS y respaldo",
+      "h": "f176e365"
+    },
+    "Bind to 443": {
+      "t": "Enlazar al 443",
+      "h": "18d32e9a"
+    },
+    "Blank = local VPS public IP": {
+      "t": "En blanco = IP pública del VPS local",
+      "h": "d3358d38"
+    },
+    "Blank = local host IP": {
+      "t": "En blanco = IP del host local",
+      "h": "68ac2fc2"
+    },
+    "Blank uses image default ENTRYPOINT/CMD": {
+      "t": "En blanco usa el ENTRYPOINT/CMD predeterminado de la imagen",
+      "h": "eef3694c"
+    },
+    "Block CN & private egress (anti-return ACL)": {
+      "t": "Bloquear salida hacia CN y redes privadas (ACL anti-retorno)",
+      "h": "e4f68b55"
+    },
+    "Blocked (In Use)": {
+      "t": "Bloqueado (en uso)",
+      "h": "74117b9e"
+    },
+    "Blocked by Strict Scan Mode": {
+      "t": "Bloqueado por el modo de escaneo estricto",
+      "h": "808063d1"
+    },
+    "Both": {
+      "t": "Ambos",
+      "h": "516318c2"
+    },
+    "Bound Targets": {
+      "t": "Destinos vinculados",
+      "h": "7a1be555"
+    },
+    "Browser Language Detected": {
+      "t": "Idioma del navegador detectado",
+      "h": "4f85ebcf"
+    },
+    "Build": {
+      "t": "Construir",
+      "h": "95967543"
+    },
+    "Build Docker Stack": {
+      "t": "Construir pila Docker",
+      "h": "4a167e3d"
+    },
+    "Build in Core Studio": {
+      "t": "Crear en Core Studio",
+      "h": "a4b1a739"
+    },
+    "Build via PassWall": {
+      "t": "Construir con PassWall",
+      "h": "1b0badcc"
+    },
+    "Building full AI Kickoff Prompt...": {
+      "t": "Creando el prompt inicial completo de IA...",
+      "h": "8124639f"
+    },
+    "Built-in Static Camouflage Site Templates (/srv/webroot)": {
+      "t": "Plantillas integradas de sitio de camuflaje estático (/srv/webroot)",
+      "h": "471d3fc9"
+    },
+    "Built-in artistic demo page. For high-stealth deployments, use a custom static site instead.": {
+      "t": "Página de demostración artística integrada. Para implementaciones de alto sigilo, utilice un sitio estático personalizado.",
+      "h": "68ebbccb"
+    },
+    "C/C++ Build Toolchain": {
+      "t": "Cadena de herramientas de compilación C/C++",
+      "h": "74683865"
+    },
+    "CPU / Mem / NetIO": {
+      "t": "CPU / Mem / NetIO",
+      "h": "c20b8afb"
+    },
+    "Cached": {
+      "t": "En caché",
+      "h": "2c905533"
+    },
+    "Cached Only": {
+      "t": "Solo en caché",
+      "h": "87a206a3"
+    },
+    "Camouflage / TLS SNI Domain": {
+      "t": "Dominio de camuflaje / TLS SNI",
+      "h": "8605cf3b"
+    },
+    "Camouflage Site Mode": {
+      "t": "Modo del sitio de camuflaje",
+      "h": "bd53403b"
+    },
+    "Camouflage Upstream URL": {
+      "t": "URL ascendente de camuflaje",
+      "h": "9d7291cb"
+    },
+    "Cancel": {
+      "t": "Cancelar",
+      "h": "35afca3b"
+    },
+    "Cancel Edit": {
+      "t": "Cancelar edición",
+      "h": "a04d0ad5"
+    },
+    "Carrier (Unicast Target)": {
+      "t": "Operador (destino unicast)",
+      "h": "179ee9cc"
+    },
+    "CasaOS Compatible (casaos-v1)": {
+      "t": "Compatible con CasaOS (casaos-v1)",
+      "h": "c5d0f1d0"
+    },
+    "CasaOS x-casaos": {
+      "t": "CasaOS x-casaos",
+      "h": "07177b90"
+    },
+    "CasaOS x-casaos Detected": {
+      "t": "CasaOS x-casaos detectado",
+      "h": "a25dfa9e"
+    },
+    "Catalog Format": {
+      "t": "Formato de catálogo",
+      "h": "394774cb"
+    },
+    "Certificate Chain PEM (fullchain.pem)": {
+      "t": "Cadena de certificados PEM (fullchain.pem)",
+      "h": "67fc8ab2"
+    },
+    "Certificate imported into shared store": {
+      "t": "Certificado importado al almacén compartido",
+      "h": "fc06c4e6"
+    },
+    "Challenge Mode": {
+      "t": "Modo de validación",
+      "h": "a1396981"
+    },
+    "Challenge Mode (IP certs require standalone or webroot on port 80)": {
+      "t": "Modo de desafío (los certificados de IP requieren standalone o webroot en el puerto 80)",
+      "h": "ba7f7efd"
+    },
+    "Change Administrator Username": {
+      "t": "Cambiar usuario administrador",
+      "h": "63ee7d94"
+    },
+    "Change Username": {
+      "t": "Cambiar usuario",
+      "h": "8f31d94f"
+    },
+    "Check": {
+      "t": "Comprobar",
+      "h": "592c8de7"
+    },
+    "Check (Cached)": {
+      "t": "Verificar (en caché)",
+      "h": "e1deaadc"
+    },
+    "Check Conflicts & Build": {
+      "t": "Verificar conflictos y construir",
+      "h": "74d01d72"
+    },
+    "Check Conflicts & Deploy": {
+      "t": "Verificar conflictos y desplegar",
+      "h": "888213c9"
+    },
+    "Check Renewals": {
+      "t": "Comprobar renovaciones",
+      "h": "14308150"
+    },
+    "Check the acknowledgement box before accepting the third-party disclaimer": {
+      "t": "Marque la casilla de reconocimiento antes de aceptar el descargo de responsabilidad de terceros",
+      "h": "41043302"
+    },
+    "Child (Managed Node)": {
+      "t": "Secundario (nodo administrado)",
+      "h": "03dcfe4d"
+    },
+    "Cipher Method": {
+      "t": "Método de cifrado",
+      "h": "1fcb90b3"
+    },
+    "Clash / Mihomo YAML": {
+      "t": "YAML de Clash / Mihomo",
+      "h": "27750165"
+    },
+    "Clear": {
+      "t": "Limpiar",
+      "h": "04a57fc2"
+    },
+    "Clear 429 Lock": {
+      "t": "Limpiar bloqueo 429",
+      "h": "f258970a"
+    },
+    "Cleared all Web UI 429 login lockout counters": {
+      "t": "Se reiniciaron todos los bloqueos de acceso 429 del Web UI",
+      "h": "36764016"
+    },
+    "Click Load Local core/v1 or paste a core/v1 JSON spec...": {
+      "t": "Haga clic en Cargar core/v1 local o pegue una especificación JSON core/v1...",
+      "h": "ffddc83e"
+    },
+    "Click Show to reveal": {
+      "t": "Haga clic en Mostrar para revelar",
+      "h": "4de9c692"
+    },
+    "Click any port card to open its connected mind-map": {
+      "t": "Haga clic en cualquier tarjeta de puerto para abrir su mapa conectado",
+      "h": "7d2006f7"
+    },
+    "Click to edit fallback action or switch to silent drop": {
+      "t": "Haga clic para editar la acción de respaldo o cambiar a descarte silencioso",
+      "h": "b94ba696"
+    },
+    "Click to switch direct / mux / raw mode": {
+      "t": "Haga clic para cambiar entre modo directo / mux / sin procesar",
+      "h": "643415e4"
+    },
+    "Click to toggle IP visibility": {
+      "t": "Haga clic para alternar la visibilidad de la IP",
+      "h": "b9a2a767"
+    },
+    "Client Config JSON (NaiveProxy / Portable):": {
+      "t": "JSON de configuración del cliente (NaiveProxy / portátil):",
+      "h": "9866e574"
+    },
+    "Client Fingerprint & Transport Hygiene": {
+      "t": "Higiene de transporte y huella digital del cliente",
+      "h": "c96cae42"
+    },
+    "Client Format": {
+      "t": "Formato del cliente",
+      "h": "e3f4d1f9"
+    },
+    "Client Link Scheme": {
+      "t": "Esquema de enlace del cliente",
+      "h": "35fb57dd"
+    },
+    "Client fingerprint and transport parameters are compliant": {
+      "t": "La huella digital del cliente y los parámetros de transporte cumplen con los requisitos",
+      "h": "2e9dda8d"
+    },
+    "Close": {
+      "t": "Cerrar",
+      "h": "cd86acc3"
+    },
+    "Close Window": {
+      "t": "Cerrar ventana",
+      "h": "c8b458e9"
+    },
+    "Cloudflare Single/Multi Speedtest": {
+      "t": "Prueba de velocidad única/múltiple de Cloudflare",
+      "h": "12ca42ff"
+    },
+    "Color Temperature": {
+      "t": "Temperatura de color",
+      "h": "fdea6762"
+    },
+    "Combine ingress, language runtimes, and private databases with live cache awareness and one-click 443 HTTPS wiring.": {
+      "t": "Combine entrada (ingress), entornos de ejecución de lenguajes y bases de datos privadas con detección de caché en vivo y conexión HTTPS 443 en un clic.",
+      "h": "fdb1842d"
+    },
+    "Command (Up/Down for history, Enter to run)": {
+      "t": "Comando (Arriba/Abajo para historial, Enter para ejecutar)",
+      "h": "36d0c954"
+    },
+    "Command executed cleanly": {
+      "t": "Comando ejecutado correctamente",
+      "h": "3226e949"
+    },
+    "Compiled nginx.conf Preview": {
+      "t": "Vista previa de nginx.conf compilado",
+      "h": "9c608b1e"
+    },
+    "Component ID": {
+      "t": "ID de componente",
+      "h": "73baba5d"
+    },
+    "Component Name": {
+      "t": "Nombre del componente",
+      "h": "b9e52e43"
+    },
+    "Compose Static Security & Permission Scanner": {
+      "t": "Escáner estático de seguridad y permisos Compose",
+      "h": "0a0b7a8e"
+    },
+    "Compose security scan completed": {
+      "t": "Escaneo de seguridad Compose finalizado",
+      "h": "de4d3b91"
+    },
+    "Composite Risk Score": {
+      "t": "Puntuación de riesgo compuesta",
+      "h": "64520c4d"
+    },
+    "Configure & Build": {
+      "t": "Configurar y compilar",
+      "h": "a6e72925"
+    },
+    "Configure & Deploy": {
+      "t": "Configurar y desplegar",
+      "h": "da7ab884"
+    },
+    "Configure 443/TCP Mux": {
+      "t": "Configurar mux 443/TCP",
+      "h": "a086cd38"
+    },
+    "Configure NaiveProxy": {
+      "t": "Configurar NaiveProxy",
+      "h": "c54a4e3e"
+    },
+    "Confirm & Build Stack": {
+      "t": "Confirmar y construir pila",
+      "h": "27809b6d"
+    },
+    "Confirm Change": {
+      "t": "Confirmar cambio",
+      "h": "6c729335"
+    },
+    "Confirm Disable": {
+      "t": "Confirmar desactivación",
+      "h": "22b92ccb"
+    },
+    "Confirm Overwrite & Deploy": {
+      "t": "Confirmar sobrescritura y desplegar",
+      "h": "1629373b"
+    },
+    "Confirm Rotation": {
+      "t": "Confirmar rotación",
+      "h": "5696b7d7"
+    },
+    "Conflict Confirmation & Dual Overwrite": {
+      "t": "Confirmación de conflicto y sobrescritura dual",
+      "h": "c8bf5d15"
+    },
+    "Congestion Control": {
+      "t": "Control de congestión",
+      "h": "f4c4de53"
+    },
+    "Connecting to log stream...": {
+      "t": "Conectando al flujo de registros...",
+      "h": "92b94c80"
+    },
+    "Connecting...": {
+      "t": "Conectando...",
+      "h": "c4d22f83"
+    },
+    "Console": {
+      "t": "Consola",
+      "h": "5edb76ca"
+    },
+    "Console Window": {
+      "t": "Ventana de consola",
+      "h": "55574202"
+    },
+    "Console Window ↗": {
+      "t": "Ventana de consola ↗",
+      "h": "e77eda6b"
+    },
+    "Console ↗": {
+      "t": "Consola ↗",
+      "h": "1582d033"
+    },
+    "Consolidated Multi-VPS Node Subscription": {
+      "t": "Suscripción consolidada de nodos multi-VPS",
+      "h": "5acc6470"
+    },
+    "Contact Email (optional)": {
+      "t": "Correo electrónico de contacto (opcional)",
+      "h": "cc11ce56"
+    },
+    "Container": {
+      "t": "Contenedor",
+      "h": "b23d4718"
+    },
+    "Container Console": {
+      "t": "Consola del contenedor",
+      "h": "f2e32511"
+    },
+    "Control Console": {
+      "t": "Consola de control",
+      "h": "aebb6863"
+    },
+    "Control Console (Ctrl+K)": {
+      "t": "Consola de control (Ctrl+K)",
+      "h": "0cab0c1b"
+    }
+  }
+}

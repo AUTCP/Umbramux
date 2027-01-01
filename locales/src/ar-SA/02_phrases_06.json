@@ -1,0 +1,440 @@
+{
+  "phrases": {
+    "This port serves the Umbramux control deck and API directly. To change port mode, 443 sync, or stealth paths, go to Tab 06 Settings.": {
+      "t": "يخدم هذا المنفذ لوحة تحكم Umbramux وAPI مباشرة. لتغيير وضع المنفذ أو مزامنة 443 أو المسارات المخفية، انتقل إلى التبويب 06 الإعدادات.",
+      "h": "5dfb2beb"
+    },
+    "Title": {
+      "t": "العنوان",
+      "h": "24d471a9"
+    },
+    "Token Label": {
+      "t": "تسمية الرمز",
+      "h": "9954537c"
+    },
+    "Too many attempts or setup expired; generate a fresh QR code": {
+      "t": "محاولات كثيرة جدًا أو انتهت صلاحية الإعداد؛ أنشئ رمز QR جديدًا",
+      "h": "4206a604"
+    },
+    "Total Cached Images": {
+      "t": "إجمالي الصور المخزنة مؤقتًا",
+      "h": "7f2ab48d"
+    },
+    "Traffic Behavior": {
+      "t": "سلوك حركة المرور",
+      "h": "ba2e1e44"
+    },
+    "Transactional Apply": {
+      "t": "تطبيق معاملاتي",
+      "h": "7ec79a52"
+    },
+    "Transport & Network": {
+      "t": "النقل والشبكة",
+      "h": "dac4f0f6"
+    },
+    "Transport / Fingerprint": {
+      "t": "النقل / البصمة",
+      "h": "ec789a6f"
+    },
+    "Transport Network": {
+      "t": "شبكة النقل",
+      "h": "4dc24bb4"
+    },
+    "Trigger status and remediation advice for each check": {
+      "t": "حالة التشغيل وتوصيات المعالجة لكل فحص",
+      "h": "76f12caf"
+    },
+    "Two-Factor Auth 2FA (TOTP)": {
+      "t": "المصادقة الثنائية 2FA (TOTP)",
+      "h": "b77e159c"
+    },
+    "Two-Factor Authentication (2FA)": {
+      "t": "المصادقة الثنائية (2FA)",
+      "h": "9fea67c7"
+    },
+    "Type command or click a Pre-fill preset above, then press Enter...": {
+      "t": "اكتب الأمر أو انقر على إعداد تعبئة مسبقة أعلاه، ثم اضغط Enter...",
+      "h": "5466d0a1"
+    },
+    "UDP (Hysteria 2)": {
+      "t": "UDP (Hysteria 2)",
+      "h": "442cd04e"
+    },
+    "UDP Hop End Port": {
+      "t": "منفذ نهاية قفز UDP",
+      "h": "e8fb6b0d"
+    },
+    "UDP Hop Start Port": {
+      "t": "منفذ بداية قفز UDP",
+      "h": "5829ce0a"
+    },
+    "UDP Port Hopping (Kernel NAT)": {
+      "t": "قفز منافذ UDP (NAT النواة)",
+      "h": "253a9085"
+    },
+    "UNLOCKED": {
+      "t": "مفتوح",
+      "h": "83f3021c"
+    },
+    "Umbramux Control Console": {
+      "t": "وحدة تحكم Umbramux",
+      "h": "e7158fa4"
+    },
+    "Umbramux Manifest (umbramux-v1)": {
+      "t": "بيان Umbramux (umbramux-v1)",
+      "h": "30a0ca0d"
+    },
+    "Umbramux Version": {
+      "t": "إصدار Umbramux",
+      "h": "34353e2c"
+    },
+    "Unbound": {
+      "t": "غير مرتبط",
+      "h": "fc0b173a"
+    },
+    "Unified Cache": {
+      "t": "ذاكرة تخزين مؤقت موحّدة",
+      "h": "823d73eb"
+    },
+    "Unified hub for built-in starter templates, guarded third-party app stores, custom stack composer with kernel supplement, and download mirror settings.": {
+      "t": "مركز موحّد لقوالب البداية المدمجة ومتاجر الطرف الثالث المحمية ومنشئ الحزم المخصص مع مكمّل النواة وإعدادات مرايا التنزيل.",
+      "h": "4f1a23ec"
+    },
+    "Uninstall": {
+      "t": "إلغاء التثبيت",
+      "h": "83e71839"
+    },
+    "Unique Suspect IPs": {
+      "t": "عناوين IP المشبوهة الفريدة",
+      "h": "aecf4859"
+    },
+    "Unix socket fallback (unix_socket)": {
+      "t": "مسار احتياطي عبر مقبس Unix (unix_socket)",
+      "h": "76a33eeb"
+    },
+    "Unlock": {
+      "t": "فك القفل",
+      "h": "9c799975"
+    },
+    "Unlock & Delete": {
+      "t": "فك القفل والحذف",
+      "h": "03217306"
+    },
+    "Unlock / Lock Higher Privilege Commands (Server SSH / 9-Section Menu)": {
+      "t": "فتح / قفل الأوامر ذات الصلاحيات الأعلى (SSH للخادم / قائمة الأقسام الـ 9)",
+      "h": "47efa3ea"
+    },
+    "Unlock App & Runtime Full Edition (independent from Tab 02 Proxy Edition)? Images remain lazy-pulled on demand.": {
+      "t": "هل تريد فتح الإصدار الكامل للتطبيق وبيئة التشغيل (مستقل عن إصدار الوكيل في علامة التبويب 02)؟ تظل الصور تُسحب عند الطلب.",
+      "h": "0016501b"
+    },
+    "Unlock Full": {
+      "t": "فتح الكامل",
+      "h": "1d7e4c4a"
+    },
+    "Unlock Proxy Full Edition": {
+      "t": "فتح الإصدار الكامل للوكيل",
+      "h": "5457e5e0"
+    },
+    "Unlock Tier 2 (Docker Exec):": {
+      "t": "فتح المستوى 2 (Docker Exec):",
+      "h": "d6450001"
+    },
+    "Unlock Tier 3 (Host Root):": {
+      "t": "فتح المستوى 3 (Host Root):",
+      "h": "98f48587"
+    },
+    "Unlocked App & Runtime Full Edition": {
+      "t": "تم فتح الإصدار الكامل للتطبيق وبيئة التشغيل",
+      "h": "0c2a16f4"
+    },
+    "Unmatched Fallback (mux / raw)": {
+      "t": "المسار الاحتياطي لحركة المرور غير المطابقة (mux / raw)",
+      "h": "22c595f0"
+    },
+    "Unmatched Traffic": {
+      "t": "حركة المرور غير المطابقة",
+      "h": "71bfe96b"
+    },
+    "Unreachable": {
+      "t": "يتعذر الوصول",
+      "h": "69a3b391"
+    },
+    "Update Password": {
+      "t": "تحديث كلمة المرور",
+      "h": "ad705ecd"
+    },
+    "Update Remote Token": {
+      "t": "تحديث الرمز البعيد",
+      "h": "bb987ffb"
+    },
+    "Updated route rule and synced outer router": {
+      "t": "تم تحديث قاعدة التوجيه ومزامنة الموجه الخارجي",
+      "h": "2f9539e6"
+    },
+    "Upgrade App & Runtime to Full": {
+      "t": "ترقية التطبيق وبيئة التشغيل إلى الكامل",
+      "h": "18ba6b90"
+    },
+    "Upgrade Edition to Full": {
+      "t": "ترقية الإصدار إلى الكامل (Full)",
+      "h": "0da2ba13"
+    },
+    "Upgraded stack builder & on-demand kernel supplement": {
+      "t": "منشئ الحزم المطوّر ومكمّل النواة عند الطلب",
+      "h": "b7acd73f"
+    },
+    "Upgraded to Full Enhanced Edition": {
+      "t": "تمت الترقية إلى الإصدار الكامل المحسّن",
+      "h": "88c81e8d"
+    },
+    "Upload Custom Cert": {
+      "t": "رفع شهادة مخصصة",
+      "h": "ce2af07b"
+    },
+    "Upload Custom Domain or IP Certificate": {
+      "t": "رفع شهادة نطاق أو IP مخصصة",
+      "h": "6c2289d8"
+    },
+    "Upload Wallpaper": {
+      "t": "رفع الخلفية",
+      "h": "dc5020e2"
+    },
+    "Use 5 Quick Templates": {
+      "t": "استخدام القوالب السريعة الـ 5",
+      "h": "b4a6c613"
+    },
+    "Use your web login password (not the 48-char Root API Key or subscription token)": {
+      "t": "استخدم كلمة مرور تسجيل الدخول للويب (وليس مفتاح Root API المكون من 48 حرفًا أو رمز الاشتراك)",
+      "h": "e827da41"
+    },
+    "Used exclusively for Multi-VPS and CLI automation. Stored hashed on disk (never paste into the Web login password field).": {
+      "t": "يُستخدم حصرياً لأتمتة Multi-VPS وCLI ويُخزّن مشفّراً بالتجزئة على القرص (لا تلصقه أبداً في حقل كلمة مرور دخول الويب).",
+      "h": "c38a5b5e"
+    },
+    "Used when no rule above matches": {
+      "t": "يُستخدم عندما لا تتطابق أي قاعدة أعلاه",
+      "h": "33e60cdb"
+    },
+    "Uses non-Anycast targets (avoids 223.5.5.5 edge illusion)": {
+      "t": "يستخدم أهدافًا غير Anycast (يتجنب وهم حافة 223.5.5.5)",
+      "h": "43590941"
+    },
+    "V2RayN / Base64": {
+      "t": "V2RayN / Base64",
+      "h": "78e54845"
+    },
+    "VLESS Encryption (none or PQC string)": {
+      "t": "تشفير VLESS (none أو سلسلة PQC)",
+      "h": "f311d938"
+    },
+    "VPS Diagnostics [80]": {
+      "t": "تشخيص VPS [80]",
+      "h": "373626d0"
+    },
+    "Validate": {
+      "t": "تحقق",
+      "h": "7a98446b"
+    },
+    "Validate & Apply": {
+      "t": "تحقق وتطبيق",
+      "h": "f8ae6d81"
+    },
+    "Validate & Reload": {
+      "t": "تحقق وإعادة تحميل",
+      "h": "02a9eae6"
+    },
+    "Validate & Save": {
+      "t": "تحقق وحفظ",
+      "h": "2e01b4ba"
+    },
+    "Value": {
+      "t": "القيمة",
+      "h": "d147f96a"
+    },
+    "Verify & Enable 2FA": {
+      "t": "تحقق وتفعيل 2FA",
+      "h": "b0b2ecd2"
+    },
+    "Version / Build": {
+      "t": "الإصدار / البناء",
+      "h": "449d2d92"
+    },
+    "Vertical Policy": {
+      "t": "السياسة العمودية",
+      "h": "7cd1f8fb"
+    },
+    "View 443 Mind-Map": {
+      "t": "عرض الخريطة الذهنية لـ 443",
+      "h": "0181c22c"
+    },
+    "View Schema": {
+      "t": "عرض المخطط",
+      "h": "2a6139c3"
+    },
+    "View in Tab 04": {
+      "t": "عرض في التبويب 04",
+      "h": "0bec8fb8"
+    },
+    "WS/gRPC": {
+      "t": "WS/gRPC",
+      "h": "44578ca4"
+    },
+    "Wallpaper removed": {
+      "t": "تمت إزالة الخلفية",
+      "h": "35455e69"
+    },
+    "Wallpaper uploaded successfully": {
+      "t": "تم رفع الخلفية بنجاح",
+      "h": "bee93dbc"
+    },
+    "Warm": {
+      "t": "دافئ",
+      "h": "04a11b58"
+    },
+    "Web & Runtime": {
+      "t": "الويب وبيئة التشغيل",
+      "h": "d6bf7eb3"
+    },
+    "Web Ingress (Single Select)": {
+      "t": "بوابة دخول الويب (تحديد فردي)",
+      "h": "2fa553a1"
+    },
+    "Web Login Password": {
+      "t": "كلمة مرور تسجيل الدخول للويب",
+      "h": "708f46b9"
+    },
+    "Web Stacks & Docker Containers": {
+      "t": "حزم الويب وحاويات Docker",
+      "h": "98e83170"
+    },
+    "Web UI": {
+      "t": "واجهة الويب",
+      "h": "ea037271"
+    },
+    "Web UI Entry Path": {
+      "t": "مسار دخول Web UI",
+      "h": "0e53eef0"
+    },
+    "Web UI Language (ui_language)": {
+      "t": "لغة Web UI (ui_language)",
+      "h": "2021d5cd"
+    },
+    "Web stacks (Tab 03) and external/sandbox Docker apps (Tab 05) stay strictly separated": {
+      "t": "تبقى حزم الويب (التبويب 03) وتطبيقات Docker الخارجية/المعزولة (التبويب 05) مفصولة بصرامة",
+      "h": "9d2ff40e"
+    },
+    "Web2 & DB": {
+      "t": "Web2 وقواعد البيانات",
+      "h": "be067f63"
+    },
+    "WebSocket Path / gRPC ServiceName": {
+      "t": "مسار WebSocket / اسم خدمة gRPC",
+      "h": "36096866"
+    },
+    "WebStack": {
+      "t": "WebStack",
+      "h": "b21e746b"
+    },
+    "What This Console Does": {
+      "t": "ما تفعله وحدة التحكم هذه",
+      "h": "b1255585"
+    },
+    "Working Directory (optional)": {
+      "t": "مجلد العمل (اختياري)",
+      "h": "cb0eac86"
+    },
+    "XHTTP Mode": {
+      "t": "وضع XHTTP",
+      "h": "dc4fdaf2"
+    },
+    "XHTTP Path / gRPC ServiceName": {
+      "t": "مسار XHTTP / ServiceName لـ gRPC",
+      "h": "3ddf41d9"
+    },
+    "XTLS Flow Control": {
+      "t": "التحكم في تدفق XTLS",
+      "h": "03255351"
+    },
+    "You must confirm the HIGH/CRITICAL risk acknowledgement checkbox": {
+      "t": "يجب تأكيد مربع الإقرار بالمخاطر العالية/الحرجة (HIGH/CRITICAL)",
+      "h": "22c5d88e"
+    },
+    "Your browser default language differs from the current panel language. Switch now?": {
+      "t": "تختلف اللغة الافتراضية لمتصفحك عن لغة اللوحة الحالية. هل تريد التبديل الآن؟",
+      "h": "768b9c2f"
+    },
+    "Zero-Dep File Path Map (umbramux rescue)": {
+      "t": "خريطة مسارات الملفات بلا تبعيات (umbramux rescue)",
+      "h": "d83a5d9d"
+    },
+    "chrome (recommended)": {
+      "t": "chrome (موصى به)",
+      "h": "4f28bcc5"
+    },
+    "dns (DNS API challenge - required for wildcards)": {
+      "t": "dns (تحقق DNS API — مطلوب للنطاقات الشاملة)",
+      "h": "97ae2945"
+    },
+    "drop — Silent drop": {
+      "t": "drop — إسقاط صامت",
+      "h": "0284e740"
+    },
+    "host containers": {
+      "t": "حاويات المضيف",
+      "h": "f5a78129"
+    },
+    "hybrid — GUI rules + custom snippets": {
+      "t": "hybrid — قواعد الواجهة + مقتطفات مخصصة",
+      "h": "8817caf3"
+    },
+    "managed — Compiled from ordered GUI rules": {
+      "t": "managed — مُجمّع من قواعد الواجهة المرتبة",
+      "h": "643b3c9c"
+    },
+    "mid-nginx.conf Preview": {
+      "t": "معاينة mid-nginx.conf",
+      "h": "c4d6d830"
+    },
+    "online probe needed": {
+      "t": "يتطلب فحصاً عبر الإنترنت",
+      "h": "1b34ac55"
+    },
+    "raw_override — Full manual nginx.conf": {
+      "t": "raw_override — ملف nginx.conf يدوي كامل",
+      "h": "c616c80b"
+    },
+    "standalone (temporary port 80 listener)": {
+      "t": "standalone (مستمع مؤقت على المنفذ 80)",
+      "h": "3ee5bc4b"
+    },
+    "uTLS Fingerprint": {
+      "t": "بصمة uTLS",
+      "h": "0551499d"
+    },
+    "umbramux-features Execution Error": {
+      "t": "خطأ في تنفيذ umbramux-features",
+      "h": "87bb20bc"
+    },
+    "webroot (port 80 static directory)": {
+      "t": "webroot (مجلد ثابت على المنفذ 80)",
+      "h": "9b5265be"
+    },
+    "← Active Ports": {
+      "t": "→ المنافذ النشطة",
+      "h": "b0fe2b5b"
+    },
+    "← Back to 5 Templates": {
+      "t": "→ العودة إلى القوالب الـ 5",
+      "h": "81a33fe3"
+    },
+    "↑ Higher Priority": {
+      "t": "↑ أولوية أعلى",
+      "h": "6733d20d"
+    },
+    "▾ Hide More & Legacy Kernels": {
+      "t": "▾ إخفاء النوى الإضافية والقديمة",
+      "h": "b35aea47"
+    }
+  }
+}

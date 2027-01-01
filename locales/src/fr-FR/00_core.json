@@ -1,0 +1,515 @@
+{
+  "meta": {
+    "code": "fr-FR",
+    "name": "Français (France)",
+    "dir": "ltr",
+    "fallback": "en-US",
+    "pack_version": "0.9.6"
+  },
+  "scope_versions": {
+    "cli_1x": 1,
+    "cli_2x": 1,
+    "cli_3x": 1,
+    "cli_4x": 1,
+    "cli_5x": 1,
+    "cli_6x": 1,
+    "cli_7x": 1,
+    "cli_8x": 1,
+    "cli_9x": 1,
+    "cli_core": 1,
+    "console": 1,
+    "tab_apps": 1,
+    "tab_docker": 1,
+    "tab_overview": 1,
+    "tab_ports": 1,
+    "tab_proxy": 1,
+    "tab_settings": 1,
+    "ui_chrome": 1
+  },
+  "cli": {
+    "invalid_choice": {
+      "t": "Choix invalide. Saisissez un code à deux chiffres de la liste ou une touche expert (c / p / e).",
+      "h": "0a775ccb"
+    },
+    "m_00": {
+      "t": "00. Quitter la console (saisir 00 / 0 / q)",
+      "h": "4701eaf6"
+    },
+    "m_10": {
+      "t": "10. Aperçu de l'état système \u0026 analyse des anciens chemins hôte",
+      "h": "54f0b565"
+    },
+    "m_11": {
+      "t": "11. Docteur de configuration \u0026 réparation après mise à niveau",
+      "h": "b6510641"
+    },
+    "m_12": {
+      "t": "12. Relancer l'assistant d'installation (Édition / Panneau / Amorçage)",
+      "h": "05b9939e"
+    },
+    "m_13": {
+      "t": "13. Changer la langue d'interface (en-US / zh-TW / Pack personnalisé)",
+      "h": "9c07acf7"
+    },
+    "m_20": {
+      "t": "20. Parcourir \u0026 installer les modules noyau (Standard / Full à la demande)",
+      "h": "e73b7cd8"
+    },
+    "m_21": {
+      "t": "21. Versions des noyaux (récupération directe / épingler tags récents ou anciens)",
+      "h": "0afb9923"
+    },
+    "m_22": {
+      "t": "22. Gérer, démarrer/arrêter ou supprimer des instances de noyaux",
+      "h": "d422b86b"
+    },
+    "m_23": {
+      "t": "23. Gestionnaire Docker v2 (Bac à sable Linux / Shell sans sshd / Apps persos)",
+      "h": "c88ab43d"
+    },
+    "m_30": {
+      "t": "30. Paramètres du panneau \u0026 niveau HTTPS (Port haut/443/Local/CLI)",
+      "h": "66e2004b"
+    },
+    "m_31": {
+      "t": "31. Identifiants, 2FA (TOTP), Root API Key \u0026 déblocage de connexion",
+      "h": "fe00c6e0"
+    },
+    "m_32": {
+      "t": "32. Centre de certificats (ACME en ligne / Import \u0026 IP / Auto-signé / Renouveler)",
+      "h": "826c7f79"
+    },
+    "m_40": {
+      "t": "40. Matrice des ports externes (modes TCP/UDP, conflits \u0026 état en direct)",
+      "h": "99338064"
+    },
+    "m_41": {
+      "t": "41. Ajouter/supprimer un port ou définir 3 modes (direct / mux / raw)",
+      "h": "067e9a4a"
+    },
+    "m_42": {
+      "t": "42. Règles, priorité, sites mid-nginx, configuration experte \u0026 appliquer",
+      "h": "7b738dfc"
+    },
+    "m_43": {
+      "t": "43. Analyse des sondages actifs (intensité sur 443/80 \u0026 IP suspectes)",
+      "h": "6d719a7d"
+    },
+    "m_44": {
+      "t": "44. Modèles de camouflage statique \u0026 gestionnaire Webroot",
+      "h": "817f0c5f"
+    },
+    "m_45": {
+      "t": "45. Saut de ports NAT noyau (plage UDP ex. 20000-50000 -\u003e 443)",
+      "h": "e6205787"
+    },
+    "m_50": {
+      "t": "50. Générateur de proxy et 7 modèles mono-protocole (VVR/VVT/H2/H2-Hop/WG/Naive/AnyTLS)",
+      "h": "72ed01fd"
+    },
+    "m_51": {
+      "t": "51. Nettoyer ou supprimer les nœuds et instances déployés",
+      "h": "c703079d"
+    },
+    "m_52": {
+      "t": "52. Exporter liens de partage, QR Code terminal \u0026 abonnements",
+      "h": "da00fd10"
+    },
+    "m_53": {
+      "t": "53. Migration existante (import SQLite 3x-ui / convertisseur inter-noyaux)",
+      "h": "a3afe982"
+    },
+    "m_60": {
+      "t": "60. Trappe de secours (verrouiller/déverrouiller / .env / instantanés / retour)",
+      "h": "5685a74c"
+    },
+    "m_61": {
+      "t": "61. Compilation d'environnements de langage \u0026 planificateur Cron",
+      "h": "a4f19b10"
+    },
+    "m_70": {
+      "t": "70. Journaux de conteneurs en direct \u0026 télémétrie système détaillée",
+      "h": "4d53dc46"
+    },
+    "m_71": {
+      "t": "71. Sauvegarder \u0026 restaurer une archive portable (.tar.gz)",
+      "h": "210145d5"
+    },
+    "m_80": {
+      "t": "80. Centre de diagnostic VPS (qualité IP/déblocages/ping mondial/débit [Aux])",
+      "h": "8706a0cf"
+    },
+    "m_81": {
+      "t": "81. Évaluation du score de risque d'exposition en 6 dimensions",
+      "h": "7120c659"
+    },
+    "m_82": {
+      "t": "82. Boîte à outils de durcissement d'exposition et sonde SNI REALITY",
+      "h": "f1ffdbae"
+    },
+    "m_83": {
+      "t": "83. Optimisation réseau noyau \u0026 état / activation TCP BBR",
+      "h": "2125b8f7"
+    },
+    "m_90": {
+      "t": "90. Redémarrage rapide de tous ou d'un seul conteneur Docker",
+      "h": "352c1ed1"
+    },
+    "m_91": {
+      "t": "91. Redémarrer les démons centraux Umbramux (systemctl restart umbramux-portd umbramux-core)",
+      "h": "6efe4f1b"
+    },
+    "m_c": {
+      "t": "c.  Aide-mémoire CLI (afficher les commandes 'umbramux' en 10 domaines)",
+      "h": "989128a9"
+    },
+    "m_e": {
+      "t": "e.  Mode expert brut (éditer fichiers dans nano/vi / docker compose natif)",
+      "h": "3913c838"
+    },
+    "m_p": {
+      "t": "p.  Carte des chemins sur disque \u0026 guide de récupération (umbramux rescue)",
+      "h": "084dbf0f"
+    },
+    "press_enter": {
+      "t": "Appuyez sur Entrée pour revenir au menu principal...",
+      "h": "b1ea3fb6"
+    },
+    "press_enter_stay": {
+      "t": "Appuyez sur Entrée pour rester dans ce menu...",
+      "h": "e6288346"
+    },
+    "prompt_choice": {
+      "t": "Saisissez une option [10-91 / c,p,e / 00] : ",
+      "h": "64fb340c"
+    },
+    "sec_1x": {
+      "t": "-- [1x] Aperçu système, Config Doctor \u0026 assistant ------------",
+      "h": "c896354d"
+    },
+    "sec_2x": {
+      "t": "-- [2x] Boutique de noyaux \u0026 Gestionnaire Docker v2 ----------",
+      "h": "501e5866"
+    },
+    "sec_3x": {
+      "t": "-- [3x] Accès au panneau, certificats TLS \u0026 identifiants -----",
+      "h": "b0b28e8a"
+    },
+    "sec_4x": {
+      "t": "-- [4x] Gestionnaire de ports externes v3 (direct/mux/raw/NAT)",
+      "h": "4e83bcab"
+    },
+    "sec_5x": {
+      "t": "-- [5x] Constructeur proxy, modèles, export \u0026 migration ------",
+      "h": "ca68d9c0"
+    },
+    "sec_6x": {
+      "t": "-- [6x] Trappe de secours \u0026 environnements de langage --------",
+      "h": "1081adc7"
+    },
+    "sec_7x": {
+      "t": "-- [7x] Journaux, télémétrie \u0026 sauvegarde/restauration -------",
+      "h": "ffcc91f3"
+    },
+    "sec_8x": {
+      "t": "-- [8x] Diagnostic VPS, score RPRX \u0026 optimisation BBR --------",
+      "h": "7eca7bb9"
+    },
+    "sec_9x": {
+      "t": "-- [9x] Redémarrage rapide \u0026 contrôle des services -----------",
+      "h": "2e288ab9"
+    },
+    "sec_exp": {
+      "t": "-- [Touches expertes et bas niveau (hors slots à 2 chiffres)] ",
+      "h": "69dd9c3c"
+    }
+  },
+  "ui": {
+    "brand.sub": {
+      "t": "Console modulaire de contrôle proxy, ports \u0026 conteneurs",
+      "h": "4ef42373"
+    },
+    "login.2fa_back": {
+      "t": "← Retour aux identifiants",
+      "h": "a83e3119"
+    },
+    "login.2fa_desc": {
+      "t": "Saisissez le code à 6 chiffres de votre application d'authentification ou un code de récupération unique.",
+      "h": "7fad9b04"
+    },
+    "login.2fa_hint": {
+      "t": "TOTP 30 s ou code de récupération",
+      "h": "c13a6b79"
+    },
+    "login.2fa_label": {
+      "t": "Code à 6 chiffres / Code de récupération",
+      "h": "7948e663"
+    },
+    "login.2fa_title": {
+      "t": "Authentification à deux facteurs (2FA)",
+      "h": "9fea67c7"
+    },
+    "login.hide": {
+      "t": "Masquer",
+      "h": "e10c7bcd"
+    },
+    "login.password": {
+      "t": "Mot de passe web",
+      "h": "708f46b9"
+    },
+    "login.password_hint": {
+      "t": "Utilisez votre mot de passe web (pas la Root API Key de 48 caractères ni le jeton d'abonnement)",
+      "h": "e827da41"
+    },
+    "login.password_ph": {
+      "t": "Saisissez le mot de passe du panneau",
+      "h": "10d895c0"
+    },
+    "login.show": {
+      "t": "Afficher",
+      "h": "29742e5c"
+    },
+    "login.submit": {
+      "t": "Se connecter",
+      "h": "749b9803"
+    },
+    "login.switch_theme": {
+      "t": "Changer de thème",
+      "h": "f07a303c"
+    },
+    "login.theme_note": {
+      "t": "Le thème monochrome suit le système",
+      "h": "b1498da8"
+    },
+    "login.username": {
+      "t": "Nom d'administrateur",
+      "h": "336c868a"
+    },
+    "login.username_ph": {
+      "t": "ex. admin_xxxxxx",
+      "h": "2509f085"
+    },
+    "login.verify_submit": {
+      "t": "Vérifier et se connecter",
+      "h": "495f65fe"
+    },
+    "nav.docker": {
+      "t": "Docker \u0026 Sandbox",
+      "h": "6d8c4bd8"
+    },
+    "nav.overview": {
+      "t": "Aperçu",
+      "h": "6a494fba"
+    },
+    "nav.ports": {
+      "t": "Ports \u0026 TLS",
+      "h": "07e84ce8"
+    },
+    "nav.proxy": {
+      "t": "Gestionnaire Proxy",
+      "h": "665cd290"
+    },
+    "nav.settings": {
+      "t": "Paramètres \u0026 Diagnostic",
+      "h": "ca3d51c6"
+    },
+    "nav.sites": {
+      "t": "Apps \u0026 Runtimes",
+      "h": "c106e353"
+    },
+    "page.docker": {
+      "t": "Docker \u0026 Sandbox",
+      "h": "6d8c4bd8"
+    },
+    "page.overview": {
+      "t": "Aperçu",
+      "h": "6a494fba"
+    },
+    "page.ports": {
+      "t": "Gestionnaire de Ports \u0026 TLS",
+      "h": "0279e7a7"
+    },
+    "page.proxy": {
+      "t": "Gestionnaire Proxy",
+      "h": "665cd290"
+    },
+    "page.settings": {
+      "t": "Paramètres \u0026 Diagnostic",
+      "h": "ca3d51c6"
+    },
+    "page.sites": {
+      "t": "Centre d'Apps \u0026 Runtimes",
+      "h": "c106e353"
+    },
+    "sidebar.announcements": {
+      "t": "Annonces",
+      "h": "3f2266eb"
+    },
+    "sidebar.arch": {
+      "t": "Architecture",
+      "h": "590c76e2"
+    },
+    "sidebar.dev_status": {
+      "t": "Statut de développement",
+      "h": "ca1dbbbe"
+    },
+    "sidebar.locale": {
+      "t": "Français",
+      "h": "1b9ae0bb"
+    },
+    "sidebar.vps": {
+      "t": "VPS actif",
+      "h": "f4a40f60"
+    },
+    "theme.dark": {
+      "t": "Thème : Sombre",
+      "h": "2a152734"
+    },
+    "theme.light": {
+      "t": "Thème : Clair",
+      "h": "13459cfc"
+    },
+    "theme.system": {
+      "t": "Thème : Système",
+      "h": "6ce1a8a9"
+    },
+    "toast.copied": {
+      "t": "Copié dans le presse-papiers",
+      "h": "bd385078"
+    },
+    "toast.lang_switched": {
+      "t": "Langue de l'interface mise à jour",
+      "h": "ee449b69"
+    },
+    "toast.locale_reloaded": {
+      "t": "État de la langue personnalisée rechargé",
+      "h": "1af77b0e"
+    },
+    "topbar.manage_vps": {
+      "t": "Gérer les VPS",
+      "h": "8db032f5"
+    },
+    "topbar.refresh": {
+      "t": "Actualiser",
+      "h": "0815aad4"
+    },
+    "topbar.sign_out": {
+      "t": "Déconnexion",
+      "h": "28c4a4d0"
+    }
+  },
+  "regex": [
+    [
+      "^CPU Usage \\((\\d+) cores\\)$",
+      "Utilisation CPU ($1 cœurs)"
+    ],
+    [
+      "^Memory \\((.+)\\)$",
+      "Mémoire ($1)"
+    ],
+    [
+      "^Disk \\((.+)\\)$",
+      "Disque ($1)"
+    ],
+    [
+      "^Active Ports \\((.+)\\)$",
+      "Ports actifs ($1)"
+    ],
+    [
+      "^All Ports \\((.+)\\)$",
+      "Tous les ports ($1)"
+    ],
+    [
+      "^Port (\\d+)\\/(TCP|UDP) Mind-Map$",
+      "Carte de connexions du port $1/$2"
+    ],
+    [
+      "^(\\d+) policies$",
+      "$1 politiques"
+    ],
+    [
+      "^(\\d+) active$",
+      "$1 actifs"
+    ],
+    [
+      "^(\\d+) on$",
+      "$1 activés"
+    ],
+    [
+      "^(\\d+) External Source\\(s\\)$",
+      "$1 source(s) externe(s)"
+    ],
+    [
+      "^Cache (\\d+)\\/(\\d+)$",
+      "Cache $1/$2"
+    ],
+    [
+      "^(\\d+)\\/(\\d+) running$",
+      "$1/$2 en cours"
+    ],
+    [
+      "^Pulling module (.+)\\.\\.\\.$",
+      "Téléchargement du module $1..."
+    ],
+    [
+      "^Pulling (\\d+) selected module\\(s\\)\\.\\.\\.$",
+      "Téléchargement de $1 module(s) sélectionné(s)..."
+    ],
+    [
+      "^Fetching & scanning (.+)\\.\\.\\.$",
+      "Récupération & analyse de $1..."
+    ],
+    [
+      "^Saved custom source for (.+)$",
+      "Source personnalisée enregistrée pour $1"
+    ],
+    [
+      "^Removed custom source for (.+)$",
+      "Source personnalisée supprimée pour $1"
+    ],
+    [
+      "^(\\d+) / (\\d+) pts · Low Risk \\(Green\\)$",
+      "$1 / $2 pts · Risque faible (Vert)"
+    ],
+    [
+      "^(\\d+) / (\\d+) pts · Moderate Risk \\(Yellow - Caution During Sensitive Periods\\)$",
+      "$1 / $2 pts · Risque modéré (Jaune - Prudence en périodes sensibles)"
+    ],
+    [
+      "^(\\d+) / (\\d+) pts · High Risk \\(Orange - Hardening Recommended\\)$",
+      "$1 / $2 pts · Risque élevé (Orange - Durcissement recommandé)"
+    ],
+    [
+      "^(\\d+) / (\\d+) pts · Critical Risk \\(Red - Immediate Hardening Required\\)$",
+      "$1 / $2 pts · Risque critique (Rouge - Durcissement immédiat requis)"
+    ],
+    [
+      "^0 pts ✓$",
+      "0 pts ✓"
+    ],
+    [
+      "^\\+(\\d+) pts$",
+      "+$1 pts"
+    ],
+    [
+      "^(\\d+) proxies · (\\d+) nodes · (\\d+) identities$",
+      "$1 proxies · $2 nœuds · $3 identités"
+    ],
+    [
+      "^\\s*/ 100 probe score$",
+      " / 100 score de sonde"
+    ],
+    [
+      "^\\s*host containers$",
+      " conteneurs hôtes"
+    ],
+    [
+      "^Docker ONLINE$",
+      "Docker EN LIGNE"
+    ],
+    [
+      "^Docker OFFLINE$",
+      "Docker HORS LIGNE"
+    ]
+  ]
+}

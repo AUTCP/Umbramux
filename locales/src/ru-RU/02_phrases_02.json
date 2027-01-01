@@ -1,0 +1,900 @@
+{
+  "phrases": {
+    "Client Config JSON (NaiveProxy / Portable):": {
+      "t": "Конфигурация клиента JSON (NaiveProxy / портативная):",
+      "h": "9866e574"
+    },
+    "Client Fingerprint & Transport Hygiene": {
+      "t": "Гигиена отпечатка клиента и транспорта",
+      "h": "c96cae42"
+    },
+    "Client Format": {
+      "t": "Формат клиента",
+      "h": "e3f4d1f9"
+    },
+    "Client Link Scheme": {
+      "t": "Схема клиентской ссылки",
+      "h": "35fb57dd"
+    },
+    "Client fingerprint and transport parameters are compliant": {
+      "t": "Отпечаток клиента и параметры транспорта соответствуют требованиям",
+      "h": "2e9dda8d"
+    },
+    "Close": {
+      "t": "Закрыть",
+      "h": "cd86acc3"
+    },
+    "Close Window": {
+      "t": "Закрыть окно",
+      "h": "c8b458e9"
+    },
+    "Cloudflare Single/Multi Speedtest": {
+      "t": "Тест скорости Cloudflare (одно-/многопоточный)",
+      "h": "12ca42ff"
+    },
+    "Color Temperature": {
+      "t": "Цветовая температура",
+      "h": "fdea6762"
+    },
+    "Combine ingress, language runtimes, and private databases with live cache awareness and one-click 443 HTTPS wiring.": {
+      "t": "Объединяйте входные точки, среды выполнения и приватные базы данных с отслеживанием кэша и привязкой HTTPS 443 в один клик.",
+      "h": "fdb1842d"
+    },
+    "Command (Up/Down for history, Enter to run)": {
+      "t": "Команда (Вверх/Вниз — история, Enter — выполнить)",
+      "h": "36d0c954"
+    },
+    "Command executed cleanly": {
+      "t": "Команда выполнена успешно",
+      "h": "3226e949"
+    },
+    "Compiled nginx.conf Preview": {
+      "t": "Предпросмотр скомпилированного nginx.conf",
+      "h": "9c608b1e"
+    },
+    "Component ID": {
+      "t": "ID компонента",
+      "h": "73baba5d"
+    },
+    "Component Name": {
+      "t": "Название компонента",
+      "h": "b9e52e43"
+    },
+    "Compose Static Security & Permission Scanner": {
+      "t": "Статический сканер безопасности и прав Compose",
+      "h": "0a0b7a8e"
+    },
+    "Compose security scan completed": {
+      "t": "Сканирование безопасности Compose завершено",
+      "h": "de4d3b91"
+    },
+    "Composite Risk Score": {
+      "t": "Совокупная оценка риска",
+      "h": "64520c4d"
+    },
+    "Configure & Build": {
+      "t": "Настроить и собрать",
+      "h": "a6e72925"
+    },
+    "Configure & Deploy": {
+      "t": "Настроить и развернуть",
+      "h": "da7ab884"
+    },
+    "Configure 443/TCP Mux": {
+      "t": "Настроить 443/TCP Mux",
+      "h": "a086cd38"
+    },
+    "Configure NaiveProxy": {
+      "t": "Настроить NaiveProxy",
+      "h": "c54a4e3e"
+    },
+    "Confirm & Build Stack": {
+      "t": "Подтвердить и собрать стек",
+      "h": "27809b6d"
+    },
+    "Confirm Change": {
+      "t": "Подтвердить изменение",
+      "h": "6c729335"
+    },
+    "Confirm Disable": {
+      "t": "Подтвердить отключение",
+      "h": "22b92ccb"
+    },
+    "Confirm Overwrite & Deploy": {
+      "t": "Подтвердить перезапись и развернуть",
+      "h": "1629373b"
+    },
+    "Confirm Rotation": {
+      "t": "Подтвердить ротацию",
+      "h": "5696b7d7"
+    },
+    "Conflict Confirmation & Dual Overwrite": {
+      "t": "Подтверждение конфликта и двойная перезапись",
+      "h": "c8bf5d15"
+    },
+    "Congestion Control": {
+      "t": "Контроль перегрузки",
+      "h": "f4c4de53"
+    },
+    "Connecting to log stream...": {
+      "t": "Подключение к потоку журналов...",
+      "h": "92b94c80"
+    },
+    "Connecting...": {
+      "t": "Подключение...",
+      "h": "c4d22f83"
+    },
+    "Console": {
+      "t": "Консоль",
+      "h": "5edb76ca"
+    },
+    "Console Window": {
+      "t": "Окно консоли",
+      "h": "55574202"
+    },
+    "Console Window ↗": {
+      "t": "Окно консоли ↗",
+      "h": "e77eda6b"
+    },
+    "Console ↗": {
+      "t": "Консоль ↗",
+      "h": "1582d033"
+    },
+    "Consolidated Multi-VPS Node Subscription": {
+      "t": "Объединённая подписка на узлы нескольких VPS",
+      "h": "5acc6470"
+    },
+    "Contact Email (optional)": {
+      "t": "Контактный email (необязательно)",
+      "h": "cc11ce56"
+    },
+    "Container": {
+      "t": "Контейнер",
+      "h": "b23d4718"
+    },
+    "Container Console": {
+      "t": "Консоль контейнера",
+      "h": "f2e32511"
+    },
+    "Control Console": {
+      "t": "Консоль управления",
+      "h": "aebb6863"
+    },
+    "Control Console (Ctrl+K)": {
+      "t": "Консоль управления (Ctrl+K)",
+      "h": "0cab0c1b"
+    },
+    "Control Standard vs. Full catalog visibility and optional Docker Hub mirror prefix applied automatically during pulls and compose generation.": {
+      "t": "Управление видимостью каталога Standard vs. Full и необязательным префиксом зеркала Docker Hub, применяемым автоматически при загрузке образов и генерации compose.",
+      "h": "520ccb9f"
+    },
+    "Controller Master (master)": {
+      "t": "Мастер-контроллер (master)",
+      "h": "f9cec57a"
+    },
+    "Convert": {
+      "t": "Конвертировать",
+      "h": "92e29218"
+    },
+    "Cool": {
+      "t": "Холодный",
+      "h": "706a76dc"
+    },
+    "Copy": {
+      "t": "Копировать",
+      "h": "658f3664"
+    },
+    "Copy All 8 Recovery Codes": {
+      "t": "Копировать все 8 кодов восстановления",
+      "h": "7180dd94"
+    },
+    "Copy CLI": {
+      "t": "Копировать CLI",
+      "h": "8531923e"
+    },
+    "Copy Cmd": {
+      "t": "Копировать команду",
+      "h": "bc7f5c1c"
+    },
+    "Copy Docker": {
+      "t": "Копировать Docker",
+      "h": "05468508"
+    },
+    "Copy JSON": {
+      "t": "Копировать JSON",
+      "h": "e595bc8e"
+    },
+    "Copy Manual": {
+      "t": "Копировать руководство",
+      "h": "6cb9259a"
+    },
+    "Copy Output": {
+      "t": "Копировать вывод",
+      "h": "aa881981"
+    },
+    "Copy Raw JSON": {
+      "t": "Копировать сырой JSON",
+      "h": "b4914620"
+    },
+    "Copy Root API Key": {
+      "t": "Копировать Root API Key",
+      "h": "5a84ec03"
+    },
+    "Copy Secret": {
+      "t": "Копировать секрет",
+      "h": "effb6090"
+    },
+    "Copy Share URI": {
+      "t": "Копировать URI",
+      "h": "3fccdcfd"
+    },
+    "Copy Token Now (Shown Once):": {
+      "t": "Скопируйте токен сейчас (показывается один раз):",
+      "h": "fb2f2c70"
+    },
+    "Copy and store this Root API Key now. It will never be displayed again after closing this window.": {
+      "t": "Скопируйте и сохраните этот корневой API-ключ прямо сейчас. После закрытия этого окна он больше не будет показан.",
+      "h": "46f07e21"
+    },
+    "Copy for AI (Last 2 Turns)": {
+      "t": "Копировать для ИИ (последние 2 шага)",
+      "h": "14abd7e8"
+    },
+    "Copy otpauth URI": {
+      "t": "Копировать URI otpauth",
+      "h": "68339c95"
+    },
+    "Core CLI & HTTPS": {
+      "t": "Основной CLI и HTTPS",
+      "h": "9117c823"
+    },
+    "Core Spec Snapshots (core/v1)": {
+      "t": "Снимки спецификации ядра (core/v1)",
+      "h": "e1a7682c"
+    },
+    "Core Studio": {
+      "t": "Core Studio",
+      "h": "5676b808"
+    },
+    "Core Studio (Multi-Core Proxy Configurator)": {
+      "t": "Core Studio (мультиядерный конфигуратор прокси)",
+      "h": "a892bc77"
+    },
+    "Core Studio multi-core proxy builder + 5 single-protocol quick templates": {
+      "t": "Мультиядерный конструктор прокси Core Studio + 5 быстрых однопротокольных шаблонов",
+      "h": "24daf811"
+    },
+    "Core Studio — Multi-Core Proxy Builder": {
+      "t": "Core Studio — мультиядерный конструктор прокси",
+      "h": "5f1d805e"
+    },
+    "Create": {
+      "t": "Создать",
+      "h": "990de47d"
+    },
+    "Create & Sync Kernel Config": {
+      "t": "Создать и синхронизировать конфигурацию ядра",
+      "h": "5491d093"
+    },
+    "Create Advanced Slot": {
+      "t": "Создать расширенный слот",
+      "h": "6bb8f1c7"
+    },
+    "Create Blank Linux Sandbox (Zero-sshd Script Container)": {
+      "t": "Создать чистую песочницу Linux (контейнер без sshd)",
+      "h": "905267fa"
+    },
+    "Create Blank Sandbox": {
+      "t": "Создать чистую песочницу",
+      "h": "9d302ad0"
+    },
+    "Create Client Identity": {
+      "t": "Создать учётную запись клиента",
+      "h": "4b1806fa"
+    },
+    "Create External App": {
+      "t": "Создать внешнее приложение",
+      "h": "ec1968c7"
+    },
+    "Create Slot": {
+      "t": "Создать слот",
+      "h": "3530ebdb"
+    },
+    "Create Snapshot": {
+      "t": "Создать снимок",
+      "h": "d76cad1f"
+    },
+    "Create Standalone": {
+      "t": "Создать автономно",
+      "h": "b61069c8"
+    },
+    "Created": {
+      "t": "Создано",
+      "h": "09de135b"
+    },
+    "Critical Risk (Red - Immediate Hardening Required)": {
+      "t": "Критический риск (красный — требуется немедленное усиление защиты)",
+      "h": "a3d24f02"
+    },
+    "Curated official-image templates & deployed app cards": {
+      "t": "Кураторские шаблоны официальных образов и карточки развёрнутых приложений",
+      "h": "aa8443c7"
+    },
+    "Curated zero-bloat official upstream images with automatic umbramux-net isolation, mirror support, and one-click Tab 04 443 HTTPS subdomain or high-port publishing.": {
+      "t": "Кураторские минималистичные официальные образы с автоматической изоляцией в umbramux-net, поддержкой зеркал и публикацией в один клик на поддомене HTTPS 443 (вкладка 04) или высоком порту.",
+      "h": "864ee895"
+    },
+    "Current 6-Digit Code or Recovery Code": {
+      "t": "Текущий 6-значный код или код восстановления",
+      "h": "1cd43a3e"
+    },
+    "Current Administrator Password": {
+      "t": "Текущий пароль администратора",
+      "h": "1c77fa04"
+    },
+    "Current Edition & Docker Cache": {
+      "t": "Текущая редакция и кэш Docker",
+      "h": "7936d270"
+    },
+    "Current password": {
+      "t": "Текущий пароль",
+      "h": "8eedf1f3"
+    },
+    "Currently self-signed. For public websites or VVT nodes, upgrade to an ACME CA certificate.": {
+      "t": "Сейчас используется самоподписанный сертификат. Для публичных сайтов или узлов VVT перейдите на сертификат ACME CA.",
+      "h": "a01a1de1"
+    },
+    "Custom": {
+      "t": "Пользовательский",
+      "h": "9525b78e"
+    },
+    "Custom Command (optional, space-separated)": {
+      "t": "Пользовательская команда (необязательно, через пробел)",
+      "h": "a4430e80"
+    },
+    "Custom Docker Image Ref or HTTPS URL": {
+      "t": "Пользовательский образ Docker или HTTPS URL",
+      "h": "b1e38003"
+    },
+    "Custom Image Ref / URL": {
+      "t": "Пользовательский образ / URL",
+      "h": "4277c7ba"
+    },
+    "Custom Language Library [20]": {
+      "t": "Библиотека пользовательских языков [20]",
+      "h": "32d11dfb"
+    },
+    "Custom Language Library [Level 2]": {
+      "t": "Библиотека пользовательских языков [Уровень 2]",
+      "h": "2e217b55"
+    },
+    "Custom Mode B: Background Wallpaper (Mutually Exclusive w/ Gradient)": {
+      "t": "Пользовательский режим B: фоновые обои (взаимоисключающий с градиентом)",
+      "h": "9af0a035"
+    },
+    "Custom Password / PSK (blank = auto)": {
+      "t": "Пользовательский пароль / PSK (пусто = авто)",
+      "h": "c576879b"
+    },
+    "Custom Stack Composer (Upgraded Puzzle Selector)": {
+      "t": "Конструктор стеков (улучшенный выбор модулей)",
+      "h": "f61a2214"
+    },
+    "Custom UUID (blank = auto)": {
+      "t": "Свой UUID (пусто = авто)",
+      "h": "a460b378"
+    },
+    "Custom UUID / Password (blank = auto)": {
+      "t": "Пользовательский UUID / пароль (пусто = авто)",
+      "h": "e609d9c4"
+    },
+    "Customize in Mode B": {
+      "t": "Настроить в режиме B",
+      "h": "c9fd9a3c"
+    },
+    "DNS API Env Vars (KEY=VALUE per line, dns mode only)": {
+      "t": "Переменные окружения DNS API (KEY=VALUE на строку, только режим dns)",
+      "h": "0b3a4afe"
+    },
+    "DNS Provider Code (dns mode only, e.g. dns_cf)": {
+      "t": "Код DNS-провайдера (только режим dns, напр. dns_cf)",
+      "h": "3e298714"
+    },
+    "DRIFT": {
+      "t": "РАСХОЖДЕНИЕ",
+      "h": "03893944"
+    },
+    "Dark": {
+      "t": "Тёмная",
+      "h": "45570065"
+    },
+    "Dark (Monochrome)": {
+      "t": "Тёмная (монохромная)",
+      "h": "4caa9aab"
+    },
+    "Dark Base": {
+      "t": "Тёмная основа",
+      "h": "2e9141c2"
+    },
+    "Dark Text": {
+      "t": "Тёмный текст",
+      "h": "74df6dc8"
+    },
+    "Database CLI Clients": {
+      "t": "CLI-клиенты баз данных",
+      "h": "6b25bd4a"
+    },
+    "Databases & Addons (Internal Only)": {
+      "t": "Базы данных и дополнения (только внутренние)",
+      "h": "c4b554ba"
+    },
+    "Days Left": {
+      "t": "Осталось дней",
+      "h": "718d8b4b"
+    },
+    "Declarative Core Spec (core/v1)": {
+      "t": "Декларативная спецификация ядра (core/v1)",
+      "h": "e4d1c7e5"
+    },
+    "Default Fallback Rule": {
+      "t": "Правило отката по умолчанию",
+      "h": "5fc80d46"
+    },
+    "Default Server IP (optional)": {
+      "t": "IP сервера по умолчанию (необязательно)",
+      "h": "7cc9ccdd"
+    },
+    "Default backend passthrough (default_backend)": {
+      "t": "Проброс на бэкенд по умолчанию (default_backend)",
+      "h": "ed695859"
+    },
+    "Delete": {
+      "t": "Удалить",
+      "h": "5797ea6a"
+    },
+    "Delete Port": {
+      "t": "Удалить порт",
+      "h": "6da35019"
+    },
+    "Delete Stack": {
+      "t": "Удалить стек",
+      "h": "362db04e"
+    },
+    "Delete this Mid-Nginx site and release its 443 domain lock?": {
+      "t": "Удалить этот сайт mid-nginx и освободить блокировку его домена на порту 443?",
+      "h": "989b44f9"
+    },
+    "Delete this identity and remove it from the proxy kernel?": {
+      "t": "Удалить эту учётную запись и убрать её из ядра прокси?",
+      "h": "e7136f4d"
+    },
+    "Delete this node record?": {
+      "t": "Удалить эту запись узла?",
+      "h": "5fede700"
+    },
+    "Delete this remote server registration?": {
+      "t": "Удалить регистрацию этого удалённого сервера?",
+      "h": "ebae75d9"
+    },
+    "Demo Only": {
+      "t": "Только демо",
+      "h": "d5a6e604"
+    },
+    "Deny Source CIDRs (comma-separated)": {
+      "t": "Запрещённые CIDR источников (через запятую)",
+      "h": "eee0677f"
+    },
+    "Deploy Scanned Compose →": {
+      "t": "Развернуть проверенный Compose →",
+      "h": "6a045960"
+    },
+    "Deploy Template": {
+      "t": "Развернуть шаблон",
+      "h": "d780a11c"
+    },
+    "Deploy Third-Party App": {
+      "t": "Развернуть стороннее приложение",
+      "h": "061fa579"
+    },
+    "Deployment complete": {
+      "t": "Развёртывание завершено",
+      "h": "e3265111"
+    },
+    "Description (optional)": {
+      "t": "Описание (необязательно)",
+      "h": "31e71764"
+    },
+    "Detail": {
+      "t": "Подробности",
+      "h": "344473b4"
+    },
+    "Detailed Tests (Individual Probes)": {
+      "t": "Подробные тесты (отдельные проверки)",
+      "h": "4b6d7251"
+    },
+    "Detected ASNs / Key Hops": {
+      "t": "Обнаруженные ASN / ключевые узлы",
+      "h": "61ba6d34"
+    },
+    "Dev Status": {
+      "t": "Статус разработки",
+      "h": "ca1dbbbe"
+    },
+    "Diagnostics Component Error": {
+      "t": "Ошибка компонента диагностики",
+      "h": "85f749d6"
+    },
+    "Dimension": {
+      "t": "Измерение",
+      "h": "4254dc83"
+    },
+    "Direct Compose URL (compose-url)": {
+      "t": "Прямой URL Compose (compose-url)",
+      "h": "f175c6ca"
+    },
+    "Direct Host TCP Port (0 = internal only)": {
+      "t": "Прямой TCP-порт хоста (0 = только внутренний)",
+      "h": "6aaa9645"
+    },
+    "Direct Mainland CN SSH Exposure": {
+      "t": "Прямой доступ по SSH из материкового CN",
+      "h": "5de44bc0"
+    },
+    "Direct Remote Compose URL (HTTPS / GitHub)": {
+      "t": "Прямой удалённый URL Compose (HTTPS / GitHub)",
+      "h": "d6af887f"
+    },
+    "Direct TCP": {
+      "t": "Прямой TCP",
+      "h": "1ec2cacb"
+    },
+    "Direct Target Instance (Mode 1 only)": {
+      "t": "Прямой целевой экземпляр (только режим 1)",
+      "h": "8b9f9acd"
+    },
+    "Directory": {
+      "t": "Каталог",
+      "h": "94226a28"
+    },
+    "Disable": {
+      "t": "Отключить",
+      "h": "fe508d03"
+    },
+    "Disable 2FA": {
+      "t": "Отключить 2FA",
+      "h": "77fea9fc"
+    },
+    "Disable QUIC Path MTU Discovery": {
+      "t": "Отключить обнаружение Path MTU для QUIC",
+      "h": "ad923794"
+    },
+    "Disable automatically (disable)": {
+      "t": "Отключать автоматически (disable)",
+      "h": "4be08d4d"
+    },
+    "Disabled": {
+      "t": "Отключено",
+      "h": "bfce9925"
+    },
+    "Disclaimer Accepted": {
+      "t": "Условия приняты",
+      "h": "61368bc7"
+    },
+    "Disclaimer Not Accepted": {
+      "t": "Условия не приняты",
+      "h": "35f16284"
+    },
+    "Disclaimer revoked and all external sources disabled": {
+      "t": "Согласие отозвано, все внешние источники отключены",
+      "h": "23dd0aad"
+    },
+    "Disclosure Level": {
+      "t": "Уровень раскрытия",
+      "h": "4bef5e1e"
+    },
+    "Disclosure to Peer": {
+      "t": "Раскрытие для узла-партнёра",
+      "h": "d79215a3"
+    },
+    "Disk Usage (system df)": {
+      "t": "Использование диска (system df)",
+      "h": "6fb4d703"
+    },
+    "Display Name": {
+      "t": "Отображаемое имя",
+      "h": "ce42c7ac"
+    },
+    "Distribute Shared / Wildcard TLS Certificate": {
+      "t": "Распределить общий / wildcard TLS-сертификат",
+      "h": "785d7f1a"
+    },
+    "Docker & Sandbox": {
+      "t": "Docker и песочница",
+      "h": "6d8c4bd8"
+    },
+    "Docker Disk Usage (system df)": {
+      "t": "Использование диска Docker (system df)",
+      "h": "4ffda789"
+    },
+    "Docker Image (image:tag)": {
+      "t": "Образ Docker (image:tag)",
+      "h": "9542a5ea"
+    },
+    "Docker Image Registry Mirror (blank = direct upstream)": {
+      "t": "Зеркало реестра образов Docker (пусто = напрямую)",
+      "h": "8450ee8c"
+    },
+    "Domain (443 SNI Lock)": {
+      "t": "Домен (блокировка SNI на порту 443)",
+      "h": "ba7544b0"
+    },
+    "Domain / Edition": {
+      "t": "Домен / редакция",
+      "h": "2d340dde"
+    },
+    "Domain / SAN / Wildcard": {
+      "t": "Домен / SAN / Wildcard",
+      "h": "fbda50e7"
+    },
+    "Domain or Public IP": {
+      "t": "Домен или публичный IP",
+      "h": "27870dc4"
+    },
+    "Don't Ask Again": {
+      "t": "Больше не спрашивать",
+      "h": "01086f44"
+    },
+    "Done": {
+      "t": "Готово",
+      "h": "8dd31791"
+    },
+    "Download External Pack": {
+      "t": "Скачать внешний пакет",
+      "h": "ab5adc59"
+    },
+    "Download File": {
+      "t": "Скачать файл",
+      "h": "42becb35"
+    },
+    "Download Full .tar.gz Backup": {
+      "t": "Скачать полную резервную копию .tar.gz",
+      "h": "f8596a7c"
+    },
+    "Download en-US Reference Template": {
+      "t": "Скачать эталонный шаблон en-US",
+      "h": "433d6d04"
+    },
+    "Downloading external language pack...": {
+      "t": "Загрузка внешнего языкового пакета...",
+      "h": "c7422e09"
+    },
+    "Dry-run complete (no changes written)": {
+      "t": "Пробный запуск завершён (изменения не записаны)",
+      "h": "1f0e9fbb"
+    },
+    "Edit": {
+      "t": "Изменить",
+      "h": "c2c76cb1"
+    },
+    "Edit /srv/webroot File": {
+      "t": "Редактировать файл /srv/webroot",
+      "h": "d045b5aa"
+    },
+    "Edit Camouflage Webroot File": {
+      "t": "Редактировать файл маскировочного webroot",
+      "h": "e3d2347d"
+    },
+    "Edit Config": {
+      "t": "Редактировать конфигурацию",
+      "h": "bf5eff61"
+    },
+    "Edit Rule": {
+      "t": "Изменить правило",
+      "h": "794b5bdd"
+    },
+    "Edit Target": {
+      "t": "Изменить цель",
+      "h": "64ca2166"
+    },
+    "Edition Specification & Docker Image Mirror": {
+      "t": "Редакция и зеркало образов Docker",
+      "h": "ba339ea2"
+    },
+    "Edition tier, image mirror, custom core URLs & store URLs": {
+      "t": "Уровень редакции, зеркало образов, пользовательские URL ядер и каталогов",
+      "h": "29a0488a"
+    },
+    "Edition updated with no images requested.": {
+      "t": "Редакция обновлена без загрузки образов.",
+      "h": "188d478d"
+    },
+    "Egress filter injected; restart affected proxy containers to apply": {
+      "t": "Фильтр исходящего трафика добавлен; перезапустите затронутые прокси-контейнеры для применения",
+      "h": "26ca21b7"
+    },
+    "Elapsed 0s": {
+      "t": "Прошло 0с",
+      "h": "22bbd570"
+    },
+    "Empty": {
+      "t": "Пусто",
+      "h": "d1571f8e"
+    },
+    "Empty result (0 items).": {
+      "t": "Пустой результат (0 элементов).",
+      "h": "d764f316"
+    },
+    "Enable": {
+      "t": "Включить",
+      "h": "8614a9ee"
+    },
+    "Enable 0-RTT QUIC Handshake": {
+      "t": "Включить рукопожатие QUIC 0-RTT",
+      "h": "4f0462cc"
+    },
+    "Enable 2FA": {
+      "t": "Включить 2FA",
+      "h": "fe751131"
+    },
+    "Enable HTTP/3 (UDP alongside direct TCP)": {
+      "t": "Включить HTTP/3 (UDP параллельно с прямым TCP)",
+      "h": "93a2e85c"
+    },
+    "Enable Padding in Client URI": {
+      "t": "Включить заполнение (padding) в клиентском URI",
+      "h": "ffa3807f"
+    },
+    "Enable Self-Signed HTTPS (-50)": {
+      "t": "Включить самоподписанный HTTPS (-50)",
+      "h": "14afee63"
+    },
+    "Enable Source": {
+      "t": "Включить источник",
+      "h": "4d191857"
+    },
+    "Enable TCP Fast Open (sockopt)": {
+      "t": "Включить TCP Fast Open (sockopt)",
+      "h": "a66f939b"
+    },
+    "Enable Traffic Sniffing": {
+      "t": "Включить сниффинг трафика",
+      "h": "e0b3efe9"
+    },
+    "Enable Traffic Sniffing (HTTP/TLS/QUIC)": {
+      "t": "Включить сниффинг трафика (HTTP/TLS/QUIC)",
+      "h": "7e2d6f29"
+    },
+    "Enabled": {
+      "t": "Включено",
+      "h": "9c86e43e"
+    },
+    "End Port": {
+      "t": "Конечный порт",
+      "h": "2b6365b9"
+    },
+    "Enter 6-Digit Code from App": {
+      "t": "Введите 6-значный код из приложения",
+      "h": "c44fe51f"
+    },
+    "Enter a 443 HTTPS subdomain or uncheck 443 auto-bind": {
+      "t": "Укажите поддомен HTTPS 443 или снимите автопривязку 443",
+      "h": "64b7c870"
+    },
+    "Enter a command first.": {
+      "t": "Сначала введите команду.",
+      "h": "800f46fd"
+    },
+    "Enter an HTTPS docker-compose.yml URL first": {
+      "t": "Сначала введите HTTPS URL файла docker-compose.yml",
+      "h": "76f32c11"
+    },
+    "Enter current administrator password": {
+      "t": "Введите текущий пароль администратора",
+      "h": "e0b899c6"
+    },
+    "Enter current password": {
+      "t": "Введите текущий пароль",
+      "h": "677b9851"
+    },
+    "Enter current password and a new password of at least 6 characters": {
+      "t": "Введите текущий пароль и новый пароль не менее 6 символов",
+      "h": "ff0d37d9"
+    },
+    "Enter current password and a new username of at least 3 characters": {
+      "t": "Введите текущий пароль и новое имя пользователя не менее 3 символов",
+      "h": "ac4dc007"
+    },
+    "Enter current web login password": {
+      "t": "Введите текущий пароль входа в веб-панель",
+      "h": "6e37be00"
+    },
+    "Enter panel password": {
+      "t": "Введите пароль панели",
+      "h": "10d895c0"
+    },
+    "Enter password and current 6-digit code": {
+      "t": "Введите пароль и текущий 6-значный код",
+      "h": "9134d0a9"
+    },
+    "Enter password and verification code": {
+      "t": "Введите пароль и код подтверждения",
+      "h": "9ff40343"
+    },
+    "Enter the 6-digit code": {
+      "t": "Введите 6-значный код",
+      "h": "fdf4a3a5"
+    },
+    "Enter the 6-digit code from your authenticator app or a one-time recovery code.": {
+      "t": "Введите 6-значный код из приложения-аутентификатора или одноразовый код восстановления.",
+      "h": "7fad9b04"
+    },
+    "Entry Port": {
+      "t": "Входной порт",
+      "h": "36bf121a"
+    },
+    "Environment Variables": {
+      "t": "Переменные окружения",
+      "h": "41f1822b"
+    },
+    "Environment Variables (KEY=VALUE per line)": {
+      "t": "Переменные окружения (KEY=VALUE на строку)",
+      "h": "e4a44f5c"
+    },
+    "Environment Variables (KEY=VALUE per line, optional)": {
+      "t": "Переменные окружения (KEY=VALUE на строку, необязательно)",
+      "h": "ec5c2d04"
+    },
+    "Error": {
+      "t": "Ошибка",
+      "h": "f38d9cf1"
+    },
+    "Escape Hatch": {
+      "t": "Аварийный шлюз",
+      "h": "d01ebd10"
+    },
+    "Execute": {
+      "t": "Выполнить",
+      "h": "26c0a538"
+    },
+    "Executing": {
+      "t": "Выполняется",
+      "h": "b08f21d3"
+    },
+    "Expert Nginx Snippet (Mode 3 raw only)": {
+      "t": "Экспертный фрагмент Nginx (только режим 3 raw)",
+      "h": "93c32309"
+    },
+    "Expert gateway settings saved": {
+      "t": "Экспертные настройки шлюза сохранены",
+      "h": "c1a21a37"
+    },
+    "Expires": {
+      "t": "Истекает",
+      "h": "c7aa0523"
+    },
+    "Expiry Date (blank keeps/clear)": {
+      "t": "Дата истечения (пусто — сохранить/очистить)",
+      "h": "13bca6eb"
+    },
+    "Expiry Date (optional)": {
+      "t": "Дата истечения (необязательно)",
+      "h": "53c1aabd"
+    },
+    "Explanation & Remediation": {
+      "t": "Пояснение и рекомендации по исправлению",
+      "h": "9ccfc33f"
+    },
+    "Export": {
+      "t": "Экспорт",
+      "h": "e86349d3"
+    },
+    "Export Current": {
+      "t": "Экспортировать текущее",
+      "h": "39a61706"
+    },
+    "Exported core/v1 spec": {
+      "t": "Спецификация core/v1 экспортирована",
+      "h": "6712ba3e"
+    }
+  }
+}

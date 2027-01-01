@@ -1,0 +1,18 @@
+{
+  "port": 443,
+  "protocol": "tcp",
+  "mode": "mux",
+  "default_action": "default_backend",
+  "default_target": "edge-primary",
+  "rules": [
+    {
+      "id": "rule-app-web",
+      "name": "app-web",
+      "enabled": true,
+      "sni": "app.example.com",
+      "cert_domain": "app.example.com",
+      "target_type": "mid_nginx",
+      "target": "mid-nginx"
+    }
+  ]
+}

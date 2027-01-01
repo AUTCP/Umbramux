@@ -1,0 +1,76 @@
+{
+  "schema_version": "core/v1",
+  "panel": {
+    "mode": "port_443_sync",
+    "tls_tier": "domain_acme",
+    "tls_domain": "admin.example.com",
+    "panel_path": "/p-ops-gate",
+    "sub_path": "/s-client-feed",
+    "allowed_hosts": [
+      "admin.example.com"
+    ],
+    "decoy_mode": "html"
+  },
+  "ports": [
+    {
+      "port": 443,
+      "protocol": "tcp",
+      "mode": "mux",
+      "default_action": "mid_nginx",
+      "probe_monitoring": true,
+      "rules": [
+        {
+          "id": "rule-root-edge",
+          "name": "root-edge",
+          "enabled": true,
+          "priority": 10,
+          "sni": "example.com",
+          "target_type": "instance",
+          "target": "edge-root"
+        },
+        {
+          "id": "rule-panel-sub",
+          "name": "panel-sub",
+          "enabled": true,
+          "priority": 20,
+          "sni": "admin.example.com",
+          "cert_domain": "*.example.com",
+          "target_type": "panel_backend",
+          "target": "panel"
+        },
+        {
+          "id": "rule-l3-api",
+          "name": "api-v2-sub",
+          "enabled": true,
+          "priority": 30,
+          "sni": "api.v2.example.com",
+          "cert_domain": "*.v2.example.com",
+          "target_type": "mid_nginx",
+          "target": "mid-nginx"
+        }
+      ]
+    }
+  ],
+  "domains": [
+    {
+      "id": "dom-l2-app",
+      "domain": "app.example.com",
+      "cert_domain": "*.example.com",
+      "http_path": "/",
+      "target_type": "instance",
+      "target": "web-app:8080",
+      "enable_ws": true,
+      "enabled": true
+    },
+    {
+      "id": "dom-l3-api",
+      "domain": "api.v2.example.com",
+      "cert_domain": "*.v2.example.com",
+      "http_path": "/",
+      "target_type": "instance",
+      "target": "api-service:9000",
+      "enable_ws": true,
+      "enabled": true
+    }
+  ]
+}

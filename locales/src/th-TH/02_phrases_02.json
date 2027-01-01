@@ -1,0 +1,808 @@
+{
+  "phrases": {
+    "CasaOS x-casaos Detected": {
+      "t": "ตรวจพบ CasaOS x-casaos",
+      "h": "a25dfa9e"
+    },
+    "Catalog Format": {
+      "t": "รูปแบบแคตตาล็อก",
+      "h": "394774cb"
+    },
+    "Certificate Chain PEM (fullchain.pem)": {
+      "t": "สายโซ่ใบรับรอง PEM (fullchain.pem)",
+      "h": "67fc8ab2"
+    },
+    "Certificate imported into shared store": {
+      "t": "นำเข้าใบรับรองเข้าสู่คลังกลางแล้ว",
+      "h": "fc06c4e6"
+    },
+    "Challenge Mode": {
+      "t": "โหมดการตรวจสอบสิทธิ์",
+      "h": "a1396981"
+    },
+    "Challenge Mode (IP certs require standalone or webroot on port 80)": {
+      "t": "โหมดท้าทาย (ใบรับรอง IP ต้องใช้ standalone หรือ webroot บนพอร์ต 80)",
+      "h": "ba7f7efd"
+    },
+    "Change Administrator Username": {
+      "t": "เปลี่ยนชื่อผู้ใช้ผู้ดูแลระบบ",
+      "h": "63ee7d94"
+    },
+    "Change Username": {
+      "t": "เปลี่ยนชื่อผู้ใช้",
+      "h": "8f31d94f"
+    },
+    "Check": {
+      "t": "ตรวจสอบ",
+      "h": "592c8de7"
+    },
+    "Check (Cached)": {
+      "t": "ตรวจสอบ (แคช)",
+      "h": "e1deaadc"
+    },
+    "Check Conflicts & Build": {
+      "t": "ตรวจความขัดแย้งและสร้าง",
+      "h": "74d01d72"
+    },
+    "Check Conflicts & Deploy": {
+      "t": "ตรวจความขัดแย้งและปรับใช้",
+      "h": "888213c9"
+    },
+    "Check Renewals": {
+      "t": "ตรวจการต่ออายุ",
+      "h": "14308150"
+    },
+    "Check the acknowledgement box before accepting the third-party disclaimer": {
+      "t": "ทำเครื่องหมายที่กล่องรับทราบก่อนยอมรับข้อจำกัดความรับผิดชอบของบุคคลที่สาม",
+      "h": "41043302"
+    },
+    "Child (Managed Node)": {
+      "t": "ลูกข่าย (โหนดภายใต้การจัดการ)",
+      "h": "03dcfe4d"
+    },
+    "Cipher Method": {
+      "t": "วิธีเข้ารหัส",
+      "h": "1fcb90b3"
+    },
+    "Clash / Mihomo YAML": {
+      "t": "Clash / Mihomo YAML",
+      "h": "27750165"
+    },
+    "Clear": {
+      "t": "ล้าง",
+      "h": "04a57fc2"
+    },
+    "Clear 429 Lock": {
+      "t": "ล้างการล็อก 429",
+      "h": "f258970a"
+    },
+    "Cleared all Web UI 429 login lockout counters": {
+      "t": "ล้างตัวนับการล็อกการเข้าสู่ระบบ 429 ของ Web UI ทั้งหมดแล้ว",
+      "h": "36764016"
+    },
+    "Click Load Local core/v1 or paste a core/v1 JSON spec...": {
+      "t": "คลิกโหลด core/v1 ในเครื่อง หรือวางสเปก core/v1 แบบ JSON...",
+      "h": "ffddc83e"
+    },
+    "Click Show to reveal": {
+      "t": "คลิกแสดงเพื่อเปิดดู",
+      "h": "4de9c692"
+    },
+    "Click any port card to open its connected mind-map": {
+      "t": "คลิกการ์ดพอร์ตใดก็ได้เพื่อเปิดแผนผังเชื่อมโยง",
+      "h": "7d2006f7"
+    },
+    "Click to edit fallback action or switch to silent drop": {
+      "t": "คลิกเพื่อแก้ไขการกระทำสำรองหรือสลับเป็นตัดการเชื่อมต่อเงียบ",
+      "h": "b94ba696"
+    },
+    "Click to switch direct / mux / raw mode": {
+      "t": "คลิกเพื่อสลับโหมด direct / mux / raw",
+      "h": "643415e4"
+    },
+    "Click to toggle IP visibility": {
+      "t": "คลิกเพื่อสลับการแสดง IP",
+      "h": "b9a2a767"
+    },
+    "Client Config JSON (NaiveProxy / Portable):": {
+      "t": "การกำหนดค่าไคลเอนต์ JSON (NaiveProxy / พกพา):",
+      "h": "9866e574"
+    },
+    "Client Fingerprint & Transport Hygiene": {
+      "t": "สุขอนามัยของลายนิ้วมือไคลเอนต์และการขนส่ง",
+      "h": "c96cae42"
+    },
+    "Client Format": {
+      "t": "รูปแบบไคลเอนต์",
+      "h": "e3f4d1f9"
+    },
+    "Client Link Scheme": {
+      "t": "โครงสร้างลิงก์ไคลเอนต์",
+      "h": "35fb57dd"
+    },
+    "Client fingerprint and transport parameters are compliant": {
+      "t": "ลายนิ้วมือไคลเอนต์และพารามิเตอร์การขนส่งเป็นไปตามข้อกำหนด",
+      "h": "2e9dda8d"
+    },
+    "Close": {
+      "t": "ปิด",
+      "h": "cd86acc3"
+    },
+    "Close Window": {
+      "t": "ปิดหน้าต่าง",
+      "h": "c8b458e9"
+    },
+    "Cloudflare Single/Multi Speedtest": {
+      "t": "ทดสอบความเร็ว Cloudflare แบบเดี่ยว/หลายเธรด",
+      "h": "12ca42ff"
+    },
+    "Color Temperature": {
+      "t": "อุณหภูมิสี",
+      "h": "fdea6762"
+    },
+    "Combine ingress, language runtimes, and private databases with live cache awareness and one-click 443 HTTPS wiring.": {
+      "t": "รวม ingress, รันไทม์ภาษา และฐานข้อมูลส่วนตัวพร้อมการรับรู้แคชแบบสดและการเชื่อมต่อ 443 HTTPS ในคลิกเดียว",
+      "h": "fdb1842d"
+    },
+    "Command (Up/Down for history, Enter to run)": {
+      "t": "คำสั่ง (ขึ้น/ลง เพื่อดูประวัติ, Enter เพื่อรัน)",
+      "h": "36d0c954"
+    },
+    "Command executed cleanly": {
+      "t": "รันคำสั่งเรียบร้อยแล้ว",
+      "h": "3226e949"
+    },
+    "Compiled nginx.conf Preview": {
+      "t": "ตัวอย่าง nginx.conf ที่คอมไพล์แล้ว",
+      "h": "9c608b1e"
+    },
+    "Component ID": {
+      "t": "รหัสส่วนประกอบ",
+      "h": "73baba5d"
+    },
+    "Component Name": {
+      "t": "ชื่อส่วนประกอบ",
+      "h": "b9e52e43"
+    },
+    "Compose Static Security & Permission Scanner": {
+      "t": "ตัวสแกนความปลอดภัยและสิทธิ์แบบสถิตสำหรับ Compose",
+      "h": "0a0b7a8e"
+    },
+    "Compose security scan completed": {
+      "t": "สแกนความปลอดภัย Compose เสร็จสมบูรณ์",
+      "h": "de4d3b91"
+    },
+    "Composite Risk Score": {
+      "t": "คะแนนความเสี่ยงรวม",
+      "h": "64520c4d"
+    },
+    "Configure & Build": {
+      "t": "กำหนดค่าและสร้าง",
+      "h": "a6e72925"
+    },
+    "Configure & Deploy": {
+      "t": "กำหนดค่าและปรับใช้",
+      "h": "da7ab884"
+    },
+    "Configure 443/TCP Mux": {
+      "t": "ตั้งค่า 443/TCP Mux",
+      "h": "a086cd38"
+    },
+    "Configure NaiveProxy": {
+      "t": "กำหนดค่า NaiveProxy",
+      "h": "c54a4e3e"
+    },
+    "Confirm & Build Stack": {
+      "t": "ยืนยันและสร้างสแต็ก",
+      "h": "27809b6d"
+    },
+    "Confirm Change": {
+      "t": "ยืนยันการเปลี่ยนแปลง",
+      "h": "6c729335"
+    },
+    "Confirm Disable": {
+      "t": "ยืนยันการปิดใช้งาน",
+      "h": "22b92ccb"
+    },
+    "Confirm Overwrite & Deploy": {
+      "t": "ยืนยันการเขียนทับและปรับใช้",
+      "h": "1629373b"
+    },
+    "Confirm Rotation": {
+      "t": "ยืนยันการหมุนเวียน",
+      "h": "5696b7d7"
+    },
+    "Conflict Confirmation & Dual Overwrite": {
+      "t": "ยืนยันความขัดแย้งและการเขียนทับคู่",
+      "h": "c8bf5d15"
+    },
+    "Congestion Control": {
+      "t": "การควบคุมความแออัด",
+      "h": "f4c4de53"
+    },
+    "Connecting to log stream...": {
+      "t": "กำลังเชื่อมต่อกับสตรีมบันทึก...",
+      "h": "92b94c80"
+    },
+    "Connecting...": {
+      "t": "กำลังเชื่อมต่อ...",
+      "h": "c4d22f83"
+    },
+    "Console": {
+      "t": "คอนโซล",
+      "h": "5edb76ca"
+    },
+    "Console Window": {
+      "t": "หน้าต่างคอนโซล",
+      "h": "55574202"
+    },
+    "Console Window ↗": {
+      "t": "หน้าต่างคอนโซล ↗",
+      "h": "e77eda6b"
+    },
+    "Console ↗": {
+      "t": "คอนโซล ↗",
+      "h": "1582d033"
+    },
+    "Consolidated Multi-VPS Node Subscription": {
+      "t": "การสมัครรับข้อมูลโหนดรวมหลาย VPS",
+      "h": "5acc6470"
+    },
+    "Contact Email (optional)": {
+      "t": "อีเมลติดต่อ (ไม่บังคับ)",
+      "h": "cc11ce56"
+    },
+    "Container": {
+      "t": "คอนเทนเนอร์",
+      "h": "b23d4718"
+    },
+    "Container Console": {
+      "t": "คอนโซลคอนเทนเนอร์",
+      "h": "f2e32511"
+    },
+    "Control Console": {
+      "t": "คอนโซลควบคุม",
+      "h": "aebb6863"
+    },
+    "Control Console (Ctrl+K)": {
+      "t": "คอนโซลควบคุม (Ctrl+K)",
+      "h": "0cab0c1b"
+    },
+    "Control Standard vs. Full catalog visibility and optional Docker Hub mirror prefix applied automatically during pulls and compose generation.": {
+      "t": "ควบคุมการแสดงผลแคตตาล็อก Standard เทียบกับ Full และคำนำหน้ามิเรอร์ Docker Hub ที่ใช้โดยอัตโนมัติเมื่อดึงอิมเมจและสร้าง compose",
+      "h": "520ccb9f"
+    },
+    "Controller Master (master)": {
+      "t": "โหนดควบคุมหลัก (master)",
+      "h": "f9cec57a"
+    },
+    "Convert": {
+      "t": "แปลงค่า",
+      "h": "92e29218"
+    },
+    "Cool": {
+      "t": "โทนเย็น",
+      "h": "706a76dc"
+    },
+    "Copy": {
+      "t": "คัดลอก",
+      "h": "658f3664"
+    },
+    "Copy All 8 Recovery Codes": {
+      "t": "คัดลอกรหัสกู้คืนทั้ง 8 ชุด",
+      "h": "7180dd94"
+    },
+    "Copy CLI": {
+      "t": "คัดลอก CLI",
+      "h": "8531923e"
+    },
+    "Copy Cmd": {
+      "t": "คัดลอกคำสั่ง",
+      "h": "bc7f5c1c"
+    },
+    "Copy Docker": {
+      "t": "คัดลอก Docker",
+      "h": "05468508"
+    },
+    "Copy JSON": {
+      "t": "คัดลอก JSON",
+      "h": "e595bc8e"
+    },
+    "Copy Manual": {
+      "t": "คัดลอกคู่มือ",
+      "h": "6cb9259a"
+    },
+    "Copy Output": {
+      "t": "คัดลอกผลลัพธ์",
+      "h": "aa881981"
+    },
+    "Copy Raw JSON": {
+      "t": "คัดลอก JSON ดิบ",
+      "h": "b4914620"
+    },
+    "Copy Root API Key": {
+      "t": "คัดลอก Root API Key",
+      "h": "5a84ec03"
+    },
+    "Copy Secret": {
+      "t": "คัดลอกคีย์ลับ",
+      "h": "effb6090"
+    },
+    "Copy Share URI": {
+      "t": "คัดลอกลิงก์แชร์",
+      "h": "3fccdcfd"
+    },
+    "Copy Token Now (Shown Once):": {
+      "t": "คัดลอกโทเค็นตอนนี้ (แสดงเพียงครั้งเดียว):",
+      "h": "fb2f2c70"
+    },
+    "Copy and store this Root API Key now. It will never be displayed again after closing this window.": {
+      "t": "คัดลอกและเก็บรักษา Root API Key นี้ไว้ตอนนี้ หลังจากปิดหน้าต่างนี้จะไม่สามารถแสดงอีกได้",
+      "h": "46f07e21"
+    },
+    "Copy for AI (Last 2 Turns)": {
+      "t": "คัดลอกสำหรับ AI (2 รอบล่าสุด)",
+      "h": "14abd7e8"
+    },
+    "Copy otpauth URI": {
+      "t": "คัดลอกลิงก์ otpauth",
+      "h": "68339c95"
+    },
+    "Core CLI & HTTPS": {
+      "t": "Core CLI \u0026 HTTPS",
+      "h": "9117c823"
+    },
+    "Core Spec Snapshots (core/v1)": {
+      "t": "สแนปช็อตข้อกำหนดหลัก (core/v1)",
+      "h": "e1a7682c"
+    },
+    "Core Studio": {
+      "t": "Core Studio",
+      "h": "5676b808"
+    },
+    "Core Studio (Multi-Core Proxy Configurator)": {
+      "t": "Core Studio (ตัวกำหนดค่าพร็อกซีหลายเคอร์เนล)",
+      "h": "a892bc77"
+    },
+    "Core Studio multi-core proxy builder + 5 single-protocol quick templates": {
+      "t": "ตัวสร้างพร็อกซีหลายเคอร์เนล Core Studio + เทมเพลตด่วน 5 โปรโตคอลเดี่ยว",
+      "h": "24daf811"
+    },
+    "Core Studio — Multi-Core Proxy Builder": {
+      "t": "Core Studio — ตัวสร้างพร็อกซีหลายเคอร์เนล",
+      "h": "5f1d805e"
+    },
+    "Create": {
+      "t": "สร้าง",
+      "h": "990de47d"
+    },
+    "Create & Sync Kernel Config": {
+      "t": "สร้างและซิงก์คอนฟิกเคอร์เนล",
+      "h": "5491d093"
+    },
+    "Create Advanced Slot": {
+      "t": "สร้างสล็อตขั้นสูง",
+      "h": "6bb8f1c7"
+    },
+    "Create Blank Linux Sandbox (Zero-sshd Script Container)": {
+      "t": "สร้าง Linux Sandbox เปล่า (คอนเทนเนอร์สคริปต์ไร้ sshd)",
+      "h": "905267fa"
+    },
+    "Create Blank Sandbox": {
+      "t": "สร้างแซนด์บ็อกซ์เปล่า",
+      "h": "9d302ad0"
+    },
+    "Create Client Identity": {
+      "t": "สร้างตัวตนไคลเอนต์",
+      "h": "4b1806fa"
+    },
+    "Create External App": {
+      "t": "สร้างแอปภายนอก",
+      "h": "ec1968c7"
+    },
+    "Create Slot": {
+      "t": "สร้างสล็อต",
+      "h": "3530ebdb"
+    },
+    "Create Snapshot": {
+      "t": "สร้างสแนปช็อต",
+      "h": "d76cad1f"
+    },
+    "Create Standalone": {
+      "t": "สร้างแบบเดี่ยว",
+      "h": "b61069c8"
+    },
+    "Created": {
+      "t": "สร้างเมื่อ",
+      "h": "09de135b"
+    },
+    "Critical Risk (Red - Immediate Hardening Required)": {
+      "t": "ความเสี่ยงวิกฤต (สีแดง - ต้องเสริมความปลอดภัยทันที)",
+      "h": "a3d24f02"
+    },
+    "Curated official-image templates & deployed app cards": {
+      "t": "เทมเพลตอิมเมจอย่างเป็นทางการที่คัดสรรและการ์ดแอปที่ติดตั้งแล้ว",
+      "h": "aa8443c7"
+    },
+    "Curated zero-bloat official upstream images with automatic umbramux-net isolation, mirror support, and one-click Tab 04 443 HTTPS subdomain or high-port publishing.": {
+      "t": "อิมเมจต้นทางอย่างเป็นทางการแบบไม่เทอะทะพร้อมการแยกเครือข่าย umbramux-net อัตโนมัติ รองรับมิเรอร์ และการเผยแพร่ซับโดเมน 443 HTTPS แท็บ 04 หรือพอร์ตสูงในคลิกเดียว",
+      "h": "864ee895"
+    },
+    "Current 6-Digit Code or Recovery Code": {
+      "t": "รหัส 6 หลักปัจจุบันหรือรหัสกู้คืน",
+      "h": "1cd43a3e"
+    },
+    "Current Administrator Password": {
+      "t": "รหัสผ่านผู้ดูแลระบบปัจจุบัน",
+      "h": "1c77fa04"
+    },
+    "Current Edition & Docker Cache": {
+      "t": "รุ่นปัจจุบันและแคช Docker",
+      "h": "7936d270"
+    },
+    "Current password": {
+      "t": "รหัสผ่านปัจจุบัน",
+      "h": "8eedf1f3"
+    },
+    "Currently self-signed. For public websites or VVT nodes, upgrade to an ACME CA certificate.": {
+      "t": "ปัจจุบันเป็นใบรับรองที่ลงนามเอง สำหรับเว็บไซต์สาธารณะหรือโหนด VVT ควรอัปเกรดเป็นใบรับรอง ACME CA",
+      "h": "a01a1de1"
+    },
+    "Custom": {
+      "t": "กำหนดเอง",
+      "h": "9525b78e"
+    },
+    "Custom Command (optional, space-separated)": {
+      "t": "คำสั่งกำหนดเอง (ไม่บังคับ, คั่นด้วยเว้นวรรค)",
+      "h": "a4430e80"
+    },
+    "Custom Docker Image Ref or HTTPS URL": {
+      "t": "อ้างอิงอิมเมจ Docker กำหนดเองหรือ HTTPS URL",
+      "h": "b1e38003"
+    },
+    "Custom Image Ref / URL": {
+      "t": "อ้างอิงอิมเมจกำหนดเอง / URL",
+      "h": "4277c7ba"
+    },
+    "Custom Language Library [20]": {
+      "t": "คลังภาษาแบบกำหนดเอง [20]",
+      "h": "32d11dfb"
+    },
+    "Custom Language Library [Level 2]": {
+      "t": "คลังภาษาแบบกำหนดเอง [ระดับ 2]",
+      "h": "2e217b55"
+    },
+    "Custom Mode B: Background Wallpaper (Mutually Exclusive w/ Gradient)": {
+      "t": "โหมดกำหนดเอง B: ภาพพื้นหลัง (เลือกอย่างใดอย่างหนึ่งกับไล่ระดับสี)",
+      "h": "9af0a035"
+    },
+    "Custom Password / PSK (blank = auto)": {
+      "t": "รหัสผ่าน / PSK กำหนดเอง (ว่าง = อัตโนมัติ)",
+      "h": "c576879b"
+    },
+    "Custom Stack Composer (Upgraded Puzzle Selector)": {
+      "t": "ตัวจัดชุดสแต็กกำหนดเอง (ตัวเลือกชิ้นส่วนรุ่นอัปเกรด)",
+      "h": "f61a2214"
+    },
+    "Custom UUID (blank = auto)": {
+      "t": "UUID กำหนดเอง (ว่าง = อัตโนมัติ)",
+      "h": "a460b378"
+    },
+    "Custom UUID / Password (blank = auto)": {
+      "t": "UUID / รหัสผ่านกำหนดเอง (ว่าง = อัตโนมัติ)",
+      "h": "e609d9c4"
+    },
+    "Customize in Mode B": {
+      "t": "ปรับแต่งในโหมด B",
+      "h": "c9fd9a3c"
+    },
+    "DNS API Env Vars (KEY=VALUE per line, dns mode only)": {
+      "t": "ตัวแปรสภาพแวดล้อม DNS API (KEY=VALUE ต่อบรรทัด, โหมด dns เท่านั้น)",
+      "h": "0b3a4afe"
+    },
+    "DNS Provider Code (dns mode only, e.g. dns_cf)": {
+      "t": "รหัสผู้ให้บริการ DNS (โหมด dns เท่านั้น เช่น dns_cf)",
+      "h": "3e298714"
+    },
+    "DRIFT": {
+      "t": "คลาดเคลื่อน",
+      "h": "03893944"
+    },
+    "Dark": {
+      "t": "มืด",
+      "h": "45570065"
+    },
+    "Dark (Monochrome)": {
+      "t": "มืด (โมโนโครม)",
+      "h": "4caa9aab"
+    },
+    "Dark Base": {
+      "t": "พื้นหลังมืด",
+      "h": "2e9141c2"
+    },
+    "Dark Text": {
+      "t": "ข้อความสีเข้ม",
+      "h": "74df6dc8"
+    },
+    "Database CLI Clients": {
+      "t": "ไคลเอนต์ฐานข้อมูล CLI",
+      "h": "6b25bd4a"
+    },
+    "Databases & Addons (Internal Only)": {
+      "t": "ฐานข้อมูลและส่วนเสริม (ภายในเท่านั้น)",
+      "h": "c4b554ba"
+    },
+    "Days Left": {
+      "t": "จำนวนวันที่เหลือ",
+      "h": "718d8b4b"
+    },
+    "Declarative Core Spec (core/v1)": {
+      "t": "ข้อกำหนดหลักเชิงประกาศ (core/v1)",
+      "h": "e4d1c7e5"
+    },
+    "Default Fallback Rule": {
+      "t": "กฎสำรองเริ่มต้น",
+      "h": "5fc80d46"
+    },
+    "Default Server IP (optional)": {
+      "t": "IP เซิร์ฟเวอร์เริ่มต้น (ไม่บังคับ)",
+      "h": "7cc9ccdd"
+    },
+    "Default backend passthrough (default_backend)": {
+      "t": "ส่งผ่านแบ็กเอนด์เริ่มต้น (default_backend)",
+      "h": "ed695859"
+    },
+    "Delete": {
+      "t": "ลบ",
+      "h": "5797ea6a"
+    },
+    "Delete Port": {
+      "t": "ลบพอร์ต",
+      "h": "6da35019"
+    },
+    "Delete Stack": {
+      "t": "ลบสแต็ก",
+      "h": "362db04e"
+    },
+    "Delete this Mid-Nginx site and release its 443 domain lock?": {
+      "t": "ลบไซต์ Mid-Nginx นี้และปลดล็อกโดเมน 443 ของไซต์หรือไม่?",
+      "h": "989b44f9"
+    },
+    "Delete this identity and remove it from the proxy kernel?": {
+      "t": "ลบข้อมูลประจำตัวนี้และนำออกจากเคอร์เนลพร็อกซีหรือไม่?",
+      "h": "e7136f4d"
+    },
+    "Delete this node record?": {
+      "t": "ลบบันทึกโหนดนี้หรือไม่?",
+      "h": "5fede700"
+    },
+    "Delete this remote server registration?": {
+      "t": "ลบการลงทะเบียนเซิร์ฟเวอร์ระยะไกลนี้หรือไม่?",
+      "h": "ebae75d9"
+    },
+    "Demo Only": {
+      "t": "สาธิตเท่านั้น",
+      "h": "d5a6e604"
+    },
+    "Deny Source CIDRs (comma-separated)": {
+      "t": "ปฏิเสธ CIDR ต้นทาง (คั่นด้วยจุลภาค)",
+      "h": "eee0677f"
+    },
+    "Deploy Scanned Compose →": {
+      "t": "ปรับใช้ Compose ที่ผ่านการสแกน →",
+      "h": "6a045960"
+    },
+    "Deploy Template": {
+      "t": "ปรับใช้เทมเพลต",
+      "h": "d780a11c"
+    },
+    "Deploy Third-Party App": {
+      "t": "ปรับใช้แอปบุคคลที่สาม",
+      "h": "061fa579"
+    },
+    "Deployment complete": {
+      "t": "ปรับใช้เสร็จสมบูรณ์",
+      "h": "e3265111"
+    },
+    "Description (optional)": {
+      "t": "คำอธิบาย (ไม่บังคับ)",
+      "h": "31e71764"
+    },
+    "Detail": {
+      "t": "รายละเอียด",
+      "h": "344473b4"
+    },
+    "Detailed Tests (Individual Probes)": {
+      "t": "การทดสอบเชิงลึก (แยกตามรายการ)",
+      "h": "4b6d7251"
+    },
+    "Detected ASNs / Key Hops": {
+      "t": "ASN / ฮอปหลักที่ตรวจพบ",
+      "h": "61ba6d34"
+    },
+    "Dev Status": {
+      "t": "สถานะการพัฒนา",
+      "h": "ca1dbbbe"
+    },
+    "Diagnostics Component Error": {
+      "t": "ข้อผิดพลาดส่วนประกอบการวินิจฉัย",
+      "h": "85f749d6"
+    },
+    "Dimension": {
+      "t": "มิติการตรวจ",
+      "h": "4254dc83"
+    },
+    "Direct Compose URL (compose-url)": {
+      "t": "URL ของ Compose โดยตรง (compose-url)",
+      "h": "f175c6ca"
+    },
+    "Direct Host TCP Port (0 = internal only)": {
+      "t": "พอร์ต TCP โฮสต์โดยตรง (0 = ภายในเท่านั้น)",
+      "h": "6aaa9645"
+    },
+    "Direct Mainland CN SSH Exposure": {
+      "t": "การเปิดเผย SSH โดยตรงจากจีนแผ่นดินใหญ่",
+      "h": "5de44bc0"
+    },
+    "Direct Remote Compose URL (HTTPS / GitHub)": {
+      "t": "URL ของ Compose ระยะไกลโดยตรง (HTTPS / GitHub)",
+      "h": "d6af887f"
+    },
+    "Direct TCP": {
+      "t": "TCP โดยตรง",
+      "h": "1ec2cacb"
+    },
+    "Direct Target Instance (Mode 1 only)": {
+      "t": "อินสแตนซ์เป้าหมายโดยตรง (โหมด 1 เท่านั้น)",
+      "h": "8b9f9acd"
+    },
+    "Directory": {
+      "t": "ไดเรกทอรี",
+      "h": "94226a28"
+    },
+    "Disable": {
+      "t": "ปิดใช้งาน",
+      "h": "fe508d03"
+    },
+    "Disable 2FA": {
+      "t": "ปิดใช้งาน 2FA",
+      "h": "77fea9fc"
+    },
+    "Disable QUIC Path MTU Discovery": {
+      "t": "ปิดใช้งานการค้นหา QUIC Path MTU",
+      "h": "ad923794"
+    },
+    "Disable automatically (disable)": {
+      "t": "ปิดใช้งานอัตโนมัติ (disable)",
+      "h": "4be08d4d"
+    },
+    "Disabled": {
+      "t": "ปิดใช้งานแล้ว",
+      "h": "bfce9925"
+    },
+    "Disclaimer Accepted": {
+      "t": "ยอมรับข้อจำกัดความรับผิดชอบแล้ว",
+      "h": "61368bc7"
+    },
+    "Disclaimer Not Accepted": {
+      "t": "ยังไม่ยอมรับข้อจำกัดความรับผิดชอบ",
+      "h": "35f16284"
+    },
+    "Disclaimer revoked and all external sources disabled": {
+      "t": "เพิกถอนการยอมรับและปิดแหล่งภายนอกทั้งหมดแล้ว",
+      "h": "23dd0aad"
+    },
+    "Disclosure Level": {
+      "t": "ระดับการเปิดเผยข้อมูล",
+      "h": "4bef5e1e"
+    },
+    "Disclosure to Peer": {
+      "t": "การเปิดเผยต่อเพียร์",
+      "h": "d79215a3"
+    },
+    "Disk Usage (system df)": {
+      "t": "การใช้งานดิสก์ (system df)",
+      "h": "6fb4d703"
+    },
+    "Display Name": {
+      "t": "ชื่อที่แสดง",
+      "h": "ce42c7ac"
+    },
+    "Distribute Shared / Wildcard TLS Certificate": {
+      "t": "แจกจ่ายใบรับรอง TLS แบบใช้ร่วมกัน / Wildcard",
+      "h": "785d7f1a"
+    },
+    "Docker & Sandbox": {
+      "t": "Docker และแซนด์บ็อกซ์",
+      "h": "6d8c4bd8"
+    },
+    "Docker Disk Usage (system df)": {
+      "t": "การใช้ดิสก์ของ Docker (system df)",
+      "h": "4ffda789"
+    },
+    "Docker Image (image:tag)": {
+      "t": "อิมเมจ Docker (image:tag)",
+      "h": "9542a5ea"
+    },
+    "Docker Image Registry Mirror (blank = direct upstream)": {
+      "t": "มิเรอร์รีจิสทรีอิมเมจ Docker (ว่าง = เชื่อมต่อต้นทางตรง)",
+      "h": "8450ee8c"
+    },
+    "Domain (443 SNI Lock)": {
+      "t": "โดเมน (ล็อก 443 SNI)",
+      "h": "ba7544b0"
+    },
+    "Domain / Edition": {
+      "t": "โดเมน / รุ่น",
+      "h": "2d340dde"
+    },
+    "Domain / SAN / Wildcard": {
+      "t": "โดเมน / SAN / Wildcard",
+      "h": "fbda50e7"
+    },
+    "Domain or Public IP": {
+      "t": "โดเมนหรือ IP สาธารณะ",
+      "h": "27870dc4"
+    },
+    "Don't Ask Again": {
+      "t": "ไม่ต้องถามอีก",
+      "h": "01086f44"
+    },
+    "Done": {
+      "t": "เสร็จสิ้น",
+      "h": "8dd31791"
+    },
+    "Download External Pack": {
+      "t": "ดาวน์โหลดชุดภาษาภายนอก",
+      "h": "ab5adc59"
+    },
+    "Download File": {
+      "t": "ดาวน์โหลดไฟล์",
+      "h": "42becb35"
+    },
+    "Download Full .tar.gz Backup": {
+      "t": "ดาวน์โหลดไฟล์สำรอง .tar.gz เต็มรูปแบบ",
+      "h": "f8596a7c"
+    },
+    "Download en-US Reference Template": {
+      "t": "ดาวน์โหลดเทมเพลตอ้างอิง en-US",
+      "h": "433d6d04"
+    },
+    "Downloading external language pack...": {
+      "t": "กำลังดาวน์โหลดชุดภาษาภายนอก...",
+      "h": "c7422e09"
+    },
+    "Dry-run complete (no changes written)": {
+      "t": "ทดสอบจำลองเสร็จสิ้น (ไม่มีการเขียนเปลี่ยนแปลง)",
+      "h": "1f0e9fbb"
+    },
+    "Edit": {
+      "t": "แก้ไข",
+      "h": "c2c76cb1"
+    },
+    "Edit /srv/webroot File": {
+      "t": "แก้ไขไฟล์ /srv/webroot",
+      "h": "d045b5aa"
+    },
+    "Edit Camouflage Webroot File": {
+      "t": "แก้ไขไฟล์ Webroot พรางตัว",
+      "h": "e3d2347d"
+    },
+    "Edit Config": {
+      "t": "แก้ไขการกำหนดค่า",
+      "h": "bf5eff61"
+    },
+    "Edit Rule": {
+      "t": "แก้ไขกฎ",
+      "h": "794b5bdd"
+    },
+    "Edit Target": {
+      "t": "แก้ไขปลายทาง",
+      "h": "64ca2166"
+    },
+    "Edition Specification & Docker Image Mirror": {
+      "t": "ข้อกำหนดรุ่นและมิเรอร์อิมเมจ Docker",
+      "h": "ba339ea2"
+    }
+  }
+}

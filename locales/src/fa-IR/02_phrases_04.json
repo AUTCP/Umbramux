@@ -1,0 +1,924 @@
+{
+  "phrases": {
+    "No probe data returned": {
+      "t": "هیچ داده پویشی بازگردانده نشد",
+      "h": "385b3dbf"
+    },
+    "No proxy kernels available": {
+      "t": "هیچ هسته پروکسی در دسترس نیست",
+      "h": "ef390247"
+    },
+    "No proxy nodes configured yet": {
+      "t": "هنوز هیچ گره پروکسی پیکربندی نشده است",
+      "h": "de6dca3f"
+    },
+    "No public SSH source IPs detected (local or non-SSH environment)": {
+      "t": "هیچ IP عمومی مبدا SSH شناسایی نشد (محیط محلی یا غیر SSH)",
+      "h": "fc86f106"
+    },
+    "No scoped tokens created yet.": {
+      "t": "هنوز هیچ توکن محدودی ایجاد نشده است.",
+      "h": "e56b8f24"
+    },
+    "No snapshots yet": {
+      "t": "هنوز اسنپ‌شاتی وجود ندارد",
+      "h": "47bb8b61"
+    },
+    "No spec snapshots yet": {
+      "t": "هنوز اسنپ‌شاتی از مشخصات وجود ندارد",
+      "h": "0a6a7a12"
+    },
+    "No structural changes detected.": {
+      "t": "هیچ تغییر ساختاری شناسایی نشد.",
+      "h": "2a08a088"
+    },
+    "No user custom locale files detected yet.": {
+      "t": "هنوز هیچ فایل زبان سفارشی کاربر شناسایی نشده است.",
+      "h": "2611b6f7"
+    },
+    "Node / Instance Name (blank = auto)": {
+      "t": "نام گره / نمونه (خالی = خودکار)",
+      "h": "68b226dd"
+    },
+    "Node Name (blank = auto)": {
+      "t": "نام گره (خالی = خودکار)",
+      "h": "9158a1bb"
+    },
+    "Node Region Tag (optional)": {
+      "t": "برچسب منطقه گره (اختیاری)",
+      "h": "376e7876"
+    },
+    "Node Role (node_role)": {
+      "t": "نقش گره (node_role)",
+      "h": "9312541f"
+    },
+    "Node Tag": {
+      "t": "برچسب گره",
+      "h": "c81c731d"
+    },
+    "Node removed": {
+      "t": "گره حذف شد",
+      "h": "380c828d"
+    },
+    "None": {
+      "t": "هیچ‌کدام",
+      "h": "304ff7fb"
+    },
+    "Not Installed": {
+      "t": "نصب نشده",
+      "h": "f2eeef0c"
+    },
+    "Note": {
+      "t": "یادداشت",
+      "h": "1440c15d"
+    },
+    "One-Click VPS Health Overview (Pass / Fail Summary)": {
+      "t": "بررسی یک‌کلیکی سلامت VPS (خلاصه قبول / رد)",
+      "h": "c6bf6a57"
+    },
+    "One-Shot Bash": {
+      "t": "اجرای تک‌مرحله‌ای bash",
+      "h": "a1e67ee0"
+    },
+    "Ookla Speedtest": {
+      "t": "تست سرعت Ookla",
+      "h": "78265024"
+    },
+    "Open 5 Quick Templates": {
+      "t": "باز کردن ۵ قالب سریع",
+      "h": "0156dd36"
+    },
+    "Open Core Studio": {
+      "t": "باز کردن استودیوی هسته",
+      "h": "b73c2b86"
+    },
+    "Open Custom Composer": {
+      "t": "باز کردن سازنده سفارشی",
+      "h": "2f0d7c92"
+    },
+    "Open Custom PassWall Builder": {
+      "t": "باز کردن سازنده سفارشی PassWall",
+      "h": "b36f312a"
+    },
+    "Open Mid-Nginx Manager": {
+      "t": "باز کردن مدیر mid-nginx",
+      "h": "4e5fd68d"
+    },
+    "Open Migration Tools": {
+      "t": "باز کردن ابزارهای مهاجرت",
+      "h": "3f74ddf6"
+    },
+    "Open More & Legacy Kernels (8)": {
+      "t": "باز کردن هسته‌های بیشتر و قدیمی (8)",
+      "h": "bf6f96b2"
+    },
+    "Open Pop-out Console Window ↗": {
+      "t": "باز کردن پنجره مستقل کنسول ↗",
+      "h": "bf0c17ff"
+    },
+    "Open Port Topology": {
+      "t": "باز کردن توپولوژی پورت",
+      "h": "31d7da11"
+    },
+    "Open Source Settings": {
+      "t": "باز کردن تنظیمات منابع",
+      "h": "e94c752f"
+    },
+    "Open TLS Manager": {
+      "t": "باز کردن مدیر TLS",
+      "h": "f7584a1f"
+    },
+    "Open Tab 06 Settings": {
+      "t": "باز کردن تنظیمات برگه 06",
+      "h": "9d611009"
+    },
+    "Open Web UI ↗": {
+      "t": "باز کردن رابط وب ↗",
+      "h": "ba882d2a"
+    },
+    "Open in Tab 03": {
+      "t": "باز کردن در برگه 03",
+      "h": "0c05ef64"
+    },
+    "Operational Exposure": {
+      "t": "آسیب‌پذیری عملیاتی",
+      "h": "94e11f3c"
+    },
+    "Option 1: Overwrite & remove conflicting Docker container/instance": {
+      "t": "گزینه ۱: بازنویسی و حذف کانتینر/نمونه متداخل Docker",
+      "h": "a58c48a5"
+    },
+    "Optional Component umbramux-features Not Installed": {
+      "t": "مؤلفه اختیاری umbramux-features نصب نشده است",
+      "h": "a42031aa"
+    },
+    "Optional core/v1 JSON Payload (for config check / diff / apply)": {
+      "t": "داده JSON اختیاری core/v1 (برای بررسی / مقایسه / اعمال پیکربندی)",
+      "h": "59c279af"
+    },
+    "Optional remote node_id": {
+      "t": "شناسه اختیاری گره راه‌دور (node_id)",
+      "h": "d7765559"
+    },
+    "Optional: Apply Camouflage Site Template to /srv/webroot": {
+      "t": "اختیاری: اعمال قالب سایت استتار در /srv/webroot",
+      "h": "fb8a72ec"
+    },
+    "Or deploy a proxy in Tab 02 to auto-wire": {
+      "t": "یا یک پروکسی در برگه 02 مستقر کنید تا خودکار متصل شود",
+      "h": "c007c1dc"
+    },
+    "Ordered route rule added": {
+      "t": "قانون مسیریابی ترتیب‌دار افزوده شد",
+      "h": "e37bb83d"
+    },
+    "Outer Port Manager v3 (Host Go)": {
+      "t": "مدیر پورت بیرونی v3 (میزبان Go)",
+      "h": "3c521398"
+    },
+    "Over-Quota Policy": {
+      "t": "سیاست عبور از سهمیه",
+      "h": "9ea4995c"
+    },
+    "Overview": {
+      "t": "نمای کلی",
+      "h": "6a494fba"
+    },
+    "Overview (One-Click Check)": {
+      "t": "نمای کلی (بررسی یک‌کلیکی)",
+      "h": "42db0252"
+    },
+    "Overview diagnostic complete": {
+      "t": "عیب‌یابی نمای کلی کامل شد",
+      "h": "8a95bfa0"
+    },
+    "Owner": {
+      "t": "مالک",
+      "h": "9b22be74"
+    },
+    "Package Status": {
+      "t": "وضعیت بسته",
+      "h": "bc05ff83"
+    },
+    "Padding Profile": {
+      "t": "پروفایل padding",
+      "h": "ece36dbf"
+    },
+    "Panel": {
+      "t": "پنل",
+      "h": "a17337e5"
+    },
+    "Panel & Cert Center": {
+      "t": "پنل و مرکز گواهی",
+      "h": "b53a02fc"
+    },
+    "Panel Entry Path (panel_path)": {
+      "t": "مسیر ورودی پنل (panel_path)",
+      "h": "a7babe3b"
+    },
+    "Panel Exposure Mode, Edition & Locale": {
+      "t": "حالت نمایش پنل، نسخه و زبان",
+      "h": "d690d42f"
+    },
+    "Panel HTTPS Domain (required for 443 sync or ACME)": {
+      "t": "دامنه HTTPS پنل (الزامی برای همگام‌سازی 443 یا ACME)",
+      "h": "18e00622"
+    },
+    "Panel Mode": {
+      "t": "حالت پنل",
+      "h": "ace1cc78"
+    },
+    "Panel TLS Certificate Tier": {
+      "t": "سطح گواهی TLS پنل",
+      "h": "4cf00e95"
+    },
+    "Panel bound strictly to 127.0.0.1 (access via SSH tunnel or encrypted proxy)": {
+      "t": "پنل منحصراً به 127.0.0.1 متصل است (دسترسی از طریق تونل SSH یا پروکسی رمزنگاری‌شده)",
+      "h": "2c2ca04f"
+    },
+    "Panel bound strictly to loopback address": {
+      "t": "پنل منحصراً به آدرس loopback متصل است",
+      "h": "5af4b03f"
+    },
+    "Panel hardening applied; restart umbramux-portd / umbramux-core to apply new listener": {
+      "t": "امن‌سازی پنل اعمال شد؛ برای اعمال شنونده جدید، umbramux-portd / umbramux-core را مجدداً راه‌اندازی کنید",
+      "h": "9ef0230e"
+    },
+    "Panel running in port_443_sync mode (loopback listener behind port 443 HTTPS)": {
+      "t": "پنل در حالت port_443_sync اجرا می‌شود (شنونده loopback پشت پورت 443 HTTPS)",
+      "h": "c500c10c"
+    },
+    "Parse & Import Nodes": {
+      "t": "تجزیه و ورود گره‌ها",
+      "h": "ca0a9962"
+    },
+    "Pass": {
+      "t": "قبول",
+      "h": "e25b9d38"
+    },
+    "PassWall-Style Primary Proxy Builder": {
+      "t": "سازنده اصلی پروکسی به سبک PassWall",
+      "h": "d1f096a1"
+    },
+    "PassWall-style primary proxy builder + 5 single-protocol quick templates": {
+      "t": "سازنده اصلی پروکسی به سبک PassWall + ۵ قالب سریع تک‌پروتکل",
+      "h": "2ddf2bd0"
+    },
+    "Password updated; other sessions signed out": {
+      "t": "گذرواژه به‌روزرسانی شد؛ سایر نشست‌ها خارج شدند",
+      "h": "035b8a91"
+    },
+    "Paste Full docker-compose.yml": {
+      "t": "جای‌گذاری کامل docker-compose.yml",
+      "h": "0742a7d2"
+    },
+    "Paste Source JSON": {
+      "t": "جای‌گذاری JSON مبدأ",
+      "h": "f768a8e5"
+    },
+    "Paste Third-Party docker-compose.yml": {
+      "t": "جای‌گذاری docker-compose.yml شخص ثالث",
+      "h": "aa811441"
+    },
+    "Paste a docker-compose.yml first": {
+      "t": "ابتدا محتوای docker-compose.yml را جای‌گذاری کنید",
+      "h": "e3c5b876"
+    },
+    "Paste and scan a Compose YAML first": {
+      "t": "ابتدا یک Compose YAML جای‌گذاری و اسکن کنید",
+      "h": "8b6cb4d2"
+    },
+    "Path": {
+      "t": "مسیر",
+      "h": "eb66e456"
+    },
+    "Peer (Sibling Node)": {
+      "t": "همتا (گره هم‌سطح)",
+      "h": "75780fca"
+    },
+    "Peer AllowedIPs (Full or Split Tunnel)": {
+      "t": "محدوده IPهای مجاز همتا (تونل کامل یا تفکیک‌شده)",
+      "h": "cf2d44c4"
+    },
+    "Peer Caller ID (for reverse policy)": {
+      "t": "شناسه تماس‌گیرنده همتا (برای سیاست معکوس)",
+      "h": "c8d23b27"
+    },
+    "Peer DNS Servers": {
+      "t": "سرورهای DNS همتا",
+      "h": "c98f1eaa"
+    },
+    "Peer policy updated": {
+      "t": "سیاست همتا به‌روزرسانی شد",
+      "h": "55494066"
+    },
+    "Penalty": {
+      "t": "جریمه",
+      "h": "63768e36"
+    },
+    "Per-Module Custom Image / Download URLs (CustomCoreURLs)": {
+      "t": "نشانی ایمیج یا دانلود سفارشی به تفکیک ماژول (CustomCoreURLs)",
+      "h": "2a8fae59"
+    },
+    "Performance, QUIC & Sniffing": {
+      "t": "کارایی، QUIC و شنود بسته‌ها",
+      "h": "f6f848bb"
+    },
+    "Permission Scope": {
+      "t": "محدوده مجوز",
+      "h": "eb8bfc62"
+    },
+    "Persistent Keepalive (seconds)": {
+      "t": "ارسال مداوم پیام زنده‌نگه‌داشتن (ثانیه)",
+      "h": "6cb9d092"
+    },
+    "Pick Internal Container": {
+      "t": "انتخاب کانتینر داخلی",
+      "h": "8dab66e6"
+    },
+    "Pick umbramux-net Container": {
+      "t": "انتخاب کانتینر umbramux-net",
+      "h": "b71bb558"
+    },
+    "Ping": {
+      "t": "پینگ",
+      "h": "7fb7f0a9"
+    },
+    "Pinned Image Tag": {
+      "t": "تگ ایمیج تثبیت‌شده",
+      "h": "18ae8a96"
+    },
+    "Pinned Tag": {
+      "t": "تگ تثبیت‌شده",
+      "h": "12d2851b"
+    },
+    "Plaintext HTTP Admin Panel Exposure": {
+      "t": "آسیب‌پذیری پنل مدیریت HTTP بدون رمزنگاری",
+      "h": "9d6129ce"
+    },
+    "Please enter administrator password": {
+      "t": "لطفاً رمز عبور مدیر را وارد کنید",
+      "h": "4d4cfac1"
+    },
+    "Please enter server name, remote URL, and API token.": {
+      "t": "لطفاً نام سرور، URL راه‌دور و توکن API را وارد کنید.",
+      "h": "a6b642d6"
+    },
+    "Please sign in from the main Umbramux panel first, then click Refresh.": {
+      "t": "لطفاً ابتدا از پنل اصلی Umbramux وارد شوید، سپس روی بازنشانی کلیک کنید.",
+      "h": "30096de2"
+    },
+    "Policy": {
+      "t": "سیاست",
+      "h": "bc1c379f"
+    },
+    "Poll Usage Now": {
+      "t": "بررسی مصرف اکنون",
+      "h": "f4de636f"
+    },
+    "Pop-up blocked by browser; keeping inline Control Console open.": {
+      "t": "پنجره بازشو توسط مرورگر مسدود شد؛ کنسول کنترل درون‌خطی باز می‌ماند.",
+      "h": "287b504e"
+    },
+    "Port": {
+      "t": "پورت",
+      "h": "e2c53cc6"
+    },
+    "Port 443 & SNI Camouflage Quality": {
+      "t": "کیفیت استتار پورت 443 و SNI",
+      "h": "b6dd3852"
+    },
+    "Port 443 Sync (panel.sock)": {
+      "t": "همگام‌سازی پورت 443 (panel.sock)",
+      "h": "161d016d"
+    },
+    "Port Mode": {
+      "t": "حالت پورت",
+      "h": "12bb08d9"
+    },
+    "Port Sync": {
+      "t": "همگام‌سازی پورت",
+      "h": "c3231249"
+    },
+    "Port policy deleted": {
+      "t": "سیاست پورت حذف شد",
+      "h": "f4149469"
+    },
+    "Port-hopping rule added": {
+      "t": "قانون پرش پورت افزوده شد",
+      "h": "6e542f84"
+    },
+    "Port/SNI/hopping conflict exists; enable Port rule overwrite or change port/SNI": {
+      "t": "تداخل پورت/SNI/پرش وجود دارد؛ بازنویسی قانون پورت را فعال کنید یا پورت/SNI را تغییر دهید",
+      "h": "3a1a0bfe"
+    },
+    "Ports": {
+      "t": "پورت‌ها",
+      "h": "b17e90ef"
+    },
+    "Pre-Pull": {
+      "t": "پیش‌دریافت",
+      "h": "2be5a5a2"
+    },
+    "Pre-flight audit for any third-party docker-compose.yml (checks privileged mode, docker.sock, /opt/umbramux & host mounts, host networking, capabilities, and 80/443 port conflicts).": {
+      "t": "ممیزی پیش از استقرار برای هر docker-compose.yml شخص ثالث (بررسی حالت privileged، docker.sock، اتصال‌های /opt/umbramux و میزبان، شبکه میزبان، قابلیت‌ها و تداخل پورت‌های 80/443).",
+      "h": "9b974f2b"
+    },
+    "Pre-login display settings": {
+      "t": "تنظیمات نمایش پیش از ورود",
+      "h": "aa95e9f5"
+    },
+    "Prefer a dedicated full-screen interactive terminal (live PTY, no accidental close)?": {
+      "t": "ترمینال تعاملی تمام‌صفحه اختصاصی را ترجیح می‌دهید (PTY زنده بدون بسته شدن تصادفی)؟",
+      "h": "ff0f64cb"
+    },
+    "Preset": {
+      "t": "پیش‌فرض",
+      "h": "c91eb13e"
+    },
+    "Preset Mode (6)": {
+      "t": "حالت پیش‌تنظیم (6)",
+      "h": "beb4e0d4"
+    },
+    "Preset community sources are disabled by default. Accepting the disclaimer is required before enabling any external catalog.": {
+      "t": "منابع پیش‌فرض جامعه به‌طور پیش‌فرض غیرفعال هستند. پیش از فعال‌سازی هر فهرست خارجی، پذیرش سلب مسئولیت الزامی است.",
+      "h": "483cc9ff"
+    },
+    "Preview": {
+      "t": "پیش‌نمایش",
+      "h": "fdda4cf7"
+    },
+    "Preview Config": {
+      "t": "پیش‌نمایش پیکربندی",
+      "h": "3c675a57"
+    },
+    "Preview Diff": {
+      "t": "پیش‌نمایش تفاوت‌ها (Diff)",
+      "h": "dd40c9ea"
+    },
+    "Preview Proxy & Compose": {
+      "t": "پیش‌نمایش پروکسی و Compose",
+      "h": "314fa821"
+    },
+    "Preview Share URI:": {
+      "t": "پیش‌نمایش URI اشتراک‌گذاری:",
+      "h": "701c4568"
+    },
+    "Preview mid-nginx.conf": {
+      "t": "پیش‌نمایش mid-nginx.conf",
+      "h": "94d3ba8c"
+    },
+    "Previous command is still running...": {
+      "t": "دستور قبلی هنوز در حال اجرا است...",
+      "h": "5f5a0850"
+    },
+    "Primary Domain (e.g. example.com)": {
+      "t": "دامنه اصلی (مثلاً example.com)",
+      "h": "b1b5d6cf"
+    },
+    "Primary Domain or Public IP (e.g. example.com or 203.0.113.10)": {
+      "t": "دامنه اصلی یا IP عمومی (مثال: example.com یا 203.0.113.10)",
+      "h": "58570bd4"
+    },
+    "Primary Internal Port": {
+      "t": "پورت داخلی اصلی",
+      "h": "ed867959"
+    },
+    "Primary Kernels": {
+      "t": "هسته‌های اصلی",
+      "h": "5f18ced3"
+    },
+    "Primary Kernels (5 Modern Standard Cores)": {
+      "t": "هسته‌های اصلی (5 هسته استاندارد مدرن)",
+      "h": "6de8c00d"
+    },
+    "Primary Kernels (5)": {
+      "t": "هسته‌های اصلی (5)",
+      "h": "0d88b181"
+    },
+    "Priority (lower matches first)": {
+      "t": "اولویت (عدد کمتر زودتر منطبق می‌شود)",
+      "h": "8b5e310c"
+    },
+    "Private Key PEM (privkey.pem)": {
+      "t": "کلید خصوصی PEM (privkey.pem)",
+      "h": "494d6a7a"
+    },
+    "Probe Resistance Secret Host": {
+      "t": "میزبان مخفی مقاوم در برابر کاوش",
+      "h": "037fda64"
+    },
+    "Probe SNI": {
+      "t": "بررسی SNI",
+      "h": "25d32ac9"
+    },
+    "Project Name": {
+      "t": "نام پروژه",
+      "h": "8beae901"
+    },
+    "Promote to SNI Mux": {
+      "t": "ارتقا به SNI Mux",
+      "h": "f2618ffe"
+    },
+    "Proto": {
+      "t": "پروتکل",
+      "h": "45ba8e51"
+    },
+    "Protocol": {
+      "t": "پروتکل",
+      "h": "4a57ebd5"
+    },
+    "Protocol / Security": {
+      "t": "پروتکل / امنیت",
+      "h": "bbd8e936"
+    },
+    "Protocol Camouflage": {
+      "t": "استتار پروتکل",
+      "h": "221adc43"
+    },
+    "Protocol Parameters (Secrets Auto-Generated If Blank)": {
+      "t": "پارامترهای پروتکل (در صورت خالی بودن کلیدها خودکار تولید می‌شوند)",
+      "h": "2de25e97"
+    },
+    "Provider": {
+      "t": "ارائه‌دهنده",
+      "h": "35a888dc"
+    },
+    "Proxy & Identity Quotas": {
+      "t": "پروکسی و سهمیه‌های هویت",
+      "h": "af6a183e"
+    },
+    "Proxy Configurator": {
+      "t": "پیکربندی‌کننده پروکسی",
+      "h": "db980fb4"
+    },
+    "Proxy Configurator (Core Studio & Templates)": {
+      "t": "پیکربندی‌کننده پروکسی (استودیوی هسته و قالب‌ها)",
+      "h": "2201668d"
+    },
+    "Proxy Edition & Cache": {
+      "t": "نسخه پروکسی و حافظه پنهان",
+      "h": "8b5e2c79"
+    },
+    "Proxy Full": {
+      "t": "پروکسی کامل",
+      "h": "593a7a48"
+    },
+    "Proxy Full (Adds Standalone TUIC, SS-Rust, Mihomo, OpenVPN & Legacy)": {
+      "t": "پروکسی کامل (افزودن TUIC مستقل، SS-Rust، Mihomo، OpenVPN و هسته‌های قدیمی)",
+      "h": "68d88236"
+    },
+    "Proxy Full (Includes Standalone & Legacy)": {
+      "t": "پروکسی کامل (شامل هسته‌های مستقل و قدیمی)",
+      "h": "3bfffae4"
+    },
+    "Proxy Full Active (Switch to Std)": {
+      "t": "پروکسی کامل فعال است (تغییر به استاندارد)",
+      "h": "bed281bd"
+    },
+    "Proxy Full Edition": {
+      "t": "نسخه پروکسی کامل",
+      "h": "50d83d9a"
+    },
+    "Proxy Full Edition Active": {
+      "t": "نسخه پروکسی کامل فعال است",
+      "h": "f5f8d8a8"
+    },
+    "Proxy Full Edition unlocked": {
+      "t": "نسخه پروکسی کامل باز شد",
+      "h": "6090533b"
+    },
+    "Proxy Full Kernels Pack (Locked in Proxy Standard)": {
+      "t": "بسته هسته‌های پروکسی کامل (در پروکسی استاندارد قفل است)",
+      "h": "97c6d2a4"
+    },
+    "Proxy Full Unlocked": {
+      "t": "پروکسی کامل باز شد",
+      "h": "245c05c5"
+    },
+    "Proxy Kernel Catalog (5 Standard Primary Cores & Independent Proxy Full Pack)": {
+      "t": "کاتالوگ هسته‌های پروکسی (5 هسته اصلی استاندارد و بسته مستقل پروکسی کامل)",
+      "h": "cbe7caa6"
+    },
+    "Proxy Kernel Catalog (Primary Kernels Use PassWall Builder; Secondary/Legacy Keep Manual Slots)": {
+      "t": "فهرست هسته‌های پروکسی (هسته‌های اصلی از سازنده PassWall و هسته‌های فرعی/قدیمی از جایگاه دستی استفاده می‌کنند)",
+      "h": "ce17755a"
+    },
+    "Proxy Kernels Edition (Tab 02)": {
+      "t": "نسخه هسته‌های پروکسی (زبانه 02)",
+      "h": "782c78e7"
+    },
+    "Proxy Manager": {
+      "t": "مدیریت پروکسی",
+      "h": "665cd290"
+    },
+    "Proxy Password (blank = auto)": {
+      "t": "رمز عبور پروکسی (خالی = خودکار)",
+      "h": "4113e683"
+    },
+    "Proxy Standard": {
+      "t": "پروکسی استاندارد",
+      "h": "f2cce924"
+    },
+    "Proxy Standard (5 Modern Primary Cores Only)": {
+      "t": "پروکسی استاندارد (فقط 5 هسته اصلی مدرن)",
+      "h": "c740b761"
+    },
+    "Proxy Standard (5 Modern Primary)": {
+      "t": "پروکسی استاندارد (5 هسته اصلی مدرن)",
+      "h": "25edfcff"
+    },
+    "Proxy Standard (5 Primary)": {
+      "t": "پروکسی استاندارد (5 هسته اصلی)",
+      "h": "bec9f204"
+    },
+    "Proxy TLS & Built-in Camouflage": {
+      "t": "TLS پروکسی و استتار داخلی",
+      "h": "77546d0c"
+    },
+    "Proxy TLS & Camouflage": {
+      "t": "TLS پروکسی و استتار",
+      "h": "ebb33e50"
+    },
+    "Proxy TLS Certificates (Shared certs/ Store)": {
+      "t": "گواهینامه‌های TLS پروکسی (مخزن مشترک certs/)",
+      "h": "e703b8d3"
+    },
+    "Proxy TLS module loading...": {
+      "t": "در حال بارگذاری ماژول TLS پروکسی...",
+      "h": "04faa4f4"
+    },
+    "Proxy Username (blank = auto)": {
+      "t": "نام کاربری پروکسی (خالی = خودکار)",
+      "h": "eaa56410"
+    },
+    "Prune Result": {
+      "t": "نتیجه پاک‌سازی",
+      "h": "796dda94"
+    },
+    "Prune Unused": {
+      "t": "پاک‌سازی موارد بلااستفاده",
+      "h": "bbb8a52b"
+    },
+    "Prune all unused dangling Docker images?": {
+      "t": "همه ایمیج‌های معلق و استفاده‌نشده Docker پاک‌سازی شوند؟",
+      "h": "c5ab0d65"
+    },
+    "Prune complete": {
+      "t": "پاک‌سازی کامل شد",
+      "h": "58880e52"
+    },
+    "Public ASN unavailable (offline mode or lookup timed out; unscored)": {
+      "t": "ASN عمومی در دسترس نیست (حالت آفلاین یا اتمام زمان جست‌وجو؛ بدون امتیاز)",
+      "h": "e6203331"
+    },
+    "Public IP & Live Throughput": {
+      "t": "IP عمومی و گذردهی زنده",
+      "h": "10830bdf"
+    },
+    "Pull Image": {
+      "t": "دریافت ایمیج",
+      "h": "26cc8f6f"
+    },
+    "Pull Now": {
+      "t": "دریافت اکنون",
+      "h": "f03cd07a"
+    },
+    "Pulling image...": {
+      "t": "در حال دریافت ایمیج...",
+      "h": "52c32bc7"
+    },
+    "QR / URI": {
+      "t": "QR Code / URI",
+      "h": "575dc451"
+    },
+    "QUIC Max Idle Timeout": {
+      "t": "حداکثر زمان بیکاری QUIC",
+      "h": "d47062a6"
+    },
+    "Quick Actions & 3-Block Status": {
+      "t": "اقدامات سریع و وضعیت ۳ بخش",
+      "h": "8b48004a"
+    },
+    "Quick English (en-US)": {
+      "t": "انگلیسی سریع (en-US)",
+      "h": "c85e40cd"
+    },
+    "Quick English Channel": {
+      "t": "کانال انگلیسی سریع",
+      "h": "6e42ff07"
+    },
+    "Quick Lock to Standard:": {
+      "t": "قفل سریع روی استاندارد:",
+      "h": "f34279ed"
+    },
+    "Quick Pick Instance for Fallback": {
+      "t": "انتخاب سریع نمونه برای مسیر جایگزین",
+      "h": "61b80ff7"
+    },
+    "Quick Proxy Templates (5 Single-Protocol)": {
+      "t": "قالب‌های سریع پروکسی (۵ تک‌پروتکل)",
+      "h": "41c325cc"
+    },
+    "Quick Single-Protocol Templates (5)": {
+      "t": "قالب‌های سریع تک‌پروتکلی (5)",
+      "h": "aea7de16"
+    },
+    "Quick Templates (5)": {
+      "t": "قالب‌های سریع (5)",
+      "h": "7e4f746d"
+    },
+    "Quota Alert": {
+      "t": "هشدار سهمیه",
+      "h": "ec074855"
+    },
+    "REALITY Camouflage SNI": {
+      "t": "SNI استتار REALITY",
+      "h": "645dfa1d"
+    },
+    "REALITY Handshake Target (host:port)": {
+      "t": "مقصد دست‌دادن REALITY (میزبان:پورت)",
+      "h": "2f3470a9"
+    },
+    "REALITY L4 Raw Passthrough (No X.509 Cert Required)": {
+      "t": "عبور خام L4 برای REALITY (بدون نیاز به گواهی X.509)",
+      "h": "3a67895a"
+    },
+    "REALITY Parameters (No X.509 Cert Required)": {
+      "t": "پارامترهای REALITY (بدون نیاز به گواهی X.509)",
+      "h": "d8641f5a"
+    },
+    "REALITY SNI Target Inspector (TLS 1.3 + H2)": {
+      "t": "بازرس هدف SNI برای REALITY (TLS 1.3 + H2)",
+      "h": "725e1d66"
+    },
+    "REALITY Short IDs (hex, comma-separated)": {
+      "t": "شناسه‌های کوتاه REALITY (هگز، جداشده با کاما)",
+      "h": "a7af0464"
+    },
+    "REALITY SpiderX Path": {
+      "t": "مسیر SpiderX در REALITY",
+      "h": "dfa4e3e3"
+    },
+    "RPRX 6-Dimension Exposure Breakdown (Lower Is Safer)": {
+      "t": "تفکیک ۶‌بعدی افشا در RPRX (عدد کمتر امن‌تر است)",
+      "h": "179abeb5"
+    },
+    "RPRX Exposure Score (Offline Baseline)": {
+      "t": "امتیاز افشای RPRX (مبنای آفلاین)",
+      "h": "0e939201"
+    },
+    "RPRX Security & BBR": {
+      "t": "امنیت RPRX و BBR",
+      "h": "61ad72cd"
+    },
+    "Random High Port (HTTPS enforced)": {
+      "t": "پورت تصادفی بالا (HTTPS اجباری)",
+      "h": "36b20cd3"
+    },
+    "Raw URIs": {
+      "t": "URIهای خام",
+      "h": "e1a8bc98"
+    },
+    "Reachable Probes": {
+      "t": "پویشگرهای در دسترس",
+      "h": "8603f5ab"
+    },
+    "Read Error": {
+      "t": "خطای خواندن",
+      "h": "a23593af"
+    },
+    "Real-time container stdout/stderr stream (closes automatically when modal closes)": {
+      "t": "جریان زنده stdout/stderr کانتینر (با بستن پنجره خودکار بسته می‌شود)",
+      "h": "3b154903"
+    },
+    "Rebind 2FA": {
+      "t": "اتصال مجدد 2FA",
+      "h": "df8e2938"
+    },
+    "Rebinding 2FA requires your current 6-digit code or a recovery code": {
+      "t": "اتصال مجدد 2FA نیاز به کد 6 رقمی فعلی یا کد بازیابی دارد",
+      "h": "8395588f"
+    },
+    "Recommendations": {
+      "t": "پیشنهادها",
+      "h": "7e9ff507"
+    },
+    "Reconnect": {
+      "t": "اتصال مجدد",
+      "h": "cf289b06"
+    },
+    "Reconnect Stream": {
+      "t": "اتصال مجدد جریان",
+      "h": "70d1e12a"
+    },
+    "Redacted AI Bundle": {
+      "t": "بسته سانسورشده هوش مصنوعی",
+      "h": "5d809c57"
+    },
+    "Redacted AI Diagnostic Bundle": {
+      "t": "بسته عیب‌یابی سانسورشده هوش مصنوعی",
+      "h": "8d650b2c"
+    },
+    "Redaction Mode": {
+      "t": "حالت سانسور اطلاعات",
+      "h": "9264c5f1"
+    },
+    "Reference docker-compose.yml": {
+      "t": "مرجع docker-compose.yml",
+      "h": "4871de1b"
+    },
+    "Refresh": {
+      "t": "تازه‌سازی",
+      "h": "0815aad4"
+    },
+    "Refresh Catalog": {
+      "t": "تازه‌سازی فهرست",
+      "h": "7760ff83"
+    },
+    "Refresh Graph": {
+      "t": "بازخوانی نمودار",
+      "h": "53f5c950"
+    },
+    "Refresh Tier": {
+      "t": "بازخوانی سطح",
+      "h": "dae33cc0"
+    },
+    "Regenerate 8 Recovery Codes": {
+      "t": "تولید مجدد ۸ کد بازیابی",
+      "h": "1162947c"
+    },
+    "Regenerate Codes": {
+      "t": "تولید مجدد کدها",
+      "h": "5ae3f27d"
+    },
+    "Regenerated 8 recovery codes": {
+      "t": "۸ کد بازیابی دوباره تولید شدند",
+      "h": "87a1645a"
+    },
+    "Region Note (optional)": {
+      "t": "یادداشت منطقه (اختیاری)",
+      "h": "d3e29822"
+    },
+    "Regional Latency Chart (sorted fastest to slowest):": {
+      "t": "نمودار تأخیر منطقه‌ای (مرتب‌شده از سریع‌ترین به کندترین):",
+      "h": "0c639d6e"
+    },
+    "Reject Unknown SNI Handshakes": {
+      "t": "رد دست‌دادن‌های با SNI ناشناس",
+      "h": "46db0cea"
+    },
+    "Relative File Path": {
+      "t": "مسیر نسبی فایل",
+      "h": "a65c9c4c"
+    },
+    "Reload": {
+      "t": "بارگذاری مجدد",
+      "h": "1a43a2ac"
+    },
+    "Reload Custom Locale": {
+      "t": "بارگذاری مجدد زبان سفارشی",
+      "h": "9833ffcf"
+    },
+    "Reload container immediately after saving": {
+      "t": "بارگذاری مجدد کانتینر بلافاصله پس از ذخیره",
+      "h": "5fcd95fb"
+    },
+    "Remote API URL": {
+      "t": "نشانی API راه دور",
+      "h": "48802eaa"
+    },
+    "Remote Panel URL (include port, omit /p-xxx)": {
+      "t": "نشانی پنل راه دور (با پورت، بدون /p-xxx)",
+      "h": "6c5d3ad7"
+    },
+    "Remote Panel URL (omit /p-xxx)": {
+      "t": "URL پنل راه‌دور (/p-xxx را حذف کنید)",
+      "h": "6905fe58"
+    },
+    "Remote Root API Key (blank keeps existing on edit)": {
+      "t": "کلید Root API راه دور (در ویرایش، خالی گذاشتن مقدار فعلی را حفظ می‌کند)",
+      "h": "63cda2eb"
+    },
+    "Remove": {
+      "t": "حذف",
+      "h": "21a5901d"
+    },
+    "Remove Wallpaper": {
+      "t": "حذف تصویر زمینه",
+      "h": "de626eef"
+    },
+    "Remove this certificate record from the cert store?": {
+      "t": "این رکورد گواهینامه از مخزن گواهینامه‌ها حذف شود؟",
+      "h": "00711700"
+    },
+    "Removed": {
+      "t": "حذف شد",
+      "h": "70a26e7b"
+    },
+    "Repo ↗": {
+      "t": "مخزن ↗",
+      "h": "f15703a4"
+    }
+  }
+}

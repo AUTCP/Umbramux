@@ -1,0 +1,848 @@
+{
+  "prefixes": [
+    [
+      "Port Topology (",
+      "Topologi Port ("
+    ],
+    [
+      "TLS Cert Manager (",
+      "Pengurus Sijil TLS ("
+    ],
+    [
+      "Mid-Nginx Sites (",
+      "Tapak Mid-Nginx ("
+    ],
+    [
+      "NAT Hopping (",
+      "Lompatan NAT ("
+    ],
+    [
+      "Active Probes (",
+      "Kuar Aktif ("
+    ],
+    [
+      "Expert (",
+      "Pakar ("
+    ],
+    [
+      "Identities & Quota (",
+      "Identiti & Kuota ("
+    ],
+    [
+      "03 Web & Runtime (",
+      "03 Web & Runtime ("
+    ],
+    [
+      "03 App & Runtime (",
+      "03 Aplikasi & Runtime ("
+    ],
+    [
+      "05 Docker & Sandbox (",
+      "05 Docker & Sandbox ("
+    ],
+    [
+      "Deployed Proxy Kernels (",
+      "Kernel Proksi Dilancarkan ("
+    ],
+    [
+      "Exported Nodes & Multi-Client Subscriptions (",
+      "Nod Dieksport & Langganan Berbilang Klien ("
+    ],
+    [
+      "Deployed App & Web Stacks (",
+      "Aplikasi & Web Stack Dilancarkan ("
+    ],
+    [
+      "Standalone Web & Runtime Containers (",
+      "Kontena Web & Runtime Kendiri ("
+    ],
+    [
+      "Built-In Minimal Official Templates (",
+      "Templat Rasmi Minimal Terbina Dalam ("
+    ],
+    [
+      "Deployed Template Apps (",
+      "Aplikasi Templat Dilancarkan ("
+    ],
+    [
+      "Deployed Third-Party Apps (",
+      "Aplikasi Pihak Ketiga Dilancarkan ("
+    ],
+    [
+      "External Community Store Catalog (",
+      "Katalog Gedung Komuniti Luaran ("
+    ],
+    [
+      "Auto-Detected Environment Variables (",
+      "Pemboleh Ubah Persekitaran Dikesan Automatik ("
+    ],
+    [
+      "Active Third-Party Download Sources (",
+      "Sumber Muat Turun Pihak Ketiga Aktif ("
+    ],
+    [
+      "Single-Module Standalone Catalog (",
+      "Katalog Kendiri Modul Tunggal ("
+    ],
+    [
+      "Standard Baseline (",
+      "Garis Dasar Standard ("
+    ],
+    [
+      "Full Extensions (",
+      "Sambungan Full ("
+    ],
+    [
+      "Pull Selected (",
+      "Tarik Dipilih ("
+    ],
+    [
+      "All Host Docker Containers (",
+      "Semua Kontena Docker Hos ("
+    ],
+    [
+      "Local Docker Images (",
+      "Imej Docker Setempat ("
+    ],
+    [
+      "External Imports, App Store & Blank Linux Sandboxes (",
+      "Import Luaran, Gedung Aplikasi & Linux Sandbox Kosong ("
+    ],
+    [
+      "External Imports & Blank Linux Sandboxes (",
+      "Import Luaran & Linux Sandbox Kosong ("
+    ],
+    [
+      "All (",
+      "Semua ("
+    ],
+    [
+      "Clear (",
+      "Kosongkan ("
+    ],
+    [
+      "Loading (",
+      "Memuatkan ("
+    ],
+    [
+      "Syntax Check: ",
+      "Semakan Sintaks: "
+    ],
+    [
+      "Deploy Template: ",
+      "Lancar Templat: "
+    ],
+    [
+      "Template Deployed: ",
+      "Templat Dilancarkan: "
+    ],
+    [
+      "Deploy Third-Party App: ",
+      "Lancar Aplikasi Pihak Ketiga: "
+    ],
+    [
+      "Third-Party App Deployed: ",
+      "Aplikasi Pihak Ketiga Dilancarkan: "
+    ],
+    [
+      "Stack Preview: ",
+      "Pratonton Stack: "
+    ],
+    [
+      "Stack Built: ",
+      "Stack Dibina: "
+    ],
+    [
+      "Build Complete: ",
+      "Binaan Selesai: "
+    ],
+    [
+      "Create Instance: ",
+      "Cipta Instans: "
+    ],
+    [
+      "Runtime Build Result: ",
+      "Keputusan Binaan Runtime: "
+    ],
+    [
+      "Node Export: ",
+      "Eksport Nod: "
+    ],
+    [
+      "Unable to reach target server (",
+      "Tidak dapat mencapai pelayan sasaran ("
+    ],
+    [
+      "Quick Add Hop Range to ",
+      "Tambah Pantas Julat Lompatan ke "
+    ],
+    [
+      "Deployed template: ",
+      "Templat dilancarkan: "
+    ],
+    [
+      "Deployed third-party app: ",
+      "Aplikasi pihak ketiga dilancarkan: "
+    ],
+    [
+      "Template deploy failed: ",
+      "Pelancaran templat gagal: "
+    ],
+    [
+      "Third-party deploy failed: ",
+      "Pelancaran aplikasi pihak ketiga gagal: "
+    ],
+    [
+      "Scan failed: ",
+      "Imbasan gagal: "
+    ],
+    [
+      "Build failed: ",
+      "Binaan gagal: "
+    ],
+    [
+      "Deploy failed: ",
+      "Pelancaran gagal: "
+    ],
+    [
+      "Delete failed: ",
+      "Pemadaman gagal: "
+    ],
+    [
+      "Save failed: ",
+      "Simpanan gagal: "
+    ],
+    [
+      "Create failed: ",
+      "Penciptaan gagal: "
+    ],
+    [
+      "Restart failed: ",
+      "Mula semula gagal: "
+    ],
+    [
+      "Pull failed: ",
+      "Tarikan gagal: "
+    ],
+    [
+      "Supplement pull failed: ",
+      "Tarikan tambahan gagal: "
+    ],
+    [
+      "Remote fetch failed: ",
+      "Pengambilan jauh gagal: "
+    ],
+    [
+      "Fetch & scan failed: ",
+      "Pengambilan & imbasan gagal: "
+    ],
+    [
+      "Catalog sync failed: ",
+      "Penyegerakan katalog gagal: "
+    ],
+    [
+      "Update source failed: ",
+      "Kemas kini sumber gagal: "
+    ],
+    [
+      "Removed instance: ",
+      "Instans dibuang: "
+    ],
+    [
+      "Removed web stack: ",
+      "Web stack dibuang: "
+    ],
+    [
+      "Removed store source: ",
+      "Sumber gedung dibuang: "
+    ],
+    [
+      "Added custom store source: ",
+      "Sumber gedung tersuai ditambah: "
+    ],
+    [
+      "Switched active server to: ",
+      "Pelayan aktif ditukar ke: "
+    ],
+    [
+      "Applied stack preset: ",
+      "Pratetap stack digunakan: "
+    ],
+    [
+      "Created and started instance: ",
+      "Instans dicipta dan dimulakan: "
+    ],
+    [
+      "Created instance: ",
+      "Instans dicipta: "
+    ],
+    [
+      "Image pulled: ",
+      "Imej ditarik: "
+    ],
+    [
+      "Image removed: ",
+      "Imej dibuang: "
+    ],
+    [
+      "Services (",
+      "Perkhidmatan ("
+    ],
+    [
+      "Images (",
+      "Imej ("
+    ],
+    [
+      "Detected ENV Vars (",
+      "Pemboleh Ubah ENV Dikesan ("
+    ],
+    [
+      "Enabled source: ",
+      "Sumber didayakan: "
+    ],
+    [
+      "Disabled source: ",
+      "Sumber dinyahdayakan: "
+    ],
+    [
+      "Show Advanced Settings (",
+      "Tunjukkan Tetapan Lanjutan ("
+    ],
+    [
+      "Select Proxy Kernel (",
+      "Pilih Kernel Proksi ("
+    ],
+    [
+      "Select Protocol & Endpoint (",
+      "Pilih Protokol & Titik Akhir ("
+    ],
+    [
+      "Proxy Full & Legacy (",
+      "Proksi Penuh & Legasi ("
+    ],
+    [
+      "Proxy Cache ",
+      "Cache Proksi "
+    ],
+    [
+      "App Cache ",
+      "Cache Apl "
+    ],
+    [
+      "App Standard (",
+      "Apl Standard ("
+    ],
+    [
+      "App Full Extensions (",
+      "Sambungan Penuh Apl ("
+    ],
+    [
+      "Live Config Preview: ",
+      "Pratonton Konfigurasi Langsung: "
+    ],
+    [
+      "Exposure risk scorer error: ",
+      "Ralat pengira skor risiko pendedahan: "
+    ],
+    [
+      "Active Instances & Nodes (",
+      "Instans & Nod Aktif ("
+    ],
+    [
+      "Active Proxy Instances (",
+      "Instans Proksi Aktif ("
+    ],
+    [
+      "Kernel Manager (",
+      "Pengurus Kernel ("
+    ],
+    [
+      "More & Legacy Kernels (",
+      "Kernel Lagi & Legasi ("
+    ],
+    [
+      "▸ Show More & Legacy Kernels (",
+      "▸ Tunjukkan Kernel Lagi & Legasi ("
+    ],
+    [
+      "Active Proxy TLS & Fallback Bindings (",
+      "Ikatan TLS & Sandaran Proksi Aktif ("
+    ],
+    [
+      "Proxy Kernels (",
+      "Kernel Proksi ("
+    ],
+    [
+      "App & Runtime (",
+      "Apl & Masa Jalan ("
+    ],
+    [
+      "Cached Only (",
+      "Dicache Sahaja ("
+    ],
+    [
+      "Unified Docker Cache & Kernel Overview (",
+      "Gambaran Keseluruhan Cache Docker & Kernel Bersepadu ("
+    ],
+    [
+      "Uninstalling module ",
+      "Menyahpasang modul "
+    ],
+    [
+      "Removed cached image for ",
+      "Imej dicache telah dialih keluar untuk "
+    ],
+    [
+      "One-Step Proxy TLS & Fallback Bindings (",
+      "Ikatan TLS & Sandaran Proksi Satu Langkah ("
+    ],
+    [
+      "Shared Camouflage Webroot Files (",
+      "Fail Webroot Penyamaran Dikongsi ("
+    ],
+    [
+      "Bind TLS & Fallback: ",
+      "Ikat TLS & Sandaran: "
+    ],
+    [
+      "Users & Identities (",
+      "Pengguna & Identiti ("
+    ],
+    [
+      "Edit Identity: ",
+      "Edit Identiti: "
+    ],
+    [
+      "ACME issuance failed: ",
+      "Pengeluaran ACME gagal: "
+    ],
+    [
+      "AI bundle export failed: ",
+      "Eksport berkas AI gagal: "
+    ],
+    [
+      "Action failed: ",
+      "Tindakan gagal: "
+    ],
+    [
+      "Adapter not found for kernel: ",
+      "Penyesuai tidak ditemui untuk kernel: "
+    ],
+    [
+      "Add failed: ",
+      "Penambahan gagal: "
+    ],
+    [
+      "Add rule failed: ",
+      "Penambahan peraturan gagal: "
+    ],
+    [
+      "Applied custom language: ",
+      "Bahasa tersuai diterapkan: "
+    ],
+    [
+      "Applied static camouflage template: ",
+      "Templat penyamaran statik diterapkan: "
+    ],
+    [
+      "Apply failed: ",
+      "Penerapan gagal: "
+    ],
+    [
+      "Auto-fix failed: ",
+      "Pembetulan automatik gagal: "
+    ],
+    [
+      "Batch action failed: ",
+      "Tindakan berkelompok gagal: "
+    ],
+    [
+      "Cannot enable identity: ",
+      "Tidak dapat mendayakan identiti: "
+    ],
+    [
+      "Cert distribution failed: ",
+      "Pengedaran sijil gagal: "
+    ],
+    [
+      "Check failed: ",
+      "Semakan gagal: "
+    ],
+    [
+      "Config update failed: ",
+      "Kemas kini konfigurasi gagal: "
+    ],
+    [
+      "Container action failed: ",
+      "Tindakan bekas gagal: "
+    ],
+    [
+      "Convert failed: ",
+      "Penukaran gagal: "
+    ],
+    [
+      "Create sandbox failed: ",
+      "Penciptaan kotak pasir gagal: "
+    ],
+    [
+      "Diff failed: ",
+      "Perbandingan diff gagal: "
+    ],
+    [
+      "Disable failed: ",
+      "Penyahdayaan gagal: "
+    ],
+    [
+      "Download failed: ",
+      "Muat turun gagal: "
+    ],
+    [
+      "Editing Managed Instance: ",
+      "Mengedit Instans Terurus: "
+    ],
+    [
+      "Enable BBR failed: ",
+      "Pengaktifan BBR gagal: "
+    ],
+    [
+      "Execution failed: ",
+      "Pelaksanaan gagal: "
+    ],
+    [
+      "Export failed: ",
+      "Eksport gagal: "
+    ],
+    [
+      "External probe failed: ",
+      "Prob luaran gagal: "
+    ],
+    [
+      "Failed to add hopping rule: ",
+      "Gagal menambah peraturan lompatan: "
+    ],
+    [
+      "Failed to add source: ",
+      "Gagal menambah sumber: "
+    ],
+    [
+      "Failed to apply custom language: ",
+      "Gagal menerapkan bahasa tersuai: "
+    ],
+    [
+      "Failed to generate QR: ",
+      "Gagal menjana QR: "
+    ],
+    [
+      "Failed to generate share link: ",
+      "Gagal menjana pautan kongsi: "
+    ],
+    [
+      "Failed to load AI Guide: ",
+      "Gagal memuatkan Panduan AI: "
+    ],
+    [
+      "Failed to load custom language library: ",
+      "Gagal memuatkan pustaka bahasa tersuai: "
+    ],
+    [
+      "Failed to load file content: ",
+      "Gagal memuatkan kandungan fail: "
+    ],
+    [
+      "Failed to load file: ",
+      "Gagal memuatkan fail: "
+    ],
+    [
+      "Failed to load identities: ",
+      "Gagal memuatkan identiti: "
+    ],
+    [
+      "Failed to load instance config: ",
+      "Gagal memuatkan konfigurasi instans: "
+    ],
+    [
+      "Failed to load proxy kernel catalog: ",
+      "Gagal memuatkan katalog kernel proksi: "
+    ],
+    [
+      "Failed to load quick templates: ",
+      "Gagal memuatkan templat pantas: "
+    ],
+    [
+      "Failed to load sandbox catalog: ",
+      "Gagal memuatkan katalog kotak pasir: "
+    ],
+    [
+      "Failed to load scoped tokens: ",
+      "Gagal memuatkan token berskop: "
+    ],
+    [
+      "Failed to load snapshots: ",
+      "Gagal memuatkan syot kilat: "
+    ],
+    [
+      "Failed to load unified cache overview: ",
+      "Gagal memuatkan gambaran keseluruhan cache bersepadu: "
+    ],
+    [
+      "Failed to open Escape Hatch: ",
+      "Gagal membuka Escape Hatch: "
+    ],
+    [
+      "Failed to prepare Compose deploy wizard: ",
+      "Gagal menyediakan bestari pengerahan Compose: "
+    ],
+    [
+      "Failed to remove source: ",
+      "Gagal mengalih keluar sumber: "
+    ],
+    [
+      "Failed to update disclaimer state: ",
+      "Gagal mengemas kini status penafian: "
+    ],
+    [
+      "Failed to update strict scan mode: ",
+      "Gagal mengemas kini mod imbasan ketat: "
+    ],
+    [
+      "Fleet apply halted: ",
+      "Penerapan armada dihentikan: "
+    ],
+    [
+      "Hardening applied: ",
+      "Pengukuhan diterapkan: "
+    ],
+    [
+      "Hardening failed: ",
+      "Pengukuhan gagal: "
+    ],
+    [
+      "Import failed: ",
+      "Import gagal: "
+    ],
+    [
+      "Imported Compose stack: ",
+      "Tindanan Compose diimport: "
+    ],
+    [
+      "Imported and started Compose stack: ",
+      "Tindanan Compose diimport dan dimulakan: "
+    ],
+    [
+      "Imported and started external app: ",
+      "Apl luaran diimport dan dimulakan: "
+    ],
+    [
+      "Imported external app: ",
+      "Apl luaran diimport: "
+    ],
+    [
+      "Invalid JSON payload: ",
+      "Muatan JSON tidak sah: "
+    ],
+    [
+      "Invalid JSON: ",
+      "JSON tidak sah: "
+    ],
+    [
+      "Kickoff prompt failed: ",
+      "Gesaan permulaan gagal: "
+    ],
+    [
+      "Mode switch failed: ",
+      "Penukaran mod gagal: "
+    ],
+    [
+      "Overview diagnostic failed: ",
+      "Diagnostik gambaran keseluruhan gagal: "
+    ],
+    [
+      "Password update failed: ",
+      "Kemas kini kata laluan gagal: "
+    ],
+    [
+      "Ping failed: ",
+      "Ping gagal: "
+    ],
+    [
+      "Policy update failed: ",
+      "Kemas kini dasar gagal: "
+    ],
+    [
+      "Poll failed: ",
+      "Tinjauan gagal: "
+    ],
+    [
+      "Preview failed: ",
+      "Pratonton gagal: "
+    ],
+    [
+      "Probe failed: ",
+      "Prob gagal: "
+    ],
+    [
+      "Promote failed: ",
+      "Promosi gagal: "
+    ],
+    [
+      "Proxy edition update failed: ",
+      "Kemas kini edisi proksi gagal: "
+    ],
+    [
+      "Prune failed: ",
+      "Pemangkasan gagal: "
+    ],
+    [
+      "Query failed: ",
+      "Pertanyaan gagal: "
+    ],
+    [
+      "Regeneration failed: ",
+      "Penjanaan semula gagal: "
+    ],
+    [
+      "Remove custom source failed: ",
+      "Pengalihan keluar sumber tersuai gagal: "
+    ],
+    [
+      "Remove failed: ",
+      "Pengalihan keluar gagal: "
+    ],
+    [
+      "Removed container: ",
+      "Bekas dialih keluar: "
+    ],
+    [
+      "Renewal failed: ",
+      "Pembaharuan gagal: "
+    ],
+    [
+      "Reorder failed: ",
+      "Penyusunan semula gagal: "
+    ],
+    [
+      "Reset failed: ",
+      "Tetapan semula gagal: "
+    ],
+    [
+      "Resolve failed: ",
+      "Penyelesaian gagal: "
+    ],
+    [
+      "Restore failed: ",
+      "Pemulihan gagal: "
+    ],
+    [
+      "Revoke failed: ",
+      "Pembatalan gagal: "
+    ],
+    [
+      "Rollback failed: ",
+      "Pengunduran gagal: "
+    ],
+    [
+      "Rotation failed: ",
+      "Putaran gagal: "
+    ],
+    [
+      "SQLite import failed: ",
+      "Import SQLite gagal: "
+    ],
+    [
+      "Save custom source failed: ",
+      "Penyimpanan sumber tersuai gagal: "
+    ],
+    [
+      "Save theme failed: ",
+      "Penyimpanan tema gagal: "
+    ],
+    [
+      "Schema load failed: ",
+      "Pemuatan skema gagal: "
+    ],
+    [
+      "Snapshot failed: ",
+      "Syot kilat gagal: "
+    ],
+    [
+      "Spec export failed: ",
+      "Eksport spesifikasi gagal: "
+    ],
+    [
+      "Speedtest failed: ",
+      "Ujian kelajuan gagal: "
+    ],
+    [
+      "Subscription aggregation failed: ",
+      "Pengagregatan langganan gagal: "
+    ],
+    [
+      "Switch failed: ",
+      "Penukaran gagal: "
+    ],
+    [
+      "TLS bind failed: ",
+      "Ikatan TLS gagal: "
+    ],
+    [
+      "Template not found: ",
+      "Templat tidak ditemui: "
+    ],
+    [
+      "Template reset failed: ",
+      "Tetapan semula templat gagal: "
+    ],
+    [
+      "Token creation failed: ",
+      "Penciptaan token gagal: "
+    ],
+    [
+      "Trace failed: ",
+      "Jejak gagal: "
+    ],
+    [
+      "Uninstall failed: ",
+      "Nyahpasang gagal: "
+    ],
+    [
+      "Unlock check failed: ",
+      "Semakan buka kunci gagal: "
+    ],
+    [
+      "Unlock failed: ",
+      "Buka kunci gagal: "
+    ],
+    [
+      "Update failed: ",
+      "Kemas kini gagal: "
+    ],
+    [
+      "Update rule failed: ",
+      "Kemas kini peraturan gagal: "
+    ],
+    [
+      "Upgrade failed: ",
+      "Naik taraf gagal: "
+    ],
+    [
+      "Username update failed: ",
+      "Kemas kini nama pengguna gagal: "
+    ],
+    [
+      "Username updated to: ",
+      "Nama pengguna dikemas kini kepada: "
+    ],
+    [
+      "Validation failed: ",
+      "Pengesahan gagal: "
+    ],
+    [
+      "Verification failed: ",
+      "Penentusahan gagal: "
+    ],
+    [
+      "Wallpaper upload failed: ",
+      "Muat naik kertas dinding gagal: "
+    ]
+  ]
+}

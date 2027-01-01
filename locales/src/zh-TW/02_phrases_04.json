@@ -1,0 +1,1120 @@
+{
+  "phrases": {
+    "Primary Kernels (5 Modern Standard Cores)": {
+      "t": "主力內核（5 大現代標準核心）",
+      "h": "6de8c00d"
+    },
+    "Primary Kernels (5)": {
+      "t": "主力內核 (5)",
+      "h": "0d88b181"
+    },
+    "Priority (lower matches first)": {
+      "t": "優先級（數字越小越先匹配）",
+      "h": "8b5e310c"
+    },
+    "Private Key PEM (privkey.pem)": {
+      "t": "私鑰 PEM (privkey.pem)",
+      "h": "494d6a7a"
+    },
+    "Probe Resistance Secret Host": {
+      "t": "抗主動探測密鑰域名（probe_resistance）",
+      "h": "037fda64"
+    },
+    "Probe SNI": {
+      "t": "探測 SNI",
+      "h": "25d32ac9"
+    },
+    "Project Name": {
+      "t": "專案名稱",
+      "h": "8beae901"
+    },
+    "Promote to SNI Mux": {
+      "t": "升級為 SNI 分流",
+      "h": "f2618ffe"
+    },
+    "Proto": {
+      "t": "協議",
+      "h": "45ba8e51"
+    },
+    "Protocol": {
+      "t": "協議",
+      "h": "4a57ebd5"
+    },
+    "Protocol / Security": {
+      "t": "協議 / 加密",
+      "h": "bbd8e936"
+    },
+    "Protocol Camouflage": {
+      "t": "協定偽裝",
+      "h": "221adc43"
+    },
+    "Protocol Parameters (Secrets Auto-Generated If Blank)": {
+      "t": "3. 協議參數（留空將自動產生密鑰）",
+      "h": "2de25e97"
+    },
+    "Provider": {
+      "t": "簽發來源",
+      "h": "35a888dc"
+    },
+    "Proxy & Identity Quotas": {
+      "t": "代理節點與身份月流量配額",
+      "h": "af6a183e"
+    },
+    "Proxy Configurator": {
+      "t": "代理建置工作台",
+      "h": "db980fb4"
+    },
+    "Proxy Configurator (Core Studio & Templates)": {
+      "t": "代理建置工作台（核心工作室與範本）",
+      "h": "2201668d"
+    },
+    "Proxy Edition & Cache": {
+      "t": "代理版本與快取",
+      "h": "8b5e2c79"
+    },
+    "Proxy Full": {
+      "t": "代理完整版",
+      "h": "593a7a48"
+    },
+    "Proxy Full (Adds Standalone TUIC, SS-Rust, Mihomo, OpenVPN & Legacy)": {
+      "t": "代理全內核版（額外解鎖獨立 TUIC、SS-Rust、Mihomo、OpenVPN 與舊版）",
+      "h": "68d88236"
+    },
+    "Proxy Full (Includes Standalone & Legacy)": {
+      "t": "代理全內核版（含獨立與舊版核心）",
+      "h": "3bfffae4"
+    },
+    "Proxy Full Active (Switch to Std)": {
+      "t": "代理完整版啟用中（切回標準版）",
+      "h": "bed281bd"
+    },
+    "Proxy Full Edition": {
+      "t": "代理全內核版",
+      "h": "50d83d9a"
+    },
+    "Proxy Full Edition Active": {
+      "t": "已啟用代理全內核版",
+      "h": "f5f8d8a8"
+    },
+    "Proxy Full Edition unlocked": {
+      "t": "已解鎖代理全內核版",
+      "h": "6090533b"
+    },
+    "Proxy Full Kernels Pack (Locked in Proxy Standard)": {
+      "t": "代理全內核擴充包（代理標準版預設未啟用）",
+      "h": "97c6d2a4"
+    },
+    "Proxy Full Unlocked": {
+      "t": "代理完整版已解鎖",
+      "h": "245c05c5"
+    },
+    "Proxy Kernel Catalog (5 Standard Primary Cores & Independent Proxy Full Pack)": {
+      "t": "代理內核目錄（5 大標準主力核 ＋ 獨立代理全內核擴充包）",
+      "h": "cbe7caa6"
+    },
+    "Proxy Kernel Catalog (Primary Kernels Use PassWall Builder; Secondary/Legacy Keep Manual Slots)": {
+      "t": "代理內核目錄（主力內核走 PassWall 建構器；其餘與舊版保留進階槽位）",
+      "h": "ce17755a"
+    },
+    "Proxy Kernels Edition (Tab 02)": {
+      "t": "代理內核版本（02 代理管理）",
+      "h": "782c78e7"
+    },
+    "Proxy Manager": {
+      "t": "代理管理",
+      "h": "665cd290"
+    },
+    "Proxy Password (blank = auto)": {
+      "t": "代理密碼（留空自動產生）",
+      "h": "4113e683"
+    },
+    "Proxy Standard": {
+      "t": "代理標準版",
+      "h": "f2cce924"
+    },
+    "Proxy Standard (5 Modern Primary Cores Only)": {
+      "t": "代理標準版（僅保留 5 大現代主力核）",
+      "h": "c740b761"
+    },
+    "Proxy Standard (5 Modern Primary)": {
+      "t": "代理標準版（5 大現代主力）",
+      "h": "25edfcff"
+    },
+    "Proxy Standard (5 Primary)": {
+      "t": "代理標準版（5 大主力核）",
+      "h": "bec9f204"
+    },
+    "Proxy TLS & Built-in Camouflage": {
+      "t": "代理 TLS 與內建偽裝",
+      "h": "77546d0c"
+    },
+    "Proxy TLS & Camouflage": {
+      "t": "代理 TLS 與偽裝",
+      "h": "ebb33e50"
+    },
+    "Proxy TLS Certificates (Shared certs/ Store)": {
+      "t": "代理 TLS 憑證（共享 certs/ 憑證庫）",
+      "h": "e703b8d3"
+    },
+    "Proxy TLS module loading...": {
+      "t": "代理 TLS 模組載入中...",
+      "h": "04faa4f4"
+    },
+    "Proxy Username (blank = auto)": {
+      "t": "代理使用者名稱（留空自動產生）",
+      "h": "eaa56410"
+    },
+    "Prune Result": {
+      "t": "清理結果",
+      "h": "796dda94"
+    },
+    "Prune Unused": {
+      "t": "清理未使用映像",
+      "h": "bbb8a52b"
+    },
+    "Prune all unused dangling Docker images?": {
+      "t": "確定清理所有未使用的懸空 Docker 映像檔？",
+      "h": "c5ab0d65"
+    },
+    "Prune complete": {
+      "t": "清理完成",
+      "h": "58880e52"
+    },
+    "Public ASN unavailable (offline mode or lookup timed out; unscored)": {
+      "t": "無法取得公開 ASN（離線模式或查詢逾時，暫不計分）",
+      "h": "e6203331"
+    },
+    "Public IP & Live Throughput": {
+      "t": "公網 IP 與即時吞吐量",
+      "h": "10830bdf"
+    },
+    "Pull Image": {
+      "t": "拉取映像",
+      "h": "26cc8f6f"
+    },
+    "Pull Now": {
+      "t": "立即拉取",
+      "h": "f03cd07a"
+    },
+    "Pulling image...": {
+      "t": "正在拉取映像...",
+      "h": "52c32bc7"
+    },
+    "QR / URI": {
+      "t": "QR 碼 / 連結",
+      "h": "575dc451"
+    },
+    "QUIC Max Idle Timeout": {
+      "t": "QUIC 最大閒置逾時",
+      "h": "d47062a6"
+    },
+    "Quick Actions & 3-Block Status": {
+      "t": "快捷操作與三組件狀態",
+      "h": "8b48004a"
+    },
+    "Quick English (en-US)": {
+      "t": "快速切回英文 (en-US)",
+      "h": "c85e40cd"
+    },
+    "Quick English Channel": {
+      "t": "快速英語通道",
+      "h": "6e42ff07"
+    },
+    "Quick Lock to Standard:": {
+      "t": "快速鎖回標準層級：",
+      "h": "f34279ed"
+    },
+    "Quick Pick Instance for Fallback": {
+      "t": "快速挑選回落實例",
+      "h": "61b80ff7"
+    },
+    "Quick Proxy Templates (5 Single-Protocol)": {
+      "t": "快速代理範本（5 項單一協議）",
+      "h": "41c325cc"
+    },
+    "Quick Single-Protocol Templates (5)": {
+      "t": "快速單一協議範本 (5)",
+      "h": "aea7de16"
+    },
+    "Quick Templates (5)": {
+      "t": "快速範本 (5)",
+      "h": "7e4f746d"
+    },
+    "Quota Alert": {
+      "t": "配額警示",
+      "h": "ec074855"
+    },
+    "REALITY Camouflage SNI": {
+      "t": "REALITY 偽裝目標 SNI",
+      "h": "645dfa1d"
+    },
+    "REALITY Handshake Target (host:port)": {
+      "t": "REALITY 握手目標（主機:埠）",
+      "h": "2f3470a9"
+    },
+    "REALITY L4 Raw Passthrough (No X.509 Cert Required)": {
+      "t": "REALITY L4 原始透傳（無需 X.509 憑證）",
+      "h": "3a67895a"
+    },
+    "REALITY Parameters (No X.509 Cert Required)": {
+      "t": "REALITY 參數（無需 X.509 憑證）",
+      "h": "d8641f5a"
+    },
+    "REALITY SNI Target Inspector (TLS 1.3 + H2)": {
+      "t": "REALITY 偽裝目標 SNI 探測器 (TLS 1.3 + H2)",
+      "h": "725e1d66"
+    },
+    "REALITY Short IDs (hex, comma-separated)": {
+      "t": "REALITY Short ID（16 進位，逗號分隔）",
+      "h": "a7af0464"
+    },
+    "REALITY SpiderX Path": {
+      "t": "REALITY SpiderX 路徑",
+      "h": "dfa4e3e3"
+    },
+    "RPRX 6-Dimension Exposure Breakdown (Lower Is Safer)": {
+      "t": "RPRX 6 維度暴露風險拆解（分數越低越安全）",
+      "h": "179abeb5"
+    },
+    "RPRX Exposure Score (Offline Baseline)": {
+      "t": "RPRX 暴露風險評分（離線基線）",
+      "h": "0e939201"
+    },
+    "RPRX Security & BBR": {
+      "t": "RPRX 安全加固與 BBR",
+      "h": "61ad72cd"
+    },
+    "Random High Port (HTTPS enforced)": {
+      "t": "隨機高埠（強制 HTTPS）",
+      "h": "36b20cd3"
+    },
+    "Raw URIs": {
+      "t": "原始連結 (Raw URIs)",
+      "h": "e1a8bc98"
+    },
+    "Reachable Probes": {
+      "t": "可達探測節點",
+      "h": "8603f5ab"
+    },
+    "Read Error": {
+      "t": "讀取錯誤",
+      "h": "a23593af"
+    },
+    "Real-time container stdout/stderr stream (closes automatically when modal closes)": {
+      "t": "即時容器標準輸出／錯誤串流（關閉視窗時自動斷開）",
+      "h": "3b154903"
+    },
+    "Rebind 2FA": {
+      "t": "重新綁定 2FA",
+      "h": "df8e2938"
+    },
+    "Rebinding 2FA requires your current 6-digit code or a recovery code": {
+      "t": "重新綁定 2FA 需要輸入目前 6 位數驗證碼或救援碼",
+      "h": "8395588f"
+    },
+    "Recommendations": {
+      "t": "加固建議",
+      "h": "7e9ff507"
+    },
+    "Reconnect": {
+      "t": "重新連線",
+      "h": "cf289b06"
+    },
+    "Reconnect Stream": {
+      "t": "重新連線串流",
+      "h": "70d1e12a"
+    },
+    "Redacted AI Bundle": {
+      "t": "脫敏 AI 診斷包",
+      "h": "5d809c57"
+    },
+    "Redacted AI Diagnostic Bundle": {
+      "t": "脫敏 AI 診斷資訊包",
+      "h": "8d650b2c"
+    },
+    "Redaction Mode": {
+      "t": "脫敏模式",
+      "h": "9264c5f1"
+    },
+    "Reference docker-compose.yml": {
+      "t": "參考用 docker-compose.yml",
+      "h": "4871de1b"
+    },
+    "Refresh": {
+      "t": "重新拉取",
+      "h": "0815aad4"
+    },
+    "Refresh Catalog": {
+      "t": "重新同步清單",
+      "h": "7760ff83"
+    },
+    "Refresh Graph": {
+      "t": "重新整理拓撲圖",
+      "h": "53f5c950"
+    },
+    "Refresh Tier": {
+      "t": "重新整理權限層級",
+      "h": "dae33cc0"
+    },
+    "Regenerate 8 Recovery Codes": {
+      "t": "重新產生 8 組復原碼",
+      "h": "1162947c"
+    },
+    "Regenerate Codes": {
+      "t": "重新產生復原碼",
+      "h": "5ae3f27d"
+    },
+    "Regenerated 8 recovery codes": {
+      "t": "已重新產生 8 組一次性復原碼",
+      "h": "87a1645a"
+    },
+    "Region Note (optional)": {
+      "t": "區域備註（選填）",
+      "h": "d3e29822"
+    },
+    "Regional Latency Chart (sorted fastest to slowest):": {
+      "t": "各地區延遲圖表（由快至慢排序）：",
+      "h": "0c639d6e"
+    },
+    "Reject Unknown SNI Handshakes": {
+      "t": "拒絕未知 SNI 握手",
+      "h": "46db0cea"
+    },
+    "Relative File Path": {
+      "t": "相對檔案路徑",
+      "h": "a65c9c4c"
+    },
+    "Reload": {
+      "t": "熱重載",
+      "h": "1a43a2ac"
+    },
+    "Reload Custom Locale": {
+      "t": "重新載入自訂語言包",
+      "h": "9833ffcf"
+    },
+    "Reload container immediately after saving": {
+      "t": "儲存後立即重載容器",
+      "h": "5fcd95fb"
+    },
+    "Remote API URL": {
+      "t": "遠端 API 網址",
+      "h": "48802eaa"
+    },
+    "Remote Panel URL (include port, omit /p-xxx)": {
+      "t": "遠端面板網址（含埠號，省略 /p-xxx）",
+      "h": "6c5d3ad7"
+    },
+    "Remote Panel URL (omit /p-xxx)": {
+      "t": "遠端面板網址（免填 /p-xxx）",
+      "h": "6905fe58"
+    },
+    "Remote Root API Key (blank keeps existing on edit)": {
+      "t": "遠端 Root API Key（編輯時留空維持不變）",
+      "h": "63cda2eb"
+    },
+    "Remove": {
+      "t": "移除",
+      "h": "21a5901d"
+    },
+    "Remove Wallpaper": {
+      "t": "移除背景圖片",
+      "h": "de626eef"
+    },
+    "Remove this certificate record from the cert store?": {
+      "t": "確定要從憑證庫移除此憑證紀錄？",
+      "h": "00711700"
+    },
+    "Removed": {
+      "t": "已移除",
+      "h": "70a26e7b"
+    },
+    "Repo ↗": {
+      "t": "專案倉庫 ↗",
+      "h": "f15703a4"
+    },
+    "Repository": {
+      "t": "映像倉庫",
+      "h": "e763c8b5"
+    },
+    "Required Before Enabling Sources": {
+      "t": "啟用外部下載源前必須確認",
+      "h": "a5057be3"
+    },
+    "Required:": {
+      "t": "必須確認：",
+      "h": "6504f60e"
+    },
+    "Rescan Folder": {
+      "t": "重新掃描資料夾",
+      "h": "a9415b2f"
+    },
+    "Rescue, Doctor & Spec": {
+      "t": "災難救援、體檢與宣告式設定",
+      "h": "c7452750"
+    },
+    "Reset": {
+      "t": "重設",
+      "h": "0ac8a560"
+    },
+    "Reset Cycle": {
+      "t": "重置週期",
+      "h": "f1f4f3fe"
+    },
+    "Reset Day (1-28)": {
+      "t": "重置日 (1-28)",
+      "h": "6735c83d"
+    },
+    "Reset Default": {
+      "t": "重設為預設",
+      "h": "782fae1d"
+    },
+    "Reset config files to module defaults (an automatic snapshot is taken first)?": {
+      "t": "確定將設定檔重置為模組預設值？（系統將先自動建立快照。）",
+      "h": "baf1e115"
+    },
+    "Reset this identity's monthly counters (previous totals will be archived)?": {
+      "t": "確定重置此身分的本月流量統計？（先前累計將歸檔保留。）",
+      "h": "a15e403f"
+    },
+    "Reset to Default (en-US) & Standard Menu": {
+      "t": "切回預設語言 (en-US) 並返回標準選單",
+      "h": "07716c9b"
+    },
+    "Reset to System": {
+      "t": "恢復系統預設",
+      "h": "f465b312"
+    },
+    "Reset to default config": {
+      "t": "還原為預設設定",
+      "h": "8c57deb2"
+    },
+    "Reset to default language: English (en-US)": {
+      "t": "已重設為預設語言：English (en-US)",
+      "h": "21cbc19d"
+    },
+    "Resolve Cert": {
+      "t": "測試憑證比對",
+      "h": "d7faf5d7"
+    },
+    "Restart": {
+      "t": "重啟",
+      "h": "2f44ed8c"
+    },
+    "Restart All": {
+      "t": "全部重啟",
+      "h": "8c6dba3f"
+    },
+    "Restart all enabled container instances on the active VPS?": {
+      "t": "確定要重新啟動目前 VPS 上所有已啟用的容器實例？",
+      "h": "94e97003"
+    },
+    "Restore Managed": {
+      "t": "還原回託管模式",
+      "h": "cf6008b0"
+    },
+    "Retry": {
+      "t": "重試",
+      "h": "8036af59"
+    },
+    "Reuse Cert Center Host (blank = auto / self-signed)": {
+      "t": "複用憑證中心域名憑證（留空自動／自簽）",
+      "h": "d273e9f5"
+    },
+    "Reverse Control Scope": {
+      "t": "反向控制權限範圍",
+      "h": "98782054"
+    },
+    "Review Disclaimer": {
+      "t": "檢視並同意免責聲明",
+      "h": "21321424"
+    },
+    "Revoke": {
+      "t": "撤銷",
+      "h": "2219c453"
+    },
+    "Revoke & Disable All": {
+      "t": "撤銷同意並停用全部來源",
+      "h": "efb1264e"
+    },
+    "Revoke third-party disclaimer and automatically disable all external app store sources?": {
+      "t": "確定撤銷第三方免責聲明並自動停用所有外部應用商店來源？",
+      "h": "05803d25"
+    },
+    "Revoke this scoped token immediately?": {
+      "t": "確定要立即撤銷此受限權杖？",
+      "h": "0003a801"
+    },
+    "Revoked": {
+      "t": "已撤銷",
+      "h": "e58fe295"
+    },
+    "Rewrite Host Header on Proxy Masquerade": {
+      "t": "反代偽裝時重寫 Host 標頭",
+      "h": "577a4c79"
+    },
+    "Role": {
+      "t": "角色",
+      "h": "902b7e39"
+    },
+    "Rollback": {
+      "t": "回滾",
+      "h": "769c309d"
+    },
+    "Rolled back to snapshot": {
+      "t": "已回滾至指定快照",
+      "h": "7a25cb79"
+    },
+    "Root API Key (Shown Once)": {
+      "t": "Root API Key（僅顯示一次）",
+      "h": "ab38bae7"
+    },
+    "Root Path / Decoy Response (decoy_mode)": {
+      "t": "根路徑偽裝回應 (decoy_mode)",
+      "h": "bad76439"
+    },
+    "Root Proxy (/ directly to first runtime)": {
+      "t": "根路徑直連（/ 直接反代至首個執行環境）",
+      "h": "ae676d1e"
+    },
+    "Rotate & Reveal Once": {
+      "t": "輪換並顯示一次",
+      "h": "d8af6702"
+    },
+    "Rotate & Reveal Root API Key (Once)": {
+      "t": "輪換並顯示 Root API Key（僅此一次）",
+      "h": "e11cf918"
+    },
+    "Rotate Sub Token": {
+      "t": "輪換訂閱 Token",
+      "h": "37671841"
+    },
+    "Route rule not found": {
+      "t": "找不到路由規則",
+      "h": "d4538ed1"
+    },
+    "Routing & Egress ACL": {
+      "t": "路由與防回國存取規則",
+      "h": "a0b5bd2e"
+    },
+    "Rule Name": {
+      "t": "規則名稱",
+      "h": "3026a1e2"
+    },
+    "Rule deleted": {
+      "t": "已刪除路由規則",
+      "h": "2baf129e"
+    },
+    "Run": {
+      "t": "執行",
+      "h": "8d57e66a"
+    },
+    "Run Aggregate & Preview first.": {
+      "t": "請先執行彙整與預覽。",
+      "h": "dbf3b461"
+    },
+    "Run Cloudflare international speedtest? Free endpoints have bandwidth ceilings and consume ~90MB+ of VPS data.": {
+      "t": "確定執行 Cloudflare 國際測速？免費端點具頻寬上限，且約消耗 90MB 以上 VPS 流量。",
+      "h": "cbd1b8bc"
+    },
+    "Run Global Probe": {
+      "t": "執行全球探測",
+      "h": "2c6cb9ef"
+    },
+    "Run Ookla international speedtest? This consumes significant VPS data.": {
+      "t": "確定執行 Ookla 國際測速？此操作將消耗大量 VPS 流量。",
+      "h": "ba6113af"
+    },
+    "Run Overview (~12-25s)": {
+      "t": "執行一鍵總覽（約 12–25 秒）",
+      "h": "a465f05c"
+    },
+    "Run Safe Auto-Fix": {
+      "t": "執行安全自動修復",
+      "h": "2e23c288"
+    },
+    "Run Selected Checks": {
+      "t": "執行所選檢測",
+      "h": "e3a0f53c"
+    },
+    "Run at least one command first, or use Copy AI Kickoff Prompt.": {
+      "t": "請先執行至少一條指令，或使用「複製 AI 啟動提示詞」。",
+      "h": "0232a54d"
+    },
+    "Running": {
+      "t": "運作中",
+      "h": "452925ec"
+    },
+    "Running containerized build...": {
+      "t": "正在容器中執行建置...",
+      "h": "e00071e9"
+    },
+    "Running diagnostic...": {
+      "t": "正在執行診斷...",
+      "h": "884cab97"
+    },
+    "Runs 3 safe checks sequentially:": {
+      "t": "依序執行 3 項安全檢查：",
+      "h": "3bf1d756"
+    },
+    "Runtimes": {
+      "t": "程式執行環境",
+      "h": "8ee606a8"
+    },
+    "SNI / Cert Domain": {
+      "t": "SNI / 憑證網域",
+      "h": "69814168"
+    },
+    "SNI Rule": {
+      "t": "SNI 規則",
+      "h": "d4dd6f63"
+    },
+    "SSH CLI Language (cli_language)": {
+      "t": "SSH 終端語言 (cli_language)",
+      "h": "fe6b42d9"
+    },
+    "SSH Rescue: um-ui -> [30] -> [5] or umbramux sys setting theme reset": {
+      "t": "顯卡崩潰救援：um-ui → [30] → [5] 或 umbramux sys setting theme reset",
+      "h": "f528171c"
+    },
+    "Safe UI mode (?safe_ui=1): GPU effects & custom theme bypassed.": {
+      "t": "安全介面模式 (?safe_ui=1)：已略過 GPU 特效與自訂主題。",
+      "h": "94ddf2bc"
+    },
+    "Salamander Obfs Password (optional)": {
+      "t": "Salamander 混淆密碼（選填）",
+      "h": "5a93f08d"
+    },
+    "Salamander Password (blank = auto)": {
+      "t": "Salamander 混淆密碼（留空自動產生）",
+      "h": "c940e6bd"
+    },
+    "Sandbox Name (blank = auto)": {
+      "t": "沙盒名稱（留空自動產生）",
+      "h": "7bf5c866"
+    },
+    "Save": {
+      "t": "儲存",
+      "h": "4d2d5d68"
+    },
+    "Save & Update Config": {
+      "t": "儲存並更新設定",
+      "h": "09a062b7"
+    },
+    "Save & Verify Connection": {
+      "t": "儲存並驗證連線",
+      "h": "506f01d1"
+    },
+    "Save (Auto Snapshot)": {
+      "t": "儲存（自動快照）",
+      "h": "8b718a7c"
+    },
+    "Save .env": {
+      "t": "儲存 .env",
+      "h": "246035e5"
+    },
+    "Save Appearance": {
+      "t": "儲存外觀設定",
+      "h": "6c44235a"
+    },
+    "Save Binding": {
+      "t": "儲存綁定",
+      "h": "a8a930a9"
+    },
+    "Save Changes": {
+      "t": "儲存變更",
+      "h": "174a0119"
+    },
+    "Save Edition & Mirror": {
+      "t": "儲存規格與映像鏡像",
+      "h": "300df1db"
+    },
+    "Save Expert Settings": {
+      "t": "儲存專家設定",
+      "h": "7cfcf335"
+    },
+    "Save File": {
+      "t": "儲存檔案",
+      "h": "662c310e"
+    },
+    "Save Panel Config (restart umbramux-portd / umbramux-core if listener changes)": {
+      "t": "儲存面板設定（若變更監聽埠請重啟 umbramux-portd / umbramux-core）",
+      "h": "820c498d"
+    },
+    "Save Policy": {
+      "t": "儲存策略",
+      "h": "12ed5962"
+    },
+    "Save Port Policy": {
+      "t": "儲存端口策略",
+      "h": "ab935033"
+    },
+    "Save Stealth & Anti-Leak Policy": {
+      "t": "儲存隱蔽路徑與防洩漏策略",
+      "h": "2b399665"
+    },
+    "Save these 8 one-time recovery codes now. They are shown only once (each code works once).": {
+      "t": "請立即妥善保存這 8 組一次性復原碼，關閉視窗後將不再顯示（每組限用一次）。",
+      "h": "af2ee2fe"
+    },
+    "Saved .env variables": {
+      "t": "已儲存 .env 環境變數",
+      "h": "2e7047bc"
+    },
+    "Saved Presets:": {
+      "t": "已存指令預設：",
+      "h": "8700fc4e"
+    },
+    "Saved and created pre-edit snapshot": {
+      "t": "已儲存並自動建立修改前快照",
+      "h": "a7646745"
+    },
+    "Saved edition and image registry mirror settings": {
+      "t": "已儲存版本規格與映像鏡像設定",
+      "h": "da3e2e95"
+    },
+    "Saved independent Proxy / App edition and image mirror settings": {
+      "t": "已儲存獨立的代理／應用版本規模與鏡像站設定",
+      "h": "4eabdf5e"
+    },
+    "Scan Compose Security": {
+      "t": "執行 Compose 安全掃描",
+      "h": "214a9b4a"
+    },
+    "Scan Result:": {
+      "t": "掃描結果：",
+      "h": "ee8271e1"
+    },
+    "Scope": {
+      "t": "範圍",
+      "h": "63e6658b"
+    },
+    "Scoped Tokens": {
+      "t": "受限權杖",
+      "h": "33f3af5d"
+    },
+    "Scoped or Root API Token": {
+      "t": "受限權杖或 Root API Key",
+      "h": "bd3d643f"
+    },
+    "Scoped token revoked": {
+      "t": "受限權杖已撤銷",
+      "h": "fd8c8b6a"
+    },
+    "Scoring methodology inspired by RPRX & the XTLS community.": {
+      "t": "評分方法論靈感源自 RPRX 與 XTLS 社群。",
+      "h": "ed30f3b5"
+    },
+    "Search": {
+      "t": "搜尋",
+      "h": "c646a2c9"
+    },
+    "Search apps by name or keyword...": {
+      "t": "依名稱或關鍵字搜尋應用...",
+      "h": "86fdd893"
+    },
+    "Search name, email, ext ID, tag...": {
+      "t": "搜尋名稱、Email、外部 ID、標籤...",
+      "h": "d457bc4e"
+    },
+    "Secondary & Legacy": {
+      "t": "備用與舊版內核",
+      "h": "6c9de806"
+    },
+    "Section": {
+      "t": "區段",
+      "h": "2d877b6c"
+    },
+    "Security & Live Audit": {
+      "t": "安全與即時審計",
+      "h": "af822de6"
+    },
+    "Security Audit & BBR": {
+      "t": "安全評分與 BBR",
+      "h": "367bc8f4"
+    },
+    "Security Mode": {
+      "t": "安全模式",
+      "h": "4da2adde"
+    },
+    "Security Note:": {
+      "t": "安全提示：",
+      "h": "d70ed199"
+    },
+    "Security, TLS & Camouflage": {
+      "t": "安全、TLS 與偽裝設定",
+      "h": "ef8dd94e"
+    },
+    "Select 3rd-Party Essentials": {
+      "t": "勾選第三方必備擴展",
+      "h": "8015c1b8"
+    },
+    "Select Download Sources to Activate Third-Party Store": {
+      "t": "請先選擇下載源以啟用第三方應用商店",
+      "h": "acb95152"
+    },
+    "Select Missing Standard": {
+      "t": "勾選缺少的標準版元件",
+      "h": "8136f53e"
+    },
+    "Select Overwrite Actions": {
+      "t": "選擇覆寫處理方式",
+      "h": "0d0e1577"
+    },
+    "Select Primary Proxy Kernel": {
+      "t": "1. 選擇主力代理內核",
+      "h": "5b05cf14"
+    },
+    "Select Protocol & Endpoint": {
+      "t": "2. 選擇協議與連線端點",
+      "h": "8a28a8ea"
+    },
+    "Select a PNG, JPEG, or WebP image first": {
+      "t": "請先選擇 PNG、JPEG 或 WebP 圖片",
+      "h": "2b0c1a67"
+    },
+    "Select a local certificate first.": {
+      "t": "請先選擇一張本機憑證。",
+      "h": "bc8ea4d2"
+    },
+    "Select a module and enter a custom Docker image ref or HTTPS URL": {
+      "t": "請選擇模組並輸入自訂 Docker 映像位址或 HTTPS 網址",
+      "h": "4123ac68"
+    },
+    "Select at least one module to pull": {
+      "t": "請至少勾選一個要拉取的模組",
+      "h": "93d2059d"
+    },
+    "Select at least one overwrite option, or go back to change port/SNI": {
+      "t": "請至少勾選一項覆寫選項，或返回修改埠/SNI",
+      "h": "24cc7e70"
+    },
+    "Select at least one puzzle piece above": {
+      "t": "請先於上方挑選至少一項元件",
+      "h": "c2e9dbca"
+    },
+    "Select your preferred sign-in language and monochrome theme.": {
+      "t": "選擇登入介面的顯示語言與黑白外觀。",
+      "h": "90b81bcb"
+    },
+    "Selected fallback mode requires a target address or instance ID": {
+      "t": "所選回落模式需要填寫目標位址或實例 ID",
+      "h": "fbd41b56"
+    },
+    "Self-Signed": {
+      "t": "自簽憑證",
+      "h": "3184853a"
+    },
+    "Send": {
+      "t": "傳送",
+      "h": "f28e14cf"
+    },
+    "Server": {
+      "t": "伺服器",
+      "h": "6d7302f2"
+    },
+    "Server Domain or IP (blank = auto)": {
+      "t": "伺服器域名或 IP（留空自動偵測）",
+      "h": "ff3d995f"
+    },
+    "Server Domain or Public IP (blank = auto)": {
+      "t": "伺服器域名或公網 IP（留空自動偵測）",
+      "h": "809214c0"
+    },
+    "Server removed": {
+      "t": "已移除遠端伺服器",
+      "h": "e17f9e82"
+    },
+    "Server-Side Return-to-CN & Private Traffic Blocking": {
+      "t": "伺服器端回國與內網流量阻斷",
+      "h": "8111e373"
+    },
+    "Session Expired or Unauthorized": {
+      "t": "登入階段已過期或未授權",
+      "h": "ed02f4c7"
+    },
+    "Shadowrocket": {
+      "t": "Shadowrocket",
+      "h": "cec7b2c9"
+    },
+    "Shared with VVT fallback & NaiveProxy file_server camouflage": {
+      "t": "與 VVT 回落及 NaiveProxy file_server 偽裝共享",
+      "h": "52d8ef2d"
+    },
+    "Shell Command (Bash-first; Enter executes)": {
+      "t": "Shell 指令（優先 Bash，按 Enter 執行）",
+      "h": "bcb1115f"
+    },
+    "Shell: Auto (bash/sh)": {
+      "t": "Shell：自動 (bash/sh)",
+      "h": "90d71e83"
+    },
+    "Shell: bash": {
+      "t": "Shell：bash",
+      "h": "c7623545"
+    },
+    "Shell: sh": {
+      "t": "Shell：sh",
+      "h": "650b3838"
+    },
+    "Short note about this external source": {
+      "t": "簡短備註此外部來源用途",
+      "h": "a25e853a"
+    },
+    "Show": {
+      "t": "顯示",
+      "h": "29742e5c"
+    },
+    "Show Advanced Settings": {
+      "t": "展開進階設定",
+      "h": "029171df"
+    },
+    "Show Raw JSON": {
+      "t": "顯示原始 JSON",
+      "h": "b339a178"
+    },
+    "Shows only active, listening, or policy-configured ports. Click any port card to enter Layer 2's left-to-right connected mind-map.": {
+      "t": "僅顯示運作中、監聽中或已設定策略的端口；點擊任一端口卡即可進入第二層左右連線拓撲圖。",
+      "h": "5bd9407f"
+    },
+    "Sign In": {
+      "t": "登入",
+      "h": "749b9803"
+    },
+    "Sign Out": {
+      "t": "登出",
+      "h": "28c4a4d0"
+    },
+    "Signatures": {
+      "t": "特徵標籤",
+      "h": "30f3a55a"
+    },
+    "Silent drop (drop)": {
+      "t": "靜默丟棄 (drop)",
+      "h": "02d7cafb"
+    },
+    "Sing-box JSON": {
+      "t": "Sing-box JSON",
+      "h": "847c7b0c"
+    },
+    "Single-Thread Down": {
+      "t": "單執行緒下載",
+      "h": "353e5488"
+    },
+    "Single-Thread Up": {
+      "t": "單執行緒上傳",
+      "h": "03040621"
+    },
+    "Size": {
+      "t": "大小",
+      "h": "a6478e7c"
+    },
+    "Snapshot ID": {
+      "t": "快照編號",
+      "h": "d6224efa"
+    },
+    "Snapshot created": {
+      "t": "已建立快照",
+      "h": "9ef49de1"
+    },
+    "Snapshot note (e.g. pre-edit backup)": {
+      "t": "快照備註（如編輯前備份）",
+      "h": "6710e472"
+    },
+    "Snapshots & Rollback": {
+      "t": "快照與回滾",
+      "h": "bfb8d93c"
+    },
+    "Solid": {
+      "t": "純色",
+      "h": "56fbec94"
+    },
+    "Source ID": {
+      "t": "來源代號 (ID)",
+      "h": "e492eb35"
+    },
+    "Source ID and HTTPS URL are required": {
+      "t": "必須填寫來源代號 (ID) 與 HTTPS 網址",
+      "h": "7c546d43"
+    },
+    "Source Kernel": {
+      "t": "來源內核",
+      "h": "a3d651bd"
+    },
+    "Stack Name (blank = auto)": {
+      "t": "堆疊名稱（留空自動產生）",
+      "h": "d456c881"
+    },
+    "Stage 1/1: Initializing probe request...": {
+      "t": "階段 1/1：正在初始化探測請求...",
+      "h": "78ecd758"
+    },
+    "Standalone (standalone)": {
+      "t": "單機獨立 (standalone)",
+      "h": "c02c127c"
+    },
+    "Standalone Window": {
+      "t": "獨立視窗",
+      "h": "9a43330e"
+    },
+    "Standard": {
+      "t": "標準版",
+      "h": "0016ab68"
+    },
+    "Standard 404 Response (404)": {
+      "t": "標準 404 回應 (404)",
+      "h": "a516fc6c"
+    },
+    "Standard Edition": {
+      "t": "標準版",
+      "h": "de7885fa"
+    },
+    "Standard Edition (Lean Baseline, all modules ≤ 240MB)": {
+      "t": "標準版（輕量基線，所有單模組 ≤ 240MB）",
+      "h": "8d0f3776"
+    },
+    "Standard Only": {
+      "t": "僅顯示標準版",
+      "h": "a08e38ea"
+    },
+    "Start": {
+      "t": "啟動",
+      "h": "0ae8097f"
+    },
+    "Start Compose stack immediately on umbramux-net": {
+      "t": "於 umbramux-net 立即啟動 Compose 堆疊",
+      "h": "88fe24f1"
+    },
+    "Start Port": {
+      "t": "起始埠",
+      "h": "6f538c9e"
+    },
+    "Start Stack": {
+      "t": "啟動堆疊",
+      "h": "47083b07"
+    },
+    "Start container immediately after deployment": {
+      "t": "部署完成後立即啟動容器",
+      "h": "fd02757f"
+    },
+    "State": {
+      "t": "狀態",
+      "h": "1deca496"
+    },
+    "Static Camouflage Site Templates (/srv/webroot)": {
+      "t": "靜態偽裝站範本庫 (/srv/webroot)",
+      "h": "f8806cdb"
+    },
+    "Static English Decoy Page (html)": {
+      "t": "純英文靜態偽裝頁 (html)",
+      "h": "4d41b816"
+    },
+    "Static Security Audit:": {
+      "t": "靜態安全審計：",
+      "h": "74c4aece"
+    },
+    "Status": {
+      "t": "狀態",
+      "h": "005ef20f"
+    }
+  }
+}

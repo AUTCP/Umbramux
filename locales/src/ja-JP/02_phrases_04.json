@@ -1,0 +1,964 @@
+{
+  "phrases": {
+    "Optional core/v1 JSON Payload (for config check / diff / apply)": {
+      "t": "オプションの core/v1 JSON ペイロード（設定チェック / 差分 / 適用用）",
+      "h": "59c279af"
+    },
+    "Optional remote node_id": {
+      "t": "オプションのリモート node_id",
+      "h": "d7765559"
+    },
+    "Optional: Apply Camouflage Site Template to /srv/webroot": {
+      "t": "オプション: /srv/webroot に偽装サイトテンプレートを適用",
+      "h": "fb8a72ec"
+    },
+    "Or deploy a proxy in Tab 02 to auto-wire": {
+      "t": "またはタブ 02 でプロキシをデプロイして自動接続",
+      "h": "c007c1dc"
+    },
+    "Ordered route rule added": {
+      "t": "優先度付きルートルールを追加しました",
+      "h": "e37bb83d"
+    },
+    "Outer Port Manager v3 (Host Go)": {
+      "t": "外部ポートマネージャー v3 (Host Go)",
+      "h": "3c521398"
+    },
+    "Over-Quota Policy": {
+      "t": "クォータ超過時ポリシー",
+      "h": "9ea4995c"
+    },
+    "Overview": {
+      "t": "概要",
+      "h": "6a494fba"
+    },
+    "Overview (One-Click Check)": {
+      "t": "概要（ワンクリック診断）",
+      "h": "42db0252"
+    },
+    "Overview diagnostic complete": {
+      "t": "概要診断が完了しました",
+      "h": "8a95bfa0"
+    },
+    "Owner": {
+      "t": "所有者",
+      "h": "9b22be74"
+    },
+    "Package Status": {
+      "t": "パッケージ状態",
+      "h": "bc05ff83"
+    },
+    "Padding Profile": {
+      "t": "パディングプロファイル",
+      "h": "ece36dbf"
+    },
+    "Panel": {
+      "t": "パネル",
+      "h": "a17337e5"
+    },
+    "Panel & Cert Center": {
+      "t": "パネル・証明書センター",
+      "h": "b53a02fc"
+    },
+    "Panel Entry Path (panel_path)": {
+      "t": "パネル入口パス (panel_path)",
+      "h": "a7babe3b"
+    },
+    "Panel Exposure Mode, Edition & Locale": {
+      "t": "パネル公開モード・エディション・言語",
+      "h": "d690d42f"
+    },
+    "Panel HTTPS Domain (required for 443 sync or ACME)": {
+      "t": "パネル HTTPS ドメイン（443 同期・ACME で必須）",
+      "h": "18e00622"
+    },
+    "Panel Mode": {
+      "t": "パネルモード",
+      "h": "ace1cc78"
+    },
+    "Panel TLS Certificate Tier": {
+      "t": "パネル TLS 証明書階層",
+      "h": "4cf00e95"
+    },
+    "Panel bound strictly to 127.0.0.1 (access via SSH tunnel or encrypted proxy)": {
+      "t": "パネルは 127.0.0.1 に厳密にバインドされています（SSH トンネルまたは暗号化プロキシ経由でアクセス）",
+      "h": "2c2ca04f"
+    },
+    "Panel bound strictly to loopback address": {
+      "t": "パネルはループバックアドレスに厳密にバインドされています",
+      "h": "5af4b03f"
+    },
+    "Panel hardening applied; restart umbramux-portd / umbramux-core to apply new listener": {
+      "t": "パネルの強化が適用されました。新しいリスナーを適用するには umbramux-portd / umbramux-core を再起動してください",
+      "h": "9ef0230e"
+    },
+    "Panel running in port_443_sync mode (loopback listener behind port 443 HTTPS)": {
+      "t": "パネルは port_443_sync モードで実行中です（ポート 443 HTTPS 背後のループバックリスナー）",
+      "h": "c500c10c"
+    },
+    "Parse & Import Nodes": {
+      "t": "解析してノードを取込",
+      "h": "ca0a9962"
+    },
+    "Pass": {
+      "t": "合格",
+      "h": "e25b9d38"
+    },
+    "PassWall-Style Primary Proxy Builder": {
+      "t": "PassWall スタイル主力プロキシビルダー",
+      "h": "d1f096a1"
+    },
+    "PassWall-style primary proxy builder + 5 single-protocol quick templates": {
+      "t": "PassWall スタイルのメインプロキシビルダー + 5種の単一プロトコルクイックテンプレート",
+      "h": "2ddf2bd0"
+    },
+    "Password updated; other sessions signed out": {
+      "t": "パスワードを更新し、他セッションをサインアウトしました",
+      "h": "035b8a91"
+    },
+    "Paste Full docker-compose.yml": {
+      "t": "完全な docker-compose.yml を貼付",
+      "h": "0742a7d2"
+    },
+    "Paste Source JSON": {
+      "t": "ソース JSON を貼り付け",
+      "h": "f768a8e5"
+    },
+    "Paste Third-Party docker-compose.yml": {
+      "t": "サードパーティ docker-compose.yml を貼付",
+      "h": "aa811441"
+    },
+    "Paste a docker-compose.yml first": {
+      "t": "先に docker-compose.yml を貼り付けてください",
+      "h": "e3c5b876"
+    },
+    "Paste and scan a Compose YAML first": {
+      "t": "まず Compose YAML を貼り付けてスキャンしてください",
+      "h": "8b6cb4d2"
+    },
+    "Path": {
+      "t": "パス",
+      "h": "eb66e456"
+    },
+    "Peer (Sibling Node)": {
+      "t": "ピア（兄弟ノード）",
+      "h": "75780fca"
+    },
+    "Peer AllowedIPs (Full or Split Tunnel)": {
+      "t": "ピアの AllowedIPs（フルまたはスプリットトンネル）",
+      "h": "cf2d44c4"
+    },
+    "Peer Caller ID (for reverse policy)": {
+      "t": "ピア発信者 ID（リバースポリシー用）",
+      "h": "c8d23b27"
+    },
+    "Peer DNS Servers": {
+      "t": "ピア DNS サーバー",
+      "h": "c98f1eaa"
+    },
+    "Peer policy updated": {
+      "t": "ピアポリシーを更新しました",
+      "h": "55494066"
+    },
+    "Penalty": {
+      "t": "減点",
+      "h": "63768e36"
+    },
+    "Per-Module Custom Image / Download URLs (CustomCoreURLs)": {
+      "t": "モジュール別カスタムイメージ / ダウンロード URL (CustomCoreURLs)",
+      "h": "2a8fae59"
+    },
+    "Performance, QUIC & Sniffing": {
+      "t": "パフォーマンス、QUIC \u0026 スニッフィング",
+      "h": "f6f848bb"
+    },
+    "Permission Scope": {
+      "t": "権限スコープ",
+      "h": "eb8bfc62"
+    },
+    "Persistent Keepalive (seconds)": {
+      "t": "永続キープアライブ（秒）",
+      "h": "6cb9d092"
+    },
+    "Pick Internal Container": {
+      "t": "内部コンテナを選択",
+      "h": "8dab66e6"
+    },
+    "Pick umbramux-net Container": {
+      "t": "umbramux-net コンテナを選択",
+      "h": "b71bb558"
+    },
+    "Ping": {
+      "t": "Ping テスト",
+      "h": "7fb7f0a9"
+    },
+    "Pinned Image Tag": {
+      "t": "固定イメージ Tag",
+      "h": "18ae8a96"
+    },
+    "Pinned Tag": {
+      "t": "固定 Tag",
+      "h": "12d2851b"
+    },
+    "Plaintext HTTP Admin Panel Exposure": {
+      "t": "平文 HTTP 管理パネルの露出",
+      "h": "9d6129ce"
+    },
+    "Please enter administrator password": {
+      "t": "管理者パスワードを入力してください",
+      "h": "4d4cfac1"
+    },
+    "Please enter server name, remote URL, and API token.": {
+      "t": "サーバー名、リモート URL、および API トークンを入力してください。",
+      "h": "a6b642d6"
+    },
+    "Please sign in from the main Umbramux panel first, then click Refresh.": {
+      "t": "まずメインの Umbramux パネルからサインインし、更新をクリックしてください。",
+      "h": "30096de2"
+    },
+    "Policy": {
+      "t": "ポリシー",
+      "h": "bc1c379f"
+    },
+    "Poll Usage Now": {
+      "t": "使用量を今すぐ集計",
+      "h": "f4de636f"
+    },
+    "Pop-up blocked by browser; keeping inline Control Console open.": {
+      "t": "ブラウザによりポップアップがブロックされました。インラインの制御コンソールを開いたままにします。",
+      "h": "287b504e"
+    },
+    "Port": {
+      "t": "ポート",
+      "h": "e2c53cc6"
+    },
+    "Port 443 & SNI Camouflage Quality": {
+      "t": "ポート 443 \u0026 SNI 偽装品質",
+      "h": "b6dd3852"
+    },
+    "Port 443 Sync (panel.sock)": {
+      "t": "ポート 443 同期 (panel.sock)",
+      "h": "161d016d"
+    },
+    "Port Mode": {
+      "t": "ポートモード",
+      "h": "12bb08d9"
+    },
+    "Port Sync": {
+      "t": "ポート同期",
+      "h": "c3231249"
+    },
+    "Port policy deleted": {
+      "t": "ポートポリシーを削除しました",
+      "h": "f4149469"
+    },
+    "Port-hopping rule added": {
+      "t": "ポートホッピングルールを追加しました",
+      "h": "6e542f84"
+    },
+    "Port/SNI/hopping conflict exists; enable Port rule overwrite or change port/SNI": {
+      "t": "ポート/SNI/ホッピングの競合があります。ポートルールの上書きを有効にするか、ポート/SNI を変更してください",
+      "h": "3a1a0bfe"
+    },
+    "Ports": {
+      "t": "ポート",
+      "h": "b17e90ef"
+    },
+    "Pre-Pull": {
+      "t": "事前プル",
+      "h": "2be5a5a2"
+    },
+    "Pre-flight audit for any third-party docker-compose.yml (checks privileged mode, docker.sock, /opt/umbramux & host mounts, host networking, capabilities, and 80/443 port conflicts).": {
+      "t": "サードパーティの docker-compose.yml に対する事前監査（特権モード、docker.sock、/opt/umbramux およびホストマウント、ホストネットワーク、ケーパビリティ、80/443 ポート競合を確認します）。",
+      "h": "9b974f2b"
+    },
+    "Pre-login display settings": {
+      "t": "ログイン前の表示設定",
+      "h": "aa95e9f5"
+    },
+    "Prefer a dedicated full-screen interactive terminal (live PTY, no accidental close)?": {
+      "t": "専用のフルスクリーン対話型ターミナル（ライブ PTY、誤って閉じる心配なし）を使用しますか？",
+      "h": "ff0f64cb"
+    },
+    "Preset": {
+      "t": "プリセット",
+      "h": "c91eb13e"
+    },
+    "Preset Mode (6)": {
+      "t": "プリセットモード (6)",
+      "h": "beb4e0d4"
+    },
+    "Preset community sources are disabled by default. Accepting the disclaimer is required before enabling any external catalog.": {
+      "t": "プリセットのコミュニティソースはデフォルトで無効です。外部カタログを有効にするには免責事項への同意が必要です。",
+      "h": "483cc9ff"
+    },
+    "Preview": {
+      "t": "プレビュー",
+      "h": "fdda4cf7"
+    },
+    "Preview Config": {
+      "t": "設定プレビュー",
+      "h": "3c675a57"
+    },
+    "Preview Diff": {
+      "t": "差分プレビュー (Diff)",
+      "h": "dd40c9ea"
+    },
+    "Preview Proxy & Compose": {
+      "t": "プロキシ・Compose プレビュー",
+      "h": "314fa821"
+    },
+    "Preview Share URI:": {
+      "t": "共有 URI プレビュー:",
+      "h": "701c4568"
+    },
+    "Preview mid-nginx.conf": {
+      "t": "mid-nginx.conf プレビュー",
+      "h": "94d3ba8c"
+    },
+    "Previous command is still running...": {
+      "t": "前のコマンドはまだ実行中です...",
+      "h": "5f5a0850"
+    },
+    "Primary Domain (e.g. example.com)": {
+      "t": "プライマリドメイン（例: example.com）",
+      "h": "b1b5d6cf"
+    },
+    "Primary Domain or Public IP (e.g. example.com or 203.0.113.10)": {
+      "t": "プライマリドメインまたはパブリック IP（例: example.com または 203.0.113.10）",
+      "h": "58570bd4"
+    },
+    "Primary Internal Port": {
+      "t": "主要内部ポート",
+      "h": "ed867959"
+    },
+    "Primary Kernels": {
+      "t": "主力カーネル",
+      "h": "5f18ced3"
+    },
+    "Primary Kernels (5 Modern Standard Cores)": {
+      "t": "プライマリカーネル（最新の標準コア 5 種）",
+      "h": "6de8c00d"
+    },
+    "Primary Kernels (5)": {
+      "t": "プライマリカーネル (5)",
+      "h": "0d88b181"
+    },
+    "Priority (lower matches first)": {
+      "t": "優先度（数値が小さいほど優先）",
+      "h": "8b5e310c"
+    },
+    "Private Key PEM (privkey.pem)": {
+      "t": "秘密鍵 PEM (privkey.pem)",
+      "h": "494d6a7a"
+    },
+    "Probe Resistance Secret Host": {
+      "t": "プローブ耐性シークレットホスト",
+      "h": "037fda64"
+    },
+    "Probe SNI": {
+      "t": "SNI プローブ",
+      "h": "25d32ac9"
+    },
+    "Project Name": {
+      "t": "プロジェクト名",
+      "h": "8beae901"
+    },
+    "Promote to SNI Mux": {
+      "t": "SNI Mux へ昇格",
+      "h": "f2618ffe"
+    },
+    "Proto": {
+      "t": "プロトコル",
+      "h": "45ba8e51"
+    },
+    "Protocol": {
+      "t": "プロトコル",
+      "h": "4a57ebd5"
+    },
+    "Protocol / Security": {
+      "t": "プロトコル / セキュリティ",
+      "h": "bbd8e936"
+    },
+    "Protocol Camouflage": {
+      "t": "プロトコル偽装",
+      "h": "221adc43"
+    },
+    "Protocol Parameters (Secrets Auto-Generated If Blank)": {
+      "t": "プロトコルパラメーター（空欄の場合はシークレットを自動生成）",
+      "h": "2de25e97"
+    },
+    "Provider": {
+      "t": "発行元",
+      "h": "35a888dc"
+    },
+    "Proxy & Identity Quotas": {
+      "t": "プロキシ・ID クォータ",
+      "h": "af6a183e"
+    },
+    "Proxy Configurator": {
+      "t": "プロキシ設定",
+      "h": "db980fb4"
+    },
+    "Proxy Configurator (Core Studio & Templates)": {
+      "t": "プロキシ設定（Core Studio \u0026 テンプレート）",
+      "h": "2201668d"
+    },
+    "Proxy Edition & Cache": {
+      "t": "プロキシエディション \u0026 キャッシュ",
+      "h": "8b5e2c79"
+    },
+    "Proxy Full": {
+      "t": "プロキシ フル",
+      "h": "593a7a48"
+    },
+    "Proxy Full (Adds Standalone TUIC, SS-Rust, Mihomo, OpenVPN & Legacy)": {
+      "t": "プロキシ フル（スタンドアロン TUIC、SS-Rust、Mihomo、OpenVPN \u0026 レガシーを追加）",
+      "h": "68d88236"
+    },
+    "Proxy Full (Includes Standalone & Legacy)": {
+      "t": "プロキシ フル（スタンドアロン \u0026 レガシーを含む）",
+      "h": "3bfffae4"
+    },
+    "Proxy Full Active (Switch to Std)": {
+      "t": "プロキシ フル有効（標準に切り替え）",
+      "h": "bed281bd"
+    },
+    "Proxy Full Edition": {
+      "t": "プロキシ フルエディション",
+      "h": "50d83d9a"
+    },
+    "Proxy Full Edition Active": {
+      "t": "プロキシ フルエディション有効",
+      "h": "f5f8d8a8"
+    },
+    "Proxy Full Edition unlocked": {
+      "t": "プロキシ フルエディションがロック解除されました",
+      "h": "6090533b"
+    },
+    "Proxy Full Kernels Pack (Locked in Proxy Standard)": {
+      "t": "プロキシ フルカーネルパック（プロキシ標準ではロック）",
+      "h": "97c6d2a4"
+    },
+    "Proxy Full Unlocked": {
+      "t": "プロキシ フル ロック解除済み",
+      "h": "245c05c5"
+    },
+    "Proxy Kernel Catalog (5 Standard Primary Cores & Independent Proxy Full Pack)": {
+      "t": "プロキシカーネルカタログ（標準プライマリコア 5 種 \u0026 独立プロキシ フルパック）",
+      "h": "cbe7caa6"
+    },
+    "Proxy Kernel Catalog (Primary Kernels Use PassWall Builder; Secondary/Legacy Keep Manual Slots)": {
+      "t": "プロキシカーネルカタログ（主要カーネルは PassWall ビルダーを使用、セカンダリ / レガシーは手動スロットを維持）",
+      "h": "ce17755a"
+    },
+    "Proxy Kernels Edition (Tab 02)": {
+      "t": "プロキシカーネルエディション（タブ 02）",
+      "h": "782c78e7"
+    },
+    "Proxy Manager": {
+      "t": "プロキシマネージャー",
+      "h": "665cd290"
+    },
+    "Proxy Password (blank = auto)": {
+      "t": "プロキシパスワード（空欄 = 自動）",
+      "h": "4113e683"
+    },
+    "Proxy Standard": {
+      "t": "プロキシ標準",
+      "h": "f2cce924"
+    },
+    "Proxy Standard (5 Modern Primary Cores Only)": {
+      "t": "プロキシ標準（最新のプライマリコア 5 種のみ）",
+      "h": "c740b761"
+    },
+    "Proxy Standard (5 Modern Primary)": {
+      "t": "プロキシ標準（最新プライマリ 5 種）",
+      "h": "25edfcff"
+    },
+    "Proxy Standard (5 Primary)": {
+      "t": "プロキシ標準（プライマリ 5 種）",
+      "h": "bec9f204"
+    },
+    "Proxy TLS & Built-in Camouflage": {
+      "t": "プロキシ TLS \u0026 内蔵偽装",
+      "h": "77546d0c"
+    },
+    "Proxy TLS & Camouflage": {
+      "t": "プロキシ TLS \u0026 偽装",
+      "h": "ebb33e50"
+    },
+    "Proxy TLS Certificates (Shared certs/ Store)": {
+      "t": "プロキシ TLS 証明書（共有 certs/ ストア）",
+      "h": "e703b8d3"
+    },
+    "Proxy TLS module loading...": {
+      "t": "プロキシ TLS モジュールを読み込み中...",
+      "h": "04faa4f4"
+    },
+    "Proxy Username (blank = auto)": {
+      "t": "プロキシユーザー名（空欄 = 自動）",
+      "h": "eaa56410"
+    },
+    "Prune Result": {
+      "t": "クリーンアップ結果",
+      "h": "796dda94"
+    },
+    "Prune Unused": {
+      "t": "未使用イメージ削除",
+      "h": "bbb8a52b"
+    },
+    "Prune all unused dangling Docker images?": {
+      "t": "未使用の dangling Docker イメージをすべて削除しますか？",
+      "h": "c5ab0d65"
+    },
+    "Prune complete": {
+      "t": "整理が完了しました",
+      "h": "58880e52"
+    },
+    "Public ASN unavailable (offline mode or lookup timed out; unscored)": {
+      "t": "パブリック ASN は利用できません（オフラインモードまたはルックアップのタイムアウト、採点対象外）",
+      "h": "e6203331"
+    },
+    "Public IP & Live Throughput": {
+      "t": "パブリック IP・リアルタイム帯域",
+      "h": "10830bdf"
+    },
+    "Pull Image": {
+      "t": "イメージをプル",
+      "h": "26cc8f6f"
+    },
+    "Pull Now": {
+      "t": "今すぐプル",
+      "h": "f03cd07a"
+    },
+    "Pulling image...": {
+      "t": "イメージをプル中...",
+      "h": "52c32bc7"
+    },
+    "QR / URI": {
+      "t": "QR Code / URI",
+      "h": "575dc451"
+    },
+    "QUIC Max Idle Timeout": {
+      "t": "QUIC 最大アイドルタイムアウト",
+      "h": "d47062a6"
+    },
+    "Quick Actions & 3-Block Status": {
+      "t": "クイック操作・3 ブロック状態",
+      "h": "8b48004a"
+    },
+    "Quick English (en-US)": {
+      "t": "クイック英語 (en-US)",
+      "h": "c85e40cd"
+    },
+    "Quick English Channel": {
+      "t": "クイック英語チャンネル",
+      "h": "6e42ff07"
+    },
+    "Quick Lock to Standard:": {
+      "t": "標準にクイックロック:",
+      "h": "f34279ed"
+    },
+    "Quick Pick Instance for Fallback": {
+      "t": "フォールバック用インスタンスをクイック選択",
+      "h": "61b80ff7"
+    },
+    "Quick Proxy Templates (5 Single-Protocol)": {
+      "t": "クイックプロキシテンプレート（5 種単一プロトコル）",
+      "h": "41c325cc"
+    },
+    "Quick Single-Protocol Templates (5)": {
+      "t": "クイック単一プロトコルテンプレート (5)",
+      "h": "aea7de16"
+    },
+    "Quick Templates (5)": {
+      "t": "クイックテンプレート (5)",
+      "h": "7e4f746d"
+    },
+    "Quota Alert": {
+      "t": "クォータアラート",
+      "h": "ec074855"
+    },
+    "REALITY Camouflage SNI": {
+      "t": "REALITY 偽装 SNI",
+      "h": "645dfa1d"
+    },
+    "REALITY Handshake Target (host:port)": {
+      "t": "REALITY ハンドシェイクターゲット (host:port)",
+      "h": "2f3470a9"
+    },
+    "REALITY L4 Raw Passthrough (No X.509 Cert Required)": {
+      "t": "REALITY L4 Raw パススルー（X.509 証明書不要）",
+      "h": "3a67895a"
+    },
+    "REALITY Parameters (No X.509 Cert Required)": {
+      "t": "REALITY パラメータ（X.509 証明書不要）",
+      "h": "d8641f5a"
+    },
+    "REALITY SNI Target Inspector (TLS 1.3 + H2)": {
+      "t": "REALITY SNI ターゲット検査 (TLS 1.3 + H2)",
+      "h": "725e1d66"
+    },
+    "REALITY Short IDs (hex, comma-separated)": {
+      "t": "REALITY Short ID（16進数、カンマ区切り）",
+      "h": "a7af0464"
+    },
+    "REALITY SpiderX Path": {
+      "t": "REALITY SpiderX パス",
+      "h": "dfa4e3e3"
+    },
+    "RPRX 6-Dimension Exposure Breakdown (Lower Is Safer)": {
+      "t": "RPRX 6 次元露出リスク内訳（低いほど安全）",
+      "h": "179abeb5"
+    },
+    "RPRX Exposure Score (Offline Baseline)": {
+      "t": "RPRX 露出リスクスコア（オフライン基準）",
+      "h": "0e939201"
+    },
+    "RPRX Security & BBR": {
+      "t": "RPRX セキュリティ・BBR",
+      "h": "61ad72cd"
+    },
+    "Random High Port (HTTPS enforced)": {
+      "t": "ランダム高ポート（HTTPS 必須）",
+      "h": "36b20cd3"
+    },
+    "Raw URIs": {
+      "t": "生の URI",
+      "h": "e1a8bc98"
+    },
+    "Reachable Probes": {
+      "t": "到達可能なプローブ",
+      "h": "8603f5ab"
+    },
+    "Read Error": {
+      "t": "読込エラー",
+      "h": "a23593af"
+    },
+    "Real-time container stdout/stderr stream (closes automatically when modal closes)": {
+      "t": "リアルタイムのコンテナ stdout/stderr ストリーム（モーダルを閉じると自動的に切断されます）",
+      "h": "3b154903"
+    },
+    "Rebind 2FA": {
+      "t": "2FA を再設定",
+      "h": "df8e2938"
+    },
+    "Rebinding 2FA requires your current 6-digit code or a recovery code": {
+      "t": "2FA の再バインドには現在の 6 桁コードまたはリカバリーコードが必要です",
+      "h": "8395588f"
+    },
+    "Recommendations": {
+      "t": "推奨対策",
+      "h": "7e9ff507"
+    },
+    "Reconnect": {
+      "t": "再接続",
+      "h": "cf289b06"
+    },
+    "Reconnect Stream": {
+      "t": "ストリーム再接続",
+      "h": "70d1e12a"
+    },
+    "Redacted AI Bundle": {
+      "t": "マスク済み AI バンドル",
+      "h": "5d809c57"
+    },
+    "Redacted AI Diagnostic Bundle": {
+      "t": "マスク済み AI 診断バンドル",
+      "h": "8d650b2c"
+    },
+    "Redaction Mode": {
+      "t": "マスクモード",
+      "h": "9264c5f1"
+    },
+    "Reference docker-compose.yml": {
+      "t": "参照 docker-compose.yml",
+      "h": "4871de1b"
+    },
+    "Refresh": {
+      "t": "更新",
+      "h": "0815aad4"
+    },
+    "Refresh Catalog": {
+      "t": "カタログ更新",
+      "h": "7760ff83"
+    },
+    "Refresh Graph": {
+      "t": "グラフを更新",
+      "h": "53f5c950"
+    },
+    "Refresh Tier": {
+      "t": "ティアを更新",
+      "h": "dae33cc0"
+    },
+    "Regenerate 8 Recovery Codes": {
+      "t": "8 個のリカバリーコードを再生成",
+      "h": "1162947c"
+    },
+    "Regenerate Codes": {
+      "t": "コード再生成",
+      "h": "5ae3f27d"
+    },
+    "Regenerated 8 recovery codes": {
+      "t": "8 個のリカバリーコードを再生成しました",
+      "h": "87a1645a"
+    },
+    "Region Note (optional)": {
+      "t": "リージョンメモ（任意）",
+      "h": "d3e29822"
+    },
+    "Regional Latency Chart (sorted fastest to slowest):": {
+      "t": "リージョン別レイテンシチャート（速い順）:",
+      "h": "0c639d6e"
+    },
+    "Reject Unknown SNI Handshakes": {
+      "t": "不明な SNI ハンドシェイクを拒否",
+      "h": "46db0cea"
+    },
+    "Relative File Path": {
+      "t": "相対ファイルパス",
+      "h": "a65c9c4c"
+    },
+    "Reload": {
+      "t": "再読込",
+      "h": "1a43a2ac"
+    },
+    "Reload Custom Locale": {
+      "t": "カスタム言語パックを再読込",
+      "h": "9833ffcf"
+    },
+    "Reload container immediately after saving": {
+      "t": "保存後にコンテナを即座にリロード",
+      "h": "5fcd95fb"
+    },
+    "Remote API URL": {
+      "t": "リモート API URL",
+      "h": "48802eaa"
+    },
+    "Remote Panel URL (include port, omit /p-xxx)": {
+      "t": "リモートパネル URL（ポート込み、/p-xxx 除く）",
+      "h": "6c5d3ad7"
+    },
+    "Remote Panel URL (omit /p-xxx)": {
+      "t": "リモートパネル URL（/p-xxx を省略）",
+      "h": "6905fe58"
+    },
+    "Remote Root API Key (blank keeps existing on edit)": {
+      "t": "リモート Root API Key（編集時空欄で維持）",
+      "h": "63cda2eb"
+    },
+    "Remove": {
+      "t": "削除",
+      "h": "21a5901d"
+    },
+    "Remove Wallpaper": {
+      "t": "壁紙を削除",
+      "h": "de626eef"
+    },
+    "Remove this certificate record from the cert store?": {
+      "t": "証明書ストアからこの証明書レコードを削除しますか？",
+      "h": "00711700"
+    },
+    "Removed": {
+      "t": "削除済み",
+      "h": "70a26e7b"
+    },
+    "Repo ↗": {
+      "t": "リポジトリ ↗",
+      "h": "f15703a4"
+    },
+    "Repository": {
+      "t": "リポジトリ",
+      "h": "e763c8b5"
+    },
+    "Required Before Enabling Sources": {
+      "t": "ソースを有効化する前に必須",
+      "h": "a5057be3"
+    },
+    "Required:": {
+      "t": "必須:",
+      "h": "6504f60e"
+    },
+    "Rescan Folder": {
+      "t": "フォルダを再スキャン",
+      "h": "a9415b2f"
+    },
+    "Rescue, Doctor & Spec": {
+      "t": "レスキュー・診断・コア仕様",
+      "h": "c7452750"
+    },
+    "Reset": {
+      "t": "リセット",
+      "h": "0ac8a560"
+    },
+    "Reset Cycle": {
+      "t": "周期リセット",
+      "h": "f1f4f3fe"
+    },
+    "Reset Day (1-28)": {
+      "t": "リセット日 (1-28)",
+      "h": "6735c83d"
+    },
+    "Reset Default": {
+      "t": "既定に戻す",
+      "h": "782fae1d"
+    },
+    "Reset config files to module defaults (an automatic snapshot is taken first)?": {
+      "t": "設定ファイルをモジュールのデフォルトにリセットしますか？（先に自動スナップショットが取得されます）",
+      "h": "baf1e115"
+    },
+    "Reset this identity's monthly counters (previous totals will be archived)?": {
+      "t": "この ID の月間カウンターをリセットしますか？（以前の合計値はアーカイブされます）",
+      "h": "a15e403f"
+    },
+    "Reset to Default (en-US) & Standard Menu": {
+      "t": "既定言語 (en-US) と標準メニューに戻す",
+      "h": "07716c9b"
+    },
+    "Reset to System": {
+      "t": "システムにリセット",
+      "h": "f465b312"
+    },
+    "Reset to default config": {
+      "t": "既定設定に戻す",
+      "h": "8c57deb2"
+    },
+    "Reset to default language: English (en-US)": {
+      "t": "既定言語 English (en-US) に戻しました",
+      "h": "21cbc19d"
+    },
+    "Resolve Cert": {
+      "t": "証明書を解決テスト",
+      "h": "d7faf5d7"
+    },
+    "Restart": {
+      "t": "再起動",
+      "h": "2f44ed8c"
+    },
+    "Restart All": {
+      "t": "すべて再起動",
+      "h": "8c6dba3f"
+    },
+    "Restart all enabled container instances on the active VPS?": {
+      "t": "アクティブな VPS 上で有効なすべてのコンテナインスタンスを再起動しますか？",
+      "h": "94e97003"
+    },
+    "Restore Managed": {
+      "t": "管理対象を復元",
+      "h": "cf6008b0"
+    },
+    "Retry": {
+      "t": "再試行",
+      "h": "8036af59"
+    },
+    "Reuse Cert Center Host (blank = auto / self-signed)": {
+      "t": "証明書センターのホストを再利用（空欄 = 自動 / 自己署名）",
+      "h": "d273e9f5"
+    },
+    "Reverse Control Scope": {
+      "t": "リバース制御スコープ",
+      "h": "98782054"
+    },
+    "Review Disclaimer": {
+      "t": "免責事項を確認",
+      "h": "21321424"
+    },
+    "Revoke": {
+      "t": "失効",
+      "h": "2219c453"
+    },
+    "Revoke & Disable All": {
+      "t": "同意取消・すべて無効化",
+      "h": "efb1264e"
+    },
+    "Revoke third-party disclaimer and automatically disable all external app store sources?": {
+      "t": "サードパーティの免責事項を撤回し、すべての外部アプリストアソースを自動的に無効化しますか？",
+      "h": "05803d25"
+    },
+    "Revoke this scoped token immediately?": {
+      "t": "このスコープ付きトークンを即座に失効させますか？",
+      "h": "0003a801"
+    },
+    "Revoked": {
+      "t": "失効済み",
+      "h": "e58fe295"
+    },
+    "Rewrite Host Header on Proxy Masquerade": {
+      "t": "プロキシ偽装時に Host ヘッダーを書き換え",
+      "h": "577a4c79"
+    },
+    "Role": {
+      "t": "ロール",
+      "h": "902b7e39"
+    },
+    "Rollback": {
+      "t": "ロールバック",
+      "h": "769c309d"
+    },
+    "Rolled back to snapshot": {
+      "t": "スナップショットへロールバックしました",
+      "h": "7a25cb79"
+    },
+    "Root API Key (Shown Once)": {
+      "t": "Root API Key（1 回のみ表示）",
+      "h": "ab38bae7"
+    },
+    "Root Path / Decoy Response (decoy_mode)": {
+      "t": "ルートパス / 偽装応答 (decoy_mode)",
+      "h": "bad76439"
+    },
+    "Root Proxy (/ directly to first runtime)": {
+      "t": "ルートプロキシ（/ を最初のランタイムに直接転送）",
+      "h": "ae676d1e"
+    },
+    "Rotate & Reveal Once": {
+      "t": "ローテーションして 1 回表示",
+      "h": "d8af6702"
+    },
+    "Rotate & Reveal Root API Key (Once)": {
+      "t": "Root API Key を更新して表示（1 回限り）",
+      "h": "e11cf918"
+    },
+    "Rotate Sub Token": {
+      "t": "サブスク Token を更新",
+      "h": "37671841"
+    },
+    "Route rule not found": {
+      "t": "ルートルールが見つかりません",
+      "h": "d4538ed1"
+    },
+    "Routing & Egress ACL": {
+      "t": "ルーティング \u0026 イグレス ACL",
+      "h": "a0b5bd2e"
+    },
+    "Rule Name": {
+      "t": "ルール名",
+      "h": "3026a1e2"
+    },
+    "Rule deleted": {
+      "t": "ルールを削除しました",
+      "h": "2baf129e"
+    },
+    "Run": {
+      "t": "実行",
+      "h": "8d57e66a"
+    },
+    "Run Aggregate & Preview first.": {
+      "t": "まず集計 \u0026 プレビューを実行してください。",
+      "h": "dbf3b461"
+    },
+    "Run Cloudflare international speedtest? Free endpoints have bandwidth ceilings and consume ~90MB+ of VPS data.": {
+      "t": "Cloudflare 国際速度テストを実行しますか？無料エンドポイントには帯域幅制限があり、VPS のデータを約 90MB 以上消費します。",
+      "h": "cbd1b8bc"
+    },
+    "Run Global Probe": {
+      "t": "世界プローブを実行",
+      "h": "2c6cb9ef"
+    },
+    "Run Ookla international speedtest? This consumes significant VPS data.": {
+      "t": "Ookla 国際速度テストを実行しますか？これにより VPS のデータが大幅に消費されます。",
+      "h": "ba6113af"
+    }
+  }
+}

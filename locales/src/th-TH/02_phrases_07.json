@@ -1,0 +1,508 @@
+{
+  "phrases": {
+    "Target Address (e.g. vvr-xray-xx or my-app:8080)": {
+      "t": "ที่อยู่ปลายทาง (เช่น vvr-xray-xx หรือ my-app:8080)",
+      "h": "cc6f691c"
+    },
+    "Target Address:": {
+      "t": "ที่อยู่ปลายทาง:",
+      "h": "1c648c56"
+    },
+    "Target Host / Group": {
+      "t": "โฮสต์ / กลุ่มปลายทาง",
+      "h": "82429e30"
+    },
+    "Target Kernel": {
+      "t": "เคอร์เนลปลายทาง",
+      "h": "373c7b2d"
+    },
+    "Target Module": {
+      "t": "โมดูลปลายทาง",
+      "h": "6770cef0"
+    },
+    "Target Port": {
+      "t": "พอร์ตปลายทาง",
+      "h": "3b661243"
+    },
+    "Target Selector": {
+      "t": "ตัวเลือกปลายทาง",
+      "h": "ba04b7ad"
+    },
+    "Target Selector (all, tag:name, or comma IDs)": {
+      "t": "ตัวเลือกปลายทาง (all, tag:name หรือ ID คั่นด้วยจุลภาค)",
+      "h": "c88d31ec"
+    },
+    "Target Type": {
+      "t": "ประเภทปลายทาง",
+      "h": "9667a3b0"
+    },
+    "Template / Inactive": {
+      "t": "เทมเพลต / ไม่ได้ใช้งาน",
+      "h": "574973c3"
+    },
+    "Test multi-domain / wildcard cert resolution (e.g. api.v2.example.com)": {
+      "t": "ทดสอบการแปลงใบรับรองหลายโดเมน / ไวลด์การ์ด (เช่น api.v2.example.com)",
+      "h": "145b8a52"
+    },
+    "Text Contrast": {
+      "t": "คอนทราสต์ข้อความ",
+      "h": "085ee658"
+    },
+    "Theme": {
+      "t": "ธีม",
+      "h": "4eaf7c92"
+    },
+    "Third-Party App Store Security & Liability Notice": {
+      "t": "ประกาศด้านความปลอดภัยและความรับผิดชอบของคลังแอปบุคคลที่สาม",
+      "h": "3ca5931c"
+    },
+    "Third-Party App Store Sources & Safety Policy": {
+      "t": "แหล่งคลังแอปบุคคลที่สามและนโยบายความปลอดภัย",
+      "h": "97d7fc31"
+    },
+    "Third-Party Store": {
+      "t": "คลังบุคคลที่สาม",
+      "h": "c7a987ba"
+    },
+    "Third-party disclaimer accepted": {
+      "t": "ยอมรับข้อจำกัดความรับผิดชอบบุคคลที่สามแล้ว",
+      "h": "2a677c2b"
+    },
+    "This port serves the Umbramux control deck and API directly. To change port mode, 443 sync, or stealth paths, go to Tab 06 Settings.": {
+      "t": "พอร์ตนี้ให้บริการแผงควบคุม Umbramux และ API โดยตรง หากต้องการเปลี่ยนโหมดพอร์ต การซิงก์ 443 หรือเส้นทางซ่อนตัว ให้ไปที่แท็บ 06 การตั้งค่า",
+      "h": "5dfb2beb"
+    },
+    "Title": {
+      "t": "หัวข้อ",
+      "h": "24d471a9"
+    },
+    "Token Label": {
+      "t": "ป้ายกำกับโทเค็น",
+      "h": "9954537c"
+    },
+    "Too many attempts or setup expired; generate a fresh QR code": {
+      "t": "พยายามหลายครั้งเกินไปหรือการตั้งค่าหมดอายุ กรุณาสร้างรหัส QR ใหม่",
+      "h": "4206a604"
+    },
+    "Total Cached Images": {
+      "t": "จำนวนอิมเมจที่แคชทั้งหมด",
+      "h": "7f2ab48d"
+    },
+    "Traffic Behavior": {
+      "t": "พฤติกรรมทราฟฟิก",
+      "h": "ba2e1e44"
+    },
+    "Transactional Apply": {
+      "t": "ปรับใช้แบบธุรกรรม",
+      "h": "7ec79a52"
+    },
+    "Transport & Network": {
+      "t": "การขนส่งและเครือข่าย",
+      "h": "dac4f0f6"
+    },
+    "Transport / Fingerprint": {
+      "t": "การขนส่ง / ลายนิ้วมือ",
+      "h": "ec789a6f"
+    },
+    "Transport Network": {
+      "t": "เครือข่ายขนส่ง",
+      "h": "4dc24bb4"
+    },
+    "Trigger status and remediation advice for each check": {
+      "t": "สถานะการกระตุ้นและคำแนะนำการแก้ไขสำหรับการตรวจสอบแต่ละรายการ",
+      "h": "76f12caf"
+    },
+    "Two-Factor Auth 2FA (TOTP)": {
+      "t": "การยืนยันตัวตนสองชั้น 2FA (TOTP)",
+      "h": "b77e159c"
+    },
+    "Two-Factor Authentication (2FA)": {
+      "t": "การยืนยันตัวตนแบบสองชั้น (2FA)",
+      "h": "9fea67c7"
+    },
+    "Type command or click a Pre-fill preset above, then press Enter...": {
+      "t": "พิมพ์คำสั่งหรือคลิกพรีเซ็ตเติมล่วงหน้าด้านบน แล้วกด Enter...",
+      "h": "5466d0a1"
+    },
+    "UDP (Hysteria 2)": {
+      "t": "UDP (Hysteria 2)",
+      "h": "442cd04e"
+    },
+    "UDP Hop End Port": {
+      "t": "พอร์ตกระโดดสิ้นสุด UDP",
+      "h": "e8fb6b0d"
+    },
+    "UDP Hop Start Port": {
+      "t": "พอร์ตกระโดดเริ่มต้น UDP",
+      "h": "5829ce0a"
+    },
+    "UDP Port Hopping (Kernel NAT)": {
+      "t": "การกระโดดพอร์ต UDP (NAT เคอร์เนล)",
+      "h": "253a9085"
+    },
+    "UNLOCKED": {
+      "t": "ปลดล็อกแล้ว",
+      "h": "83f3021c"
+    },
+    "Umbramux Control Console": {
+      "t": "คอนโซลควบคุม Umbramux",
+      "h": "e7158fa4"
+    },
+    "Umbramux Manifest (umbramux-v1)": {
+      "t": "ไฟล์รายการ Umbramux (umbramux-v1)",
+      "h": "30a0ca0d"
+    },
+    "Umbramux Version": {
+      "t": "เวอร์ชัน Umbramux",
+      "h": "34353e2c"
+    },
+    "Unbound": {
+      "t": "ยังไม่ผูก",
+      "h": "fc0b173a"
+    },
+    "Unified Cache": {
+      "t": "แคชรวม",
+      "h": "823d73eb"
+    },
+    "Unified hub for built-in starter templates, guarded third-party app stores, custom stack composer with kernel supplement, and download mirror settings.": {
+      "t": "ศูนย์รวมสำหรับเทมเพลตเริ่มต้นในตัว สโตร์แอปบุคคลที่สามที่มีการป้องกัน ตัวสร้างสแต็กแบบกำหนดเองพร้อมส่วนเสริมเคอร์เนล และการตั้งค่ามิเรอร์ดาวน์โหลด",
+      "h": "4f1a23ec"
+    },
+    "Uninstall": {
+      "t": "ถอนการติดตั้ง",
+      "h": "83e71839"
+    },
+    "Unique Suspect IPs": {
+      "t": "จำนวน IP ต้องสงสัยไม่ซ้ำกัน",
+      "h": "aecf4859"
+    },
+    "Unix socket fallback (unix_socket)": {
+      "t": "สำรองผ่าน Unix socket (unix_socket)",
+      "h": "76a33eeb"
+    },
+    "Unlock": {
+      "t": "ปลดล็อก",
+      "h": "9c799975"
+    },
+    "Unlock & Delete": {
+      "t": "ปลดล็อกและลบ",
+      "h": "03217306"
+    },
+    "Unlock / Lock Higher Privilege Commands (Server SSH / 9-Section Menu)": {
+      "t": "ปลดล็อก / ล็อกคำสั่งสิทธิ์สูง (Server SSH / เมนู 9 ส่วน)",
+      "h": "47efa3ea"
+    },
+    "Unlock App & Runtime Full Edition (independent from Tab 02 Proxy Edition)? Images remain lazy-pulled on demand.": {
+      "t": "ปลดล็อกรุ่น App \u0026 Runtime Full (แยกจากแท็บ 02 รุ่น Proxy)? อิมเมจจะยังคงถูกดึงแบบ lazy-pull เมื่อต้องการใช้งาน",
+      "h": "0016501b"
+    },
+    "Unlock Full": {
+      "t": "ปลดล็อก Full",
+      "h": "1d7e4c4a"
+    },
+    "Unlock Proxy Full Edition": {
+      "t": "ปลดล็อกรุ่น Proxy Full",
+      "h": "5457e5e0"
+    },
+    "Unlock Tier 2 (Docker Exec):": {
+      "t": "ปลดล็อกระดับ 2 (Docker Exec):",
+      "h": "d6450001"
+    },
+    "Unlock Tier 3 (Host Root):": {
+      "t": "ปลดล็อกระดับ 3 (Host Root):",
+      "h": "98f48587"
+    },
+    "Unlocked App & Runtime Full Edition": {
+      "t": "ปลดล็อกรุ่น App \u0026 Runtime Full แล้ว",
+      "h": "0c2a16f4"
+    },
+    "Unmatched Fallback (mux / raw)": {
+      "t": "ปลายทางสำรองเมื่อไม่ตรงกฎ (mux / raw)",
+      "h": "22c595f0"
+    },
+    "Unmatched Traffic": {
+      "t": "ทราฟฟิกที่ไม่ตรงกฎ",
+      "h": "71bfe96b"
+    },
+    "Unreachable": {
+      "t": "ไม่สามารถเชื่อมต่อได้",
+      "h": "69a3b391"
+    },
+    "Update Password": {
+      "t": "อัปเดตรหัสผ่าน",
+      "h": "ad705ecd"
+    },
+    "Update Remote Token": {
+      "t": "อัปเดตโทเค็นระยะไกล",
+      "h": "bb987ffb"
+    },
+    "Updated route rule and synced outer router": {
+      "t": "อัปเดตกฎการกำหนดเส้นทางและซิงก์เราเตอร์ภายนอกแล้ว",
+      "h": "2f9539e6"
+    },
+    "Upgrade App & Runtime to Full": {
+      "t": "อัปเกรด App \u0026 Runtime เป็น Full",
+      "h": "18ba6b90"
+    },
+    "Upgrade Edition to Full": {
+      "t": "อัปเกรดเป็นรุ่น Full",
+      "h": "0da2ba13"
+    },
+    "Upgraded stack builder & on-demand kernel supplement": {
+      "t": "ตัวสร้างสแต็กที่อัปเกรดแล้วและส่วนเสริมเคอร์เนลตามต้องการ",
+      "h": "b7acd73f"
+    },
+    "Upgraded to Full Enhanced Edition": {
+      "t": "อัปเกรดเป็นรุ่นขยายเต็มรูปแบบแล้ว",
+      "h": "88c81e8d"
+    },
+    "Upload Custom Cert": {
+      "t": "อัปโหลดใบรับรองกำหนดเอง",
+      "h": "ce2af07b"
+    },
+    "Upload Custom Domain or IP Certificate": {
+      "t": "อัปโหลดใบรับรองโดเมนหรือ IP แบบกำหนดเอง",
+      "h": "6c2289d8"
+    },
+    "Upload Wallpaper": {
+      "t": "อัปโหลดภาพพื้นหลัง",
+      "h": "dc5020e2"
+    },
+    "Use 5 Quick Templates": {
+      "t": "ใช้ 5 เทมเพลตด่วน",
+      "h": "b4a6c613"
+    },
+    "Use your web login password (not the 48-char Root API Key or subscription token)": {
+      "t": "ใช้รหัสผ่านเข้าสู่ระบบเว็บของคุณ (ไม่ใช่ Root API Key 48 ตัวอักษรหรือโทเค็นการสมัครสมาชิก)",
+      "h": "e827da41"
+    },
+    "Used exclusively for Multi-VPS and CLI automation. Stored hashed on disk (never paste into the Web login password field).": {
+      "t": "ใช้เฉพาะสำหรับ Multi-VPS และระบบอัตโนมัติ CLI จัดเก็บแบบแฮชบนดิสก์ (ห้ามวางลงในช่องรหัสผ่านเข้าสู่ระบบเว็บ)",
+      "h": "c38a5b5e"
+    },
+    "Used when no rule above matches": {
+      "t": "ใช้เมื่อไม่มีกฎใดด้านบนตรงกัน",
+      "h": "33e60cdb"
+    },
+    "Uses non-Anycast targets (avoids 223.5.5.5 edge illusion)": {
+      "t": "ใช้เป้าหมายที่ไม่ใช่ Anycast (หลีกเลี่ยงภาพลวงตาขอบเครือข่าย 223.5.5.5)",
+      "h": "43590941"
+    },
+    "V2RayN / Base64": {
+      "t": "V2RayN / Base64",
+      "h": "78e54845"
+    },
+    "VLESS Encryption (none or PQC string)": {
+      "t": "การเข้ารหัส VLESS (none หรือสตริง PQC)",
+      "h": "f311d938"
+    },
+    "VPS Diagnostics [80]": {
+      "t": "วินิจฉัย VPS [80]",
+      "h": "373626d0"
+    },
+    "Validate": {
+      "t": "ตรวจสอบความถูกต้อง",
+      "h": "7a98446b"
+    },
+    "Validate & Apply": {
+      "t": "ตรวจสอบและปรับใช้",
+      "h": "f8ae6d81"
+    },
+    "Validate & Reload": {
+      "t": "ตรวจสอบและโหลดซ้ำ",
+      "h": "02a9eae6"
+    },
+    "Validate & Save": {
+      "t": "ตรวจสอบและบันทึก",
+      "h": "2e01b4ba"
+    },
+    "Value": {
+      "t": "ค่า",
+      "h": "d147f96a"
+    },
+    "Verify & Enable 2FA": {
+      "t": "ยืนยันและเปิดใช้งาน 2FA",
+      "h": "b0b2ecd2"
+    },
+    "Version / Build": {
+      "t": "เวอร์ชัน / บิลด์",
+      "h": "449d2d92"
+    },
+    "Vertical Policy": {
+      "t": "นโยบายแนวตั้ง",
+      "h": "7cd1f8fb"
+    },
+    "View 443 Mind-Map": {
+      "t": "ดูแผนผังพอร์ต 443",
+      "h": "0181c22c"
+    },
+    "View Schema": {
+      "t": "ดูสคีมา",
+      "h": "2a6139c3"
+    },
+    "View in Tab 04": {
+      "t": "ดูในแท็บ 04",
+      "h": "0bec8fb8"
+    },
+    "WS/gRPC": {
+      "t": "WS/gRPC",
+      "h": "44578ca4"
+    },
+    "Wallpaper removed": {
+      "t": "ลบภาพพื้นหลังแล้ว",
+      "h": "35455e69"
+    },
+    "Wallpaper uploaded successfully": {
+      "t": "อัปโหลดภาพพื้นหลังสำเร็จแล้ว",
+      "h": "bee93dbc"
+    },
+    "Warm": {
+      "t": "โทนอุ่น",
+      "h": "04a11b58"
+    },
+    "Web & Runtime": {
+      "t": "เว็บและรันไทม์",
+      "h": "d6bf7eb3"
+    },
+    "Web Ingress (Single Select)": {
+      "t": "ทางเข้าเว็บ (เลือกหนึ่งรายการ)",
+      "h": "2fa553a1"
+    },
+    "Web Login Password": {
+      "t": "รหัสผ่านเข้าสู่ระบบเว็บ",
+      "h": "708f46b9"
+    },
+    "Web Stacks & Docker Containers": {
+      "t": "สแต็กเว็บและคอนเทนเนอร์ Docker",
+      "h": "98e83170"
+    },
+    "Web UI": {
+      "t": "Web UI",
+      "h": "ea037271"
+    },
+    "Web UI Entry Path": {
+      "t": "เส้นทางเข้า Web UI",
+      "h": "0e53eef0"
+    },
+    "Web UI Language (ui_language)": {
+      "t": "ภาษา Web UI (ui_language)",
+      "h": "2021d5cd"
+    },
+    "Web stacks (Tab 03) and external/sandbox Docker apps (Tab 05) stay strictly separated": {
+      "t": "เว็บสแต็ก (แท็บ 03) และแอป Docker ภายนอก/แซนด์บ็อกซ์ (แท็บ 05) จะถูกแยกออกจากกันอย่างเด็ดขาด",
+      "h": "9d2ff40e"
+    },
+    "Web2 & DB": {
+      "t": "Web2 และฐานข้อมูล",
+      "h": "be067f63"
+    },
+    "WebSocket Path / gRPC ServiceName": {
+      "t": "เส้นทาง WebSocket / ชื่อบริการ gRPC",
+      "h": "36096866"
+    },
+    "WebStack": {
+      "t": "WebStack",
+      "h": "b21e746b"
+    },
+    "What This Console Does": {
+      "t": "คอนโซลนี้ทำอะไรได้บ้าง",
+      "h": "b1255585"
+    },
+    "Working Directory (optional)": {
+      "t": "ไดเรกทอรีทำงาน (ไม่บังคับ)",
+      "h": "cb0eac86"
+    },
+    "XHTTP Mode": {
+      "t": "โหมด XHTTP",
+      "h": "dc4fdaf2"
+    },
+    "XHTTP Path / gRPC ServiceName": {
+      "t": "เส้นทาง XHTTP / gRPC ServiceName",
+      "h": "3ddf41d9"
+    },
+    "XTLS Flow Control": {
+      "t": "การควบคุมการไหล XTLS",
+      "h": "03255351"
+    },
+    "You must confirm the HIGH/CRITICAL risk acknowledgement checkbox": {
+      "t": "คุณต้องทำเครื่องหมายยืนยันการรับทราบความเสี่ยงระดับสูง/วิกฤต",
+      "h": "22c5d88e"
+    },
+    "Your browser default language differs from the current panel language. Switch now?": {
+      "t": "ภาษาเริ่มต้นของเบราว์เซอร์ของคุณแตกต่างจากภาษาของแผงควบคุมปัจจุบัน ต้องการสลับตอนนี้หรือไม่?",
+      "h": "768b9c2f"
+    },
+    "Zero-Dep File Path Map (umbramux rescue)": {
+      "t": "แผนผังเส้นทางไฟล์ไร้ส่วนพึ่งพา (umbramux rescue)",
+      "h": "d83a5d9d"
+    },
+    "chrome (recommended)": {
+      "t": "chrome (แนะนำ)",
+      "h": "4f28bcc5"
+    },
+    "dns (DNS API challenge - required for wildcards)": {
+      "t": "dns (ตรวจสอบผ่าน DNS API - จำเป็นสำหรับ wildcard)",
+      "h": "97ae2945"
+    },
+    "drop — Silent drop": {
+      "t": "drop — ทิ้งแพ็กเก็ตเงียบ",
+      "h": "0284e740"
+    },
+    "host containers": {
+      "t": "คอนเทนเนอร์โฮสต์",
+      "h": "f5a78129"
+    },
+    "hybrid — GUI rules + custom snippets": {
+      "t": "hybrid — กฎจาก GUI + โค้ดย่อยกำหนดเอง",
+      "h": "8817caf3"
+    },
+    "managed — Compiled from ordered GUI rules": {
+      "t": "managed — คอมไพล์จากกฎ GUI ตามลำดับ",
+      "h": "643b3c9c"
+    },
+    "mid-nginx.conf Preview": {
+      "t": "ตัวอย่าง mid-nginx.conf",
+      "h": "c4d6d830"
+    },
+    "online probe needed": {
+      "t": "ต้องมีการตรวจสอบออนไลน์",
+      "h": "1b34ac55"
+    },
+    "raw_override — Full manual nginx.conf": {
+      "t": "raw_override — กำหนด nginx.conf เองทั้งหมด",
+      "h": "c616c80b"
+    },
+    "standalone (temporary port 80 listener)": {
+      "t": "standalone (เปิดรับพอร์ต 80 ชั่วคราว)",
+      "h": "3ee5bc4b"
+    },
+    "uTLS Fingerprint": {
+      "t": "ลายนิ้วมือ uTLS",
+      "h": "0551499d"
+    },
+    "umbramux-features Execution Error": {
+      "t": "ข้อผิดพลาดในการทำงานของ umbramux-features",
+      "h": "87bb20bc"
+    },
+    "webroot (port 80 static directory)": {
+      "t": "webroot (ไดเรกทอรีสถิตพอร์ต 80)",
+      "h": "9b5265be"
+    },
+    "← Active Ports": {
+      "t": "← พอร์ตที่ทำงานอยู่",
+      "h": "b0fe2b5b"
+    },
+    "← Back to 5 Templates": {
+      "t": "← กลับไปยัง 5 เทมเพลต",
+      "h": "81a33fe3"
+    },
+    "↑ Higher Priority": {
+      "t": "↑ เพิ่มลำดับความสำคัญ",
+      "h": "6733d20d"
+    },
+    "▾ Hide More & Legacy Kernels": {
+      "t": "▾ ซ่อนเคอร์เนลเพิ่มเติมและรุ่นเก่า",
+      "h": "b35aea47"
+    }
+  }
+}

@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Umbramux — Container Console</title>
+  <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+  <link rel="stylesheet" href="./styles.css" />
+  <link rel="stylesheet" href="./styles-console.css" />
+</head>
+<body class="console-body">
+  <div class="console-window" data-i18n-scope="console">
+    <header class="console-topbar">
+      <div class="console-title-group">
+        <div class="brand-mark console-mark" aria-label="Umbramux"><svg class="umx-brand-svg" viewBox="0 0 256 256" aria-hidden="true"><defs><mask id="umx-bm-con"><rect width="256" height="256" fill="#fff"/><g transform="translate(82 44) scale(1.30)"><polygon points="4,47 96,8 78,80 58,70 43,84 39,59" fill="#000" stroke="#000" stroke-width="15" stroke-linejoin="round"/></g></mask></defs><rect x="8" y="8" width="240" height="240" rx="54" fill="var(--umx-icon-bg, var(--inv-bg))" stroke="var(--umx-icon-border, var(--border))" stroke-width="4"/><path d="M 54 66 H 96 V 140 A 32 32 0 0 0 160 140 V 66 H 202 V 140 A 74 74 0 0 1 54 140 Z" fill="var(--umx-icon-u, var(--inv-fg))" mask="url(#umx-bm-con)"/><g transform="translate(82 44) scale(1.30)"><polygon points="4,47 96,8 39,59" fill="var(--umx-icon-plane, var(--inv-fg))"/><polygon points="49,64 96,8 78,80" fill="var(--umx-icon-plane, var(--inv-fg))" opacity="0.86"/><polygon points="39,59 96,8 49,64 43,84" fill="var(--umx-icon-fold, var(--inv-fg))" opacity="var(--umx-icon-fold-op, 0.46)"/><polygon points="43,84 49,64 58,70" fill="var(--umx-icon-fold, var(--inv-fg))" opacity="var(--umx-icon-fold-op, 0.34)"/></g></svg></div>
+        <div class="stack-xs" style="gap:2px">
+          <div class="row" style="gap:8px">
+            <strong id="con-title" class="mono">Container Console</strong>
+            <span id="con-os-badge" class="badge badge-outline">Linux</span>
+            <span id="con-status-badge" class="badge badge-outline">Connecting...</span>
+          </div>
+          <div class="mono small muted ltr-tech" id="con-meta">Target: —</div>
+        </div>
+      </div>
+
+      <div class="row" style="gap:6px">
+        <select id="con-mode" class="console-select" aria-label="Console execution mode">
+          <option value="pty">Live Interactive PTY</option>
+          <option value="oneshot">One-Shot Bash</option>
+        </select>
+        <select id="con-shell" class="console-select" aria-label="Container shell">
+          <option value="auto">Shell: Auto (bash/sh)</option>
+          <option value="bash">Shell: bash</option>
+          <option value="sh">Shell: sh</option>
+        </select>
+        <input id="con-workdir" class="console-workdir mono" placeholder="/workspace" aria-label="Working directory" />
+        <button type="button" class="btn btn-sm" id="con-reconnect-btn">Reconnect</button>
+        <button type="button" class="btn btn-sm" id="con-ssh-toggle-btn">SSH Cmd</button>
+        <button type="button" class="btn btn-sm" id="con-lang-btn">EN / 繁中</button>
+        <button type="button" class="btn btn-sm" id="con-theme-btn">Theme</button>
+      </div>
+    </header>
+
+    <section id="con-ssh-bar" class="console-ssh-bar hidden">
+      <div class="sb-shell-strip">
+        <span class="mono small"><strong id="con-cli-cmd">umbramux app shell</strong></span>
+        <button type="button" class="btn btn-sm" id="con-copy-cli">Copy CLI</button>
+      </div>
+      <div class="sb-shell-strip">
+        <span class="mono small muted" id="con-docker-cmd" style="word-break:break-all">docker exec -it ...</span>
+        <button type="button" class="btn btn-sm" id="con-copy-docker">Copy Docker</button>
+      </div>
+    </section>
+
+    <section class="console-prefill-bar">
+      <div class="console-bar-row">
+        <span class="small muted console-bar-label" id="con-prefill-label">Pre-fill (click to fill &amp; edit):</span>
+        <div id="con-preset-chips" class="console-chips"></div>
+      </div>
+      <div class="console-bar-row" id="con-custom-row">
+        <span class="small muted console-bar-label" id="con-saved-label">Saved Presets:</span>
+        <div id="con-saved-chips" class="console-chips"></div>
+      </div>
+    </section>
+
+    <main id="con-viewport" class="console-viewport ltr-tech" tabindex="0">
+      <pre id="con-screen" class="console-screen"></pre>
+    </main>
+
+    <footer class="console-footer">
+      <div class="console-quick-keys" id="con-quick-keys">
+        <span class="small muted" id="con-keys-label">Interactive Keys:</span>
+        <button type="button" class="btn btn-sm" data-key="\n">Enter ↵</button>
+        <button type="button" class="btn btn-sm" data-key="1\n">1</button>
+        <button type="button" class="btn btn-sm" data-key="2\n">2</button>
+        <button type="button" class="btn btn-sm" data-key="3\n">3</button>
+        <button type="button" class="btn btn-sm" data-key="y\n">y</button>
+        <button type="button" class="btn btn-sm" data-key="n\n">n</button>
+        <button type="button" class="btn btn-sm" data-key="\t">Tab</button>
+        <button type="button" class="btn btn-sm btn-danger" data-key="\u0003">Ctrl+C</button>
+        <button type="button" class="btn btn-sm" data-key="\u0004">Ctrl+D</button>
+        <span class="small muted" style="margin-inline-start:auto" id="con-hint">Enter: Send · Shift+Enter: Newline · ↑/↓: History · Ctrl+L: Clear</span>
+      </div>
+
+      <div class="console-composer">
+        <div class="console-prompt mono ltr-tech" id="con-prompt">root@container:/workspace$</div>
+        <textarea id="con-input" class="console-input mono ltr-tech" rows="2" spellcheck="false" autocomplete="off" placeholder="Type command or click a Pre-fill preset above, then press Enter..."></textarea>
+        <div class="console-actions">
+          <button type="button" class="btn btn-primary btn-sm" id="con-send-btn">Send</button>
+          <button type="button" class="btn btn-sm" id="con-save-preset-btn">+ Save</button>
+          <button type="button" class="btn btn-sm" id="con-copy-out-btn">Copy</button>
+          <button type="button" class="btn btn-sm" id="con-clear-btn">Clear</button>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <div id="toast-stack" class="toast-stack"></div>
+
+  <script src="./i18n.js"></script>
+  <script src="./console.js"></script>
+</body>
+</html>

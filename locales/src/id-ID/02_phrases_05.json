@@ -1,0 +1,820 @@
+{
+  "phrases": {
+    "Snapshots & Rollback": {
+      "t": "Snapshot \u0026 Rollback",
+      "h": "bfb8d93c"
+    },
+    "Solid": {
+      "t": "Solid",
+      "h": "56fbec94"
+    },
+    "Source ID": {
+      "t": "ID Sumber",
+      "h": "e492eb35"
+    },
+    "Source ID and HTTPS URL are required": {
+      "t": "ID Sumber dan URL HTTPS wajib diisi",
+      "h": "7c546d43"
+    },
+    "Source Kernel": {
+      "t": "Kernel Sumber",
+      "h": "a3d651bd"
+    },
+    "Stack Name (blank = auto)": {
+      "t": "Nama Stack (kosong = otomatis)",
+      "h": "d456c881"
+    },
+    "Stage 1/1: Initializing probe request...": {
+      "t": "Tahap 1/1: Menginisialisasi permintaan probe...",
+      "h": "78ecd758"
+    },
+    "Standalone (standalone)": {
+      "t": "Mandiri (standalone)",
+      "h": "c02c127c"
+    },
+    "Standalone Window": {
+      "t": "Jendela Mandiri",
+      "h": "9a43330e"
+    },
+    "Standard": {
+      "t": "Standar",
+      "h": "0016ab68"
+    },
+    "Standard 404 Response (404)": {
+      "t": "Respons 404 Standar (404)",
+      "h": "a516fc6c"
+    },
+    "Standard Edition": {
+      "t": "Edisi Standard",
+      "h": "de7885fa"
+    },
+    "Standard Edition (Lean Baseline, all modules ≤ 240MB)": {
+      "t": "Edisi Standar (Dasar Ringkas, semua modul ≤ 240MB)",
+      "h": "8d0f3776"
+    },
+    "Standard Only": {
+      "t": "Hanya Standard",
+      "h": "a08e38ea"
+    },
+    "Start": {
+      "t": "Mulai",
+      "h": "0ae8097f"
+    },
+    "Start Compose stack immediately on umbramux-net": {
+      "t": "Mulai stack Compose segera di umbramux-net",
+      "h": "88fe24f1"
+    },
+    "Start Port": {
+      "t": "Port Awal",
+      "h": "6f538c9e"
+    },
+    "Start Stack": {
+      "t": "Mulai Stack",
+      "h": "47083b07"
+    },
+    "Start container immediately after deployment": {
+      "t": "Mulai kontainer segera setelah penerapan",
+      "h": "fd02757f"
+    },
+    "State": {
+      "t": "Kondisi",
+      "h": "1deca496"
+    },
+    "Static Camouflage Site Templates (/srv/webroot)": {
+      "t": "Templat Situs Kamuflase Statis (/srv/webroot)",
+      "h": "f8806cdb"
+    },
+    "Static English Decoy Page (html)": {
+      "t": "Halaman Umpan Statis Bahasa Inggris (html)",
+      "h": "4d41b816"
+    },
+    "Static Security Audit:": {
+      "t": "Audit Keamanan Statis:",
+      "h": "74c4aece"
+    },
+    "Status": {
+      "t": "Status",
+      "h": "005ef20f"
+    },
+    "Stealth Paths, Anti-Leak Controls & Isolated Credentials": {
+      "t": "Jalur Siluman, Kontrol Anti-Bocor \u0026 Kredensial Terisolasi",
+      "h": "952eb609"
+    },
+    "Stealth path and anti-leak policy updated": {
+      "t": "Jalur siluman dan kebijakan anti-bocor diperbarui",
+      "h": "647e7ebb"
+    },
+    "Step 1: Verify Current Administrator Password": {
+      "t": "Langkah 1: Verifikasi Kata Sandi Administrator Saat Ini",
+      "h": "63da650c"
+    },
+    "Step 2: Scan the QR code with your authenticator app (or enter the Base32 secret manually), then enter the 6-digit code below.": {
+      "t": "Langkah 2: Pindai kode QR dengan aplikasi autentikator Anda (atau masukkan rahasia Base32 secara manual), lalu masukkan kode 6 digit di bawah.",
+      "h": "2f1cc740"
+    },
+    "Stop": {
+      "t": "Hentikan",
+      "h": "4b7f7705"
+    },
+    "Stop Stack": {
+      "t": "Hentikan Stack",
+      "h": "3fa2d531"
+    },
+    "Strict Mode Override:": {
+      "t": "Penimpaan Mode Ketat:",
+      "h": "0d07804d"
+    },
+    "Strict Scan Blocked": {
+      "t": "Pemindaian Ketat Diblokir",
+      "h": "cf424e19"
+    },
+    "Strict Security Scan Mode": {
+      "t": "Mode Pemindaian Keamanan Ketat",
+      "h": "2162de9e"
+    },
+    "Strict Validate": {
+      "t": "Validasi Ketat",
+      "h": "7f6b46fa"
+    },
+    "Strict scan mode requires explicit critical-risk override confirmation": {
+      "t": "Mode pemindaian ketat memerlukan konfirmasi penimpaan risiko kritis yang eksplisit",
+      "h": "343abc82"
+    },
+    "Strict security scan mode enabled": {
+      "t": "Mode pemindaian keamanan ketat diaktifkan",
+      "h": "0bc806d7"
+    },
+    "Strict security scan mode set to advisory": {
+      "t": "Mode pemindaian keamanan ketat diatur ke peringatan",
+      "h": "c3a3732a"
+    },
+    "Strictly isolated from the Root API Key; rotating it does not affect panel login or API access.": {
+      "t": "Terisolasi ketat dari Kunci API Root; memutarnya tidak memengaruhi login panel atau akses API.",
+      "h": "23350c53"
+    },
+    "Subscription Token (sub_token)": {
+      "t": "Token Langganan (sub_token)",
+      "h": "b1a06cea"
+    },
+    "Subscription token rotated": {
+      "t": "Token langganan diputar",
+      "h": "bae3c934"
+    },
+    "Summary": {
+      "t": "Ringkasan",
+      "h": "414eb5b3"
+    },
+    "Summary of 3 safe diagnostic checks; full JSON payload is available below.": {
+      "t": "Ringkasan 3 pemeriksaan diagnostik aman; payload JSON lengkap tersedia di bawah.",
+      "h": "0495f49c"
+    },
+    "Suspicious Hits": {
+      "t": "Hit Mencurigakan",
+      "h": "bc21f68c"
+    },
+    "Suspicious Source IP": {
+      "t": "IP Sumber Mencurigakan",
+      "h": "1ebbd1a8"
+    },
+    "Switch": {
+      "t": "Alihkan",
+      "h": "d9f3d991"
+    },
+    "Switch App & Runtime Edition back to Standard? Existing running containers are not deleted.": {
+      "t": "Kembalikan Edisi Aplikasi \u0026 Runtime ke Standar? Kontainer yang sedang berjalan tidak akan dihapus.",
+      "h": "4ce43d62"
+    },
+    "Switch Back to Proxy Standard": {
+      "t": "Kembali ke Proxy Standar",
+      "h": "5046a5a2"
+    },
+    "Switch Now": {
+      "t": "Ganti Sekarang",
+      "h": "82cfc64d"
+    },
+    "Switch VPS": {
+      "t": "Ganti VPS",
+      "h": "0ddb689a"
+    },
+    "Switch Web UI immediately to default en-US if a language is unreadable.": {
+      "t": "Ganti UI Web segera ke en-US default jika bahasa tidak terbaca.",
+      "h": "2b08e8d6"
+    },
+    "Switch to Full Custom Mode": {
+      "t": "Beralih ke Mode Kustom Penuh",
+      "h": "de2db0bd"
+    },
+    "Switch to Local VPS": {
+      "t": "Alihkan ke VPS Lokal",
+      "h": "a841aa8a"
+    },
+    "Switched App & Runtime Edition to Standard": {
+      "t": "Edisi Aplikasi \u0026 Runtime beralih ke Standar",
+      "h": "759a6f4d"
+    },
+    "Switched Web UI to English (en-US)": {
+      "t": "UI Web beralih ke Bahasa Inggris (en-US)",
+      "h": "457b86d8"
+    },
+    "Switched to Proxy Standard Edition": {
+      "t": "Beralih ke Edisi Proxy Standar",
+      "h": "7eb58ea0"
+    },
+    "Syncing external store sources...": {
+      "t": "Menyinkronkan sumber toko eksternal...",
+      "h": "197b5f8c"
+    },
+    "System": {
+      "t": "Sistem",
+      "h": "8f3184bc"
+    },
+    "System Config Doctor": {
+      "t": "Pemeriksa Konfigurasi Sistem",
+      "h": "9f84c4c9"
+    },
+    "System Default (Follow OS)": {
+      "t": "Default Sistem (Ikuti OS)",
+      "h": "366f5c55"
+    },
+    "System en-US reference template written to custom.json": {
+      "t": "Templat referensi en-US sistem ditulis ke custom.json",
+      "h": "e18a7ae8"
+    },
+    "TCP BBR + fq tuning applied": {
+      "t": "Penyetelan TCP BBR + fq diterapkan",
+      "h": "d313dc04"
+    },
+    "TCP BBR Congestion Control": {
+      "t": "Kontrol Kemacetan TCP BBR",
+      "h": "1a1f775c"
+    },
+    "TCPing 443 (Port Reachability)": {
+      "t": "TCPing 443 (Keterjangkauan Port)",
+      "h": "b6449fc8"
+    },
+    "TLS & Fallback": {
+      "t": "TLS \u0026 Fallback",
+      "h": "e5de31ee"
+    },
+    "TLS / Security": {
+      "t": "TLS / Keamanan",
+      "h": "adec5f67"
+    },
+    "TLS Cert": {
+      "t": "Sertifikat TLS",
+      "h": "ca6da418"
+    },
+    "TLS Cert Domain (blank = match SNI)": {
+      "t": "Domain Sertifikat TLS (kosong = cocokkan SNI)",
+      "h": "3c5fe7c3"
+    },
+    "TLS Cert Domain (blank = same as domain above)": {
+      "t": "Domain Sertifikat TLS (kosong = sama dengan domain di atas)",
+      "h": "91f13d1f"
+    },
+    "TLS Certificate Domain (from certs/)": {
+      "t": "Domain Sertifikat TLS (dari certs/)",
+      "h": "3b293110"
+    },
+    "TLS Domain / SNI Hostname": {
+      "t": "Domain TLS / Nama Host SNI",
+      "h": "6ab15678"
+    },
+    "TLS SNI Domain": {
+      "t": "Domain TLS SNI",
+      "h": "07ce6446"
+    },
+    "TLS SNI Hostname": {
+      "t": "Nama Host TLS SNI",
+      "h": "b3f27ac7"
+    },
+    "TLS certificate actions available via Tab 04.": {
+      "t": "Tindakan sertifikat TLS tersedia melalui Tab 04.",
+      "h": "ab52f0ec"
+    },
+    "Tag": {
+      "t": "Tag",
+      "h": "f8835433"
+    },
+    "Tags": {
+      "t": "Tag",
+      "h": "76bda0c0"
+    },
+    "Tags (comma-separated)": {
+      "t": "Tag (dipisahkan koma)",
+      "h": "69a6be10"
+    },
+    "Target Address (e.g. my-app:8080 or https://example.org)": {
+      "t": "Alamat Target (mis. my-app:8080 atau https://example.org)",
+      "h": "d20de6c1"
+    },
+    "Target Address (e.g. my-app:8080)": {
+      "t": "Alamat Target (mis. my-app:8080)",
+      "h": "4f254307"
+    },
+    "Target Address (e.g. vvr-xray-xx or my-app:8080)": {
+      "t": "Alamat Target (mis. vvr-xray-xx atau my-app:8080)",
+      "h": "cc6f691c"
+    },
+    "Target Address:": {
+      "t": "Alamat Target:",
+      "h": "1c648c56"
+    },
+    "Target Host / Group": {
+      "t": "Host / Grup Target",
+      "h": "82429e30"
+    },
+    "Target Kernel": {
+      "t": "Kernel Target",
+      "h": "373c7b2d"
+    },
+    "Target Module": {
+      "t": "Modul Target",
+      "h": "6770cef0"
+    },
+    "Target Port": {
+      "t": "Port Target",
+      "h": "3b661243"
+    },
+    "Target Selector": {
+      "t": "Pemilih Target",
+      "h": "ba04b7ad"
+    },
+    "Target Selector (all, tag:name, or comma IDs)": {
+      "t": "Pemilih Target (all, tag:name, atau ID dipisahkan koma)",
+      "h": "c88d31ec"
+    },
+    "Target Type": {
+      "t": "Jenis Target",
+      "h": "9667a3b0"
+    },
+    "Template / Inactive": {
+      "t": "Templat / Tidak Aktif",
+      "h": "574973c3"
+    },
+    "Test multi-domain / wildcard cert resolution (e.g. api.v2.example.com)": {
+      "t": "Uji resolusi sertifikat multi-domain / wildcard (mis. api.v2.example.com)",
+      "h": "145b8a52"
+    },
+    "Text Contrast": {
+      "t": "Kontras Teks",
+      "h": "085ee658"
+    },
+    "Theme": {
+      "t": "Tema",
+      "h": "4eaf7c92"
+    },
+    "Third-Party App Store Security & Liability Notice": {
+      "t": "Pemberitahuan Keamanan \u0026 Tanggung Jawab Toko Aplikasi Pihak Ketiga",
+      "h": "3ca5931c"
+    },
+    "Third-Party App Store Sources & Safety Policy": {
+      "t": "Sumber Toko Aplikasi Pihak Ketiga \u0026 Kebijakan Keselamatan",
+      "h": "97d7fc31"
+    },
+    "Third-Party Store": {
+      "t": "Toko Pihak Ketiga",
+      "h": "c7a987ba"
+    },
+    "Third-party disclaimer accepted": {
+      "t": "Penafian pihak ketiga diterima",
+      "h": "2a677c2b"
+    },
+    "This port serves the Umbramux control deck and API directly. To change port mode, 443 sync, or stealth paths, go to Tab 06 Settings.": {
+      "t": "Port ini melayani dek kontrol Umbramux dan API secara langsung. Untuk mengubah mode port, sinkronisasi 443, atau jalur siluman, buka Pengaturan Tab 06.",
+      "h": "5dfb2beb"
+    },
+    "Title": {
+      "t": "Judul",
+      "h": "24d471a9"
+    },
+    "Token Label": {
+      "t": "Label Token",
+      "h": "9954537c"
+    },
+    "Too many attempts or setup expired; generate a fresh QR code": {
+      "t": "Terlalu banyak percobaan atau penyiapan kedaluwarsa; buat kode QR baru",
+      "h": "4206a604"
+    },
+    "Total Cached Images": {
+      "t": "Total Citra di Cache",
+      "h": "7f2ab48d"
+    },
+    "Traffic Behavior": {
+      "t": "Perilaku Lalu Lintas",
+      "h": "ba2e1e44"
+    },
+    "Transactional Apply": {
+      "t": "Terapkan Transaksional",
+      "h": "7ec79a52"
+    },
+    "Transport & Network": {
+      "t": "Transpor \u0026 Jaringan",
+      "h": "dac4f0f6"
+    },
+    "Transport / Fingerprint": {
+      "t": "Transpor / Sidik Jari",
+      "h": "ec789a6f"
+    },
+    "Transport Network": {
+      "t": "Jaringan Transportasi",
+      "h": "4dc24bb4"
+    },
+    "Trigger status and remediation advice for each check": {
+      "t": "Status pemicu dan saran perbaikan untuk setiap pemeriksaan",
+      "h": "76f12caf"
+    },
+    "Two-Factor Auth 2FA (TOTP)": {
+      "t": "Autentikasi Dua Faktor 2FA (TOTP)",
+      "h": "b77e159c"
+    },
+    "Two-Factor Authentication (2FA)": {
+      "t": "Autentikasi Dua Faktor (2FA)",
+      "h": "9fea67c7"
+    },
+    "Type command or click a Pre-fill preset above, then press Enter...": {
+      "t": "Ketik perintah atau klik preset Isi Otomatis di atas, lalu tekan Enter...",
+      "h": "5466d0a1"
+    },
+    "UDP (Hysteria 2)": {
+      "t": "UDP (Hysteria 2)",
+      "h": "442cd04e"
+    },
+    "UDP Hop End Port": {
+      "t": "Port Akhir Hop UDP",
+      "h": "e8fb6b0d"
+    },
+    "UDP Hop Start Port": {
+      "t": "Port Awal Hop UDP",
+      "h": "5829ce0a"
+    },
+    "UDP Port Hopping (Kernel NAT)": {
+      "t": "UDP Port Hopping (NAT Kernel)",
+      "h": "253a9085"
+    },
+    "UNLOCKED": {
+      "t": "TERBUKA",
+      "h": "83f3021c"
+    },
+    "Umbramux Control Console": {
+      "t": "Konsol Kontrol Umbramux",
+      "h": "e7158fa4"
+    },
+    "Umbramux Manifest (umbramux-v1)": {
+      "t": "Manifes Umbramux (umbramux-v1)",
+      "h": "30a0ca0d"
+    },
+    "Umbramux Version": {
+      "t": "Versi Umbramux",
+      "h": "34353e2c"
+    },
+    "Unbound": {
+      "t": "Belum Terikat",
+      "h": "fc0b173a"
+    },
+    "Unified Cache": {
+      "t": "Cache Terpadu",
+      "h": "823d73eb"
+    },
+    "Unified hub for built-in starter templates, guarded third-party app stores, custom stack composer with kernel supplement, and download mirror settings.": {
+      "t": "Pusat terpadu untuk template pemula bawaan, store aplikasi pihak ketiga terlindungi, penyusun stack kustom dengan suplemen kernel, dan pengaturan mirror unduhan.",
+      "h": "4f1a23ec"
+    },
+    "Uninstall": {
+      "t": "Copot Pemasangan",
+      "h": "83e71839"
+    },
+    "Unique Suspect IPs": {
+      "t": "IP Mencurigakan Unik",
+      "h": "aecf4859"
+    },
+    "Unix socket fallback (unix_socket)": {
+      "t": "Fallback Unix socket (unix_socket)",
+      "h": "76a33eeb"
+    },
+    "Unlock": {
+      "t": "Buka Kunci",
+      "h": "9c799975"
+    },
+    "Unlock & Delete": {
+      "t": "Buka Kunci \u0026 Hapus",
+      "h": "03217306"
+    },
+    "Unlock / Lock Higher Privilege Commands (Server SSH / 9-Section Menu)": {
+      "t": "Buka / Kunci Perintah Hak Akses Lebih Tinggi (SSH Server / Menu 9 Bagian)",
+      "h": "47efa3ea"
+    },
+    "Unlock App & Runtime Full Edition (independent from Tab 02 Proxy Edition)? Images remain lazy-pulled on demand.": {
+      "t": "Buka Edisi Penuh Aplikasi \u0026 Runtime (terpisah dari Edisi Proxy Tab 02)? Citra tetap diunduh sesuai permintaan.",
+      "h": "0016501b"
+    },
+    "Unlock Full": {
+      "t": "Buka Penuh",
+      "h": "1d7e4c4a"
+    },
+    "Unlock Proxy Full Edition": {
+      "t": "Buka Edisi Penuh Proxy",
+      "h": "5457e5e0"
+    },
+    "Unlock Tier 2 (Docker Exec):": {
+      "t": "Buka Tingkat 2 (Docker Exec):",
+      "h": "d6450001"
+    },
+    "Unlock Tier 3 (Host Root):": {
+      "t": "Buka Tingkat 3 (Host Root):",
+      "h": "98f48587"
+    },
+    "Unlocked App & Runtime Full Edition": {
+      "t": "Edisi Penuh Aplikasi \u0026 Runtime telah dibuka",
+      "h": "0c2a16f4"
+    },
+    "Unmatched Fallback (mux / raw)": {
+      "t": "Fallback Tidak Cocok (mux / raw)",
+      "h": "22c595f0"
+    },
+    "Unmatched Traffic": {
+      "t": "Lalu Lintas Tidak Cocok",
+      "h": "71bfe96b"
+    },
+    "Unreachable": {
+      "t": "Tidak Terjangkau",
+      "h": "69a3b391"
+    },
+    "Update Password": {
+      "t": "Perbarui Kata Sandi",
+      "h": "ad705ecd"
+    },
+    "Update Remote Token": {
+      "t": "Perbarui Token Jarak Jauh",
+      "h": "bb987ffb"
+    },
+    "Updated route rule and synced outer router": {
+      "t": "Aturan rute diperbarui dan router luar disinkronkan",
+      "h": "2f9539e6"
+    },
+    "Upgrade App & Runtime to Full": {
+      "t": "Tingkatkan Aplikasi \u0026 Runtime ke Penuh",
+      "h": "18ba6b90"
+    },
+    "Upgrade Edition to Full": {
+      "t": "Tingkatkan Edisi ke Full",
+      "h": "0da2ba13"
+    },
+    "Upgraded stack builder & on-demand kernel supplement": {
+      "t": "Pembuat stack yang ditingkatkan \u0026 suplemen kernel sesuai permintaan",
+      "h": "b7acd73f"
+    },
+    "Upgraded to Full Enhanced Edition": {
+      "t": "Ditingkatkan ke Edisi Full Lengkap",
+      "h": "88c81e8d"
+    },
+    "Upload Custom Cert": {
+      "t": "Unggah Sertifikat Kustom",
+      "h": "ce2af07b"
+    },
+    "Upload Custom Domain or IP Certificate": {
+      "t": "Unggah Sertifikat Domain atau IP Kustom",
+      "h": "6c2289d8"
+    },
+    "Upload Wallpaper": {
+      "t": "Unggah Wallpaper",
+      "h": "dc5020e2"
+    },
+    "Use 5 Quick Templates": {
+      "t": "Gunakan 5 Templat Cepat",
+      "h": "b4a6c613"
+    },
+    "Use your web login password (not the 48-char Root API Key or subscription token)": {
+      "t": "Gunakan kata sandi masuk web Anda (bukan Kunci API Root 48 karakter atau token langganan)",
+      "h": "e827da41"
+    },
+    "Used exclusively for Multi-VPS and CLI automation. Stored hashed on disk (never paste into the Web login password field).": {
+      "t": "Digunakan secara eksklusif untuk otomatisasi Multi-VPS dan CLI. Disimpan sebagai hash di disk (jangan pernah tempel ke bidang kata sandi login Web).",
+      "h": "c38a5b5e"
+    },
+    "Used when no rule above matches": {
+      "t": "Digunakan saat tidak ada aturan di atas yang cocok",
+      "h": "33e60cdb"
+    },
+    "Uses non-Anycast targets (avoids 223.5.5.5 edge illusion)": {
+      "t": "Menggunakan target non-Anycast (menghindari ilusi edge 223.5.5.5)",
+      "h": "43590941"
+    },
+    "V2RayN / Base64": {
+      "t": "V2RayN / Base64",
+      "h": "78e54845"
+    },
+    "VLESS Encryption (none or PQC string)": {
+      "t": "Enkripsi VLESS (none atau string PQC)",
+      "h": "f311d938"
+    },
+    "VPS Diagnostics [80]": {
+      "t": "Diagnostik VPS [80]",
+      "h": "373626d0"
+    },
+    "Validate": {
+      "t": "Validasi",
+      "h": "7a98446b"
+    },
+    "Validate & Apply": {
+      "t": "Validasi \u0026 Terapkan",
+      "h": "f8ae6d81"
+    },
+    "Validate & Reload": {
+      "t": "Validasi \u0026 Muat Ulang",
+      "h": "02a9eae6"
+    },
+    "Validate & Save": {
+      "t": "Validasi \u0026 Simpan",
+      "h": "2e01b4ba"
+    },
+    "Value": {
+      "t": "Nilai",
+      "h": "d147f96a"
+    },
+    "Verify & Enable 2FA": {
+      "t": "Verifikasi \u0026 Aktifkan 2FA",
+      "h": "b0b2ecd2"
+    },
+    "Version / Build": {
+      "t": "Versi / Build",
+      "h": "449d2d92"
+    },
+    "Vertical Policy": {
+      "t": "Kebijakan Vertikal",
+      "h": "7cd1f8fb"
+    },
+    "View 443 Mind-Map": {
+      "t": "Lihat Peta 443",
+      "h": "0181c22c"
+    },
+    "View Schema": {
+      "t": "Lihat Skema",
+      "h": "2a6139c3"
+    },
+    "View in Tab 04": {
+      "t": "Lihat di Tab 04",
+      "h": "0bec8fb8"
+    },
+    "WS/gRPC": {
+      "t": "WS/gRPC",
+      "h": "44578ca4"
+    },
+    "Wallpaper removed": {
+      "t": "Wallpaper dihapus",
+      "h": "35455e69"
+    },
+    "Wallpaper uploaded successfully": {
+      "t": "Wallpaper berhasil diunggah",
+      "h": "bee93dbc"
+    },
+    "Warm": {
+      "t": "Hangat",
+      "h": "04a11b58"
+    },
+    "Web & Runtime": {
+      "t": "Web \u0026 Runtime",
+      "h": "d6bf7eb3"
+    },
+    "Web Ingress (Single Select)": {
+      "t": "Ingress Web (Pilih Satu)",
+      "h": "2fa553a1"
+    },
+    "Web Login Password": {
+      "t": "Kata Sandi Masuk Web",
+      "h": "708f46b9"
+    },
+    "Web Stacks & Docker Containers": {
+      "t": "Web Stack \u0026 Kontainer Docker",
+      "h": "98e83170"
+    },
+    "Web UI": {
+      "t": "UI Web",
+      "h": "ea037271"
+    },
+    "Web UI Entry Path": {
+      "t": "Jalur Masuk Web UI",
+      "h": "0e53eef0"
+    },
+    "Web UI Language (ui_language)": {
+      "t": "Bahasa Web UI (ui_language)",
+      "h": "2021d5cd"
+    },
+    "Web stacks (Tab 03) and external/sandbox Docker apps (Tab 05) stay strictly separated": {
+      "t": "Stack web (Tab 03) dan aplikasi Docker eksternal/sandbox (Tab 05) tetap terpisah secara ketat",
+      "h": "9d2ff40e"
+    },
+    "Web2 & DB": {
+      "t": "Web2 \u0026 DB",
+      "h": "be067f63"
+    },
+    "WebSocket Path / gRPC ServiceName": {
+      "t": "Jalur WebSocket / Nama Layanan gRPC",
+      "h": "36096866"
+    },
+    "WebStack": {
+      "t": "WebStack",
+      "h": "b21e746b"
+    },
+    "What This Console Does": {
+      "t": "Fungsi Konsol Ini",
+      "h": "b1255585"
+    },
+    "Working Directory (optional)": {
+      "t": "Direktori Kerja (opsional)",
+      "h": "cb0eac86"
+    },
+    "XHTTP Mode": {
+      "t": "Mode XHTTP",
+      "h": "dc4fdaf2"
+    },
+    "XHTTP Path / gRPC ServiceName": {
+      "t": "Jalur XHTTP / ServiceName gRPC",
+      "h": "3ddf41d9"
+    },
+    "XTLS Flow Control": {
+      "t": "Kontrol Aliran XTLS",
+      "h": "03255351"
+    },
+    "You must confirm the HIGH/CRITICAL risk acknowledgement checkbox": {
+      "t": "Anda harus mengonfirmasi kotak centang pengakuan risiko TINGGI/KRITIKAL",
+      "h": "22c5d88e"
+    },
+    "Your browser default language differs from the current panel language. Switch now?": {
+      "t": "Bahasa default browser Anda berbeda dengan bahasa panel saat ini. Ganti sekarang?",
+      "h": "768b9c2f"
+    },
+    "Zero-Dep File Path Map (umbramux rescue)": {
+      "t": "Peta Jalur Berkas Tanpa Dependensi (umbramux rescue)",
+      "h": "d83a5d9d"
+    },
+    "chrome (recommended)": {
+      "t": "chrome (disarankan)",
+      "h": "4f28bcc5"
+    },
+    "dns (DNS API challenge - required for wildcards)": {
+      "t": "dns (tantangan DNS API - wajib untuk wildcard)",
+      "h": "97ae2945"
+    },
+    "drop — Silent drop": {
+      "t": "drop — Buang diam-diam",
+      "h": "0284e740"
+    },
+    "host containers": {
+      "t": "kontainer host",
+      "h": "f5a78129"
+    },
+    "hybrid — GUI rules + custom snippets": {
+      "t": "hybrid — Aturan GUI + cuplikan kustom",
+      "h": "8817caf3"
+    },
+    "managed — Compiled from ordered GUI rules": {
+      "t": "managed — Dikompilasi dari aturan GUI berurutan",
+      "h": "643b3c9c"
+    },
+    "mid-nginx.conf Preview": {
+      "t": "Pratinjau mid-nginx.conf",
+      "h": "c4d6d830"
+    },
+    "online probe needed": {
+      "t": "diperlukan probe online",
+      "h": "1b34ac55"
+    },
+    "raw_override — Full manual nginx.conf": {
+      "t": "raw_override — nginx.conf manual penuh",
+      "h": "c616c80b"
+    },
+    "standalone (temporary port 80 listener)": {
+      "t": "standalone (pendengar sementara port 80)",
+      "h": "3ee5bc4b"
+    },
+    "uTLS Fingerprint": {
+      "t": "Sidik Jari uTLS",
+      "h": "0551499d"
+    },
+    "umbramux-features Execution Error": {
+      "t": "Kesalahan Eksekusi umbramux-features",
+      "h": "87bb20bc"
+    },
+    "webroot (port 80 static directory)": {
+      "t": "webroot (direktori statis port 80)",
+      "h": "9b5265be"
+    },
+    "← Active Ports": {
+      "t": "← Port Aktif",
+      "h": "b0fe2b5b"
+    },
+    "← Back to 5 Templates": {
+      "t": "← Kembali ke 5 Templat",
+      "h": "81a33fe3"
+    },
+    "↑ Higher Priority": {
+      "t": "↑ Prioritas Lebih Tinggi",
+      "h": "6733d20d"
+    },
+    "▾ Hide More & Legacy Kernels": {
+      "t": "▾ Sembunyikan Kernel Lainnya \u0026 Lama",
+      "h": "b35aea47"
+    }
+  }
+}

@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 128" width="560" height="128">
+  <defs>
+    <linearGradient id="umx-rd-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1d2028"/>
+      <stop offset="100%" stop-color="#07080b"/>
+    </linearGradient>
+    <mask id="umx-rd-mask">
+      <rect width="256" height="256" fill="#ffffff"/>
+      <g transform="translate(82 44) scale(1.30)">
+        <polygon points="4,47 96,8 78,80 58,70 43,84 39,59" fill="#000000" stroke="#000000" stroke-width="15" stroke-linejoin="round"/>
+      </g>
+    </mask>
+  </defs>
+  <g transform="translate(12 12) scale(0.40625)">
+    <rect x="8" y="8" width="240" height="240" rx="54" fill="url(#umx-rd-bg)" stroke="rgba(255,255,255,0.22)" stroke-width="4"/>
+    <path d="M 54 66 H 96 V 140 A 32 32 0 0 0 160 140 V 66 H 202 V 140 A 74 74 0 0 1 54 140 Z" fill="#f4f4f5" mask="url(#umx-rd-mask)"/>
+    <g transform="translate(82 44) scale(1.30)">
+      <polygon points="4,47 96,8 39,59" fill="#ffffff"/>
+      <polygon points="49,64 96,8 78,80" fill="#d4d4d8"/>
+      <polygon points="39,59 96,8 49,64 43,84" fill="#71717a"/>
+      <polygon points="43,84 49,64 58,70" fill="#a1a1aa"/>
+    </g>
+  </g>
+  <text x="138" y="69" fill="#f4f4f5" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="48" font-weight="800" letter-spacing="5.5">UMBRAMUX</text>
+  <text x="140" y="96" fill="#a1a1aa" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" font-weight="500" letter-spacing="1.6">L4 PORT ROUTER · PROXY ORCHESTRATOR · CONTROL DECK</text>
+</svg>

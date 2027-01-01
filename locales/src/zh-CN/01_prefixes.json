@@ -1,0 +1,848 @@
+{
+  "prefixes": [
+    [
+      "Port Topology (",
+      "端口拓扑 ("
+    ],
+    [
+      "TLS Cert Manager (",
+      "TLS 证书管理 ("
+    ],
+    [
+      "Mid-Nginx Sites (",
+      "Mid-Nginx 站点 ("
+    ],
+    [
+      "NAT Hopping (",
+      "NAT 端口跳跃 ("
+    ],
+    [
+      "Active Probes (",
+      "主动探测 ("
+    ],
+    [
+      "Expert (",
+      "专家模式 ("
+    ],
+    [
+      "Identities & Quota (",
+      "身份与月流量 ("
+    ],
+    [
+      "03 Web & Runtime (",
+      "03 应用与执行 ("
+    ],
+    [
+      "03 App & Runtime (",
+      "03 应用与执行 ("
+    ],
+    [
+      "05 Docker & Sandbox (",
+      "05 Docker 与沙盒 ("
+    ],
+    [
+      "Deployed Proxy Kernels (",
+      "已部署代理内核 ("
+    ],
+    [
+      "Exported Nodes & Multi-Client Subscriptions (",
+      "已导出节点与多客户端订阅 ("
+    ],
+    [
+      "Deployed App & Web Stacks (",
+      "已部署应用与网站栈 ("
+    ],
+    [
+      "Standalone Web & Runtime Containers (",
+      "独立网站与执行环境容器 ("
+    ],
+    [
+      "Built-In Minimal Official Templates (",
+      "内建最小官方模板 ("
+    ],
+    [
+      "Deployed Template Apps (",
+      "已部署模板应用 ("
+    ],
+    [
+      "Deployed Third-Party Apps (",
+      "已部署第三方应用 ("
+    ],
+    [
+      "External Community Store Catalog (",
+      "外部社群商店目录 ("
+    ],
+    [
+      "Auto-Detected Environment Variables (",
+      "自动检测到的环境变量 ("
+    ],
+    [
+      "Active Third-Party Download Sources (",
+      "已启用的第三方下载源 ("
+    ],
+    [
+      "Single-Module Standalone Catalog (",
+      "单模块独立创建目录 ("
+    ],
+    [
+      "Standard Baseline (",
+      "标准版基础缓存 ("
+    ],
+    [
+      "Full Extensions (",
+      "完整版扩展缓存 ("
+    ],
+    [
+      "Pull Selected (",
+      "拉取所选组件 ("
+    ],
+    [
+      "All Host Docker Containers (",
+      "宿主机所有 Docker 容器 ("
+    ],
+    [
+      "Local Docker Images (",
+      "本地 Docker 镜像 ("
+    ],
+    [
+      "External Imports, App Store & Blank Linux Sandboxes (",
+      "外部导入、应用商店与空白 Linux 沙盒 ("
+    ],
+    [
+      "External Imports & Blank Linux Sandboxes (",
+      "外部导入与空白 Linux 沙盒 ("
+    ],
+    [
+      "All (",
+      "全部 ("
+    ],
+    [
+      "Clear (",
+      "清除 ("
+    ],
+    [
+      "Loading (",
+      "加载中 ("
+    ],
+    [
+      "Syntax Check: ",
+      "语法检查："
+    ],
+    [
+      "Deploy Template: ",
+      "部署模板："
+    ],
+    [
+      "Template Deployed: ",
+      "模板已部署："
+    ],
+    [
+      "Deploy Third-Party App: ",
+      "部署第三方应用："
+    ],
+    [
+      "Third-Party App Deployed: ",
+      "第三方应用已部署："
+    ],
+    [
+      "Stack Preview: ",
+      "栈预览："
+    ],
+    [
+      "Stack Built: ",
+      "栈已建置："
+    ],
+    [
+      "Build Complete: ",
+      "建置完成："
+    ],
+    [
+      "Create Instance: ",
+      "创建实例："
+    ],
+    [
+      "Runtime Build Result: ",
+      "执行环境建置结果："
+    ],
+    [
+      "Node Export: ",
+      "节点导出："
+    ],
+    [
+      "Unable to reach target server (",
+      "无法连接至目标服务器 ("
+    ],
+    [
+      "Quick Add Hop Range to ",
+      "快速添加跳跃端口段至 "
+    ],
+    [
+      "Deployed template: ",
+      "已部署模板："
+    ],
+    [
+      "Deployed third-party app: ",
+      "已部署第三方应用："
+    ],
+    [
+      "Template deploy failed: ",
+      "模板部署失败："
+    ],
+    [
+      "Third-party deploy failed: ",
+      "第三方应用部署失败："
+    ],
+    [
+      "Scan failed: ",
+      "扫描失败："
+    ],
+    [
+      "Build failed: ",
+      "建置失败："
+    ],
+    [
+      "Deploy failed: ",
+      "部署失败："
+    ],
+    [
+      "Delete failed: ",
+      "删除失败："
+    ],
+    [
+      "Save failed: ",
+      "保存失败："
+    ],
+    [
+      "Create failed: ",
+      "创建失败："
+    ],
+    [
+      "Restart failed: ",
+      "重启失败："
+    ],
+    [
+      "Pull failed: ",
+      "拉取失败："
+    ],
+    [
+      "Supplement pull failed: ",
+      "补全拉取失败："
+    ],
+    [
+      "Remote fetch failed: ",
+      "远程拉取失败："
+    ],
+    [
+      "Fetch & scan failed: ",
+      "拉取与扫描失败："
+    ],
+    [
+      "Catalog sync failed: ",
+      "目录同步失败："
+    ],
+    [
+      "Update source failed: ",
+      "更新来源失败："
+    ],
+    [
+      "Removed instance: ",
+      "已移除实例："
+    ],
+    [
+      "Removed web stack: ",
+      "已移除应用栈："
+    ],
+    [
+      "Removed store source: ",
+      "已移除商店来源："
+    ],
+    [
+      "Added custom store source: ",
+      "已添加自定义商店来源："
+    ],
+    [
+      "Switched active server to: ",
+      "已切换目标服务器至："
+    ],
+    [
+      "Applied stack preset: ",
+      "已应用栈组合："
+    ],
+    [
+      "Created and started instance: ",
+      "已创建并启动实例："
+    ],
+    [
+      "Created instance: ",
+      "已创建实例："
+    ],
+    [
+      "Image pulled: ",
+      "已拉取镜像："
+    ],
+    [
+      "Image removed: ",
+      "已移除镜像："
+    ],
+    [
+      "Services (",
+      "服务列表 ("
+    ],
+    [
+      "Images (",
+      "镜像列表 ("
+    ],
+    [
+      "Detected ENV Vars (",
+      "检测到的环境变量 ("
+    ],
+    [
+      "Enabled source: ",
+      "已启用来源："
+    ],
+    [
+      "Disabled source: ",
+      "已停用来源："
+    ],
+    [
+      "Show Advanced Settings (",
+      "展开进阶配置 ("
+    ],
+    [
+      "Select Proxy Kernel (",
+      "选择代理内核 ("
+    ],
+    [
+      "Select Protocol & Endpoint (",
+      "选择协议与连接端点 ("
+    ],
+    [
+      "Proxy Full & Legacy (",
+      "代理全内核与旧版 ("
+    ],
+    [
+      "Proxy Cache ",
+      "代理镜像缓存 "
+    ],
+    [
+      "App Cache ",
+      "应用镜像缓存 "
+    ],
+    [
+      "App Standard (",
+      "应用标准基线 ("
+    ],
+    [
+      "App Full Extensions (",
+      "应用全内核扩充 ("
+    ],
+    [
+      "Live Config Preview: ",
+      "实时配置预览："
+    ],
+    [
+      "Exposure risk scorer error: ",
+      "暴露风险评分器错误："
+    ],
+    [
+      "Active Instances & Nodes (",
+      "运作实例与节点 ("
+    ],
+    [
+      "Active Proxy Instances (",
+      "运作中代理实例 ("
+    ],
+    [
+      "Kernel Manager (",
+      "内核管理 ("
+    ],
+    [
+      "More & Legacy Kernels (",
+      "更多与旧版内核 ("
+    ],
+    [
+      "▸ Show More & Legacy Kernels (",
+      "▸ 展开更多与旧版内核 ("
+    ],
+    [
+      "Active Proxy TLS & Fallback Bindings (",
+      "运作中代理 TLS 与回落绑定 ("
+    ],
+    [
+      "Proxy Kernels (",
+      "代理内核 ("
+    ],
+    [
+      "App & Runtime (",
+      "应用与执行环境 ("
+    ],
+    [
+      "Cached Only (",
+      "仅已缓存 ("
+    ],
+    [
+      "Unified Docker Cache & Kernel Overview (",
+      "统一 Docker 缓存与内核总览 ("
+    ],
+    [
+      "Uninstalling module ",
+      "正在卸载模块 "
+    ],
+    [
+      "Removed cached image for ",
+      "已移除缓存镜像："
+    ],
+    [
+      "One-Step Proxy TLS & Fallback Bindings (",
+      "一键代理 TLS 与回落绑定 ("
+    ],
+    [
+      "Shared Camouflage Webroot Files (",
+      "共享伪装站 Webroot 文件 ("
+    ],
+    [
+      "Bind TLS & Fallback: ",
+      "绑定 TLS 与回落："
+    ],
+    [
+      "Users & Identities (",
+      "用户与身分 ("
+    ],
+    [
+      "Edit Identity: ",
+      "编辑身分："
+    ],
+    [
+      "ACME issuance failed: ",
+      "ACME 签发失败："
+    ],
+    [
+      "AI bundle export failed: ",
+      "AI 诊断包导出失败："
+    ],
+    [
+      "Action failed: ",
+      "操作失败："
+    ],
+    [
+      "Adapter not found for kernel: ",
+      "找不到内核适配器："
+    ],
+    [
+      "Add failed: ",
+      "添加失败："
+    ],
+    [
+      "Add rule failed: ",
+      "添加规则失败："
+    ],
+    [
+      "Applied custom language: ",
+      "已应用自定义语言："
+    ],
+    [
+      "Applied static camouflage template: ",
+      "已应用静态伪装站模板："
+    ],
+    [
+      "Apply failed: ",
+      "应用失败："
+    ],
+    [
+      "Auto-fix failed: ",
+      "自动修复失败："
+    ],
+    [
+      "Batch action failed: ",
+      "批次操作失败："
+    ],
+    [
+      "Cannot enable identity: ",
+      "无法启用身分："
+    ],
+    [
+      "Cert distribution failed: ",
+      "证书分发失败："
+    ],
+    [
+      "Check failed: ",
+      "检查失败："
+    ],
+    [
+      "Config update failed: ",
+      "配置更新失败："
+    ],
+    [
+      "Container action failed: ",
+      "容器操作失败："
+    ],
+    [
+      "Convert failed: ",
+      "转换失败："
+    ],
+    [
+      "Create sandbox failed: ",
+      "创建沙盒失败："
+    ],
+    [
+      "Diff failed: ",
+      "差异匹配失败："
+    ],
+    [
+      "Disable failed: ",
+      "停用失败："
+    ],
+    [
+      "Download failed: ",
+      "下载失败："
+    ],
+    [
+      "Editing Managed Instance: ",
+      "编辑受管实例："
+    ],
+    [
+      "Enable BBR failed: ",
+      "启用 BBR 失败："
+    ],
+    [
+      "Execution failed: ",
+      "执行失败："
+    ],
+    [
+      "Export failed: ",
+      "导出失败："
+    ],
+    [
+      "External probe failed: ",
+      "外部探测失败："
+    ],
+    [
+      "Failed to add hopping rule: ",
+      "添加跳跃规则失败："
+    ],
+    [
+      "Failed to add source: ",
+      "添加来源失败："
+    ],
+    [
+      "Failed to apply custom language: ",
+      "应用自定义语言失败："
+    ],
+    [
+      "Failed to generate QR: ",
+      "生成 QR 码失败："
+    ],
+    [
+      "Failed to generate share link: ",
+      "生成分享连结失败："
+    ],
+    [
+      "Failed to load AI Guide: ",
+      "加载 AI 手冊失败："
+    ],
+    [
+      "Failed to load custom language library: ",
+      "加载自定义语言库失败："
+    ],
+    [
+      "Failed to load file content: ",
+      "加载文件内容失败："
+    ],
+    [
+      "Failed to load file: ",
+      "加载文件失败："
+    ],
+    [
+      "Failed to load identities: ",
+      "加载身分列表失败："
+    ],
+    [
+      "Failed to load instance config: ",
+      "加载实例配置失败："
+    ],
+    [
+      "Failed to load proxy kernel catalog: ",
+      "加载代理内核目录失败："
+    ],
+    [
+      "Failed to load quick templates: ",
+      "加载快捷模板失败："
+    ],
+    [
+      "Failed to load sandbox catalog: ",
+      "加载沙盒目录失败："
+    ],
+    [
+      "Failed to load scoped tokens: ",
+      "加载受限权杖失败："
+    ],
+    [
+      "Failed to load snapshots: ",
+      "加载快照列表失败："
+    ],
+    [
+      "Failed to load unified cache overview: ",
+      "加载统一缓存总览失败："
+    ],
+    [
+      "Failed to open Escape Hatch: ",
+      "打开逃生舱失败："
+    ],
+    [
+      "Failed to prepare Compose deploy wizard: ",
+      "准备 Compose 部署向导失败："
+    ],
+    [
+      "Failed to remove source: ",
+      "移除来源失败："
+    ],
+    [
+      "Failed to update disclaimer state: ",
+      "更新免责声明状态失败："
+    ],
+    [
+      "Failed to update strict scan mode: ",
+      "更新严格扫描模式失败："
+    ],
+    [
+      "Fleet apply halted: ",
+      "集群应用已中止："
+    ],
+    [
+      "Hardening applied: ",
+      "加固已应用："
+    ],
+    [
+      "Hardening failed: ",
+      "加固失败："
+    ],
+    [
+      "Import failed: ",
+      "导入失败："
+    ],
+    [
+      "Imported Compose stack: ",
+      "已导入 Compose 栈："
+    ],
+    [
+      "Imported and started Compose stack: ",
+      "已导入并启动 Compose 栈："
+    ],
+    [
+      "Imported and started external app: ",
+      "已导入并启动外部应用："
+    ],
+    [
+      "Imported external app: ",
+      "已导入外部应用："
+    ],
+    [
+      "Invalid JSON payload: ",
+      "无效的 JSON 载荷："
+    ],
+    [
+      "Invalid JSON: ",
+      "无效的 JSON："
+    ],
+    [
+      "Kickoff prompt failed: ",
+      "生成启动提示词失败："
+    ],
+    [
+      "Mode switch failed: ",
+      "模式切换失败："
+    ],
+    [
+      "Overview diagnostic failed: ",
+      "总览诊断失败："
+    ],
+    [
+      "Password update failed: ",
+      "密码更新失败："
+    ],
+    [
+      "Ping failed: ",
+      "Ping 测试失败："
+    ],
+    [
+      "Policy update failed: ",
+      "策略更新失败："
+    ],
+    [
+      "Poll failed: ",
+      "轮询失败："
+    ],
+    [
+      "Preview failed: ",
+      "预览失败："
+    ],
+    [
+      "Probe failed: ",
+      "探测失败："
+    ],
+    [
+      "Promote failed: ",
+      "提升优先级失败："
+    ],
+    [
+      "Proxy edition update failed: ",
+      "代理版本规模更新失败："
+    ],
+    [
+      "Prune failed: ",
+      "清理失败："
+    ],
+    [
+      "Query failed: ",
+      "查询失败："
+    ],
+    [
+      "Regeneration failed: ",
+      "重新生成失败："
+    ],
+    [
+      "Remove custom source failed: ",
+      "移除自定义来源失败："
+    ],
+    [
+      "Remove failed: ",
+      "移除失败："
+    ],
+    [
+      "Removed container: ",
+      "已移除容器："
+    ],
+    [
+      "Renewal failed: ",
+      "续签失败："
+    ],
+    [
+      "Reorder failed: ",
+      "排序更新失败："
+    ],
+    [
+      "Reset failed: ",
+      "重置失败："
+    ],
+    [
+      "Resolve failed: ",
+      "解析失败："
+    ],
+    [
+      "Restore failed: ",
+      "恢复失败："
+    ],
+    [
+      "Revoke failed: ",
+      "撤销失败："
+    ],
+    [
+      "Rollback failed: ",
+      "回滚失败："
+    ],
+    [
+      "Rotation failed: ",
+      "轮换失败："
+    ],
+    [
+      "SQLite import failed: ",
+      "SQLite 导入失败："
+    ],
+    [
+      "Save custom source failed: ",
+      "保存自定义来源失败："
+    ],
+    [
+      "Save theme failed: ",
+      "保存主题失败："
+    ],
+    [
+      "Schema load failed: ",
+      "加载 Schema 失败："
+    ],
+    [
+      "Snapshot failed: ",
+      "创建快照失败："
+    ],
+    [
+      "Spec export failed: ",
+      "导出规格失败："
+    ],
+    [
+      "Speedtest failed: ",
+      "测速失败："
+    ],
+    [
+      "Subscription aggregation failed: ",
+      "订阅彙整失败："
+    ],
+    [
+      "Switch failed: ",
+      "切换失败："
+    ],
+    [
+      "TLS bind failed: ",
+      "TLS 绑定失败："
+    ],
+    [
+      "Template not found: ",
+      "找不到模板："
+    ],
+    [
+      "Template reset failed: ",
+      "模板重置失败："
+    ],
+    [
+      "Token creation failed: ",
+      "创建权杖失败："
+    ],
+    [
+      "Trace failed: ",
+      "路由追踪失败："
+    ],
+    [
+      "Uninstall failed: ",
+      "卸载失败："
+    ],
+    [
+      "Unlock check failed: ",
+      "解锁检测失败："
+    ],
+    [
+      "Unlock failed: ",
+      "解锁失败："
+    ],
+    [
+      "Update failed: ",
+      "更新失败："
+    ],
+    [
+      "Update rule failed: ",
+      "更新规则失败："
+    ],
+    [
+      "Upgrade failed: ",
+      "升级失败："
+    ],
+    [
+      "Username update failed: ",
+      "账号更新失败："
+    ],
+    [
+      "Username updated to: ",
+      "账号已更新为："
+    ],
+    [
+      "Validation failed: ",
+      "校验失败："
+    ],
+    [
+      "Verification failed: ",
+      "验证失败："
+    ],
+    [
+      "Wallpaper upload failed: ",
+      "壁纸上传失败："
+    ]
+  ]
+}

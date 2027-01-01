@@ -1,0 +1,142 @@
+{
+  "schema_version": "core/v1",
+  "cluster": {
+    "role": "master",
+    "node_id": "edge-master-01",
+    "region": "global",
+    "labels": {
+      "tier": "control",
+      "env": "production"
+    }
+  },
+  "panel": {
+    "mode": "port_443_sync",
+    "tls_tier": "domain_acme",
+    "tls_domain": "console.example.com",
+    "panel_path": "/p-console-gate",
+    "sub_path": "/s-client-feed",
+    "allowed_hosts": [
+      "console.example.com"
+    ],
+    "decoy_mode": "html",
+    "edition": "standard"
+  },
+  "gateway": {
+    "mode": "managed"
+  },
+  "tls": {
+    "auto_renew_days": 30,
+    "bindings": [
+      {
+        "domain": "example.com",
+        "alt_domains": [
+          "*.example.com",
+          "*.v2.example.com"
+        ],
+        "provider": "acme",
+        "auto_renew": true
+      }
+    ]
+  },
+  "ports": [
+    {
+      "port": 443,
+      "protocol": "tcp",
+      "mode": "mux",
+      "default_action": "default_backend",
+      "default_target": "edge-primary",
+      "probe_monitoring": true,
+      "rules": [
+        {
+          "id": "rule-console",
+          "name": "console",
+          "enabled": true,
+          "priority": 10,
+          "sni": "console.example.com",
+          "cert_domain": "*.example.com",
+          "target_type": "panel_backend",
+          "target": "panel"
+        },
+        {
+          "id": "rule-l2-app",
+          "name": "app-web",
+          "enabled": true,
+          "priority": 20,
+          "sni": "app.example.com",
+          "cert_domain": "*.example.com",
+          "target_type": "mid_nginx",
+          "target": "mid-nginx"
+        },
+        {
+          "id": "rule-l3-api",
+          "name": "api-v2",
+          "enabled": true,
+          "priority": 30,
+          "sni": "api.v2.example.com",
+          "cert_domain": "*.v2.example.com",
+          "target_type": "mid_nginx",
+          "target": "mid-nginx"
+        }
+      ]
+    },
+    {
+      "port": 443,
+      "protocol": "udp",
+      "mode": "direct",
+      "default_action": "drop",
+      "probe_monitoring": true
+    }
+  ],
+  "domains": [
+    {
+      "id": "dom-app",
+      "domain": "app.example.com",
+      "cert_domain": "*.example.com",
+      "http_path": "/",
+      "target_type": "instance",
+      "target": "web-app:8080",
+      "enable_ws": true,
+      "enabled": true
+    },
+    {
+      "id": "dom-api-v2",
+      "domain": "api.v2.example.com",
+      "cert_domain": "*.v2.example.com",
+      "http_path": "/",
+      "target_type": "instance",
+      "target": "api-v2:9000",
+      "enable_ws": true,
+      "enabled": true
+    }
+  ],
+  "port_hopping": [
+    {
+      "id": "hop-udp-edge",
+      "name": "udp-range-hop",
+      "protocol": "udp",
+      "start_port": 20000,
+      "end_port": 40000,
+      "target_port": 443,
+      "enabled": true
+    }
+  ],
+  "workloads": [
+    {
+      "id": "web-app",
+      "image": "nginx:alpine",
+      "tag": "alpine",
+      "enabled": true,
+      "internal_port": 8080
+    }
+  ],
+  "identities": [
+    {
+      "instance_id": "edge-primary",
+      "name": "default-profile",
+      "quota_gb": 500,
+      "reset_day": 1,
+      "exceed_action": "disable",
+      "enabled": true
+    }
+  ]
+}

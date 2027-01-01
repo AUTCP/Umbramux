@@ -1,0 +1,11 @@
+services:
+  app:
+    image: nginx:alpine
+    restart: unless-stopped
+    networks:
+      - internal-edge
+    volumes:
+      - ./www:/usr/share/nginx/html:ro
+networks:
+  internal-edge:
+    external: true

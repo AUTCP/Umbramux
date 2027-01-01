@@ -1,0 +1,916 @@
+{
+  "phrases": {
+    "Full Custom Mode": {
+      "t": "حالت کاملاً سفارشی",
+      "h": "b00d8cea"
+    },
+    "Full Edition Active": {
+      "t": "نسخه کامل فعال است",
+      "h": "26a61304"
+    },
+    "Full Enhanced Edition": {
+      "t": "نسخه کامل پیشرفته",
+      "h": "f17040a0"
+    },
+    "Full Enhanced Edition (C++/Rust/PHP, MariaDB/PostgreSQL/MySQL & Legacy)": {
+      "t": "نسخه کامل پیشرفته (C++/Rust/PHP، MariaDB/PostgreSQL/MySQL و قدیمی)",
+      "h": "16e2033b"
+    },
+    "Full Interactive PTY via SSH (zero sshd; ideal for apt / nano / interactive scripts)": {
+      "t": "ترمینال PTY تعاملی کامل از طریق SSH (بدون sshd؛ ایده‌آل برای apt / nano / اسکریپت‌های تعاملی)",
+      "h": "bdeb5ed6"
+    },
+    "Full Kernel Edition": {
+      "t": "نسخه کامل هسته",
+      "h": "5f5ac843"
+    },
+    "Full raw nginx.conf (raw_override mode; validated with nginx -t on apply)": {
+      "t": "فایل کامل و خام nginx.conf (حالت raw_override؛ بررسی با nginx -t هنگام اعمال)",
+      "h": "08f081ba"
+    },
+    "Generate / Reset Server Template": {
+      "t": "تولید / بازنشانی قالب سرور",
+      "h": "5b3d580b"
+    },
+    "Generate QR Code & Secret": {
+      "t": "تولید QR Code و کلید محرمانه",
+      "h": "11085bc0"
+    },
+    "Generated Ingress Config": {
+      "t": "پیکربندی ورودی تولیدشده",
+      "h": "a4467735"
+    },
+    "Generated Reverse-Proxy Routes": {
+      "t": "مسیرهای پراکسی معکوس تولیدشده",
+      "h": "334b0fc1"
+    },
+    "Git & Diagnostics": {
+      "t": "Git و عیب‌یابی",
+      "h": "4fee0805"
+    },
+    "GitHub Repository": {
+      "t": "مخزن GitHub",
+      "h": "dd0fcee6"
+    },
+    "Global Config Mode": {
+      "t": "حالت پیکربندی سراسری",
+      "h": "4a766c6f"
+    },
+    "Global Proxy Identities (Scale-Ready Repository)": {
+      "t": "هویت‌های سراسری پروکسی (مخزن آماده مقیاس‌پذیری)",
+      "h": "186b7f47"
+    },
+    "Global restart completed": {
+      "t": "راه‌اندازی مجدد سراسری کامل شد",
+      "h": "f3c31c20"
+    },
+    "Go to Proxy Configurator": {
+      "t": "رفتن به پیکربندی پروکسی",
+      "h": "c0d90359"
+    },
+    "Gradient": {
+      "t": "گرادیان",
+      "h": "993c73c5"
+    },
+    "Guarded": {
+      "t": "محافظت‌شده",
+      "h": "230c6f0f"
+    },
+    "HTTP Path Prefix": {
+      "t": "پیشوند مسیر HTTP",
+      "h": "60f8a144"
+    },
+    "HTTP Path Prefix (optional)": {
+      "t": "پیشوند مسیر HTTP (اختیاری)",
+      "h": "76bb193b"
+    },
+    "HTTPS Catalog URL": {
+      "t": "نشانی HTTPS فهرست",
+      "h": "c536a330"
+    },
+    "Headless CLI (Web UI disabled)": {
+      "t": "حالت بدون رابط وب (فقط CLI)",
+      "h": "16c34783"
+    },
+    "Hidden Easter Egg (7-Tap Version Trigger)": {
+      "t": "ایستر اگ پنهان (فعال‌سازی با ۷ ضربه روی نسخه)",
+      "h": "08f536a4"
+    },
+    "Hide": {
+      "t": "پنهان کردن",
+      "h": "e10c7bcd"
+    },
+    "Hide Advanced Settings": {
+      "t": "پنهان کردن تنظیمات پیشرفته",
+      "h": "422c2616"
+    },
+    "Hide Client IP (hide_ip)": {
+      "t": "پنهان کردن IP کلاینت (hide_ip)",
+      "h": "a3fbc4b6"
+    },
+    "Hide Preview": {
+      "t": "پنهان کردن پیش‌نمایش",
+      "h": "254746e1"
+    },
+    "Hide Proxy Via Header (hide_via)": {
+      "t": "پنهان کردن هدر Via پروکسی (hide_via)",
+      "h": "8f772dac"
+    },
+    "Hierarchy Role": {
+      "t": "نقش سلسله‌مراتبی",
+      "h": "99020da8"
+    },
+    "High GPU": {
+      "t": "GPU بالا",
+      "h": "4e96b87f"
+    },
+    "High Risk (Orange - Hardening Recommended)": {
+      "t": "ریسک بالا (نارنجی - ایمن‌سازی توصیه می‌شود)",
+      "h": "7ec4acbb"
+    },
+    "High-Scrutiny Datacenter ASN Reputation": {
+      "t": "اعتبار ASN دیتاسنتر با نظارت بالا",
+      "h": "128f5c2f"
+    },
+    "History": {
+      "t": "تاریخچه",
+      "h": "7d96597f"
+    },
+    "Hits": {
+      "t": "تعداد برخورد",
+      "h": "cae549bb"
+    },
+    "Hop End Port": {
+      "t": "پورت پایان پرش",
+      "h": "42aa3d60"
+    },
+    "Hop Range": {
+      "t": "بازه پرش",
+      "h": "a825842d"
+    },
+    "Hop Start Port": {
+      "t": "پورت شروع پرش",
+      "h": "56de5a47"
+    },
+    "Hopping rule added": {
+      "t": "قانون پرش پورت افزوده شد",
+      "h": "c1b67c98"
+    },
+    "Hopping rule deleted": {
+      "t": "قانون پرش پورت حذف شد",
+      "h": "7569b273"
+    },
+    "Hops / RTT": {
+      "t": "گام‌ها / RTT",
+      "h": "594a70ea"
+    },
+    "Host .db Path": {
+      "t": "مسیر فایل .db روی میزبان",
+      "h": "e70d6b5e"
+    },
+    "How to Run the AI Text-Relay Loop (No API Key Required)": {
+      "t": "نحوه اجرای حلقه رله متنی هوش مصنوعی (بدون نیاز به کلید API)",
+      "h": "e03fbc35"
+    },
+    "Human View": {
+      "t": "نمای انسانی",
+      "h": "9396cb4f"
+    },
+    "Hybrid (/ static + /api/<lang>/ proxy)": {
+      "t": "ترکیبی (/ ایستا + پروکسی /api/\u003clang\u003e/)",
+      "h": "e03c9435"
+    },
+    "Hysteria 2 Password (blank = auto)": {
+      "t": "گذرواژه Hysteria 2 (خالی = خودکار)",
+      "h": "e7a22362"
+    },
+    "I understand that third-party app store templates are unreviewed external code and accept full responsibility.": {
+      "t": "می‌دانم که قالب‌های فروشگاه برنامه شخص ثالث کدهای خارجی بازبینی‌نشده هستند و مسئولیت کامل آن را می‌پذیرم.",
+      "h": "8091d8ee"
+    },
+    "ICMP Ping (RTT + Loss)": {
+      "t": "پینگ ICMP (RTT + افت بسته)",
+      "h": "a174c305"
+    },
+    "ISP / Hosting Type": {
+      "t": "ارائه‌دهنده اینترنت / نوع میزبانی",
+      "h": "ab2892fc"
+    },
+    "Identity / Credential": {
+      "t": "هویت / اعتبارنامه",
+      "h": "45e8f59b"
+    },
+    "Identity created and synced": {
+      "t": "هویت ایجاد و همگام‌سازی شد",
+      "h": "4126cba8"
+    },
+    "Identity deleted": {
+      "t": "هویت حذف شد",
+      "h": "9bb09cb6"
+    },
+    "Identity updated": {
+      "t": "هویت به‌روزرسانی شد",
+      "h": "ca8817ec"
+    },
+    "Idle": {
+      "t": "بیکار",
+      "h": "45aa17b3"
+    },
+    "Ignore Client Bandwidth (force BBR)": {
+      "t": "نادیده گرفتن پهنای باند کلاینت (اجبار BBR)",
+      "h": "53e7c613"
+    },
+    "Ignore Client Bandwidth (use BBR)": {
+      "t": "نادیده گرفتن پهنای باند کلاینت (استفاده از BBR)",
+      "h": "b44f3857"
+    },
+    "Image & Size": {
+      "t": "ایمیج و اندازه",
+      "h": "7066bbb9"
+    },
+    "Image exceeds 5 MB limit": {
+      "t": "حجم ایمیج از حد مجاز 5 MB بیشتر است",
+      "h": "ea2be974"
+    },
+    "Import Compose Stack": {
+      "t": "وارد کردن استک Compose",
+      "h": "c49ced98"
+    },
+    "Import External Docker Image": {
+      "t": "وارد کردن ایمیج Docker خارجی",
+      "h": "3deb9e68"
+    },
+    "Independent Subscription Path (sub_path)": {
+      "t": "مسیر مستقل اشتراک (sub_path)",
+      "h": "d1a03b6c"
+    },
+    "Infrastructure / IP Reputation": {
+      "t": "اعتبار زیرساخت / IP",
+      "h": "2a93b187"
+    },
+    "Ingress": {
+      "t": "ورودی وب (Ingress)",
+      "h": "70240878"
+    },
+    "Ingress Interface (optional)": {
+      "t": "رابط شبکه ورودی (اختیاری)",
+      "h": "225e0bc6"
+    },
+    "Ingress Route Strategy": {
+      "t": "راهبرد مسیریابی ورودی",
+      "h": "4909d472"
+    },
+    "Initial Packages (pre-filled from components above; add or remove freely)": {
+      "t": "بسته‌های اولیه (برگرفته از اجزای بالا؛ آزادانه کم یا زیاد کنید)",
+      "h": "306e3ab2"
+    },
+    "Inject Egress Block (-40)": {
+      "t": "تزریق مسدودسازی خروجی (-40)",
+      "h": "199ce56c"
+    },
+    "Injected Database Connection Variables": {
+      "t": "متغیرهای تزریق‌شده اتصال پایگاه‌داده",
+      "h": "864141cb"
+    },
+    "Inline Exec": {
+      "t": "اجرای درون‌خطی",
+      "h": "d70a8735"
+    },
+    "Inspect & Deploy": {
+      "t": "بررسی و استقرار",
+      "h": "6855b160"
+    },
+    "Inspect Map": {
+      "t": "بررسی نقشه",
+      "h": "bfbc4b41"
+    },
+    "Inspect local Docker image cache vs. Standard/Full catalog. Supplement individual missing kernels or databases on demand without switching to Full or reinstalling.": {
+      "t": "کش محلی ایمیج‌های Docker را در برابر فهرست استاندارد/کامل بررسی کنید. هسته‌ها یا پایگاه‌داده‌های کمبودی را به صورت موردی و بدون نیاز به تغییر به نسخه کامل یا نصب مجدد تکمیل کنید.",
+      "h": "6ee00bb6"
+    },
+    "Install": {
+      "t": "نصب",
+      "h": "b50cbd40"
+    },
+    "Instance": {
+      "t": "نمونه",
+      "h": "055831b2"
+    },
+    "Instance ID": {
+      "t": "شناسه نمونه",
+      "h": "b222e42b"
+    },
+    "Instance name already exists; enable Docker overwrite or rename the instance": {
+      "t": "نام نمونه از قبل وجود دارد؛ بازنویسی Docker را فعال کنید یا نام نمونه را تغییر دهید",
+      "h": "6219753d"
+    },
+    "Instances": {
+      "t": "نمونه‌ها",
+      "h": "2ad652d3"
+    },
+    "Interactive Easter Egg (Not an active interface language)": {
+      "t": "تخم‌مرغ عید پاک تعاملی (زبان فعال رابط کاربری نیست)",
+      "h": "7917d802"
+    },
+    "Interactive Keys:": {
+      "t": "کلیدهای تعاملی:",
+      "h": "0e5f4d11"
+    },
+    "Interactive Topology": {
+      "t": "توپولوژی تعاملی",
+      "h": "50370ba0"
+    },
+    "Interface": {
+      "t": "رابط شبکه",
+      "h": "7d000dd0"
+    },
+    "Interface MTU (0 = auto)": {
+      "t": "MTU رابط (0 = خودکار)",
+      "h": "67eae0c1"
+    },
+    "Interface Theme (Appearance)": {
+      "t": "پوسته رابط کاربری (ظاهر)",
+      "h": "b5caeb62"
+    },
+    "Internal Container Port (umbramux-net)": {
+      "t": "پورت داخلی کانتینر (umbramux-net)",
+      "h": "8177ebf0"
+    },
+    "Internal HTTP fallback (internal_http)": {
+      "t": "مسیر جایگزین HTTP داخلی (internal_http)",
+      "h": "271120f7"
+    },
+    "Internal Port": {
+      "t": "پورت داخلی",
+      "h": "7361aa1b"
+    },
+    "Internal Service Port (for Tab 04 443 binding, default 8080)": {
+      "t": "پورت سرویس داخلی (برای اتصال 443 در برگه 04، پیش‌فرض 8080)",
+      "h": "c0901cf0"
+    },
+    "Internal VPN Subnet": {
+      "t": "زیرشبکه داخلی VPN",
+      "h": "8760edcd"
+    },
+    "Internal Web UI Port": {
+      "t": "پورت داخلی Web UI",
+      "h": "e4821ab7"
+    },
+    "Invalid JSON": {
+      "t": "JSON نامعتبر",
+      "h": "152abda2"
+    },
+    "Invariant: one domain on a given port maps to exactly one backend": {
+      "t": "قاعده ثابت: هر دامنه روی یک پورت مشخص دقیقاً به یک مقصد نگاشت می‌شود",
+      "h": "99915d3b"
+    },
+    "Issue ACME": {
+      "t": "صدور ACME",
+      "h": "a2e97ee6"
+    },
+    "Issue ACME Cert": {
+      "t": "صدور گواهی ACME",
+      "h": "1929119c"
+    },
+    "Issue Certificate": {
+      "t": "صدور گواهی",
+      "h": "b33fa177"
+    },
+    "Issue Let's Encrypt / ZeroSSL ACME Certificate": {
+      "t": "صدور گواهی ACME از Let's Encrypt / ZeroSSL",
+      "h": "6378e5b4"
+    },
+    "Issue Scoped Token": {
+      "t": "صدور توکن محدود",
+      "h": "019726f5"
+    },
+    "Issuing ACME certificate...": {
+      "t": "در حال صدور گواهی ACME...",
+      "h": "9a4ae402"
+    },
+    "JSON Envelope": {
+      "t": "پاکت JSON",
+      "h": "e95efe91"
+    },
+    "Keep Current": {
+      "t": "حفظ مقدار فعلی",
+      "h": "8a9fbc9d"
+    },
+    "Kernel": {
+      "t": "هسته",
+      "h": "0ff98bf8"
+    },
+    "Kernel & Component Supplement Assistant": {
+      "t": "دستیار تکمیل هسته و مؤلفه‌ها",
+      "h": "cd364444"
+    },
+    "Kernel & Module Uninstall Result": {
+      "t": "نتیجه حذف هسته و ماژول",
+      "h": "01fe2361"
+    },
+    "Kernel & Runtime Edition": {
+      "t": "نسخه هسته و محیط اجرا",
+      "h": "50bc03c0"
+    },
+    "Kernel Edition (Lazy-Pull)": {
+      "t": "نسخه هسته (دریافت تنبل)",
+      "h": "a114a00b"
+    },
+    "Kernel Manager": {
+      "t": "مدیریت هسته‌ها",
+      "h": "b3869317"
+    },
+    "Kernel Manager (Install / Uninstall)": {
+      "t": "مدیریت هسته‌ها (نصب / حذف)",
+      "h": "ddffd7a8"
+    },
+    "Kernel NAT Hop": {
+      "t": "پرش NAT هسته",
+      "h": "19619528"
+    },
+    "Kernel State": {
+      "t": "وضعیت هسته",
+      "h": "cd3d1a2d"
+    },
+    "Kernel Supplement Pull Result": {
+      "t": "نتیجه دریافت تکمیلی هسته",
+      "h": "9ebfbda7"
+    },
+    "Key": {
+      "t": "کلید",
+      "h": "cd1ac90c"
+    },
+    "L4 SNI Pass": {
+      "t": "عبور SNI لایه ۴",
+      "h": "b132faca"
+    },
+    "Language": {
+      "t": "زبان",
+      "h": "9a73db9b"
+    },
+    "Language & Appearance": {
+      "t": "زبان و ظاهر",
+      "h": "47d4c995"
+    },
+    "Language & Theme": {
+      "t": "زبان و پوسته",
+      "h": "264fbd50"
+    },
+    "Language Pack (A–Z)": {
+      "t": "بسته زبان (A–Z)",
+      "h": "648b7be3"
+    },
+    "Language Runtimes (Multi Select)": {
+      "t": "محیط‌های اجرای زبان (انتخاب چندگانه)",
+      "h": "ab832cbe"
+    },
+    "Last Seen": {
+      "t": "آخرین مشاهده",
+      "h": "bb68a138"
+    },
+    "Launch Core Studio": {
+      "t": "اجرای استودیو هسته",
+      "h": "1db9ce15"
+    },
+    "Launch Core Studio Modal": {
+      "t": "باز کردن پنجره استودیو هسته",
+      "h": "afe821e8"
+    },
+    "Launch PassWall Builder": {
+      "t": "اجرای سازنده PassWall",
+      "h": "a4942320"
+    },
+    "Layer": {
+      "t": "لایه",
+      "h": "afdc1b96"
+    },
+    "Least-Privilege Scoped Tokens (AI & Automation)": {
+      "t": "توکن‌های محدود با کمترین دسترسی (هوش مصنوعی و خودکارسازی)",
+      "h": "14f87f30"
+    },
+    "Legacy Protocol Converter & 3x-ui / v2 Migration": {
+      "t": "مبدل پروتکل‌های قدیمی و مهاجرت 3x-ui / v2",
+      "h": "4ac7d3ef"
+    },
+    "Level-2 Submenu": {
+      "t": "زیرمنوی سطح ۲",
+      "h": "e2a38817"
+    },
+    "Light": {
+      "t": "روشن",
+      "h": "8ad2f8cf"
+    },
+    "Light (Monochrome)": {
+      "t": "روشن (تک‌رنگ)",
+      "h": "c83abd09"
+    },
+    "Light Base": {
+      "t": "پایه روشن",
+      "h": "81e692f0"
+    },
+    "Light Text": {
+      "t": "متن روشن",
+      "h": "62450886"
+    },
+    "Listening": {
+      "t": "در حال شنود",
+      "h": "1dd4ab8a"
+    },
+    "Live Interactive PTY": {
+      "t": "PTY تعاملی زنده",
+      "h": "4427783c"
+    },
+    "Live Logs": {
+      "t": "گزارش‌های زنده",
+      "h": "aae601fe"
+    },
+    "Live Logs (SSE)": {
+      "t": "گزارش‌های زنده (SSE)",
+      "h": "fe5be86e"
+    },
+    "Live Wiring:": {
+      "t": "اتصال زنده:",
+      "h": "bccd1733"
+    },
+    "Load High-Risk Sample": {
+      "t": "بارگذاری نمونه پرریسک",
+      "h": "59c0fced"
+    },
+    "Load Local core/v1": {
+      "t": "بارگذاری core/v1 محلی",
+      "h": "0566ff6f"
+    },
+    "Load Safe Sample": {
+      "t": "بارگذاری نمونه امن",
+      "h": "936ef3b8"
+    },
+    "Load or paste a core/v1 JSON spec first.": {
+      "t": "ابتدا یک مشخصات JSON با قالب core/v1 را بارگذاری یا جای‌گذاری کنید.",
+      "h": "075a047a"
+    },
+    "Loading Control Console...": {
+      "t": "در حال بارگذاری کنسول کنترل...",
+      "h": "4ae2391f"
+    },
+    "Loading...": {
+      "t": "در حال بارگذاری...",
+      "h": "17b11033"
+    },
+    "Local Certificate": {
+      "t": "گواهی محلی",
+      "h": "2998c85f"
+    },
+    "Local panel fallback (panel_backend)": {
+      "t": "مسیر جایگزین پنل محلی (panel_backend)",
+      "h": "9995f2f0"
+    },
+    "Locale Engine & Dual-Track Guide": {
+      "t": "موتور زبان و راهنمای دومسیره",
+      "h": "be9d599f"
+    },
+    "Localhost Only (127.0.0.1)": {
+      "t": "فقط لوکال‌هاست (127.0.0.1)",
+      "h": "01dd81d4"
+    },
+    "Location & Origin": {
+      "t": "موقعیت و مبدأ",
+      "h": "4996493e"
+    },
+    "Lock Domain & Apply": {
+      "t": "قفل دامنه و اعمال",
+      "h": "a26c7d7c"
+    },
+    "Lock Panel to Localhost (-50)": {
+      "t": "قفل کردن پنل روی لوکال‌هاست (-50)",
+      "h": "6d3c5291"
+    },
+    "Locked": {
+      "t": "قفل‌شده",
+      "h": "406a5eb3"
+    },
+    "Locked Domain / SNI": {
+      "t": "دامنه / SNI قفل‌شده",
+      "h": "e11b1dd4"
+    },
+    "Logs": {
+      "t": "گزارش‌ها",
+      "h": "51a96da6"
+    },
+    "Low GPU": {
+      "t": "GPU پایین",
+      "h": "a9991703"
+    },
+    "Low Risk (Green)": {
+      "t": "ریسک پایین (سبز)",
+      "h": "8d9e259a"
+    },
+    "Manage Hopping": {
+      "t": "مدیریت پرش پورت",
+      "h": "d082b21d"
+    },
+    "Manage Kernel Images →": {
+      "t": "مدیریت ایمیج‌های هسته ←",
+      "h": "14691b89"
+    },
+    "Manage Mid-Nginx": {
+      "t": "مدیریت mid-nginx",
+      "h": "c52ec281"
+    },
+    "Manage Proxies": {
+      "t": "مدیریت پروکسی‌ها",
+      "h": "996d23e6"
+    },
+    "Manage Store Sources": {
+      "t": "مدیریت منابع فروشگاه",
+      "h": "d715fed5"
+    },
+    "Manage port-hopping rules": {
+      "t": "مدیریت قوانین پرش پورت",
+      "h": "ac7c1124"
+    },
+    "Managed Agent (agent)": {
+      "t": "کارگزار تحت مدیریت (agent)",
+      "h": "775f541f"
+    },
+    "Manual Secret (Base32)": {
+      "t": "کلید دستی (Base32)",
+      "h": "8e67ca28"
+    },
+    "Masquerade HTTP Status Code": {
+      "t": "کد وضعیت HTTP شبیه‌سازی",
+      "h": "c29d085a"
+    },
+    "Masquerade Mode": {
+      "t": "حالت شبیه‌سازی",
+      "h": "2d8e68ba"
+    },
+    "Masquerade Upstream URL": {
+      "t": "URL بالادستی شبیه‌سازی",
+      "h": "5b6550f9"
+    },
+    "Master Endpoint (optional for agents)": {
+      "t": "نشانی سرور اصلی Master (اختیاری برای کارگزارها)",
+      "h": "07de475e"
+    },
+    "Match Domain / SNI (*.single / **.multi)": {
+      "t": "تطبیق دامنه / SNI (*.single / **.multi)",
+      "h": "ec9b30f0"
+    },
+    "Max Download Bandwidth (Mbps, 0 = auto)": {
+      "t": "حداکثر پهنای باند دانلود (Mbps، 0 = خودکار)",
+      "h": "a422722d"
+    },
+    "Max Upload Bandwidth (Mbps, 0 = auto)": {
+      "t": "حداکثر پهنای باند آپلود (Mbps، 0 = خودکار)",
+      "h": "079649b2"
+    },
+    "Mid-Nginx Upstream:": {
+      "t": "بالادست mid-nginx:",
+      "h": "7f1d49d9"
+    },
+    "Mid-Nginx camouflage site (mid_nginx)": {
+      "t": "سایت استتار mid-nginx (mid_nginx)",
+      "h": "61f0c86f"
+    },
+    "Mid-Nginx site created and bound to 443 SNI lock": {
+      "t": "سایت mid-nginx ایجاد و به قفل SNI پورت 443 متصل شد",
+      "h": "e0164745"
+    },
+    "Mid-Nginx site removed": {
+      "t": "سایت mid-nginx حذف شد",
+      "h": "d7956ffb"
+    },
+    "Mind-Map": {
+      "t": "نقشه ذهنی",
+      "h": "c82e16b2"
+    },
+    "Mind-Map →": {
+      "t": "نقشه ذهنی ←",
+      "h": "96751b74"
+    },
+    "Minimal Built-In Template Slots (5 Official Upstream Images)": {
+      "t": "جایگاه‌های قالب داخلی حداقلی (۵ ایمیج رسمی بالادستی)",
+      "h": "f2b8dd05"
+    },
+    "Minimum TLS Version": {
+      "t": "حداقل نسخه TLS",
+      "h": "5b5091f2"
+    },
+    "Mirror applies to Docker Hub images; ghcr.io and lscr.io remain direct unless overridden per module below.": {
+      "t": "آینه برای ایمیج‌های Docker Hub اعمال می‌شود؛ ghcr.io و lscr.io مستقیم باقی می‌مانند مگر در بخش پایین برای هر ماژول بازنویسی شوند.",
+      "h": "48e108d7"
+    },
+    "Missing Only": {
+      "t": "فقط موارد کمبودی",
+      "h": "02289bd7"
+    },
+    "Mode & Fallback": {
+      "t": "حالت و مسیر جایگزین",
+      "h": "385ed6b6"
+    },
+    "Mode 1: direct — Single container binds host port directly": {
+      "t": "حالت ۱: direct — یک کانتینر مستقیماً پورت میزبان را می‌بندد",
+      "h": "4d6d278c"
+    },
+    "Mode 2: mux — 1-to-1 domain SNI/Host router + independent fallback": {
+      "t": "حالت ۲: mux — مسیریاب ۱‌به‌۱ دامنه SNI/Host + مسیر جایگزین مستقل",
+      "h": "99b8d9d4"
+    },
+    "Mode 3: Expert Nginx Config Override": {
+      "t": "حالت ۳: بازنویسی حرفه‌ای پیکربندی Nginx",
+      "h": "84f58ebf"
+    },
+    "Mode 3: raw — Custom expert Nginx snippet": {
+      "t": "حالت ۳: raw — قطعه حرفه‌ای سفارشی Nginx",
+      "h": "05d8ed1b"
+    },
+    "Mode A: Preset Mode (6)": {
+      "t": "حالت A: حالت ازپیش‌تعیین‌شده (۶)",
+      "h": "ec723d72"
+    },
+    "Mode B: Full Custom Mode": {
+      "t": "حالت B: حالت کاملاً سفارشی",
+      "h": "6f4aa449"
+    },
+    "Moderate Risk (Yellow - Caution During Sensitive Periods)": {
+      "t": "ریسک متوسط (زرد - احتیاط در دوره‌های حساس)",
+      "h": "ed00de87"
+    },
+    "Module": {
+      "t": "ماژول",
+      "h": "c4fc60bd"
+    },
+    "Module ID": {
+      "t": "شناسه ماژول",
+      "h": "cf3c732a"
+    },
+    "Monochrome Theme": {
+      "t": "پوسته تک‌رنگ",
+      "h": "3cd3f455"
+    },
+    "Monochrome theme follows system": {
+      "t": "پوسته تک‌رنگ از تنظیمات سیستم پیروی می‌کند",
+      "h": "b1498da8"
+    },
+    "Monthly Quota (GB)": {
+      "t": "سهمیه ماهانه (GB)",
+      "h": "879ecaaa"
+    },
+    "Monthly Quota (GB, 0 = unlimited)": {
+      "t": "سهمیه ماهانه (GB، 0 = نامحدود)",
+      "h": "36de9804"
+    },
+    "Monthly Reset Day (1-28)": {
+      "t": "روز بازنشانی ماهانه (1-28)",
+      "h": "d3b919d6"
+    },
+    "Monthly Usage / Quota": {
+      "t": "مصرف ماهانه / سهمیه",
+      "h": "4a8b72d0"
+    },
+    "Monthly usage reset and archived": {
+      "t": "مصرف ماهانه بازنشانی و بایگانی شد",
+      "h": "e45b949f"
+    },
+    "Multi-Thread Down (4x)": {
+      "t": "دانلود چندرشته‌ای (4x)",
+      "h": "8f3df1ee"
+    },
+    "Multi-VPS Server Manager": {
+      "t": "مدیر چندسروره VPS",
+      "h": "c5182c30"
+    },
+    "Multi-VPS Vertical Control & Fleet Topology": {
+      "t": "کنترل عمودی چند VPS و توپولوژی ناوگان",
+      "h": "bc54fa1a"
+    },
+    "NAT Hop": {
+      "t": "پرش NAT",
+      "h": "39532393"
+    },
+    "Name": {
+      "t": "نام",
+      "h": "0fe07306"
+    },
+    "Never triggers high-risk CN probes or heavy bandwidth speedtests automatically.": {
+      "t": "هرگز کاوش‌های پرریسک CN یا تست‌های سنگین سرعت پهنای باند را به‌صورت خودکار اجرا نمی‌کند.",
+      "h": "68255814"
+    },
+    "New Username (3-32 chars: letters, digits, . _ -)": {
+      "t": "نام کاربری جدید (۳ تا ۳۲ کاراکتر: حروف، ارقام، . _ -)",
+      "h": "d9bd8e1f"
+    },
+    "New password (min 6 chars)": {
+      "t": "گذرواژه جدید (حداقل ۶ کاراکتر)",
+      "h": "f93ba4c8"
+    },
+    "No Docker containers found on host": {
+      "t": "هیچ کانتینر Docker روی میزبان یافت نشد",
+      "h": "e4bdccdf"
+    },
+    "No Routing Branches": {
+      "t": "هیچ شاخه مسیریابی وجود ندارد",
+      "h": "72a6c6c4"
+    },
+    "No TLS certificates registered yet": {
+      "t": "هنوز هیچ گواهی TLS ثبت نشده است",
+      "h": "7c458ba5"
+    },
+    "No active ports with bound services yet. Click \"+ Add Port\" or reveal idle default ports (443 / 80).": {
+      "t": "هنوز پورت فعالی با سرویس متصل وجود ندارد. روی «+ افزودن پورت» کلیک کنید یا پورت‌های پیش‌فرض بیکار (443 / 80) را نمایش دهید.",
+      "h": "223bedbb"
+    },
+    "No active proxy core instances yet (new blueprints block CN return traffic by default)": {
+      "t": "هنوز نمونه فعالی از هسته پروکسی وجود ندارد (طرح‌های جدید به‌طور پیش‌فرض ترافیک برگشتی CN را مسدود می‌کنند)",
+      "h": "7d4c31c1"
+    },
+    "No active proxy instances deployed yet": {
+      "t": "هنوز هیچ نمونه پروکسی فعالی مستقر نشده است",
+      "h": "e1d994d4"
+    },
+    "No auto HTTP reverse-proxy routes (static or worker-only stack)": {
+      "t": "هیچ مسیر خودکار پراکسی معکوس HTTP وجود ندارد (استک ایستا یا صرفاً پردازشی)",
+      "h": "7594f119"
+    },
+    "No bound domains or containers yet": {
+      "t": "هنوز دامنه یا کانتینری متصل نشده است",
+      "h": "15cc5e92"
+    },
+    "No cert needed": {
+      "t": "نیازی به گواهی نیست",
+      "h": "8c5be09d"
+    },
+    "No command output yet.": {
+      "t": "هنوز خروجی دستوری وجود ندارد.",
+      "h": "6a30b218"
+    },
+    "No custom module overrides configured (using upstream defaults or global mirror)": {
+      "t": "هیچ بازنویسی سفارشی برای ماژول پیکربندی نشده است (با استفاده از پیش‌فرض‌های بالادستی یا آینه سراسری)",
+      "h": "09fec7cd"
+    },
+    "No domain locks active": {
+      "t": "هیچ قفل دامنه‌ای فعال نیست",
+      "h": "f07779a4"
+    },
+    "No elevated host privileges or sensitive mounts detected.": {
+      "t": "هیچ مجوز سطح‌بالای میزبان یا اتصال حساس دیسک شناسایی نشد.",
+      "h": "447ddcff"
+    },
+    "No elevated permission or host-exposure findings detected.": {
+      "t": "هیچ یافته مجوز بالا یا افشای میزبان شناسایی نشد.",
+      "h": "28a0f2ca"
+    },
+    "No entries found.": {
+      "t": "هیچ موردی یافت نشد.",
+      "h": "f29ef988"
+    },
+    "No exportable node records yet": {
+      "t": "هنوز رکورد گره‌ای برای خروجی گرفتن وجود ندارد",
+      "h": "afe64884"
+    },
+    "No external store sources are enabled yet. Toggle an optional preset source below or add your own custom HTTPS catalog URL in Sub-tab 4.": {
+      "t": "هنوز هیچ منبع فروشگاه خارجی فعال نشده است. یک منبع از پیش‌تعیین‌شده را در پایین فعال کنید یا نشانی فهرست HTTPS سفارشی خود را در زیربرگه ۴ بیفزایید.",
+      "h": "21ebae5f"
+    },
+    "No files in /srv/webroot yet. Apply a template above or create index.html.": {
+      "t": "هنوز فایلی در /srv/webroot وجود ندارد. یک قالب از بالا اعمال کنید یا index.html را ایجاد کنید.",
+      "h": "dd4f11b1"
+    },
+    "No high-risk probe sources in the last 24h": {
+      "t": "هیچ منبع کاوش پرریسکی در ۲۴ ساعت گذشته وجود ندارد",
+      "h": "36c33090"
+    },
+    "No hopping rules targeting this port yet.": {
+      "t": "هنوز هیچ قانون پرش پورتی برای این پورت تعریف نشده است.",
+      "h": "fb149cee"
+    },
+    "No local certificates": {
+      "t": "هیچ گواهی محلی وجود ندارد",
+      "h": "7bb784f7"
+    },
+    "No local images found": {
+      "t": "هیچ ایمیج محلی یافت نشد",
+      "h": "6d773f01"
+    },
+    "No matching applications found in enabled sources. Try Refresh Catalog, broaden your search, or paste a direct Compose URL below.": {
+      "t": "هیچ برنامه منطبقی در منابع فعال یافت نشد. تازه‌سازی فهرست را امتحان کنید، جستجو را گسترده‌تر کنید یا نشانی مستقیم Compose را در پایین وارد نمایید.",
+      "h": "5f595daf"
+    },
+    "No matching cached modules": {
+      "t": "هیچ ماژول کش‌شده منطبقی یافت نشد",
+      "h": "d6910adc"
+    },
+    "No matching client identities. Create one below or adjust search/status filters.": {
+      "t": "هیچ هویت کلاینت منطبقی یافت نشد. در پایین یکی ایجاد کنید یا فیلترهای جستجو/وضعیت را تنظیم کنید.",
+      "h": "5e0bf069"
+    },
+    "No modules selected.": {
+      "t": "هیچ ماژولی انتخاب نشده است.",
+      "h": "2ab5427a"
+    },
+    "No port-hopping rules configured": {
+      "t": "هیچ قانون پرش پورتی پیکربندی نشده است",
+      "h": "4bc5b908"
+    }
+  }
+}

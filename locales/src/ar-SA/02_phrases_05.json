@@ -1,0 +1,932 @@
+{
+  "phrases": {
+    "Reset this identity's monthly counters (previous totals will be archived)?": {
+      "t": "هل تريد إعادة تعيين العدادات الشهرية لهذه الهوية (ستتم أرشفة المجاميع السابقة)؟",
+      "h": "a15e403f"
+    },
+    "Reset to Default (en-US) & Standard Menu": {
+      "t": "العودة للافتراضي (en-US) والقائمة القياسية",
+      "h": "07716c9b"
+    },
+    "Reset to System": {
+      "t": "إعادة التعيين إلى النظام",
+      "h": "f465b312"
+    },
+    "Reset to default config": {
+      "t": "إعادة التعيين للإعدادات الافتراضية",
+      "h": "8c57deb2"
+    },
+    "Reset to default language: English (en-US)": {
+      "t": "تمت الإعادة إلى اللغة الافتراضية: English (en-US)",
+      "h": "21cbc19d"
+    },
+    "Resolve Cert": {
+      "t": "فحص مطابقة الشهادة",
+      "h": "d7faf5d7"
+    },
+    "Restart": {
+      "t": "إعادة تشغيل",
+      "h": "2f44ed8c"
+    },
+    "Restart All": {
+      "t": "إعادة تشغيل الكل",
+      "h": "8c6dba3f"
+    },
+    "Restart all enabled container instances on the active VPS?": {
+      "t": "هل تريد إعادة تشغيل جميع مثيلات الحاويات المفعّلة على VPS النشط؟",
+      "h": "94e97003"
+    },
+    "Restore Managed": {
+      "t": "استعادة المُدارة",
+      "h": "cf6008b0"
+    },
+    "Retry": {
+      "t": "إعادة المحاولة",
+      "h": "8036af59"
+    },
+    "Reuse Cert Center Host (blank = auto / self-signed)": {
+      "t": "إعادة استخدام مضيف مركز الشهادات (فارغ = تلقائي / ذاتي التوقيع)",
+      "h": "d273e9f5"
+    },
+    "Reverse Control Scope": {
+      "t": "نطاق التحكم العكسي",
+      "h": "98782054"
+    },
+    "Review Disclaimer": {
+      "t": "مراجعة إخلاء المسؤولية",
+      "h": "21321424"
+    },
+    "Revoke": {
+      "t": "إبطال",
+      "h": "2219c453"
+    },
+    "Revoke & Disable All": {
+      "t": "سحب الموافقة وتعطيل الكل",
+      "h": "efb1264e"
+    },
+    "Revoke third-party disclaimer and automatically disable all external app store sources?": {
+      "t": "هل تريد إبطال إخلاء مسؤولية الطرف الثالث وتعطيل جميع مصادر متجر التطبيقات الخارجية تلقائياً؟",
+      "h": "05803d25"
+    },
+    "Revoke this scoped token immediately?": {
+      "t": "هل تريد إبطال هذا الرمز المقيد فوراً؟",
+      "h": "0003a801"
+    },
+    "Revoked": {
+      "t": "تم الإبطال",
+      "h": "e58fe295"
+    },
+    "Rewrite Host Header on Proxy Masquerade": {
+      "t": "إعادة كتابة ترويسة Host عند تمويه الوكيل",
+      "h": "577a4c79"
+    },
+    "Role": {
+      "t": "الدور",
+      "h": "902b7e39"
+    },
+    "Rollback": {
+      "t": "استعادة",
+      "h": "769c309d"
+    },
+    "Rolled back to snapshot": {
+      "t": "تمت الاستعادة إلى اللقطة",
+      "h": "7a25cb79"
+    },
+    "Root API Key (Shown Once)": {
+      "t": "Root API Key (يُعرض مرة واحدة)",
+      "h": "ab38bae7"
+    },
+    "Root Path / Decoy Response (decoy_mode)": {
+      "t": "المسار الجذري / استجابة التمويه (decoy_mode)",
+      "h": "bad76439"
+    },
+    "Root Proxy (/ directly to first runtime)": {
+      "t": "وكيل الجذر (/ مباشرة إلى أول بيئة تشغيل)",
+      "h": "ae676d1e"
+    },
+    "Rotate & Reveal Once": {
+      "t": "تدوير وإظهار مرة واحدة",
+      "h": "d8af6702"
+    },
+    "Rotate & Reveal Root API Key (Once)": {
+      "t": "تدوير وإظهار Root API Key (مرة واحدة)",
+      "h": "e11cf918"
+    },
+    "Rotate Sub Token": {
+      "t": "تدوير رمز الاشتراك",
+      "h": "37671841"
+    },
+    "Route rule not found": {
+      "t": "لم يتم العثور على قاعدة التوجيه",
+      "h": "d4538ed1"
+    },
+    "Routing & Egress ACL": {
+      "t": "التوجيه وقائمة التحكم في الخروج",
+      "h": "a0b5bd2e"
+    },
+    "Rule Name": {
+      "t": "اسم القاعدة",
+      "h": "3026a1e2"
+    },
+    "Rule deleted": {
+      "t": "تم حذف القاعدة",
+      "h": "2baf129e"
+    },
+    "Run": {
+      "t": "تشغيل",
+      "h": "8d57e66a"
+    },
+    "Run Aggregate & Preview first.": {
+      "t": "شغّل التجميع والمعاينة أولاً.",
+      "h": "dbf3b461"
+    },
+    "Run Cloudflare international speedtest? Free endpoints have bandwidth ceilings and consume ~90MB+ of VPS data.": {
+      "t": "هل تريد تشغيل اختبار السرعة الدولي من Cloudflare؟ نقاط النهاية المجانية لها حدود لنطاق التردد وتستهلك أكثر من ~90MB من بيانات VPS.",
+      "h": "cbd1b8bc"
+    },
+    "Run Global Probe": {
+      "t": "تشغيل الفحص العالمي",
+      "h": "2c6cb9ef"
+    },
+    "Run Ookla international speedtest? This consumes significant VPS data.": {
+      "t": "هل تريد تشغيل اختبار السرعة الدولي من Ookla؟ يستهلك هذا كمية كبيرة من بيانات VPS.",
+      "h": "ba6113af"
+    },
+    "Run Overview (~12-25s)": {
+      "t": "تشغيل النظرة العامة (~12-25 ثانية)",
+      "h": "a465f05c"
+    },
+    "Run Safe Auto-Fix": {
+      "t": "تشغيل الإصلاح التلقائي الآمن",
+      "h": "2e23c288"
+    },
+    "Run Selected Checks": {
+      "t": "تشغيل الفحوصات المحددة",
+      "h": "e3a0f53c"
+    },
+    "Run at least one command first, or use Copy AI Kickoff Prompt.": {
+      "t": "شغّل أمراً واحداً على الأقل أولاً، أو استخدم نسخ موجه بدء الذكاء الاصطناعي.",
+      "h": "0232a54d"
+    },
+    "Running": {
+      "t": "قيد التشغيل",
+      "h": "452925ec"
+    },
+    "Running containerized build...": {
+      "t": "جارٍ تشغيل البناء داخل الحاوية...",
+      "h": "e00071e9"
+    },
+    "Running diagnostic...": {
+      "t": "جارٍ تشغيل التشخيص...",
+      "h": "884cab97"
+    },
+    "Runs 3 safe checks sequentially:": {
+      "t": "يشغّل 3 فحوصات آمنة بالتسلسل:",
+      "h": "3bf1d756"
+    },
+    "Runtimes": {
+      "t": "بيئات التشغيل",
+      "h": "8ee606a8"
+    },
+    "SNI / Cert Domain": {
+      "t": "SNI / نطاق الشهادة",
+      "h": "69814168"
+    },
+    "SNI Rule": {
+      "t": "قاعدة SNI",
+      "h": "d4dd6f63"
+    },
+    "SSH CLI Language (cli_language)": {
+      "t": "لغة SSH CLI (cli_language)",
+      "h": "fe6b42d9"
+    },
+    "SSH Rescue: um-ui -> [30] -> [5] or umbramux sys setting theme reset": {
+      "t": "إنقاذ SSH: um-ui -\u003e [30] -\u003e [5] أو umbramux sys setting theme reset",
+      "h": "f528171c"
+    },
+    "Safe UI mode (?safe_ui=1): GPU effects & custom theme bypassed.": {
+      "t": "الوضع الآمن للواجهة (?safe_ui=1): تم تجاوز تأثيرات GPU والسمة المخصصة.",
+      "h": "94ddf2bc"
+    },
+    "Salamander Obfs Password (optional)": {
+      "t": "كلمة مرور تشويش Salamander (اختياري)",
+      "h": "5a93f08d"
+    },
+    "Salamander Password (blank = auto)": {
+      "t": "كلمة مرور Salamander (فارغ = تلقائي)",
+      "h": "c940e6bd"
+    },
+    "Sandbox Name (blank = auto)": {
+      "t": "اسم البيئة المعزولة (فارغ = تلقائي)",
+      "h": "7bf5c866"
+    },
+    "Save": {
+      "t": "حفظ",
+      "h": "4d2d5d68"
+    },
+    "Save & Update Config": {
+      "t": "حفظ وتحديث الإعدادات",
+      "h": "09a062b7"
+    },
+    "Save & Verify Connection": {
+      "t": "حفظ والتحقق من الاتصال",
+      "h": "506f01d1"
+    },
+    "Save (Auto Snapshot)": {
+      "t": "حفظ (لقطة تلقائية)",
+      "h": "8b718a7c"
+    },
+    "Save .env": {
+      "t": "حفظ .env",
+      "h": "246035e5"
+    },
+    "Save Appearance": {
+      "t": "حفظ المظهر",
+      "h": "6c44235a"
+    },
+    "Save Binding": {
+      "t": "حفظ الربط",
+      "h": "a8a930a9"
+    },
+    "Save Changes": {
+      "t": "حفظ التغييرات",
+      "h": "174a0119"
+    },
+    "Save Edition & Mirror": {
+      "t": "حفظ الإصدار والمرآة",
+      "h": "300df1db"
+    },
+    "Save Expert Settings": {
+      "t": "حفظ إعدادات الخبير",
+      "h": "7cfcf335"
+    },
+    "Save File": {
+      "t": "حفظ الملف",
+      "h": "662c310e"
+    },
+    "Save Panel Config (restart umbramux-portd / umbramux-core if listener changes)": {
+      "t": "حفظ إعدادات اللوحة (أعد تشغيل umbramux-portd / umbramux-core عند تغيير المنفذ)",
+      "h": "820c498d"
+    },
+    "Save Policy": {
+      "t": "حفظ السياسة",
+      "h": "12ed5962"
+    },
+    "Save Port Policy": {
+      "t": "حفظ سياسة المنفذ",
+      "h": "ab935033"
+    },
+    "Save Stealth & Anti-Leak Policy": {
+      "t": "حفظ سياسة التخفي ومنع التسرب",
+      "h": "2b399665"
+    },
+    "Save these 8 one-time recovery codes now. They are shown only once (each code works once).": {
+      "t": "احفظ رموز الاسترداد الـ 8 هذه الآن. تُعرض مرة واحدة فقط (وكل رمز يعمل لمرة واحدة).",
+      "h": "af2ee2fe"
+    },
+    "Saved .env variables": {
+      "t": "تم حفظ متغيرات .env",
+      "h": "2e7047bc"
+    },
+    "Saved Presets:": {
+      "t": "الإعدادات المسبقة المحفوظة:",
+      "h": "8700fc4e"
+    },
+    "Saved and created pre-edit snapshot": {
+      "t": "تم الحفظ وإنشاء لقطة ما قبل التعديل",
+      "h": "a7646745"
+    },
+    "Saved edition and image registry mirror settings": {
+      "t": "تم حفظ إعدادات الإصدار ومرآة سجل الصور",
+      "h": "da3e2e95"
+    },
+    "Saved independent Proxy / App edition and image mirror settings": {
+      "t": "تم حفظ إعدادات إصدار الوكيل / التطبيق المستقل ومرآة الصور",
+      "h": "4eabdf5e"
+    },
+    "Scan Compose Security": {
+      "t": "فحص أمان Compose",
+      "h": "214a9b4a"
+    },
+    "Scan Result:": {
+      "t": "نتيجة الفحص:",
+      "h": "ee8271e1"
+    },
+    "Scope": {
+      "t": "النطاق",
+      "h": "63e6658b"
+    },
+    "Scoped Tokens": {
+      "t": "الرموز المقيدة",
+      "h": "33f3af5d"
+    },
+    "Scoped or Root API Token": {
+      "t": "رمز API مقيد أو جذر",
+      "h": "bd3d643f"
+    },
+    "Scoped token revoked": {
+      "t": "تم إبطال الرمز المقيد",
+      "h": "fd8c8b6a"
+    },
+    "Scoring methodology inspired by RPRX & the XTLS community.": {
+      "t": "منهجية التقييم مستوحاة من RPRX ومجتمع XTLS.",
+      "h": "ed30f3b5"
+    },
+    "Search": {
+      "t": "بحث",
+      "h": "c646a2c9"
+    },
+    "Search apps by name or keyword...": {
+      "t": "ابحث عن التطبيقات بالاسم أو الكلمة المفتاحية...",
+      "h": "86fdd893"
+    },
+    "Search name, email, ext ID, tag...": {
+      "t": "ابحث عن الاسم أو البريد الإلكتروني أو المعرّف الخارجي أو الوسم...",
+      "h": "d457bc4e"
+    },
+    "Secondary & Legacy": {
+      "t": "ثانوية وقديمة",
+      "h": "6c9de806"
+    },
+    "Section": {
+      "t": "قسم",
+      "h": "2d877b6c"
+    },
+    "Security & Live Audit": {
+      "t": "الأمان والتدقيق الحي",
+      "h": "af822de6"
+    },
+    "Security Audit & BBR": {
+      "t": "التدقيق الأمني وBBR",
+      "h": "367bc8f4"
+    },
+    "Security Mode": {
+      "t": "وضع الأمان",
+      "h": "4da2adde"
+    },
+    "Security Note:": {
+      "t": "ملاحظة أمنية:",
+      "h": "d70ed199"
+    },
+    "Security, TLS & Camouflage": {
+      "t": "الأمان وTLS والتمويه",
+      "h": "ef8dd94e"
+    },
+    "Select 3rd-Party Essentials": {
+      "t": "تحديد أساسيات الطرف الثالث",
+      "h": "8015c1b8"
+    },
+    "Select Download Sources to Activate Third-Party Store": {
+      "t": "حدد مصادر التنزيل لتفعيل متجر الطرف الثالث",
+      "h": "acb95152"
+    },
+    "Select Missing Standard": {
+      "t": "تحديد المكونات القياسية الناقصة",
+      "h": "8136f53e"
+    },
+    "Select Overwrite Actions": {
+      "t": "تحديد إجراءات الاستبدال",
+      "h": "0d0e1577"
+    },
+    "Select Primary Proxy Kernel": {
+      "t": "اختر نواة البروكسي الرئيسية",
+      "h": "5b05cf14"
+    },
+    "Select Protocol & Endpoint": {
+      "t": "اختر البروتوكول ونقطة النهاية",
+      "h": "8a28a8ea"
+    },
+    "Select a PNG, JPEG, or WebP image first": {
+      "t": "اختر صورة بصيغة PNG أو JPEG أو WebP أولاً",
+      "h": "2b0c1a67"
+    },
+    "Select a local certificate first.": {
+      "t": "اختر شهادة محلية أولاً.",
+      "h": "bc8ea4d2"
+    },
+    "Select a module and enter a custom Docker image ref or HTTPS URL": {
+      "t": "حدد وحدة وأدخل مرجع صورة Docker مخصصة أو رابط HTTPS",
+      "h": "4123ac68"
+    },
+    "Select at least one module to pull": {
+      "t": "حدد وحدة واحدة على الأقل للسحب",
+      "h": "93d2059d"
+    },
+    "Select at least one overwrite option, or go back to change port/SNI": {
+      "t": "اختر خيار استبدال واحدًا على الأقل، أو ارجع لتغيير المنفذ/SNI",
+      "h": "24cc7e70"
+    },
+    "Select at least one puzzle piece above": {
+      "t": "حدد مكوّناً واحداً على الأقل أعلاه",
+      "h": "c2e9dbca"
+    },
+    "Select your preferred sign-in language and monochrome theme.": {
+      "t": "اختر لغة تسجيل الدخول المفضلة والسمة أحادية اللون.",
+      "h": "90b81bcb"
+    },
+    "Selected fallback mode requires a target address or instance ID": {
+      "t": "يتطلب وضع الرجوع (fallback) المحدد عنوان هدف أو معرّف مثيل",
+      "h": "fbd41b56"
+    },
+    "Self-Signed": {
+      "t": "موقّعة ذاتيًا",
+      "h": "3184853a"
+    },
+    "Send": {
+      "t": "إرسال",
+      "h": "f28e14cf"
+    },
+    "Server": {
+      "t": "الخادم",
+      "h": "6d7302f2"
+    },
+    "Server Domain or IP (blank = auto)": {
+      "t": "نطاق الخادم أو عنوان IP (فارغ = تلقائي)",
+      "h": "ff3d995f"
+    },
+    "Server Domain or Public IP (blank = auto)": {
+      "t": "نطاق الخادم أو IP العام (فارغ = تلقائي)",
+      "h": "809214c0"
+    },
+    "Server removed": {
+      "t": "تمت إزالة الخادم",
+      "h": "e17f9e82"
+    },
+    "Server-Side Return-to-CN & Private Traffic Blocking": {
+      "t": "حظر حركة المرور العائدة إلى CN والخاصة من جهة الخادم",
+      "h": "8111e373"
+    },
+    "Session Expired or Unauthorized": {
+      "t": "انتهت صلاحية الجلسة أو غير مصرح به",
+      "h": "ed02f4c7"
+    },
+    "Shadowrocket": {
+      "t": "Shadowrocket",
+      "h": "cec7b2c9"
+    },
+    "Shared with VVT fallback & NaiveProxy file_server camouflage": {
+      "t": "مشترك مع الرجوع (fallback) الخاص بـ VVT وتمويه file_server في NaiveProxy",
+      "h": "52d8ef2d"
+    },
+    "Shell Command (Bash-first; Enter executes)": {
+      "t": "أمر الطرفية (أولوية Bash؛ Enter للتنفيذ)",
+      "h": "bcb1115f"
+    },
+    "Shell: Auto (bash/sh)": {
+      "t": "الصدفة (Shell): تلقائي (bash/sh)",
+      "h": "90d71e83"
+    },
+    "Shell: bash": {
+      "t": "الصدفة (Shell): bash",
+      "h": "c7623545"
+    },
+    "Shell: sh": {
+      "t": "الصدفة (Shell): sh",
+      "h": "650b3838"
+    },
+    "Short note about this external source": {
+      "t": "ملاحظة قصيرة حول هذا المصدر الخارجي",
+      "h": "a25e853a"
+    },
+    "Show": {
+      "t": "إظهار",
+      "h": "29742e5c"
+    },
+    "Show Advanced Settings": {
+      "t": "إظهار الإعدادات المتقدمة",
+      "h": "029171df"
+    },
+    "Show Raw JSON": {
+      "t": "إظهار JSON الخام",
+      "h": "b339a178"
+    },
+    "Shows only active, listening, or policy-configured ports. Click any port card to enter Layer 2's left-to-right connected mind-map.": {
+      "t": "يعرض فقط المنافذ النشطة أو المستمعة أو ذات السياسات. انقر على أي بطاقة منفذ للدخول إلى الخريطة الذهنية المتصلة في الطبقة 2.",
+      "h": "5bd9407f"
+    },
+    "Sign In": {
+      "t": "تسجيل الدخول",
+      "h": "749b9803"
+    },
+    "Sign Out": {
+      "t": "تسجيل الخروج",
+      "h": "28c4a4d0"
+    },
+    "Signatures": {
+      "t": "البصمات",
+      "h": "30f3a55a"
+    },
+    "Silent drop (drop)": {
+      "t": "إسقاط صامت (drop)",
+      "h": "02d7cafb"
+    },
+    "Sing-box JSON": {
+      "t": "Sing-box JSON",
+      "h": "847c7b0c"
+    },
+    "Single-Thread Down": {
+      "t": "تنزيل أحادي الخيط",
+      "h": "353e5488"
+    },
+    "Single-Thread Up": {
+      "t": "رفع أحادي الخيط",
+      "h": "03040621"
+    },
+    "Size": {
+      "t": "الحجم",
+      "h": "a6478e7c"
+    },
+    "Snapshot ID": {
+      "t": "معرّف اللقطة",
+      "h": "d6224efa"
+    },
+    "Snapshot created": {
+      "t": "تم إنشاء اللقطة",
+      "h": "9ef49de1"
+    },
+    "Snapshot note (e.g. pre-edit backup)": {
+      "t": "ملاحظة اللقطة (مثل: نسخة قبل التعديل)",
+      "h": "6710e472"
+    },
+    "Snapshots & Rollback": {
+      "t": "اللقطات والاستعادة",
+      "h": "bfb8d93c"
+    },
+    "Solid": {
+      "t": "ثابت",
+      "h": "56fbec94"
+    },
+    "Source ID": {
+      "t": "معرّف المصدر",
+      "h": "e492eb35"
+    },
+    "Source ID and HTTPS URL are required": {
+      "t": "معرّف المصدر ورابط HTTPS مطلوبان",
+      "h": "7c546d43"
+    },
+    "Source Kernel": {
+      "t": "النواة المصدر",
+      "h": "a3d651bd"
+    },
+    "Stack Name (blank = auto)": {
+      "t": "اسم الحزمة (فارغ = تلقائي)",
+      "h": "d456c881"
+    },
+    "Stage 1/1: Initializing probe request...": {
+      "t": "المرحلة 1/1: جارٍ تهيئة طلب الفحص...",
+      "h": "78ecd758"
+    },
+    "Standalone (standalone)": {
+      "t": "مستقل (standalone)",
+      "h": "c02c127c"
+    },
+    "Standalone Window": {
+      "t": "نافذة مستقلة",
+      "h": "9a43330e"
+    },
+    "Standard": {
+      "t": "قياسي",
+      "h": "0016ab68"
+    },
+    "Standard 404 Response (404)": {
+      "t": "استجابة 404 قياسية (404)",
+      "h": "a516fc6c"
+    },
+    "Standard Edition": {
+      "t": "الإصدار القياسي",
+      "h": "de7885fa"
+    },
+    "Standard Edition (Lean Baseline, all modules ≤ 240MB)": {
+      "t": "الإصدار القياسي (أساس خفيف، جميع الوحدات ≤ 240MB)",
+      "h": "8d0f3776"
+    },
+    "Standard Only": {
+      "t": "القياسي فقط",
+      "h": "a08e38ea"
+    },
+    "Start": {
+      "t": "تشغيل",
+      "h": "0ae8097f"
+    },
+    "Start Compose stack immediately on umbramux-net": {
+      "t": "تشغيل حزمة Compose فوراً على umbramux-net",
+      "h": "88fe24f1"
+    },
+    "Start Port": {
+      "t": "منفذ البداية",
+      "h": "6f538c9e"
+    },
+    "Start Stack": {
+      "t": "تشغيل الحزمة",
+      "h": "47083b07"
+    },
+    "Start container immediately after deployment": {
+      "t": "تشغيل الحاوية فوراً بعد النشر",
+      "h": "fd02757f"
+    },
+    "State": {
+      "t": "الحالة",
+      "h": "1deca496"
+    },
+    "Static Camouflage Site Templates (/srv/webroot)": {
+      "t": "قوالب مواقع التمويه الثابتة (/srv/webroot)",
+      "h": "f8806cdb"
+    },
+    "Static English Decoy Page (html)": {
+      "t": "صفحة تمويه إنجليزية ثابتة (html)",
+      "h": "4d41b816"
+    },
+    "Static Security Audit:": {
+      "t": "التدقيق الأمني الثابت:",
+      "h": "74c4aece"
+    },
+    "Status": {
+      "t": "الحالة",
+      "h": "005ef20f"
+    },
+    "Stealth Paths, Anti-Leak Controls & Isolated Credentials": {
+      "t": "المسارات المخفية، ضوابط منع التسرب وبيانات الاعتماد المعزولة",
+      "h": "952eb609"
+    },
+    "Stealth path and anti-leak policy updated": {
+      "t": "تم تحديث المسار المخفي وسياسة منع التسرب",
+      "h": "647e7ebb"
+    },
+    "Step 1: Verify Current Administrator Password": {
+      "t": "الخطوة 1: التحقق من كلمة مرور المسؤول الحالية",
+      "h": "63da650c"
+    },
+    "Step 2: Scan the QR code with your authenticator app (or enter the Base32 secret manually), then enter the 6-digit code below.": {
+      "t": "الخطوة 2: امسح QR Code بتطبيق المصادقة (أو أدخل مفتاح Base32 يدوياً)، ثم أدخل الرمز المكون من 6 أرقام أدناه.",
+      "h": "2f1cc740"
+    },
+    "Stop": {
+      "t": "إيقاف",
+      "h": "4b7f7705"
+    },
+    "Stop Stack": {
+      "t": "إيقاف الحزمة",
+      "h": "3fa2d531"
+    },
+    "Strict Mode Override:": {
+      "t": "تجاوز الوضع الصارم:",
+      "h": "0d07804d"
+    },
+    "Strict Scan Blocked": {
+      "t": "محظور بالفحص الصارم",
+      "h": "cf424e19"
+    },
+    "Strict Security Scan Mode": {
+      "t": "وضع الفحص الأمني الصارم",
+      "h": "2162de9e"
+    },
+    "Strict Validate": {
+      "t": "تحقق صارم",
+      "h": "7f6b46fa"
+    },
+    "Strict scan mode requires explicit critical-risk override confirmation": {
+      "t": "يتطلب وضع الفحص الصارم تأكيداً صريحاً لتجاوز المخاطر الحرجة",
+      "h": "343abc82"
+    },
+    "Strict security scan mode enabled": {
+      "t": "تم تفعيل وضع الفحص الأمني الصارم",
+      "h": "0bc806d7"
+    },
+    "Strict security scan mode set to advisory": {
+      "t": "تم ضبط وضع الفحص الأمني الصارم على الاستشاري",
+      "h": "c3a3732a"
+    },
+    "Strictly isolated from the Root API Key; rotating it does not affect panel login or API access.": {
+      "t": "معزول تماماً عن Root API Key؛ تدويره لا يؤثر على تسجيل دخول اللوحة أو صلاحيات API.",
+      "h": "23350c53"
+    },
+    "Subscription Token (sub_token)": {
+      "t": "رمز الاشتراك (sub_token)",
+      "h": "b1a06cea"
+    },
+    "Subscription token rotated": {
+      "t": "تم تدوير رمز الاشتراك",
+      "h": "bae3c934"
+    },
+    "Summary": {
+      "t": "ملخص",
+      "h": "414eb5b3"
+    },
+    "Summary of 3 safe diagnostic checks; full JSON payload is available below.": {
+      "t": "ملخص 3 فحوصات تشخيصية آمنة؛ حمولة JSON الكاملة متاحة أدناه.",
+      "h": "0495f49c"
+    },
+    "Suspicious Hits": {
+      "t": "الإصابات المشبوهة",
+      "h": "bc21f68c"
+    },
+    "Suspicious Source IP": {
+      "t": "عنوان IP مصدر مشبوه",
+      "h": "1ebbd1a8"
+    },
+    "Switch": {
+      "t": "تبديل",
+      "h": "d9f3d991"
+    },
+    "Switch App & Runtime Edition back to Standard? Existing running containers are not deleted.": {
+      "t": "هل تريد إعادة إصدار التطبيق وبيئة التشغيل إلى القياسي؟ لن تُحذف الحاويات قيد التشغيل الحالية.",
+      "h": "4ce43d62"
+    },
+    "Switch Back to Proxy Standard": {
+      "t": "العودة إلى الوكيل القياسي",
+      "h": "5046a5a2"
+    },
+    "Switch Now": {
+      "t": "التبديل الآن",
+      "h": "82cfc64d"
+    },
+    "Switch VPS": {
+      "t": "تبديل VPS",
+      "h": "0ddb689a"
+    },
+    "Switch Web UI immediately to default en-US if a language is unreadable.": {
+      "t": "بدّل واجهة الويب فورًا إلى en-US الافتراضية إذا كانت اللغة غير قابلة للقراءة.",
+      "h": "2b08e8d6"
+    },
+    "Switch to Full Custom Mode": {
+      "t": "التبديل إلى الوضع المخصص الكامل",
+      "h": "de2db0bd"
+    },
+    "Switch to Local VPS": {
+      "t": "التبديل إلى VPS المحلي",
+      "h": "a841aa8a"
+    },
+    "Switched App & Runtime Edition to Standard": {
+      "t": "تم تبديل إصدار التطبيق وبيئة التشغيل إلى القياسي",
+      "h": "759a6f4d"
+    },
+    "Switched Web UI to English (en-US)": {
+      "t": "تم تبديل واجهة الويب إلى الإنجليزية (en-US)",
+      "h": "457b86d8"
+    },
+    "Switched to Proxy Standard Edition": {
+      "t": "تم التبديل إلى إصدار الوكيل القياسي",
+      "h": "7eb58ea0"
+    },
+    "Syncing external store sources...": {
+      "t": "جارٍ مزامنة مصادر المتجر الخارجي...",
+      "h": "197b5f8c"
+    },
+    "System": {
+      "t": "النظام",
+      "h": "8f3184bc"
+    },
+    "System Config Doctor": {
+      "t": "فاحص صحة إعدادات النظام (Config Doctor)",
+      "h": "9f84c4c9"
+    },
+    "System Default (Follow OS)": {
+      "t": "افتراضي النظام (اتّباع نظام التشغيل)",
+      "h": "366f5c55"
+    },
+    "System en-US reference template written to custom.json": {
+      "t": "تمت كتابة قالب المرجع en-US للنظام في custom.json",
+      "h": "e18a7ae8"
+    },
+    "TCP BBR + fq tuning applied": {
+      "t": "تم تطبيق ضبط TCP BBR + fq",
+      "h": "d313dc04"
+    },
+    "TCP BBR Congestion Control": {
+      "t": "التحكم في ازدحام TCP BBR",
+      "h": "1a1f775c"
+    },
+    "TCPing 443 (Port Reachability)": {
+      "t": "TCPing 443 (إمكانية الوصول للمنفذ)",
+      "h": "b6449fc8"
+    },
+    "TLS & Fallback": {
+      "t": "TLS والرجوع (Fallback)",
+      "h": "e5de31ee"
+    },
+    "TLS / Security": {
+      "t": "TLS / الأمان",
+      "h": "adec5f67"
+    },
+    "TLS Cert": {
+      "t": "شهادة TLS",
+      "h": "ca6da418"
+    },
+    "TLS Cert Domain (blank = match SNI)": {
+      "t": "نطاق شهادة TLS (فارغ = يطابق SNI)",
+      "h": "3c5fe7c3"
+    },
+    "TLS Cert Domain (blank = same as domain above)": {
+      "t": "نطاق شهادة TLS (فارغ = نفس النطاق أعلاه)",
+      "h": "91f13d1f"
+    },
+    "TLS Certificate Domain (from certs/)": {
+      "t": "نطاق شهادة TLS (من certs/)",
+      "h": "3b293110"
+    },
+    "TLS Domain / SNI Hostname": {
+      "t": "نطاق TLS / اسم مضيف SNI",
+      "h": "6ab15678"
+    },
+    "TLS SNI Domain": {
+      "t": "نطاق TLS SNI",
+      "h": "07ce6446"
+    },
+    "TLS SNI Hostname": {
+      "t": "اسم مضيف TLS SNI",
+      "h": "b3f27ac7"
+    },
+    "TLS certificate actions available via Tab 04.": {
+      "t": "إجراءات شهادة TLS متاحة عبر علامة التبويب 04.",
+      "h": "ab52f0ec"
+    },
+    "Tag": {
+      "t": "الوسم",
+      "h": "f8835433"
+    },
+    "Tags": {
+      "t": "الوسوم",
+      "h": "76bda0c0"
+    },
+    "Tags (comma-separated)": {
+      "t": "الوسوم (مفصولة بفواصل)",
+      "h": "69a6be10"
+    },
+    "Target Address (e.g. my-app:8080 or https://example.org)": {
+      "t": "عنوان الهدف (مثل my-app:8080 أو https://example.org)",
+      "h": "d20de6c1"
+    },
+    "Target Address (e.g. my-app:8080)": {
+      "t": "عنوان الهدف (مثل my-app:8080)",
+      "h": "4f254307"
+    },
+    "Target Address (e.g. vvr-xray-xx or my-app:8080)": {
+      "t": "عنوان الهدف (مثل vvr-xray-xx أو my-app:8080)",
+      "h": "cc6f691c"
+    },
+    "Target Address:": {
+      "t": "العنوان الهدف:",
+      "h": "1c648c56"
+    },
+    "Target Host / Group": {
+      "t": "المضيف / المجموعة المستهدفة",
+      "h": "82429e30"
+    },
+    "Target Kernel": {
+      "t": "النواة الهدف",
+      "h": "373c7b2d"
+    },
+    "Target Module": {
+      "t": "الوحدة الهدف",
+      "h": "6770cef0"
+    },
+    "Target Port": {
+      "t": "المنفذ الهدف",
+      "h": "3b661243"
+    },
+    "Target Selector": {
+      "t": "محدد الهدف",
+      "h": "ba04b7ad"
+    },
+    "Target Selector (all, tag:name, or comma IDs)": {
+      "t": "محدد الهدف (all أو tag:name أو معرّفات مفصولة بفواصل)",
+      "h": "c88d31ec"
+    },
+    "Target Type": {
+      "t": "نوع الهدف",
+      "h": "9667a3b0"
+    },
+    "Template / Inactive": {
+      "t": "قالب / غير نشط",
+      "h": "574973c3"
+    },
+    "Test multi-domain / wildcard cert resolution (e.g. api.v2.example.com)": {
+      "t": "اختبار تحليل شهادة النطاقات المتعددة / wildcard (مثل api.v2.example.com)",
+      "h": "145b8a52"
+    },
+    "Text Contrast": {
+      "t": "تباين النص",
+      "h": "085ee658"
+    },
+    "Theme": {
+      "t": "السمة",
+      "h": "4eaf7c92"
+    },
+    "Third-Party App Store Security & Liability Notice": {
+      "t": "إشعار الأمان والمسؤولية لمتجر تطبيقات الطرف الثالث",
+      "h": "3ca5931c"
+    },
+    "Third-Party App Store Sources & Safety Policy": {
+      "t": "مصادر متجر تطبيقات الطرف الثالث وسياسة السلامة",
+      "h": "97d7fc31"
+    },
+    "Third-Party Store": {
+      "t": "متجر الطرف الثالث",
+      "h": "c7a987ba"
+    },
+    "Third-party disclaimer accepted": {
+      "t": "تم قبول إخلاء مسؤولية الطرف الثالث",
+      "h": "2a677c2b"
+    }
+  }
+}

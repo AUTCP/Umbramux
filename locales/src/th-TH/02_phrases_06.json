@@ -1,0 +1,764 @@
+{
+  "phrases": {
+    "Root Proxy (/ directly to first runtime)": {
+      "t": "Root Proxy (/ ส่งตรงไปยังรันไทม์แรก)",
+      "h": "ae676d1e"
+    },
+    "Rotate & Reveal Once": {
+      "t": "หมุนเวียนและแสดงครั้งเดียว",
+      "h": "d8af6702"
+    },
+    "Rotate & Reveal Root API Key (Once)": {
+      "t": "หมุนเวียนและแสดง Root API Key (ครั้งเดียว)",
+      "h": "e11cf918"
+    },
+    "Rotate Sub Token": {
+      "t": "หมุนเวียนโทเค็นสมัครรับข้อมูล",
+      "h": "37671841"
+    },
+    "Route rule not found": {
+      "t": "ไม่พบกฎเส้นทาง",
+      "h": "d4538ed1"
+    },
+    "Routing & Egress ACL": {
+      "t": "การกำหนดเส้นทางและ Egress ACL",
+      "h": "a0b5bd2e"
+    },
+    "Rule Name": {
+      "t": "ชื่อกฎ",
+      "h": "3026a1e2"
+    },
+    "Rule deleted": {
+      "t": "ลบกฎแล้ว",
+      "h": "2baf129e"
+    },
+    "Run": {
+      "t": "เรียกใช้",
+      "h": "8d57e66a"
+    },
+    "Run Aggregate & Preview first.": {
+      "t": "กรุณารัน \"รวมข้อมูลและดูตัวอย่าง\" ก่อน",
+      "h": "dbf3b461"
+    },
+    "Run Cloudflare international speedtest? Free endpoints have bandwidth ceilings and consume ~90MB+ of VPS data.": {
+      "t": "ต้องการรันการทดสอบความเร็วระหว่างประเทศของ Cloudflare หรือไม่? เอนด์พอยต์ฟรีมีขีดจำกัดแบนด์วิดท์และใช้ข้อมูล VPS ประมาณ ~90MB+",
+      "h": "cbd1b8bc"
+    },
+    "Run Global Probe": {
+      "t": "รันการทดสอบทั่วโลก",
+      "h": "2c6cb9ef"
+    },
+    "Run Ookla international speedtest? This consumes significant VPS data.": {
+      "t": "ต้องการรันการทดสอบความเร็วระหว่างประเทศของ Ookla หรือไม่? การทดสอบนี้ใช้ข้อมูล VPS ปริมาณมาก",
+      "h": "ba6113af"
+    },
+    "Run Overview (~12-25s)": {
+      "t": "รันภาพรวม (~12-25 วินาที)",
+      "h": "a465f05c"
+    },
+    "Run Safe Auto-Fix": {
+      "t": "รันการซ่อมแซมอัตโนมัติอย่างปลอดภัย",
+      "h": "2e23c288"
+    },
+    "Run Selected Checks": {
+      "t": "รันการตรวจที่เลือก",
+      "h": "e3a0f53c"
+    },
+    "Run at least one command first, or use Copy AI Kickoff Prompt.": {
+      "t": "กรุณารันอย่างน้อยหนึ่งคำสั่งก่อน หรือใช้ \"คัดลอกพรอมต์เริ่มต้นสำหรับ AI\"",
+      "h": "0232a54d"
+    },
+    "Running": {
+      "t": "กำลังทำงาน",
+      "h": "452925ec"
+    },
+    "Running containerized build...": {
+      "t": "กำลังรันการบิลด์ภายในคอนเทนเนอร์...",
+      "h": "e00071e9"
+    },
+    "Running diagnostic...": {
+      "t": "กำลังรันการวินิจฉัย...",
+      "h": "884cab97"
+    },
+    "Runs 3 safe checks sequentially:": {
+      "t": "รันการตรวจสอบที่ปลอดภัย 3 รายการตามลำดับ:",
+      "h": "3bf1d756"
+    },
+    "Runtimes": {
+      "t": "รันไทม์",
+      "h": "8ee606a8"
+    },
+    "SNI / Cert Domain": {
+      "t": "โดเมน SNI / ใบรับรอง",
+      "h": "69814168"
+    },
+    "SNI Rule": {
+      "t": "กฎ SNI",
+      "h": "d4dd6f63"
+    },
+    "SSH CLI Language (cli_language)": {
+      "t": "ภาษา SSH CLI (cli_language)",
+      "h": "fe6b42d9"
+    },
+    "SSH Rescue: um-ui -> [30] -> [5] or umbramux sys setting theme reset": {
+      "t": "กู้คืนผ่าน SSH: um-ui -\u003e [30] -\u003e [5] หรือ umbramux sys setting theme reset",
+      "h": "f528171c"
+    },
+    "Safe UI mode (?safe_ui=1): GPU effects & custom theme bypassed.": {
+      "t": "โหมด Safe UI (?safe_ui=1): ข้ามเอฟเฟกต์ GPU และธีมแบบกำหนดเอง",
+      "h": "94ddf2bc"
+    },
+    "Salamander Obfs Password (optional)": {
+      "t": "รหัสผ่านพราง Salamander (ไม่บังคับ)",
+      "h": "5a93f08d"
+    },
+    "Salamander Password (blank = auto)": {
+      "t": "รหัสผ่าน Salamander (ว่าง = อัตโนมัติ)",
+      "h": "c940e6bd"
+    },
+    "Sandbox Name (blank = auto)": {
+      "t": "ชื่อแซนด์บ็อกซ์ (ว่าง = อัตโนมัติ)",
+      "h": "7bf5c866"
+    },
+    "Save": {
+      "t": "บันทึก",
+      "h": "4d2d5d68"
+    },
+    "Save & Update Config": {
+      "t": "บันทึกและอัปเดตการตั้งค่า",
+      "h": "09a062b7"
+    },
+    "Save & Verify Connection": {
+      "t": "บันทึกและตรวจสอบการเชื่อมต่อ",
+      "h": "506f01d1"
+    },
+    "Save (Auto Snapshot)": {
+      "t": "บันทึก (สร้างสแนปช็อตอัตโนมัติ)",
+      "h": "8b718a7c"
+    },
+    "Save .env": {
+      "t": "บันทึก .env",
+      "h": "246035e5"
+    },
+    "Save Appearance": {
+      "t": "บันทึกรูปลักษณ์",
+      "h": "6c44235a"
+    },
+    "Save Binding": {
+      "t": "บันทึกการผูก",
+      "h": "a8a930a9"
+    },
+    "Save Changes": {
+      "t": "บันทึกการเปลี่ยนแปลง",
+      "h": "174a0119"
+    },
+    "Save Edition & Mirror": {
+      "t": "บันทึกรุ่นและมิเรอร์",
+      "h": "300df1db"
+    },
+    "Save Expert Settings": {
+      "t": "บันทึกการตั้งค่าผู้เชี่ยวชาญ",
+      "h": "7cfcf335"
+    },
+    "Save File": {
+      "t": "บันทึกไฟล์",
+      "h": "662c310e"
+    },
+    "Save Panel Config (restart umbramux-portd / umbramux-core if listener changes)": {
+      "t": "บันทึกการตั้งค่าแผงควบคุม (รีสตาร์ท umbramux-portd / umbramux-core หากมีการเปลี่ยนตัวรับฟัง)",
+      "h": "820c498d"
+    },
+    "Save Policy": {
+      "t": "บันทึกนโยบาย",
+      "h": "12ed5962"
+    },
+    "Save Port Policy": {
+      "t": "บันทึกนโยบายพอร์ต",
+      "h": "ab935033"
+    },
+    "Save Stealth & Anti-Leak Policy": {
+      "t": "บันทึกนโยบายพรางเส้นทางและกันรั่วไหล",
+      "h": "2b399665"
+    },
+    "Save these 8 one-time recovery codes now. They are shown only once (each code works once).": {
+      "t": "บันทึกรหัสกู้คืนแบบใช้ครั้งเดียว 8 รหัสนี้ทันที โดยจะแสดงเพียงครั้งเดียว (แต่ละรหัสใช้ได้หนึ่งครั้ง)",
+      "h": "af2ee2fe"
+    },
+    "Saved .env variables": {
+      "t": "บันทึกตัวแปร .env แล้ว",
+      "h": "2e7047bc"
+    },
+    "Saved Presets:": {
+      "t": "พรีเซ็ตที่บันทึกไว้:",
+      "h": "8700fc4e"
+    },
+    "Saved and created pre-edit snapshot": {
+      "t": "บันทึกและสร้างสแนปช็อตก่อนแก้ไขแล้ว",
+      "h": "a7646745"
+    },
+    "Saved edition and image registry mirror settings": {
+      "t": "บันทึกการตั้งค่ารุ่นและมิเรอร์รีจิสทรีอิมเมจแล้ว",
+      "h": "da3e2e95"
+    },
+    "Saved independent Proxy / App edition and image mirror settings": {
+      "t": "บันทึกการตั้งค่ารุ่นพร็อกซี / แอปแบบแยกอิสระและมิเรอร์อิมเมจแล้ว",
+      "h": "4eabdf5e"
+    },
+    "Scan Compose Security": {
+      "t": "สแกนความปลอดภัย Compose",
+      "h": "214a9b4a"
+    },
+    "Scan Result:": {
+      "t": "ผลการสแกน:",
+      "h": "ee8271e1"
+    },
+    "Scope": {
+      "t": "ขอบเขต",
+      "h": "63e6658b"
+    },
+    "Scoped Tokens": {
+      "t": "โทเค็นจำกัดขอบเขต",
+      "h": "33f3af5d"
+    },
+    "Scoped or Root API Token": {
+      "t": "โทเค็น API แบบจำกัดขอบเขตหรือ Root",
+      "h": "bd3d643f"
+    },
+    "Scoped token revoked": {
+      "t": "เพิกถอนโทเค็นจำกัดขอบเขตแล้ว",
+      "h": "fd8c8b6a"
+    },
+    "Scoring methodology inspired by RPRX & the XTLS community.": {
+      "t": "วิธีการให้คะแนนได้รับแรงบันดาลใจจาก RPRX และชุมชน XTLS",
+      "h": "ed30f3b5"
+    },
+    "Search": {
+      "t": "ค้นหา",
+      "h": "c646a2c9"
+    },
+    "Search apps by name or keyword...": {
+      "t": "ค้นหาแอปด้วยชื่อหรือคำสำคัญ...",
+      "h": "86fdd893"
+    },
+    "Search name, email, ext ID, tag...": {
+      "t": "ค้นหาชื่อ, อีเมล, ID ภายนอก, แท็ก...",
+      "h": "d457bc4e"
+    },
+    "Secondary & Legacy": {
+      "t": "สำรองและรุ่นเดิม",
+      "h": "6c9de806"
+    },
+    "Section": {
+      "t": "ส่วน",
+      "h": "2d877b6c"
+    },
+    "Security & Live Audit": {
+      "t": "ความปลอดภัยและการตรวจสด",
+      "h": "af822de6"
+    },
+    "Security Audit & BBR": {
+      "t": "ตรวจสอบความปลอดภัยและ BBR",
+      "h": "367bc8f4"
+    },
+    "Security Mode": {
+      "t": "โหมดความปลอดภัย",
+      "h": "4da2adde"
+    },
+    "Security Note:": {
+      "t": "หมายเหตุด้านความปลอดภัย:",
+      "h": "d70ed199"
+    },
+    "Security, TLS & Camouflage": {
+      "t": "ความปลอดภัย, TLS และการพรางตัว",
+      "h": "ef8dd94e"
+    },
+    "Select 3rd-Party Essentials": {
+      "t": "เลือกส่วนจำเป็นจากบุคคลที่สาม",
+      "h": "8015c1b8"
+    },
+    "Select Download Sources to Activate Third-Party Store": {
+      "t": "เลือกแหล่งดาวน์โหลดเพื่อเปิดใช้งานสโตร์บุคคลที่สาม",
+      "h": "acb95152"
+    },
+    "Select Missing Standard": {
+      "t": "เลือกรายการ Standard ที่ขาด",
+      "h": "8136f53e"
+    },
+    "Select Overwrite Actions": {
+      "t": "เลือกการดำเนินการเขียนทับ",
+      "h": "0d0e1577"
+    },
+    "Select Primary Proxy Kernel": {
+      "t": "เลือกเคอร์เนลพร็อกซีหลัก",
+      "h": "5b05cf14"
+    },
+    "Select Protocol & Endpoint": {
+      "t": "เลือกโปรโตคอลและปลายทาง",
+      "h": "8a28a8ea"
+    },
+    "Select a PNG, JPEG, or WebP image first": {
+      "t": "เลือกรูปภาพ PNG, JPEG หรือ WebP ก่อน",
+      "h": "2b0c1a67"
+    },
+    "Select a local certificate first.": {
+      "t": "เลือกใบรับรองในเครื่องก่อน",
+      "h": "bc8ea4d2"
+    },
+    "Select a module and enter a custom Docker image ref or HTTPS URL": {
+      "t": "เลือกโมดูลและป้อนการอ้างอิงอิมเมจ Docker หรือ URL HTTPS ที่กำหนดเอง",
+      "h": "4123ac68"
+    },
+    "Select at least one module to pull": {
+      "t": "เลือกอย่างน้อยหนึ่งโมดูลเพื่อดึงข้อมูล",
+      "h": "93d2059d"
+    },
+    "Select at least one overwrite option, or go back to change port/SNI": {
+      "t": "เลือกตัวเลือกการเขียนทับอย่างน้อยหนึ่งรายการ หรือย้อนกลับเพื่อเปลี่ยนพอร์ต/SNI",
+      "h": "24cc7e70"
+    },
+    "Select at least one puzzle piece above": {
+      "t": "เลือกชิ้นส่วนอย่างน้อยหนึ่งชิ้นด้านบน",
+      "h": "c2e9dbca"
+    },
+    "Select your preferred sign-in language and monochrome theme.": {
+      "t": "เลือกภาษาสำหรับเข้าสู่ระบบและธีมสีเดียวที่คุณต้องการ",
+      "h": "90b81bcb"
+    },
+    "Selected fallback mode requires a target address or instance ID": {
+      "t": "โหมดสำรองที่เลือกต้องระบุที่อยู่ปลายทางหรือ ID อินสแตนซ์",
+      "h": "fbd41b56"
+    },
+    "Self-Signed": {
+      "t": "ลงนามด้วยตนเอง",
+      "h": "3184853a"
+    },
+    "Send": {
+      "t": "ส่ง",
+      "h": "f28e14cf"
+    },
+    "Server": {
+      "t": "เซิร์ฟเวอร์",
+      "h": "6d7302f2"
+    },
+    "Server Domain or IP (blank = auto)": {
+      "t": "โดเมนเซิร์ฟเวอร์หรือ IP (เว้นว่าง = อัตโนมัติ)",
+      "h": "ff3d995f"
+    },
+    "Server Domain or Public IP (blank = auto)": {
+      "t": "โดเมนเซิร์ฟเวอร์หรือ IP สาธารณะ (เว้นว่าง = อัตโนมัติ)",
+      "h": "809214c0"
+    },
+    "Server removed": {
+      "t": "ลบเซิร์ฟเวอร์แล้ว",
+      "h": "e17f9e82"
+    },
+    "Server-Side Return-to-CN & Private Traffic Blocking": {
+      "t": "การบล็อกทราฟฟิกกลับไปยัง CN และเครือข่ายส่วนตัวฝั่งเซิร์ฟเวอร์",
+      "h": "8111e373"
+    },
+    "Session Expired or Unauthorized": {
+      "t": "เซสชันหมดอายุหรือไม่ได้รับอนุญาต",
+      "h": "ed02f4c7"
+    },
+    "Shadowrocket": {
+      "t": "Shadowrocket",
+      "h": "cec7b2c9"
+    },
+    "Shared with VVT fallback & NaiveProxy file_server camouflage": {
+      "t": "แชร์ร่วมกับโหมดสำรอง VVT และการพรางตัว file_server ของ NaiveProxy",
+      "h": "52d8ef2d"
+    },
+    "Shell Command (Bash-first; Enter executes)": {
+      "t": "คำสั่งเชลล์ (เริ่มด้วย Bash กด Enter เพื่อรัน)",
+      "h": "bcb1115f"
+    },
+    "Shell: Auto (bash/sh)": {
+      "t": "เชลล์: อัตโนมัติ (bash/sh)",
+      "h": "90d71e83"
+    },
+    "Shell: bash": {
+      "t": "เชลล์: bash",
+      "h": "c7623545"
+    },
+    "Shell: sh": {
+      "t": "เชลล์: sh",
+      "h": "650b3838"
+    },
+    "Short note about this external source": {
+      "t": "หมายเหตุสั้นๆ เกี่ยวกับแหล่งภายนอกนี้",
+      "h": "a25e853a"
+    },
+    "Show": {
+      "t": "แสดง",
+      "h": "29742e5c"
+    },
+    "Show Advanced Settings": {
+      "t": "แสดงการตั้งค่าขั้นสูง",
+      "h": "029171df"
+    },
+    "Show Raw JSON": {
+      "t": "แสดง JSON ดิบ",
+      "h": "b339a178"
+    },
+    "Shows only active, listening, or policy-configured ports. Click any port card to enter Layer 2's left-to-right connected mind-map.": {
+      "t": "แสดงเฉพาะพอร์ตที่ใช้งาน รับฟัง หรือกำหนดนโยบายไว้ คลิกการ์ดพอร์ตใดก็ได้เพื่อเข้าสู่แผนผังเชื่อมโยงซ้ายไปขวาของ Layer 2",
+      "h": "5bd9407f"
+    },
+    "Sign In": {
+      "t": "เข้าสู่ระบบ",
+      "h": "749b9803"
+    },
+    "Sign Out": {
+      "t": "ออกจากระบบ",
+      "h": "28c4a4d0"
+    },
+    "Signatures": {
+      "t": "ลายเซ็น",
+      "h": "30f3a55a"
+    },
+    "Silent drop (drop)": {
+      "t": "ทิ้งแพ็กเก็ตเงียบ (drop)",
+      "h": "02d7cafb"
+    },
+    "Sing-box JSON": {
+      "t": "Sing-box JSON",
+      "h": "847c7b0c"
+    },
+    "Single-Thread Down": {
+      "t": "ดาวน์โหลดเธรดเดียว",
+      "h": "353e5488"
+    },
+    "Single-Thread Up": {
+      "t": "อัปโหลดเธรดเดียว",
+      "h": "03040621"
+    },
+    "Size": {
+      "t": "ขนาด",
+      "h": "a6478e7c"
+    },
+    "Snapshot ID": {
+      "t": "รหัสสแนปช็อต",
+      "h": "d6224efa"
+    },
+    "Snapshot created": {
+      "t": "สร้างสแนปช็อตแล้ว",
+      "h": "9ef49de1"
+    },
+    "Snapshot note (e.g. pre-edit backup)": {
+      "t": "หมายเหตุสแนปช็อต (เช่น สำรองก่อนแก้ไข)",
+      "h": "6710e472"
+    },
+    "Snapshots & Rollback": {
+      "t": "สแนปช็อตและการย้อนกลับ",
+      "h": "bfb8d93c"
+    },
+    "Solid": {
+      "t": "สีทึบ",
+      "h": "56fbec94"
+    },
+    "Source ID": {
+      "t": "รหัสแหล่งที่มา",
+      "h": "e492eb35"
+    },
+    "Source ID and HTTPS URL are required": {
+      "t": "ต้องระบุ ID แหล่งข้อมูลและ URL HTTPS",
+      "h": "7c546d43"
+    },
+    "Source Kernel": {
+      "t": "เคอร์เนลต้นทาง",
+      "h": "a3d651bd"
+    },
+    "Stack Name (blank = auto)": {
+      "t": "ชื่อสแต็ก (เว้นว่าง = อัตโนมัติ)",
+      "h": "d456c881"
+    },
+    "Stage 1/1: Initializing probe request...": {
+      "t": "ขั้นตอน 1/1: กำลังเริ่มต้นคำขอตรวจสอบ...",
+      "h": "78ecd758"
+    },
+    "Standalone (standalone)": {
+      "t": "โหนดเดี่ยว (standalone)",
+      "h": "c02c127c"
+    },
+    "Standalone Window": {
+      "t": "หน้าต่างแยก",
+      "h": "9a43330e"
+    },
+    "Standard": {
+      "t": "มาตรฐาน",
+      "h": "0016ab68"
+    },
+    "Standard 404 Response (404)": {
+      "t": "การตอบกลับ 404 มาตรฐาน (404)",
+      "h": "a516fc6c"
+    },
+    "Standard Edition": {
+      "t": "รุ่น Standard",
+      "h": "de7885fa"
+    },
+    "Standard Edition (Lean Baseline, all modules ≤ 240MB)": {
+      "t": "รุ่นมาตรฐาน (พื้นฐานขนาดกะทัดรัด ทุกโมดูล ≤ 240MB)",
+      "h": "8d0f3776"
+    },
+    "Standard Only": {
+      "t": "เฉพาะ Standard",
+      "h": "a08e38ea"
+    },
+    "Start": {
+      "t": "เริ่ม",
+      "h": "0ae8097f"
+    },
+    "Start Compose stack immediately on umbramux-net": {
+      "t": "เริ่มสแต็ก Compose ทันทีบน umbramux-net",
+      "h": "88fe24f1"
+    },
+    "Start Port": {
+      "t": "พอร์ตเริ่มต้น",
+      "h": "6f538c9e"
+    },
+    "Start Stack": {
+      "t": "เริ่มสแต็ก",
+      "h": "47083b07"
+    },
+    "Start container immediately after deployment": {
+      "t": "เริ่มคอนเทนเนอร์ทันทีหลังปรับใช้",
+      "h": "fd02757f"
+    },
+    "State": {
+      "t": "สถานะ",
+      "h": "1deca496"
+    },
+    "Static Camouflage Site Templates (/srv/webroot)": {
+      "t": "เทมเพลตเว็บไซต์พรางแบบสถิต (/srv/webroot)",
+      "h": "f8806cdb"
+    },
+    "Static English Decoy Page (html)": {
+      "t": "หน้าหลอกภาษาอังกฤษแบบสถิต (html)",
+      "h": "4d41b816"
+    },
+    "Static Security Audit:": {
+      "t": "การตรวจสอบความปลอดภัยแบบสถิต:",
+      "h": "74c4aece"
+    },
+    "Status": {
+      "t": "สถานะ",
+      "h": "005ef20f"
+    },
+    "Stealth Paths, Anti-Leak Controls & Isolated Credentials": {
+      "t": "เส้นทางพราง การป้องกันรั่วไหล และข้อมูลรับรองแบบแยกส่วน",
+      "h": "952eb609"
+    },
+    "Stealth path and anti-leak policy updated": {
+      "t": "อัปเดตเส้นทางพรางและนโยบายป้องกันรั่วไหลแล้ว",
+      "h": "647e7ebb"
+    },
+    "Step 1: Verify Current Administrator Password": {
+      "t": "ขั้นตอนที่ 1: ยืนยันรหัสผ่านผู้ดูแลระบบปัจจุบัน",
+      "h": "63da650c"
+    },
+    "Step 2: Scan the QR code with your authenticator app (or enter the Base32 secret manually), then enter the 6-digit code below.": {
+      "t": "ขั้นตอนที่ 2: สแกนรหัส QR ด้วยแอปยืนยันตัวตน (หรือป้อนรหัสลับ Base32 ด้วยตนเอง) จากนั้นป้อนรหัส 6 หลักด้านล่าง",
+      "h": "2f1cc740"
+    },
+    "Stop": {
+      "t": "หยุด",
+      "h": "4b7f7705"
+    },
+    "Stop Stack": {
+      "t": "หยุดสแต็ก",
+      "h": "3fa2d531"
+    },
+    "Strict Mode Override:": {
+      "t": "การข้ามโหมดเข้มงวด:",
+      "h": "0d07804d"
+    },
+    "Strict Scan Blocked": {
+      "t": "ถูกบล็อกโดยการสแกนเข้มงวด",
+      "h": "cf424e19"
+    },
+    "Strict Security Scan Mode": {
+      "t": "โหมดสแกนความปลอดภัยเข้มงวด",
+      "h": "2162de9e"
+    },
+    "Strict Validate": {
+      "t": "ตรวจสอบแบบเข้มงวด",
+      "h": "7f6b46fa"
+    },
+    "Strict scan mode requires explicit critical-risk override confirmation": {
+      "t": "โหมดสแกนเข้มงวดต้องมีการยืนยันการข้ามความเสี่ยงระดับวิกฤตอย่างชัดเจน",
+      "h": "343abc82"
+    },
+    "Strict security scan mode enabled": {
+      "t": "เปิดโหมดสแกนความปลอดภัยเข้มงวดแล้ว",
+      "h": "0bc806d7"
+    },
+    "Strict security scan mode set to advisory": {
+      "t": "ตั้งค่าโหมดสแกนความปลอดภัยเข้มงวดเป็นแบบแจ้งเตือนแล้ว",
+      "h": "c3a3732a"
+    },
+    "Strictly isolated from the Root API Key; rotating it does not affect panel login or API access.": {
+      "t": "แยกออกจากคีย์ API รูทอย่างเด็ดขาด การหมุนเวียนจะไม่ส่งผลต่อการเข้าสู่ระบบแผงควบคุมหรือการเข้าถึง API",
+      "h": "23350c53"
+    },
+    "Subscription Token (sub_token)": {
+      "t": "โทเค็นสมัครรับข้อมูล (sub_token)",
+      "h": "b1a06cea"
+    },
+    "Subscription token rotated": {
+      "t": "หมุนเวียนโทเค็นสมัครรับข้อมูลแล้ว",
+      "h": "bae3c934"
+    },
+    "Summary": {
+      "t": "สรุป",
+      "h": "414eb5b3"
+    },
+    "Summary of 3 safe diagnostic checks; full JSON payload is available below.": {
+      "t": "สรุปการตรวจสอบวินิจฉัยที่ปลอดภัย 3 รายการ สามารถดูข้อมูล JSON ฉบับเต็มได้ด้านล่าง",
+      "h": "0495f49c"
+    },
+    "Suspicious Hits": {
+      "t": "จำนวนครั้งที่น่าสงสัย",
+      "h": "bc21f68c"
+    },
+    "Suspicious Source IP": {
+      "t": "IP ต้นทางที่น่าสงสัย",
+      "h": "1ebbd1a8"
+    },
+    "Switch": {
+      "t": "สลับ",
+      "h": "d9f3d991"
+    },
+    "Switch App & Runtime Edition back to Standard? Existing running containers are not deleted.": {
+      "t": "สลับรุ่น App \u0026 Runtime กลับเป็นมาตรฐานหรือไม่? คอนเทนเนอร์ที่กำลังทำงานอยู่จะไม่ถูกลบ",
+      "h": "4ce43d62"
+    },
+    "Switch Back to Proxy Standard": {
+      "t": "สลับกลับไปเป็น Proxy มาตรฐาน",
+      "h": "5046a5a2"
+    },
+    "Switch Now": {
+      "t": "สลับทันที",
+      "h": "82cfc64d"
+    },
+    "Switch VPS": {
+      "t": "สลับ VPS",
+      "h": "0ddb689a"
+    },
+    "Switch Web UI immediately to default en-US if a language is unreadable.": {
+      "t": "สลับ Web UI เป็นค่าเริ่มต้น en-US ทันทีหากไม่สามารถอ่านภาษาได้",
+      "h": "2b08e8d6"
+    },
+    "Switch to Full Custom Mode": {
+      "t": "สลับเป็นโหมดกำหนดเองเต็มรูปแบบ",
+      "h": "de2db0bd"
+    },
+    "Switch to Local VPS": {
+      "t": "สลับไปยัง VPS ในเครื่อง",
+      "h": "a841aa8a"
+    },
+    "Switched App & Runtime Edition to Standard": {
+      "t": "สลับรุ่น App \u0026 Runtime เป็นมาตรฐานแล้ว",
+      "h": "759a6f4d"
+    },
+    "Switched Web UI to English (en-US)": {
+      "t": "สลับ Web UI เป็นภาษาอังกฤษ (en-US) แล้ว",
+      "h": "457b86d8"
+    },
+    "Switched to Proxy Standard Edition": {
+      "t": "สลับเป็นรุ่น Proxy มาตรฐานแล้ว",
+      "h": "7eb58ea0"
+    },
+    "Syncing external store sources...": {
+      "t": "กำลังซิงก์แหล่งคลังภายนอก...",
+      "h": "197b5f8c"
+    },
+    "System": {
+      "t": "ระบบ",
+      "h": "8f3184bc"
+    },
+    "System Config Doctor": {
+      "t": "ตัวตรวจสุขภาพการตั้งค่าระบบ",
+      "h": "9f84c4c9"
+    },
+    "System Default (Follow OS)": {
+      "t": "ค่าเริ่มต้นระบบ (ตาม OS)",
+      "h": "366f5c55"
+    },
+    "System en-US reference template written to custom.json": {
+      "t": "เขียนเทมเพลตอ้างอิง en-US ของระบบไปยัง custom.json แล้ว",
+      "h": "e18a7ae8"
+    },
+    "TCP BBR + fq tuning applied": {
+      "t": "ปรับใช้การตั้งค่า TCP BBR + fq แล้ว",
+      "h": "d313dc04"
+    },
+    "TCP BBR Congestion Control": {
+      "t": "การควบคุมความแออัด TCP BBR",
+      "h": "1a1f775c"
+    },
+    "TCPing 443 (Port Reachability)": {
+      "t": "TCPing 443 (ความสามารถในการเข้าถึงพอร์ต)",
+      "h": "b6449fc8"
+    },
+    "TLS & Fallback": {
+      "t": "TLS และการสำรอง",
+      "h": "e5de31ee"
+    },
+    "TLS / Security": {
+      "t": "TLS / ความปลอดภัย",
+      "h": "adec5f67"
+    },
+    "TLS Cert": {
+      "t": "ใบรับรอง TLS",
+      "h": "ca6da418"
+    },
+    "TLS Cert Domain (blank = match SNI)": {
+      "t": "โดเมนใบรับรอง TLS (เว้นว่าง = ตรงกับ SNI)",
+      "h": "3c5fe7c3"
+    },
+    "TLS Cert Domain (blank = same as domain above)": {
+      "t": "โดเมนใบรับรอง TLS (เว้นว่าง = เหมือนกับโดเมนด้านบน)",
+      "h": "91f13d1f"
+    },
+    "TLS Certificate Domain (from certs/)": {
+      "t": "โดเมนใบรับรอง TLS (จาก certs/)",
+      "h": "3b293110"
+    },
+    "TLS Domain / SNI Hostname": {
+      "t": "โดเมน TLS / ชื่อโฮสต์ SNI",
+      "h": "6ab15678"
+    },
+    "TLS SNI Domain": {
+      "t": "โดเมน TLS SNI",
+      "h": "07ce6446"
+    },
+    "TLS SNI Hostname": {
+      "t": "ชื่อโฮสต์ TLS SNI",
+      "h": "b3f27ac7"
+    },
+    "TLS certificate actions available via Tab 04.": {
+      "t": "การดำเนินการกับใบรับรอง TLS สามารถใช้งานได้ผ่านแท็บ 04",
+      "h": "ab52f0ec"
+    },
+    "Tag": {
+      "t": "แท็ก",
+      "h": "f8835433"
+    },
+    "Tags": {
+      "t": "แท็ก",
+      "h": "76bda0c0"
+    },
+    "Tags (comma-separated)": {
+      "t": "แท็ก (คั่นด้วยจุลภาค)",
+      "h": "69a6be10"
+    },
+    "Target Address (e.g. my-app:8080 or https://example.org)": {
+      "t": "ที่อยู่ปลายทาง (เช่น my-app:8080 หรือ https://example.org)",
+      "h": "d20de6c1"
+    },
+    "Target Address (e.g. my-app:8080)": {
+      "t": "ที่อยู่ปลายทาง (เช่น my-app:8080)",
+      "h": "4f254307"
+    }
+  }
+}

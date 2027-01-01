@@ -1,0 +1,14 @@
+[Unit]
+Description=Umbramux System Core - API, Docker & Proxy Orchestrator (umbramux-core)
+After=network-online.target docker.service umbramux-portd.service
+Wants=network-online.target docker.service umbramux-portd.service
+
+[Service]
+Type=simple
+ExecStart=/opt/umbramux/components/umbramux-core/umbramux-core --data-dir /opt/umbramux --no-embedded-router serve
+Restart=on-failure
+RestartSec=3s
+LimitNOFILE=1048576
+
+[Install]
+WantedBy=multi-user.target

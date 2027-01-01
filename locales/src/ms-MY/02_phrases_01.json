@@ -1,0 +1,1072 @@
+{
+  "phrases": {
+    "+ 443 Site (mid-nginx)": {
+      "t": "+ Tapak 443 (mid-nginx)",
+      "h": "7d0611fc"
+    },
+    "+ Add 443 Domain Site": {
+      "t": "+ Tambah Tapak Domain 443",
+      "h": "7deaf35b"
+    },
+    "+ Add First SNI / Domain Rule": {
+      "t": "+ Tambah Peraturan SNI / Domain Pertama",
+      "h": "e0feb8c0"
+    },
+    "+ Add Port": {
+      "t": "+ Tambah Port",
+      "h": "89cf7a60"
+    },
+    "+ Add Route Rule": {
+      "t": "+ Tambah Peraturan Laluan",
+      "h": "a124ef5a"
+    },
+    "+ Blank Linux Sandbox": {
+      "t": "+ Linux Sandbox Kosong",
+      "h": "7b800029"
+    },
+    "+ Build Proxy": {
+      "t": "+ Bina Proksi",
+      "h": "4fda88ce"
+    },
+    "+ Build Proxy (Core Studio)": {
+      "t": "+ Bina Proksi (Core Studio)",
+      "h": "14104488"
+    },
+    "+ Build Proxy (PassWall Mode)": {
+      "t": "+ Bina Proksi (Mod PassWall)",
+      "h": "29dee9dd"
+    },
+    "+ Create / Edit File": {
+      "t": "+ Cipta / Edit Fail",
+      "h": "3a542109"
+    },
+    "+ Full Custom Mode": {
+      "t": "+ Mod Tersuai Penuh",
+      "h": "117f60f1"
+    },
+    "+ Import Image": {
+      "t": "+ Import Imej",
+      "h": "1b59c52e"
+    },
+    "+ Issue ACME Cert": {
+      "t": "+ Keluarkan Sijil ACME",
+      "h": "9087dd45"
+    },
+    "+ Launch Core Studio": {
+      "t": "+ Lancarkan Core Studio",
+      "h": "48380ed6"
+    },
+    "+ Open Proxy Configurator": {
+      "t": "+ Buka Penatarajah Proksi",
+      "h": "8159e3e3"
+    },
+    "+ Paste docker-compose.yml": {
+      "t": "+ Tampal docker-compose.yml",
+      "h": "84a95dbe"
+    },
+    "+ Upload Custom / IP Cert": {
+      "t": "+ Muat Naik Sijil Tersuai / IP",
+      "h": "6689772a"
+    },
+    "/ 100 probe score": {
+      "t": "/ 100 skor ujian",
+      "h": "f46490dd"
+    },
+    "0 (use 443 reverse proxy)": {
+      "t": "0 (guna proksi songsang 443)",
+      "h": "73cf7ccc"
+    },
+    "0. No External TLS (localhost / CLI only)": {
+      "t": "0. Tiada TLS Luaran (localhost / CLI sahaja)",
+      "h": "0f2b081b"
+    },
+    "02 Proxy Manager (Core Studio & Dedicated Proxy Kernels)": {
+      "t": "02 Pengurus Proksi (Core Studio \u0026 Kernel Proksi Khusus)",
+      "h": "0e226215"
+    },
+    "02 Proxy Manager (Dedicated Proxy Kernels & Full Config Generation)": {
+      "t": "02 Pengurus Proksi (Kernel Proksi Khusus \u0026 Penjanaan Konfigurasi Penuh)",
+      "h": "3a7891d9"
+    },
+    "03 App & Runtime Center": {
+      "t": "03 Pusat Aplikasi \u0026 Runtime",
+      "h": "9b259dd2"
+    },
+    "04 Mid-Nginx L7 Routes →": {
+      "t": "04 Laluan L7 Mid-Nginx →",
+      "h": "3e790da5"
+    },
+    "05 Docker & Sandbox": {
+      "t": "05 Docker \u0026 Sandbox",
+      "h": "1f2a237b"
+    },
+    "1. Choose Base Linux Distribution (OS & Package Manager)": {
+      "t": "1. Pilih Pengedaran Linux Asas (OS \u0026 Pengurus Pakej)",
+      "h": "33637476"
+    },
+    "1. Domain ACME Certificate": {
+      "t": "1. Sijil ACME Domain",
+      "h": "44f26473"
+    },
+    "1. IP Quality & Risk": {
+      "t": "1. Kualiti \u0026 Risiko IP",
+      "h": "6799092b"
+    },
+    "1. IP Quality (Native/Broadcast + BGP + Risk)": {
+      "t": "1. Kualiti IP (Asli/Siaran + BGP + Risiko)",
+      "h": "9cce2ece"
+    },
+    "1. Import 3x-ui / x-ui SQLite Database": {
+      "t": "1. Import Pangkalan Data SQLite 3x-ui / x-ui",
+      "h": "3dff18ea"
+    },
+    "1. Missing-Pack Fallback: If an external pack is missing or corrupted, Umbramux falls back automatically without blank screens or crashes.": {
+      "t": "1. Sandaran Pakej Hilang: Jika pakej luaran hilang atau rosak, Umbramux akan berundur secara automatik tanpa skrin kosong atau ranap.",
+      "h": "bb3dc569"
+    },
+    "1. Template Apps": {
+      "t": "1. Aplikasi Templat",
+      "h": "a03d7414"
+    },
+    "2. 5-Level Guard: Isolated across File -> Surface (CLI/UI) -> 18 Module Scopes -> Per-Key/Regex -> FNV-1a src_hash Drift Check; an updated module falls back only within itself.": {
+      "t": "2. Pengawal 5 Peringkat: Diasingkan merentas Fail -\u003e Permukaan (CLI/UI) -\u003e 18 Skop Modul -\u003e Setiap Kunci/Regex -\u003e Semakan Hanyutan src_hash FNV-1a; modul yang dikemas kini hanya berundur dalam modulnya sendiri.",
+      "h": "605d72e9"
+    },
+    "2. Cross-Kernel JSON Converter": {
+      "t": "2. Penukar JSON Rentas Kernel",
+      "h": "146fca81"
+    },
+    "2. Global 8-Region External Probe (APAC + US/EU)": {
+      "t": "2. Kuar Luaran 8 Wilayah Global (APAC + AS/EU)",
+      "h": "130a558e"
+    },
+    "2. Global 8-Region Probe (TW/HK/JP/SG/KR/US/DE/GB)": {
+      "t": "2. Ujian Global 8 Wilayah (TW/HK/JP/SG/KR/US/DE/GB)",
+      "h": "c7f94394"
+    },
+    "2. Select Pre-Installed Components (auto-filled below; freely editable)": {
+      "t": "2. Pilih Komponen Prapasang (diisi automatik di bawah; bebas disunting)",
+      "h": "c1fc3ecb"
+    },
+    "2. Self-Signed ECDSA (not for VVT)": {
+      "t": "2. ECDSA Tandatangan Sendiri (bukan untuk VVT)",
+      "h": "bf28efdd"
+    },
+    "2. Third-Party Apps": {
+      "t": "2. Aplikasi Pihak Ketiga",
+      "h": "50ca7963"
+    },
+    "24h Connections": {
+      "t": "Sambungan 24 Jam",
+      "h": "6f027750"
+    },
+    "2FA disabled": {
+      "t": "2FA dinyahdayakan",
+      "h": "f5caf430"
+    },
+    "2FA enabled successfully": {
+      "t": "2FA berjaya didayakan",
+      "h": "d75d52c2"
+    },
+    "3-Carrier Active Ping (Risky)": {
+      "t": "Ping Aktif 3 Pembawa (Berisiko)",
+      "h": "ca731fb4"
+    },
+    "3-Carrier Return Trace (Traceroute/ASN)": {
+      "t": "Jejak Pulangan 3 Pembawa (Traceroute/ASN)",
+      "h": "29e82af0"
+    },
+    "3. 10-Service Streaming & AI Unlocks": {
+      "t": "3. Nyahsekat 10 Perkhidmatan Penstriman \u0026 AI",
+      "h": "8d0b9b8c"
+    },
+    "3. CA-Issued IP Certificate": {
+      "t": "3. Sijil IP Terbitan CA",
+      "h": "421eb440"
+    },
+    "3. Chinese Fallback Chain: zh-TW falls back to built-in latest zh-CN first before en-US (and ms-MY -> id-ID -> en-US).": {
+      "t": "3. Rantaian Sandaran Cina: zh-TW berundur kepada zh-CN terbina dalam terkini terlebih dahulu sebelum en-US (dan ms-MY -\u003e id-ID -\u003e en-US).",
+      "h": "ac20aa98"
+    },
+    "3. Custom Composer & Supplement": {
+      "t": "3. Penyusun Tersuai \u0026 Tambahan",
+      "h": "fd4301dc"
+    },
+    "3. Streaming & AI Service Unlock Check (Local Direct)": {
+      "t": "3. Semakan Nyahsekat Penstriman \u0026 Perkhidmatan AI (Terus Tempatan)",
+      "h": "dbfd77e0"
+    },
+    "3x-ui / v2 Migration": {
+      "t": "Migrasi 3x-ui / v2",
+      "h": "58f50556"
+    },
+    "3x-ui / v2ray Legacy Migration": {
+      "t": "Migrasi Legasi 3x-ui / v2ray",
+      "h": "d5f6da65"
+    },
+    "4. Dual-Track System: Track 1 (Built-in · Latest) embeds en-US, zh-CN & zh-TW synced every release; Track 2 (Plugin · compatible) bundles external plugins frozen between major syncs and guarded automatically.": {
+      "t": "4. Sistem Dwi-Trek: Trek 1 (Terbina Dalam · Terkini) membenamkan en-US, zh-CN \u0026 zh-TW yang disegerakkan setiap keluaran; Trek 2 (Pemalam · serasi) menggabungkan pemalam luaran yang dibekukan antara penyegerakan utama dan dikawal secara automatik.",
+      "h": "869c7731"
+    },
+    "4. International Speedtest (High Traffic Usage)": {
+      "t": "4. Ujian Kelajuan Antarabangsa (Penggunaan Trafik Tinggi)",
+      "h": "6e61f085"
+    },
+    "4. Runtime & Sources": {
+      "t": "4. Runtime \u0026 Sumber",
+      "h": "a5ecb74b"
+    },
+    "443 HTTPS Subdomain": {
+      "t": "Subdomain HTTPS 443",
+      "h": "be0fa411"
+    },
+    "443 Ready": {
+      "t": "Sedia 443",
+      "h": "4b0cb715"
+    },
+    "5 Minimal Single-Protocol Templates": {
+      "t": "5 Templat Minimal Protokol Tunggal",
+      "h": "2e26a2c7"
+    },
+    "5-Level Locale Guard": {
+      "t": "Pengawal Bahasa 5 Tahap",
+      "h": "cd5a91ce"
+    },
+    "5. High-Risk: China 3-Carrier Unicast Probes": {
+      "t": "5. Risiko Tinggi: Kuar Unicast 3 Pembawa China",
+      "h": "4a2f8b11"
+    },
+    "6 Probe Signature Counters": {
+      "t": "6 Pembilang Tandatangan Kuar",
+      "h": "da4433d6"
+    },
+    "6-Digit Code or Recovery Code": {
+      "t": "Kod 6 Digit atau Kod Pemulihan",
+      "h": "d2662743"
+    },
+    "6-Digit TOTP Code": {
+      "t": "Kod TOTP 6 Digit",
+      "h": "90916733"
+    },
+    "6-Dimension Exposure Risk Breakdown (Lower Is Safer)": {
+      "t": "Pecahan Risiko Pendedahan 6 Dimensi (Lebih Rendah Lebih Selamat)",
+      "h": "2c42866c"
+    },
+    "A diagnostic test is already running": {
+      "t": "Ujian diagnostik sedang dijalankan",
+      "h": "e59482e4"
+    },
+    "A diagnostic test is currently running; please wait": {
+      "t": "Ujian diagnostik sedang berjalan; sila tunggu",
+      "h": "3126d6c8"
+    },
+    "ACME certificate issued": {
+      "t": "Sijil ACME telah dikeluarkan",
+      "h": "4c135c45"
+    },
+    "AI Control Manual (AI_GUIDE.md)": {
+      "t": "Manual Kawalan AI (AI_GUIDE.md)",
+      "h": "0fcfe4c3"
+    },
+    "AI Copy-Paste Relay Loop (Works with Any Web AI)": {
+      "t": "Gelung Geganti Salin-Tampal AI (Berfungsi dengan Mana-mana AI Web)",
+      "h": "0c7e35c4"
+    },
+    "AI Guide": {
+      "t": "Panduan AI",
+      "h": "6347bff3"
+    },
+    "ALPN Hint (optional, e.g. h2,http/1.1)": {
+      "t": "Petunjuk ALPN (pilihan, cth. h2,http/1.1)",
+      "h": "c202e3e1"
+    },
+    "Accept Disclaimer & Unlock Store Sources": {
+      "t": "Terima Penafian \u0026 Nyahkunci Sumber Gedung",
+      "h": "7541cd2d"
+    },
+    "Action": {
+      "t": "Tindakan",
+      "h": "0a77a91f"
+    },
+    "Action Needed": {
+      "t": "Tindakan Diperlukan",
+      "h": "fdee146c"
+    },
+    "Actions": {
+      "t": "Tindakan",
+      "h": "e65fb504"
+    },
+    "Active": {
+      "t": "Aktif",
+      "h": "1f89134f"
+    },
+    "Active Probe Intensity": {
+      "t": "Keamatan Kuar Aktif",
+      "h": "9725e388"
+    },
+    "Active VPS": {
+      "t": "VPS Aktif",
+      "h": "f4a40f60"
+    },
+    "Add & Apply": {
+      "t": "Tambah \u0026 Guna",
+      "h": "a5120662"
+    },
+    "Add / Update": {
+      "t": "Tambah / Kemas Kini",
+      "h": "73307c2a"
+    },
+    "Add Custom Store Source": {
+      "t": "Tambah Sumber Gedung Tersuai",
+      "h": "ed9e9c87"
+    },
+    "Add Custom Store URL (Sub-tab 4)": {
+      "t": "Tambah URL Gedung Tersuai (Sub-tab 4)",
+      "h": "bdd52300"
+    },
+    "Add Custom Third-Party Store Source (HTTPS Only)": {
+      "t": "Tambah Sumber Gedung Pihak Ketiga Tersuai (HTTPS Sahaja)",
+      "h": "0687b951"
+    },
+    "Add Hopping Rule": {
+      "t": "Tambah Peraturan Lompatan",
+      "h": "9b7c18db"
+    },
+    "Add Kernel NAT Port-Hopping Rule": {
+      "t": "Tambah Peraturan Lompatan Port NAT Kernel",
+      "h": "6a037d63"
+    },
+    "Add Mid-Nginx Multi-Domain HTTPS Site": {
+      "t": "Tambah Tapak HTTPS Berbilang Domain Mid-Nginx",
+      "h": "9e42d497"
+    },
+    "Add Remote Umbramux Server": {
+      "t": "Tambah Pelayan Umbramux Jauh",
+      "h": "d9a509ba"
+    },
+    "Add Rule": {
+      "t": "Tambah Peraturan",
+      "h": "5c14c342"
+    },
+    "Additional Domains / Wildcard SANs (comma-separated, optional)": {
+      "t": "Domain Tambahan / Wildcard SAN (dipisahkan koma, pilihan)",
+      "h": "43fa4da1"
+    },
+    "Additional Domains / Wildcard or IP SANs (comma-separated, optional)": {
+      "t": "Domain Tambahan / Wildcard atau IP SAN (dipisahkan koma, pilihan)",
+      "h": "4a3adefb"
+    },
+    "Address & Port": {
+      "t": "Alamat \u0026 Port",
+      "h": "cb55c7a0"
+    },
+    "Admin & Network Utils": {
+      "t": "Utiliti Pentadbir \u0026 Rangkaian",
+      "h": "4b335445"
+    },
+    "Administrator Credentials": {
+      "t": "Kelayakan Pentadbir",
+      "h": "ae1eb578"
+    },
+    "Administrator Password": {
+      "t": "Kata Laluan Pentadbir",
+      "h": "b81a5083"
+    },
+    "Administrator Username": {
+      "t": "Nama Pengguna Pentadbir",
+      "h": "336c868a"
+    },
+    "Aether — Essay No. 1887": {
+      "t": "Aether — Essay No. 1887",
+      "h": "ad280e4a"
+    },
+    "Aggregate nodes from local + remote VPS hosts into one unified client subscription file.": {
+      "t": "Gabungkan nod daripada hos VPS tempatan + jauh ke dalam satu fail langganan klien bersepadu.",
+      "h": "a78d7deb"
+    },
+    "All Pieces": {
+      "t": "Semua Komponen",
+      "h": "f5cad067"
+    },
+    "All TLS/REALITY nodes run on port 443 with valid SNI configuration": {
+      "t": "Semua nod TLS/REALITY berjalan pada port 443 dengan konfigurasi SNI yang sah",
+      "h": "1b6f28fd"
+    },
+    "All configs, certificates, and container links are healthy.": {
+      "t": "Semua konfigurasi, sijil dan pautan kontena berada dalam keadaan sihat.",
+      "h": "e6c8bf71"
+    },
+    "All scopes healthy": {
+      "t": "Semua skop sihat",
+      "h": "84708bf4"
+    },
+    "Allow Source CIDRs (comma-separated)": {
+      "t": "Benarkan CIDR Sumber (dipisah koma)",
+      "h": "9ec3b878"
+    },
+    "Allow self-signed certificate for lab testing (not recommended for public 443)": {
+      "t": "Benarkan sijil tandatangan sendiri untuk ujian makmal (tidak disyorkan untuk 443 awam)",
+      "h": "345f9b1a"
+    },
+    "Allowed Host Whitelist (comma-separated, blank = any)": {
+      "t": "Senarai Putih Hos Dibenarkan (dipisah koma, kosong = mana-mana)",
+      "h": "8ab2968d"
+    },
+    "Also switch edition to Full": {
+      "t": "Tukar edisi kepada Penuh juga",
+      "h": "8df537fe"
+    },
+    "Also unlock App & Runtime Full": {
+      "t": "Buka kunci Aplikasi \u0026 Runtime Full juga",
+      "h": "f7e50a94"
+    },
+    "Announcements": {
+      "t": "Pengumuman",
+      "h": "3f2266eb"
+    },
+    "Any": {
+      "t": "Mana-mana",
+      "h": "8eb61aed"
+    },
+    "AnyTLS Password (blank = auto)": {
+      "t": "Kata Laluan AnyTLS (kosong = automatik)",
+      "h": "32204032"
+    },
+    "App & Runtime": {
+      "t": "Aplikasi \u0026 Runtime",
+      "h": "dd5230ca"
+    },
+    "App & Runtime Edition & Cache": {
+      "t": "Edisi \u0026 Cache Aplikasi \u0026 Runtime",
+      "h": "f1dc3580"
+    },
+    "App & Runtime Edition (Tab 03)": {
+      "t": "Edisi Aplikasi \u0026 Runtime (Tab 03)",
+      "h": "ac6a7013"
+    },
+    "App & Runtime Full": {
+      "t": "Aplikasi \u0026 Runtime Full",
+      "h": "2ac68227"
+    },
+    "App & Runtime Full (C++/Rust/PHP, MariaDB/Postgres/MySQL, HAProxy/Apache)": {
+      "t": "Aplikasi \u0026 Runtime Full (C++/Rust/PHP, MariaDB/Postgres/MySQL, HAProxy/Apache)",
+      "h": "73c0e5dc"
+    },
+    "App & Runtime Full (Compilers & Full DBs)": {
+      "t": "Aplikasi \u0026 Runtime Full (Pengkompil \u0026 DB Penuh)",
+      "h": "cb1ab784"
+    },
+    "App & Runtime Standard": {
+      "t": "Aplikasi \u0026 Runtime Standard",
+      "h": "66ffa50f"
+    },
+    "App Full Active (Switch to Std)": {
+      "t": "App Full Aktif (Tukar ke Std)",
+      "h": "d6447f86"
+    },
+    "App Standard (Nginx/Caddy, Python/Node/Go/Bash, Redis)": {
+      "t": "App Standard (Nginx/Caddy, Python/Node/Go/Bash, Redis)",
+      "h": "266bc84e"
+    },
+    "App Store · 3rd-Party": {
+      "t": "Gedung Aplikasi · Pihak Ketiga",
+      "h": "c6095fa2"
+    },
+    "App Store · Built-in": {
+      "t": "Gedung Aplikasi · Terbina Dalam",
+      "h": "7de6da2c"
+    },
+    "Appearance Studio": {
+      "t": "Studio Penampilan",
+      "h": "f80a840b"
+    },
+    "Appearance reset to System Default": {
+      "t": "Penampilan ditetapkan semula kepada Lalai Sistem",
+      "h": "32ffdb53"
+    },
+    "Appearance settings saved": {
+      "t": "Tetapan penampilan disimpan",
+      "h": "5eae3bcb"
+    },
+    "Apply": {
+      "t": "Guna",
+      "h": "ca77bbdb"
+    },
+    "Apply & Hot Reload": {
+      "t": "Guna \u0026 Muat Semula Pantas",
+      "h": "3495152f"
+    },
+    "Apply Across Fleet": {
+      "t": "Gunakan Merentas Armada",
+      "h": "81b24afc"
+    },
+    "Apply Kernel NAT": {
+      "t": "Guna NAT Kernel",
+      "h": "7fa58ce3"
+    },
+    "Apply Languages": {
+      "t": "Gunakan Bahasa",
+      "h": "e830512c"
+    },
+    "Apply as Camouflage Index": {
+      "t": "Guna sebagai Halaman Penyamaran",
+      "h": "6403a3db"
+    },
+    "Apply this core/v1 spec? (An automatic rollback snapshot is created first.)": {
+      "t": "Gunakan spesifikasi core/v1 ini? (Gambar kilat putar balik automatik dicipta terlebih dahulu.)",
+      "h": "950b46ef"
+    },
+    "Apply to Linux Kernel": {
+      "t": "Guna pada Kernel Linux",
+      "h": "0b28795b"
+    },
+    "Architecture": {
+      "t": "Seni Bina",
+      "h": "590c76e2"
+    },
+    "Authentication & Identity": {
+      "t": "Pengesahan \u0026 Identiti",
+      "h": "660f89b3"
+    },
+    "Auto Contrast": {
+      "t": "Kontras Automatik",
+      "h": "9f7fa7c0"
+    },
+    "Auto-Generated WireGuard Peers": {
+      "t": "Rakan WireGuard Dijana Automatik",
+      "h": "20c08779"
+    },
+    "Auto-bind HTTPS subdomain via Tab 04 Port 443 (mid-nginx)": {
+      "t": "Ikat automatik subdomain HTTPS melalui Tab 04 Port 443 (mid-nginx)",
+      "h": "4bfe2b92"
+    },
+    "Auto-detect host IP": {
+      "t": "Kesan IP hos secara automatik",
+      "h": "a66d6b55"
+    },
+    "Auto-detect host IP if blank": {
+      "t": "Kesan IP hos secara automatik jika kosong",
+      "h": "027f34b2"
+    },
+    "Auto-filled if blank": {
+      "t": "Diisi secara automatik jika kosong",
+      "h": "ab047f3a"
+    },
+    "Auto-generated if blank": {
+      "t": "Dijana secara automatik jika kosong",
+      "h": "d08b4afb"
+    },
+    "Auto-match SNI certificate if blank": {
+      "t": "Padankan sijil SNI secara automatik jika kosong",
+      "h": "67870caa"
+    },
+    "Auto-match TLS Cert Manager": {
+      "t": "Padankan Pengurus Sijil TLS secara automatik",
+      "h": "1653ff30"
+    },
+    "Average Loss": {
+      "t": "Purata Kehilangan",
+      "h": "5952dd47"
+    },
+    "Average RTT": {
+      "t": "Purata RTT",
+      "h": "848ba3de"
+    },
+    "BGP Route & ASN": {
+      "t": "Laluan BGP \u0026 ASN",
+      "h": "9e4a8bd3"
+    },
+    "Back": {
+      "t": "Kembali",
+      "h": "c2954bc2"
+    },
+    "Back to Language Settings": {
+      "t": "Kembali ke Tetapan Bahasa",
+      "h": "9bd66178"
+    },
+    "Back to Parameters": {
+      "t": "Kembali ke Parameter",
+      "h": "1080fbb5"
+    },
+    "Back to Workshop": {
+      "t": "Kembali ke Bengkel",
+      "h": "106cf110"
+    },
+    "Backbone Classification": {
+      "t": "Klasifikasi Tulang Belakang",
+      "h": "7e428d9c"
+    },
+    "Backend Target": {
+      "t": "Sasaran Bahagian Belakang",
+      "h": "ff7b4a60"
+    },
+    "Base OS / Image": {
+      "t": "OS Asas / Imej",
+      "h": "24ab7b66"
+    },
+    "Bind 443 Domain": {
+      "t": "Ikat Domain 443",
+      "h": "70b7f6dd"
+    },
+    "Bind 443 HTTPS": {
+      "t": "Ikat 443 HTTPS",
+      "h": "658e0246"
+    },
+    "Bind 443 HTTPS Domain (optional)": {
+      "t": "Ikat Domain 443 HTTPS (pilihan)",
+      "h": "e5535a75"
+    },
+    "Bind TLS & Fallback": {
+      "t": "Ikat TLS \u0026 Sandaran",
+      "h": "f176e365"
+    },
+    "Bind to 443": {
+      "t": "Ikat ke 443",
+      "h": "18d32e9a"
+    },
+    "Blank = local VPS public IP": {
+      "t": "Kosong = IP awam VPS tempatan",
+      "h": "d3358d38"
+    },
+    "Blank = local host IP": {
+      "t": "Kosong = IP hos tempatan",
+      "h": "68ac2fc2"
+    },
+    "Blank uses image default ENTRYPOINT/CMD": {
+      "t": "Kosong menggunakan ENTRYPOINT/CMD lalai imej",
+      "h": "eef3694c"
+    },
+    "Block CN & private egress (anti-return ACL)": {
+      "t": "Sekat trafik keluar CN \u0026 peribadi (ACL anti-pulangan)",
+      "h": "e4f68b55"
+    },
+    "Blocked (In Use)": {
+      "t": "Disekat (Sedang Digunakan)",
+      "h": "74117b9e"
+    },
+    "Blocked by Strict Scan Mode": {
+      "t": "Disekat oleh Mod Imbasan Ketat",
+      "h": "808063d1"
+    },
+    "Both": {
+      "t": "Kedua-duanya",
+      "h": "516318c2"
+    },
+    "Bound Targets": {
+      "t": "Sasaran Terikat",
+      "h": "7a1be555"
+    },
+    "Browser Language Detected": {
+      "t": "Bahasa Pelayar Dikesan",
+      "h": "4f85ebcf"
+    },
+    "Build": {
+      "t": "Bina",
+      "h": "95967543"
+    },
+    "Build Docker Stack": {
+      "t": "Bina Docker Stack",
+      "h": "4a167e3d"
+    },
+    "Build in Core Studio": {
+      "t": "Bina dalam Core Studio",
+      "h": "a4b1a739"
+    },
+    "Build via PassWall": {
+      "t": "Bina melalui PassWall",
+      "h": "1b0badcc"
+    },
+    "Building full AI Kickoff Prompt...": {
+      "t": "Membina Gesaan Permulaan AI penuh...",
+      "h": "8124639f"
+    },
+    "Built-in Static Camouflage Site Templates (/srv/webroot)": {
+      "t": "Templat Tapak Penyamaran Statik Terbina Dalam (/srv/webroot)",
+      "h": "471d3fc9"
+    },
+    "Built-in artistic demo page. For high-stealth deployments, use a custom static site instead.": {
+      "t": "Halaman demo artistik terbina dalam. Untuk penempatan penyamaran tinggi, gunakan tapak statik tersuai.",
+      "h": "68ebbccb"
+    },
+    "C/C++ Build Toolchain": {
+      "t": "Rantaian Alat Binaan C/C++",
+      "h": "74683865"
+    },
+    "CPU / Mem / NetIO": {
+      "t": "CPU / Memori / NetIO",
+      "h": "c20b8afb"
+    },
+    "Cached": {
+      "t": "Dalam Cache",
+      "h": "2c905533"
+    },
+    "Cached Only": {
+      "t": "Dalam Cache Sahaja",
+      "h": "87a206a3"
+    },
+    "Camouflage / TLS SNI Domain": {
+      "t": "Domain Penyamaran / TLS SNI",
+      "h": "8605cf3b"
+    },
+    "Camouflage Site Mode": {
+      "t": "Mod Tapak Penyamaran",
+      "h": "bd53403b"
+    },
+    "Camouflage Upstream URL": {
+      "t": "URL Huluan Penyamaran",
+      "h": "9d7291cb"
+    },
+    "Cancel": {
+      "t": "Batal",
+      "h": "35afca3b"
+    },
+    "Cancel Edit": {
+      "t": "Batal Suntingan",
+      "h": "a04d0ad5"
+    },
+    "Carrier (Unicast Target)": {
+      "t": "Pembawa (Sasaran Unicast)",
+      "h": "179ee9cc"
+    },
+    "CasaOS Compatible (casaos-v1)": {
+      "t": "Serasi CasaOS (casaos-v1)",
+      "h": "c5d0f1d0"
+    },
+    "CasaOS x-casaos": {
+      "t": "CasaOS x-casaos",
+      "h": "07177b90"
+    },
+    "CasaOS x-casaos Detected": {
+      "t": "CasaOS x-casaos Dikesan",
+      "h": "a25dfa9e"
+    },
+    "Catalog Format": {
+      "t": "Format Katalog",
+      "h": "394774cb"
+    },
+    "Certificate Chain PEM (fullchain.pem)": {
+      "t": "Rantaian Sijil PEM (fullchain.pem)",
+      "h": "67fc8ab2"
+    },
+    "Certificate imported into shared store": {
+      "t": "Sijil diimport ke gedung kongsi",
+      "h": "fc06c4e6"
+    },
+    "Challenge Mode": {
+      "t": "Mod Cabaran",
+      "h": "a1396981"
+    },
+    "Challenge Mode (IP certs require standalone or webroot on port 80)": {
+      "t": "Mod Cabaran (sijil IP memerlukan standalone atau webroot pada port 80)",
+      "h": "ba7f7efd"
+    },
+    "Change Administrator Username": {
+      "t": "Tukar Nama Pengguna Pentadbir",
+      "h": "63ee7d94"
+    },
+    "Change Username": {
+      "t": "Tukar Nama Pengguna",
+      "h": "8f31d94f"
+    },
+    "Check": {
+      "t": "Semak",
+      "h": "592c8de7"
+    },
+    "Check (Cached)": {
+      "t": "Semak (Dicache)",
+      "h": "e1deaadc"
+    },
+    "Check Conflicts & Build": {
+      "t": "Semak Konflik \u0026 Bina",
+      "h": "74d01d72"
+    },
+    "Check Conflicts & Deploy": {
+      "t": "Semak Konflik \u0026 Lancar",
+      "h": "888213c9"
+    },
+    "Check Renewals": {
+      "t": "Semak Pembaharuan",
+      "h": "14308150"
+    },
+    "Check the acknowledgement box before accepting the third-party disclaimer": {
+      "t": "Tandakan kotak pengakuan sebelum menerima penafian pihak ketiga",
+      "h": "41043302"
+    },
+    "Child (Managed Node)": {
+      "t": "Anak (Nod Terurus)",
+      "h": "03dcfe4d"
+    },
+    "Cipher Method": {
+      "t": "Kaedah Sifer",
+      "h": "1fcb90b3"
+    },
+    "Clash / Mihomo YAML": {
+      "t": "Clash / Mihomo YAML",
+      "h": "27750165"
+    },
+    "Clear": {
+      "t": "Kosongkan",
+      "h": "04a57fc2"
+    },
+    "Clear 429 Lock": {
+      "t": "Kosongkan Sekatan 429",
+      "h": "f258970a"
+    },
+    "Cleared all Web UI 429 login lockout counters": {
+      "t": "Semua pembilang sekatan log masuk 429 Web UI telah dikosongkan",
+      "h": "36764016"
+    },
+    "Click Load Local core/v1 or paste a core/v1 JSON spec...": {
+      "t": "Klik Muatkan core/v1 Tempatan atau tampal spesifikasi JSON core/v1...",
+      "h": "ffddc83e"
+    },
+    "Click Show to reveal": {
+      "t": "Klik Tunjuk untuk mendedahkan",
+      "h": "4de9c692"
+    },
+    "Click any port card to open its connected mind-map": {
+      "t": "Klik mana-mana kad port untuk membuka peta minda sambungannya",
+      "h": "7d2006f7"
+    },
+    "Click to edit fallback action or switch to silent drop": {
+      "t": "Klik untuk mengedit tindakan sandaran atau tukar kepada gugur senyap",
+      "h": "b94ba696"
+    },
+    "Click to switch direct / mux / raw mode": {
+      "t": "Klik untuk menukar mod terus / mux / mentah",
+      "h": "643415e4"
+    },
+    "Click to toggle IP visibility": {
+      "t": "Klik untuk togol keterlihatan IP",
+      "h": "b9a2a767"
+    },
+    "Client Config JSON (NaiveProxy / Portable):": {
+      "t": "JSON Konfigurasi Klien (NaiveProxy / Mudah Alih):",
+      "h": "9866e574"
+    },
+    "Client Fingerprint & Transport Hygiene": {
+      "t": "Kebersihan Cap Jari Klien \u0026 Pengangkutan",
+      "h": "c96cae42"
+    },
+    "Client Format": {
+      "t": "Format Klien",
+      "h": "e3f4d1f9"
+    },
+    "Client Link Scheme": {
+      "t": "Skema Pautan Klien",
+      "h": "35fb57dd"
+    },
+    "Client fingerprint and transport parameters are compliant": {
+      "t": "Cap jari klien dan parameter pengangkutan mematuhi piawaian",
+      "h": "2e9dda8d"
+    },
+    "Close": {
+      "t": "Tutup",
+      "h": "cd86acc3"
+    },
+    "Close Window": {
+      "t": "Tutup Tetingkap",
+      "h": "c8b458e9"
+    },
+    "Cloudflare Single/Multi Speedtest": {
+      "t": "Ujian Kelajuan Cloudflare Tunggal/Berbilang",
+      "h": "12ca42ff"
+    },
+    "Color Temperature": {
+      "t": "Suhu Warna",
+      "h": "fdea6762"
+    },
+    "Combine ingress, language runtimes, and private databases with live cache awareness and one-click 443 HTTPS wiring.": {
+      "t": "Gabungkan ingress, masa larian bahasa, dan pangkalan data peribadi dengan kesedaran cache langsung dan pendawaian HTTPS 443 satu klik.",
+      "h": "fdb1842d"
+    },
+    "Command (Up/Down for history, Enter to run)": {
+      "t": "Arahan (Atas/Bawah untuk sejarah, Enter untuk jalankan)",
+      "h": "36d0c954"
+    },
+    "Command executed cleanly": {
+      "t": "Arahan berjaya dilaksanakan",
+      "h": "3226e949"
+    },
+    "Compiled nginx.conf Preview": {
+      "t": "Pratonton nginx.conf Terkompil",
+      "h": "9c608b1e"
+    },
+    "Component ID": {
+      "t": "ID Komponen",
+      "h": "73baba5d"
+    },
+    "Component Name": {
+      "t": "Nama Komponen",
+      "h": "b9e52e43"
+    },
+    "Compose Static Security & Permission Scanner": {
+      "t": "Pengimbas Keselamatan Statik \u0026 Kebenaran Compose",
+      "h": "0a0b7a8e"
+    },
+    "Compose security scan completed": {
+      "t": "Imbasan keselamatan Compose selesai",
+      "h": "de4d3b91"
+    },
+    "Composite Risk Score": {
+      "t": "Skor Risiko Komposit",
+      "h": "64520c4d"
+    },
+    "Configure & Build": {
+      "t": "Konfigurasi \u0026 Bina",
+      "h": "a6e72925"
+    },
+    "Configure & Deploy": {
+      "t": "Konfigurasi \u0026 Lancar",
+      "h": "da7ab884"
+    },
+    "Configure 443/TCP Mux": {
+      "t": "Konfigurasi Mux 443/TCP",
+      "h": "a086cd38"
+    },
+    "Configure NaiveProxy": {
+      "t": "Konfigurasi NaiveProxy",
+      "h": "c54a4e3e"
+    },
+    "Confirm & Build Stack": {
+      "t": "Sahkan \u0026 Bina Stack",
+      "h": "27809b6d"
+    },
+    "Confirm Change": {
+      "t": "Sahkan Perubahan",
+      "h": "6c729335"
+    },
+    "Confirm Disable": {
+      "t": "Sahkan Nyahdaya",
+      "h": "22b92ccb"
+    },
+    "Confirm Overwrite & Deploy": {
+      "t": "Sahkan Tulis Ganti \u0026 Lancar",
+      "h": "1629373b"
+    },
+    "Confirm Rotation": {
+      "t": "Sahkan Putaran",
+      "h": "5696b7d7"
+    },
+    "Conflict Confirmation & Dual Overwrite": {
+      "t": "Pengesahan Konflik \u0026 Tulis Ganti Berganda",
+      "h": "c8bf5d15"
+    },
+    "Congestion Control": {
+      "t": "Kawalan Kesesakan",
+      "h": "f4c4de53"
+    },
+    "Connecting to log stream...": {
+      "t": "Menyambung ke strim log...",
+      "h": "92b94c80"
+    },
+    "Connecting...": {
+      "t": "Menyambung...",
+      "h": "c4d22f83"
+    },
+    "Console": {
+      "t": "Konsol",
+      "h": "5edb76ca"
+    },
+    "Console Window": {
+      "t": "Tetingkap Konsol",
+      "h": "55574202"
+    },
+    "Console Window ↗": {
+      "t": "Tetingkap Konsol ↗",
+      "h": "e77eda6b"
+    },
+    "Console ↗": {
+      "t": "Konsol ↗",
+      "h": "1582d033"
+    },
+    "Consolidated Multi-VPS Node Subscription": {
+      "t": "Langganan Nod Berbilang VPS Disatukan",
+      "h": "5acc6470"
+    },
+    "Contact Email (optional)": {
+      "t": "E-mel Hubungan (pilihan)",
+      "h": "cc11ce56"
+    },
+    "Container": {
+      "t": "Kontena",
+      "h": "b23d4718"
+    },
+    "Container Console": {
+      "t": "Konsol Bekas",
+      "h": "f2e32511"
+    },
+    "Control Console": {
+      "t": "Konsol Kawalan",
+      "h": "aebb6863"
+    },
+    "Control Console (Ctrl+K)": {
+      "t": "Konsol Kawalan (Ctrl+K)",
+      "h": "0cab0c1b"
+    },
+    "Control Standard vs. Full catalog visibility and optional Docker Hub mirror prefix applied automatically during pulls and compose generation.": {
+      "t": "Kawal keterlihatan katalog Standard lwn. Penuh dan awalan cermin Docker Hub pilihan yang digunakan secara automatik semasa menarik imej dan penjanaan compose.",
+      "h": "520ccb9f"
+    },
+    "Controller Master (master)": {
+      "t": "Pengawal Utama (master)",
+      "h": "f9cec57a"
+    },
+    "Convert": {
+      "t": "Tukar",
+      "h": "92e29218"
+    },
+    "Cool": {
+      "t": "Sejuk",
+      "h": "706a76dc"
+    },
+    "Copy": {
+      "t": "Salin",
+      "h": "658f3664"
+    },
+    "Copy All 8 Recovery Codes": {
+      "t": "Salin Semua 8 Kod Pemulihan",
+      "h": "7180dd94"
+    },
+    "Copy CLI": {
+      "t": "Salin CLI",
+      "h": "8531923e"
+    },
+    "Copy Cmd": {
+      "t": "Salin Perintah",
+      "h": "bc7f5c1c"
+    },
+    "Copy Docker": {
+      "t": "Salin Docker",
+      "h": "05468508"
+    },
+    "Copy JSON": {
+      "t": "Salin JSON",
+      "h": "e595bc8e"
+    },
+    "Copy Manual": {
+      "t": "Salin Manual",
+      "h": "6cb9259a"
+    },
+    "Copy Output": {
+      "t": "Salin Output",
+      "h": "aa881981"
+    },
+    "Copy Raw JSON": {
+      "t": "Salin JSON Mentah",
+      "h": "b4914620"
+    },
+    "Copy Root API Key": {
+      "t": "Salin Root API Key",
+      "h": "5a84ec03"
+    },
+    "Copy Secret": {
+      "t": "Salin Rahsia",
+      "h": "effb6090"
+    },
+    "Copy Share URI": {
+      "t": "Salin URI Kongsi",
+      "h": "3fccdcfd"
+    }
+  }
+}

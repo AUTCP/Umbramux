@@ -1,0 +1,20 @@
+# Binaries & build artifacts
+/bin/
+/dist/
+*.exe
+*.out
+*.test
+
+# Runtime data & local state
+/data/
+/runtime/
+*.db
+*.log
+.env
+.env.local
+
+# IDE & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

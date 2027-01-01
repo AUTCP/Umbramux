@@ -1,0 +1,848 @@
+{
+  "prefixes": [
+    [
+      "Port Topology (",
+      "توپولوژی پورت ("
+    ],
+    [
+      "TLS Cert Manager (",
+      "مدیر گواهی TLS ("
+    ],
+    [
+      "Mid-Nginx Sites (",
+      "سایت‌های mid-nginx ("
+    ],
+    [
+      "NAT Hopping (",
+      "پرش پورت NAT ("
+    ],
+    [
+      "Active Probes (",
+      "پویش‌های فعال ("
+    ],
+    [
+      "Expert (",
+      "حرفه‌ای ("
+    ],
+    [
+      "Identities & Quota (",
+      "هویت‌ها و سهمیه ("
+    ],
+    [
+      "03 Web & Runtime (",
+      "03 وب و محیط اجرا ("
+    ],
+    [
+      "03 App & Runtime (",
+      "03 برنامه و محیط اجرا ("
+    ],
+    [
+      "05 Docker & Sandbox (",
+      "05 Docker و سندباکس ("
+    ],
+    [
+      "Deployed Proxy Kernels (",
+      "هسته‌های پروکسی مستقرشده ("
+    ],
+    [
+      "Exported Nodes & Multi-Client Subscriptions (",
+      "گره‌های خروجی و اشتراک‌های چندکلاینتی ("
+    ],
+    [
+      "Deployed App & Web Stacks (",
+      "استک‌های برنامه و وب مستقرشده ("
+    ],
+    [
+      "Standalone Web & Runtime Containers (",
+      "کانتینرهای مستقل وب و محیط اجرا ("
+    ],
+    [
+      "Built-In Minimal Official Templates (",
+      "قالب‌های رسمی حداقلی داخلی ("
+    ],
+    [
+      "Deployed Template Apps (",
+      "برنامه‌های قالبی مستقرشده ("
+    ],
+    [
+      "Deployed Third-Party Apps (",
+      "برنامه‌های شخص ثالث مستقرشده ("
+    ],
+    [
+      "External Community Store Catalog (",
+      "فهرست فروشگاه جامعه خارجی ("
+    ],
+    [
+      "Auto-Detected Environment Variables (",
+      "متغیرهای محیطی خودکار شناسایی‌شده ("
+    ],
+    [
+      "Active Third-Party Download Sources (",
+      "منابع فعال دانلود شخص ثالث ("
+    ],
+    [
+      "Single-Module Standalone Catalog (",
+      "فهرست مستقل تک‌ماژول ("
+    ],
+    [
+      "Standard Baseline (",
+      "پایه استاندارد ("
+    ],
+    [
+      "Full Extensions (",
+      "افزونه‌های نسخه کامل ("
+    ],
+    [
+      "Pull Selected (",
+      "دریافت موارد انتخاب‌شده ("
+    ],
+    [
+      "All Host Docker Containers (",
+      "همه کانتینرهای Docker میزبان ("
+    ],
+    [
+      "Local Docker Images (",
+      "ایمیج‌های محلی Docker ("
+    ],
+    [
+      "External Imports, App Store & Blank Linux Sandboxes (",
+      "ورودی‌های خارجی، فروشگاه برنامه و سندباکس‌های خالی لینوکس ("
+    ],
+    [
+      "External Imports & Blank Linux Sandboxes (",
+      "ورودی‌های خارجی و سندباکس‌های خالی لینوکس ("
+    ],
+    [
+      "All (",
+      "همه ("
+    ],
+    [
+      "Clear (",
+      "پاک‌سازی ("
+    ],
+    [
+      "Loading (",
+      "در حال بارگذاری ("
+    ],
+    [
+      "Syntax Check: ",
+      "بررسی نحو: "
+    ],
+    [
+      "Deploy Template: ",
+      "استقرار قالب: "
+    ],
+    [
+      "Template Deployed: ",
+      "قالب مستقر شد: "
+    ],
+    [
+      "Deploy Third-Party App: ",
+      "استقرار برنامه شخص ثالث: "
+    ],
+    [
+      "Third-Party App Deployed: ",
+      "برنامه شخص ثالث مستقر شد: "
+    ],
+    [
+      "Stack Preview: ",
+      "پیش‌نمایش استک: "
+    ],
+    [
+      "Stack Built: ",
+      "استک ساخته شد: "
+    ],
+    [
+      "Build Complete: ",
+      "ساخت کامل شد: "
+    ],
+    [
+      "Create Instance: ",
+      "ایجاد نمونه: "
+    ],
+    [
+      "Runtime Build Result: ",
+      "نتیجه ساخت محیط اجرا: "
+    ],
+    [
+      "Node Export: ",
+      "خروجی گره: "
+    ],
+    [
+      "Unable to reach target server (",
+      "دسترسی به سرور مقصد ممکن نیست ("
+    ],
+    [
+      "Quick Add Hop Range to ",
+      "افزودن سریع بازه پرش به "
+    ],
+    [
+      "Deployed template: ",
+      "قالب مستقر شد: "
+    ],
+    [
+      "Deployed third-party app: ",
+      "برنامه شخص ثالث مستقر شد: "
+    ],
+    [
+      "Template deploy failed: ",
+      "استقرار قالب ناموفق بود: "
+    ],
+    [
+      "Third-party deploy failed: ",
+      "استقرار برنامه شخص ثالث ناموفق بود: "
+    ],
+    [
+      "Scan failed: ",
+      "اسکن ناموفق بود: "
+    ],
+    [
+      "Build failed: ",
+      "ساخت ناموفق بود: "
+    ],
+    [
+      "Deploy failed: ",
+      "استقرار ناموفق بود: "
+    ],
+    [
+      "Delete failed: ",
+      "حذف ناموفق بود: "
+    ],
+    [
+      "Save failed: ",
+      "ذخیره ناموفق بود: "
+    ],
+    [
+      "Create failed: ",
+      "ایجاد ناموفق بود: "
+    ],
+    [
+      "Restart failed: ",
+      "راه‌اندازی مجدد ناموفق بود: "
+    ],
+    [
+      "Pull failed: ",
+      "دریافت ناموفق بود: "
+    ],
+    [
+      "Supplement pull failed: ",
+      "دریافت تکمیلی ناموفق بود: "
+    ],
+    [
+      "Remote fetch failed: ",
+      "دریافت راه دور ناموفق بود: "
+    ],
+    [
+      "Fetch & scan failed: ",
+      "دریافت و اسکن ناموفق بود: "
+    ],
+    [
+      "Catalog sync failed: ",
+      "همگام‌سازی فهرست ناموفق بود: "
+    ],
+    [
+      "Update source failed: ",
+      "به‌روزرسانی منبع ناموفق بود: "
+    ],
+    [
+      "Removed instance: ",
+      "نمونه حذف شد: "
+    ],
+    [
+      "Removed web stack: ",
+      "استک وب حذف شد: "
+    ],
+    [
+      "Removed store source: ",
+      "منبع فروشگاه حذف شد: "
+    ],
+    [
+      "Added custom store source: ",
+      "منبع سفارشی فروشگاه افزوده شد: "
+    ],
+    [
+      "Switched active server to: ",
+      "سرور فعال تغییر یافت به: "
+    ],
+    [
+      "Applied stack preset: ",
+      "پیش‌تنظیم استک اعمال شد: "
+    ],
+    [
+      "Created and started instance: ",
+      "نمونه ایجاد و اجرا شد: "
+    ],
+    [
+      "Created instance: ",
+      "نمونه ایجاد شد: "
+    ],
+    [
+      "Image pulled: ",
+      "ایمیج دریافت شد: "
+    ],
+    [
+      "Image removed: ",
+      "ایمیج حذف شد: "
+    ],
+    [
+      "Services (",
+      "سرویس‌ها ("
+    ],
+    [
+      "Images (",
+      "ایمیج‌ها ("
+    ],
+    [
+      "Detected ENV Vars (",
+      "متغیرهای ENV شناسایی‌شده ("
+    ],
+    [
+      "Enabled source: ",
+      "منبع فعال شد: "
+    ],
+    [
+      "Disabled source: ",
+      "منبع غیرفعال شد: "
+    ],
+    [
+      "Show Advanced Settings (",
+      "نمایش تنظیمات پیشرفته ("
+    ],
+    [
+      "Select Proxy Kernel (",
+      "انتخاب هسته پروکسی ("
+    ],
+    [
+      "Select Protocol & Endpoint (",
+      "انتخاب پروتکل و نقطه پایانی ("
+    ],
+    [
+      "Proxy Full & Legacy (",
+      "نسخه کامل و قدیمی پروکسی ("
+    ],
+    [
+      "Proxy Cache ",
+      "حافظه پنهان پروکسی "
+    ],
+    [
+      "App Cache ",
+      "حافظه پنهان برنامه "
+    ],
+    [
+      "App Standard (",
+      "برنامه استاندارد ("
+    ],
+    [
+      "App Full Extensions (",
+      "افزونه‌های کامل برنامه ("
+    ],
+    [
+      "Live Config Preview: ",
+      "پیش‌نمایش زنده پیکربندی: "
+    ],
+    [
+      "Exposure risk scorer error: ",
+      "خطای امتیازدهنده ریسک افشا: "
+    ],
+    [
+      "Active Instances & Nodes (",
+      "نمونه‌ها و گره‌های فعال ("
+    ],
+    [
+      "Active Proxy Instances (",
+      "نمونه‌های فعال پروکسی ("
+    ],
+    [
+      "Kernel Manager (",
+      "مدیریت هسته‌ها ("
+    ],
+    [
+      "More & Legacy Kernels (",
+      "هسته‌های بیشتر و قدیمی ("
+    ],
+    [
+      "▸ Show More & Legacy Kernels (",
+      "▸ نمایش هسته‌های بیشتر و قدیمی ("
+    ],
+    [
+      "Active Proxy TLS & Fallback Bindings (",
+      "اتصالات فعال TLS و Fallback پروکسی ("
+    ],
+    [
+      "Proxy Kernels (",
+      "هسته‌های پروکسی ("
+    ],
+    [
+      "App & Runtime (",
+      "برنامه و محیط اجرا ("
+    ],
+    [
+      "Cached Only (",
+      "فقط در حافظه پنهان ("
+    ],
+    [
+      "Unified Docker Cache & Kernel Overview (",
+      "نمای یکپارچه حافظه پنهان Docker و هسته‌ها ("
+    ],
+    [
+      "Uninstalling module ",
+      "در حال حذف ماژول "
+    ],
+    [
+      "Removed cached image for ",
+      "تصویر ذخیره‌شده در حافظه پنهان حذف شد برای "
+    ],
+    [
+      "One-Step Proxy TLS & Fallback Bindings (",
+      "اتصالات یک‌مرحله‌ای TLS و Fallback پروکسی ("
+    ],
+    [
+      "Shared Camouflage Webroot Files (",
+      "فایل‌های مشترک وبروت استتار ("
+    ],
+    [
+      "Bind TLS & Fallback: ",
+      "اتصال TLS و Fallback: "
+    ],
+    [
+      "Users & Identities (",
+      "کاربران و شناسه‌ها ("
+    ],
+    [
+      "Edit Identity: ",
+      "ویرایش شناسه: "
+    ],
+    [
+      "ACME issuance failed: ",
+      "صدور گواهی ACME ناموفق بود: "
+    ],
+    [
+      "AI bundle export failed: ",
+      "خروجی گرفتن از بسته هوش مصنوعی ناموفق بود: "
+    ],
+    [
+      "Action failed: ",
+      "عملیات ناموفق بود: "
+    ],
+    [
+      "Adapter not found for kernel: ",
+      "آداپتور برای هسته پیدا نشد: "
+    ],
+    [
+      "Add failed: ",
+      "افزودن ناموفق بود: "
+    ],
+    [
+      "Add rule failed: ",
+      "افزودن قانون ناموفق بود: "
+    ],
+    [
+      "Applied custom language: ",
+      "زبان سفارشی اعمال شد: "
+    ],
+    [
+      "Applied static camouflage template: ",
+      "قالب استتار ایستا اعمال شد: "
+    ],
+    [
+      "Apply failed: ",
+      "اعمال ناموفق بود: "
+    ],
+    [
+      "Auto-fix failed: ",
+      "اصلاح خودکار ناموفق بود: "
+    ],
+    [
+      "Batch action failed: ",
+      "عملیات دسته‌ای ناموفق بود: "
+    ],
+    [
+      "Cannot enable identity: ",
+      "فعال‌سازی شناسه ممکن نیست: "
+    ],
+    [
+      "Cert distribution failed: ",
+      "توزیع گواهی ناموفق بود: "
+    ],
+    [
+      "Check failed: ",
+      "بررسی ناموفق بود: "
+    ],
+    [
+      "Config update failed: ",
+      "به‌روزرسانی پیکربندی ناموفق بود: "
+    ],
+    [
+      "Container action failed: ",
+      "عملیات کانتینر ناموفق بود: "
+    ],
+    [
+      "Convert failed: ",
+      "تبدیل ناموفق بود: "
+    ],
+    [
+      "Create sandbox failed: ",
+      "ایجاد محیط ایزوله ناموفق بود: "
+    ],
+    [
+      "Diff failed: ",
+      "مقایسه تغییرات ناموفق بود: "
+    ],
+    [
+      "Disable failed: ",
+      "غیرفعال‌سازی ناموفق بود: "
+    ],
+    [
+      "Download failed: ",
+      "دانلود ناموفق بود: "
+    ],
+    [
+      "Editing Managed Instance: ",
+      "در حال ویرایش نمونه تحت مدیریت: "
+    ],
+    [
+      "Enable BBR failed: ",
+      "فعال‌سازی BBR ناموفق بود: "
+    ],
+    [
+      "Execution failed: ",
+      "اجرا ناموفق بود: "
+    ],
+    [
+      "Export failed: ",
+      "خروجی گرفتن ناموفق بود: "
+    ],
+    [
+      "External probe failed: ",
+      "کاوش خارجی ناموفق بود: "
+    ],
+    [
+      "Failed to add hopping rule: ",
+      "افزودن قانون پرش ناموفق بود: "
+    ],
+    [
+      "Failed to add source: ",
+      "افزودن منبع ناموفق بود: "
+    ],
+    [
+      "Failed to apply custom language: ",
+      "اعمال زبان سفارشی ناموفق بود: "
+    ],
+    [
+      "Failed to generate QR: ",
+      "تولید کد QR ناموفق بود: "
+    ],
+    [
+      "Failed to generate share link: ",
+      "تولید لینک اشتراک‌گذاری ناموفق بود: "
+    ],
+    [
+      "Failed to load AI Guide: ",
+      "بارگذاری راهنمای هوش مصنوعی ناموفق بود: "
+    ],
+    [
+      "Failed to load custom language library: ",
+      "بارگذاری کتابخانه زبان سفارشی ناموفق بود: "
+    ],
+    [
+      "Failed to load file content: ",
+      "بارگذاری محتوای فایل ناموفق بود: "
+    ],
+    [
+      "Failed to load file: ",
+      "بارگذاری فایل ناموفق بود: "
+    ],
+    [
+      "Failed to load identities: ",
+      "بارگذاری شناسه‌ها ناموفق بود: "
+    ],
+    [
+      "Failed to load instance config: ",
+      "بارگذاری پیکربندی نمونه ناموفق بود: "
+    ],
+    [
+      "Failed to load proxy kernel catalog: ",
+      "بارگذاری فهرست هسته‌های پروکسی ناموفق بود: "
+    ],
+    [
+      "Failed to load quick templates: ",
+      "بارگذاری قالب‌های سریع ناموفق بود: "
+    ],
+    [
+      "Failed to load sandbox catalog: ",
+      "بارگذاری فهرست محیط‌های ایزوله ناموفق بود: "
+    ],
+    [
+      "Failed to load scoped tokens: ",
+      "بارگذاری توکن‌های محدوده ناموفق بود: "
+    ],
+    [
+      "Failed to load snapshots: ",
+      "بارگذاری اسنپ‌شات‌ها ناموفق بود: "
+    ],
+    [
+      "Failed to load unified cache overview: ",
+      "بارگذاری نمای یکپارچه حافظه پنهان ناموفق بود: "
+    ],
+    [
+      "Failed to open Escape Hatch: ",
+      "باز کردن دریچه اضطراری ناموفق بود: "
+    ],
+    [
+      "Failed to prepare Compose deploy wizard: ",
+      "آماده‌سازی جادوگر استقرار Compose ناموفق بود: "
+    ],
+    [
+      "Failed to remove source: ",
+      "حذف منبع ناموفق بود: "
+    ],
+    [
+      "Failed to update disclaimer state: ",
+      "به‌روزرسانی وضعیت سلب مسئولیت ناموفق بود: "
+    ],
+    [
+      "Failed to update strict scan mode: ",
+      "به‌روزرسانی حالت اسکن سخت‌گیرانه ناموفق بود: "
+    ],
+    [
+      "Fleet apply halted: ",
+      "اعمال روی ناوگان متوقف شد: "
+    ],
+    [
+      "Hardening applied: ",
+      "مقاوم‌سازی اعمال شد: "
+    ],
+    [
+      "Hardening failed: ",
+      "مقاوم‌سازی ناموفق بود: "
+    ],
+    [
+      "Import failed: ",
+      "ورود داده ناموفق بود: "
+    ],
+    [
+      "Imported Compose stack: ",
+      "پشته Compose وارد شد: "
+    ],
+    [
+      "Imported and started Compose stack: ",
+      "پشته Compose وارد و اجرا شد: "
+    ],
+    [
+      "Imported and started external app: ",
+      "برنامه خارجی وارد و اجرا شد: "
+    ],
+    [
+      "Imported external app: ",
+      "برنامه خارجی وارد شد: "
+    ],
+    [
+      "Invalid JSON payload: ",
+      "داده JSON نامعتبر: "
+    ],
+    [
+      "Invalid JSON: ",
+      "JSON نامعتبر: "
+    ],
+    [
+      "Kickoff prompt failed: ",
+      "تولید پرامپت شروع ناموفق بود: "
+    ],
+    [
+      "Mode switch failed: ",
+      "تغییر حالت ناموفق بود: "
+    ],
+    [
+      "Overview diagnostic failed: ",
+      "عیب‌یابی کلی ناموفق بود: "
+    ],
+    [
+      "Password update failed: ",
+      "به‌روزرسانی رمز عبور ناموفق بود: "
+    ],
+    [
+      "Ping failed: ",
+      "پینگ ناموفق بود: "
+    ],
+    [
+      "Policy update failed: ",
+      "به‌روزرسانی سیاست ناموفق بود: "
+    ],
+    [
+      "Poll failed: ",
+      "استعلام ناموفق بود: "
+    ],
+    [
+      "Preview failed: ",
+      "پیش‌نمایش ناموفق بود: "
+    ],
+    [
+      "Probe failed: ",
+      "کاوش ناموفق بود: "
+    ],
+    [
+      "Promote failed: ",
+      "ارتقا ناموفق بود: "
+    ],
+    [
+      "Proxy edition update failed: ",
+      "به‌روزرسانی ویرایش پروکسی ناموفق بود: "
+    ],
+    [
+      "Prune failed: ",
+      "پاک‌سازی ناموفق بود: "
+    ],
+    [
+      "Query failed: ",
+      "پرس‌وجو ناموفق بود: "
+    ],
+    [
+      "Regeneration failed: ",
+      "بازتولید ناموفق بود: "
+    ],
+    [
+      "Remove custom source failed: ",
+      "حذف منبع سفارشی ناموفق بود: "
+    ],
+    [
+      "Remove failed: ",
+      "حذف ناموفق بود: "
+    ],
+    [
+      "Removed container: ",
+      "کانتینر حذف شد: "
+    ],
+    [
+      "Renewal failed: ",
+      "تمدید ناموفق بود: "
+    ],
+    [
+      "Reorder failed: ",
+      "مرتب‌سازی مجدد ناموفق بود: "
+    ],
+    [
+      "Reset failed: ",
+      "بازنشانی ناموفق بود: "
+    ],
+    [
+      "Resolve failed: ",
+      "حل‌وفصل ناموفق بود: "
+    ],
+    [
+      "Restore failed: ",
+      "بازیابی ناموفق بود: "
+    ],
+    [
+      "Revoke failed: ",
+      "لغو ناموفق بود: "
+    ],
+    [
+      "Rollback failed: ",
+      "بازگشت به نسخه قبل ناموفق بود: "
+    ],
+    [
+      "Rotation failed: ",
+      "چرخش ناموفق بود: "
+    ],
+    [
+      "SQLite import failed: ",
+      "ورود پایگاه داده SQLite ناموفق بود: "
+    ],
+    [
+      "Save custom source failed: ",
+      "ذخیره منبع سفارشی ناموفق بود: "
+    ],
+    [
+      "Save theme failed: ",
+      "ذخیره پوسته ناموفق بود: "
+    ],
+    [
+      "Schema load failed: ",
+      "بارگذاری طرحواره ناموفق بود: "
+    ],
+    [
+      "Snapshot failed: ",
+      "ایجاد اسنپ‌شات ناموفق بود: "
+    ],
+    [
+      "Spec export failed: ",
+      "خروجی گرفتن از مشخصات ناموفق بود: "
+    ],
+    [
+      "Speedtest failed: ",
+      "تست سرعت ناموفق بود: "
+    ],
+    [
+      "Subscription aggregation failed: ",
+      "تجمیع اشتراک ناموفق بود: "
+    ],
+    [
+      "Switch failed: ",
+      "تغییر وضعیت ناموفق بود: "
+    ],
+    [
+      "TLS bind failed: ",
+      "اتصال TLS ناموفق بود: "
+    ],
+    [
+      "Template not found: ",
+      "قالب پیدا نشد: "
+    ],
+    [
+      "Template reset failed: ",
+      "بازنشانی قالب ناموفق بود: "
+    ],
+    [
+      "Token creation failed: ",
+      "ایجاد توکن ناموفق بود: "
+    ],
+    [
+      "Trace failed: ",
+      "ردیابی ناموفق بود: "
+    ],
+    [
+      "Uninstall failed: ",
+      "حذف نصب ناموفق بود: "
+    ],
+    [
+      "Unlock check failed: ",
+      "بررسی باز کردن قفل ناموفق بود: "
+    ],
+    [
+      "Unlock failed: ",
+      "باز کردن قفل ناموفق بود: "
+    ],
+    [
+      "Update failed: ",
+      "به‌روزرسانی ناموفق بود: "
+    ],
+    [
+      "Update rule failed: ",
+      "به‌روزرسانی قانون ناموفق بود: "
+    ],
+    [
+      "Upgrade failed: ",
+      "ارتقا ناموفق بود: "
+    ],
+    [
+      "Username update failed: ",
+      "به‌روزرسانی نام کاربری ناموفق بود: "
+    ],
+    [
+      "Username updated to: ",
+      "نام کاربری به‌روزرسانی شد به: "
+    ],
+    [
+      "Validation failed: ",
+      "اعتبارسنجی ناموفق بود: "
+    ],
+    [
+      "Verification failed: ",
+      "تأیید ناموفق بود: "
+    ],
+    [
+      "Wallpaper upload failed: ",
+      "آپلود تصویر پس‌زمینه ناموفق بود: "
+    ]
+  ]
+}

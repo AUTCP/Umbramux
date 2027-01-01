@@ -1,0 +1,740 @@
+{
+  "phrases": {
+    "+ 443 Site (mid-nginx)": {
+      "t": "+ เว็บไซต์ 443 (mid-nginx)",
+      "h": "7d0611fc"
+    },
+    "+ Add 443 Domain Site": {
+      "t": "+ เพิ่มเว็บไซต์โดเมน 443",
+      "h": "7deaf35b"
+    },
+    "+ Add First SNI / Domain Rule": {
+      "t": "+ เพิ่มกฎ SNI / โดเมนแรก",
+      "h": "e0feb8c0"
+    },
+    "+ Add Port": {
+      "t": "+ เพิ่มพอร์ต",
+      "h": "89cf7a60"
+    },
+    "+ Add Route Rule": {
+      "t": "+ เพิ่มกฎเส้นทาง",
+      "h": "a124ef5a"
+    },
+    "+ Blank Linux Sandbox": {
+      "t": "+ สร้าง Linux Sandbox เปล่า",
+      "h": "7b800029"
+    },
+    "+ Build Proxy": {
+      "t": "+ สร้างพร็อกซี",
+      "h": "4fda88ce"
+    },
+    "+ Build Proxy (Core Studio)": {
+      "t": "+ สร้างพร็อกซี (Core Studio)",
+      "h": "14104488"
+    },
+    "+ Build Proxy (PassWall Mode)": {
+      "t": "+ สร้างพร็อกซี (โหมด PassWall)",
+      "h": "29dee9dd"
+    },
+    "+ Create / Edit File": {
+      "t": "+ สร้าง / แก้ไขไฟล์",
+      "h": "3a542109"
+    },
+    "+ Full Custom Mode": {
+      "t": "+ โหมดกำหนดเองเต็มรูปแบบ",
+      "h": "117f60f1"
+    },
+    "+ Import Image": {
+      "t": "+ นำเข้าอิมเมจ",
+      "h": "1b59c52e"
+    },
+    "+ Issue ACME Cert": {
+      "t": "+ ออกใบรับรอง ACME",
+      "h": "9087dd45"
+    },
+    "+ Launch Core Studio": {
+      "t": "+ เปิด Core Studio",
+      "h": "48380ed6"
+    },
+    "+ Open Proxy Configurator": {
+      "t": "+ เปิดตัวกำหนดค่าพร็อกซี",
+      "h": "8159e3e3"
+    },
+    "+ Paste docker-compose.yml": {
+      "t": "+ วาง docker-compose.yml",
+      "h": "84a95dbe"
+    },
+    "+ Upload Custom / IP Cert": {
+      "t": "+ อัปโหลดใบรับรองกำหนดเอง / IP",
+      "h": "6689772a"
+    },
+    "/ 100 probe score": {
+      "t": "/ 100 คะแนนการตรวจสอบ",
+      "h": "f46490dd"
+    },
+    "0 (use 443 reverse proxy)": {
+      "t": "0 (ใช้รีเวิร์สพร็อกซี 443)",
+      "h": "73cf7ccc"
+    },
+    "0. No External TLS (localhost / CLI only)": {
+      "t": "0. ไม่มี TLS ภายนอก (localhost / CLI เท่านั้น)",
+      "h": "0f2b081b"
+    },
+    "02 Proxy Manager (Core Studio & Dedicated Proxy Kernels)": {
+      "t": "02 ตัวจัดการพร็อกซี (Core Studio และเคอร์เนลพร็อกซีเฉพาะทาง)",
+      "h": "0e226215"
+    },
+    "02 Proxy Manager (Dedicated Proxy Kernels & Full Config Generation)": {
+      "t": "02 ตัวจัดการพร็อกซี (เคอร์เนลพร็อกซีเฉพาะทางและสร้างคอนฟิกเต็มรูปแบบ)",
+      "h": "3a7891d9"
+    },
+    "03 App & Runtime Center": {
+      "t": "03 ศูนย์แอปและรันไทม์",
+      "h": "9b259dd2"
+    },
+    "04 Mid-Nginx L7 Routes →": {
+      "t": "04 เส้นทาง Mid-Nginx L7 →",
+      "h": "3e790da5"
+    },
+    "05 Docker & Sandbox": {
+      "t": "05 Docker และแซนด์บ็อกซ์",
+      "h": "1f2a237b"
+    },
+    "1. Choose Base Linux Distribution (OS & Package Manager)": {
+      "t": "1. เลือกระบบ Linux พื้นฐาน (ระบบปฏิบัติการและตัวจัดการแพ็กเกจ)",
+      "h": "33637476"
+    },
+    "1. Domain ACME Certificate": {
+      "t": "1. ใบรับรอง ACME สำหรับโดเมน",
+      "h": "44f26473"
+    },
+    "1. IP Quality & Risk": {
+      "t": "1. คุณภาพและความเสี่ยง IP",
+      "h": "6799092b"
+    },
+    "1. IP Quality (Native/Broadcast + BGP + Risk)": {
+      "t": "1. คุณภาพ IP (Native/Broadcast + BGP + ความเสี่ยง)",
+      "h": "9cce2ece"
+    },
+    "1. Import 3x-ui / x-ui SQLite Database": {
+      "t": "1. นำเข้าฐานข้อมูล SQLite ของ 3x-ui / x-ui",
+      "h": "3dff18ea"
+    },
+    "1. Missing-Pack Fallback: If an external pack is missing or corrupted, Umbramux falls back automatically without blank screens or crashes.": {
+      "t": "1. การสำรองเมื่อแพ็กเกจหายไป: หากแพ็กเกจภายนอกหายไปหรือเสียหาย Umbramux จะสลับกลับโดยอัตโนมัติโดยไม่เกิดหน้าจอว่างหรือล่ม",
+      "h": "bb3dc569"
+    },
+    "1. Template Apps": {
+      "t": "1. แอปเทมเพลต",
+      "h": "a03d7414"
+    },
+    "2. 5-Level Guard: Isolated across File -> Surface (CLI/UI) -> 18 Module Scopes -> Per-Key/Regex -> FNV-1a src_hash Drift Check; an updated module falls back only within itself.": {
+      "t": "2. การป้องกัน 5 ระดับ: แยกส่วนตั้งแต่ ไฟล์ -\u003e พื้นผิว (CLI/UI) -\u003e ขอบเขตโมดูล 18 ส่วน -\u003e ต่อคีย์/Regex -\u003e ตรวจสอบความคลาดเคลื่อน FNV-1a src_hash โดยโมดูลที่อัปเดตจะสลับกลับเฉพาะภายในตัวเองเท่านั้น",
+      "h": "605d72e9"
+    },
+    "2. Cross-Kernel JSON Converter": {
+      "t": "2. ตัวแปลง JSON ข้ามเคอร์เนล",
+      "h": "146fca81"
+    },
+    "2. Global 8-Region External Probe (APAC + US/EU)": {
+      "t": "2. ทดสอบภายนอก 8 ภูมิภาคทั่วโลก (เอเชียแปซิฟิก + สหรัฐฯ/ยุโรป)",
+      "h": "130a558e"
+    },
+    "2. Global 8-Region Probe (TW/HK/JP/SG/KR/US/DE/GB)": {
+      "t": "2. การทดสอบทั่วโลก 8 ภูมิภาค (TW/HK/JP/SG/KR/US/DE/GB)",
+      "h": "c7f94394"
+    },
+    "2. Select Pre-Installed Components (auto-filled below; freely editable)": {
+      "t": "2. เลือกองค์ประกอบที่ติดตั้งล่วงหน้า (กรอกอัตโนมัติด้านล่าง แก้ไขได้อิสระ)",
+      "h": "c1fc3ecb"
+    },
+    "2. Self-Signed ECDSA (not for VVT)": {
+      "t": "2. ECDSA แบบเซ็นชื่อเอง (ไม่รองรับ VVT)",
+      "h": "bf28efdd"
+    },
+    "2. Third-Party Apps": {
+      "t": "2. แอปจากบุคคลที่สาม",
+      "h": "50ca7963"
+    },
+    "24h Connections": {
+      "t": "การเชื่อมต่อใน 24 ชม.",
+      "h": "6f027750"
+    },
+    "2FA disabled": {
+      "t": "ปิดใช้งาน 2FA แล้ว",
+      "h": "f5caf430"
+    },
+    "2FA enabled successfully": {
+      "t": "เปิดใช้งาน 2FA สำเร็จแล้ว",
+      "h": "d75d52c2"
+    },
+    "3-Carrier Active Ping (Risky)": {
+      "t": "ทดสอบ Ping เชิงรุก 3 ผู้ให้บริการ (มีความเสี่ยง)",
+      "h": "ca731fb4"
+    },
+    "3-Carrier Return Trace (Traceroute/ASN)": {
+      "t": "ติดตามเส้นทางขากลับ 3 ผู้ให้บริการ (Traceroute/ASN)",
+      "h": "29e82af0"
+    },
+    "3. 10-Service Streaming & AI Unlocks": {
+      "t": "3. ตรวจสอบการปลดล็อก 10 บริการสตรีมมิงและ AI",
+      "h": "8d0b9b8c"
+    },
+    "3. CA-Issued IP Certificate": {
+      "t": "3. ใบรับรอง IP ที่ออกโดย CA",
+      "h": "421eb440"
+    },
+    "3. Chinese Fallback Chain: zh-TW falls back to built-in latest zh-CN first before en-US (and ms-MY -> id-ID -> en-US).": {
+      "t": "3. ลำดับการสำรองภาษาจีน: zh-TW จะสลับกลับไปที่ zh-CN เวอร์ชันล่าสุดในตัวก่อน en-US (และ ms-MY -\u003e id-ID -\u003e en-US)",
+      "h": "ac20aa98"
+    },
+    "3. Custom Composer & Supplement": {
+      "t": "3. ตัวจัดชุดกำหนดเองและส่วนเสริม",
+      "h": "fd4301dc"
+    },
+    "3. Streaming & AI Service Unlock Check (Local Direct)": {
+      "t": "3. ตรวจสอบการปลดล็อกบริการสตรีมมิ่งและ AI (เชื่อมต่อตรงจากเครื่อง)",
+      "h": "dbfd77e0"
+    },
+    "3x-ui / v2 Migration": {
+      "t": "ย้ายข้อมูล 3x-ui / v2",
+      "h": "58f50556"
+    },
+    "3x-ui / v2ray Legacy Migration": {
+      "t": "การย้ายข้อมูลรุ่นเก่า 3x-ui / v2ray",
+      "h": "d5f6da65"
+    },
+    "4. Dual-Track System: Track 1 (Built-in · Latest) embeds en-US, zh-CN & zh-TW synced every release; Track 2 (Plugin · compatible) bundles external plugins frozen between major syncs and guarded automatically.": {
+      "t": "4. ระบบสองแทร็ก: แทร็ก 1 (ในตัว · ล่าสุด) ฝัง en-US, zh-CN และ zh-TW ที่ซิงก์ทุกรุ่น; แทร็ก 2 (ปลั๊กอิน · เข้ากันได้) รวมปลั๊กอินภายนอกที่ตรึงไว้ระหว่างการซิงก์ใหญ่และป้องกันโดยอัตโนมัติ",
+      "h": "869c7731"
+    },
+    "4. International Speedtest (High Traffic Usage)": {
+      "t": "4. ทดสอบความเร็วระหว่างประเทศ (ใช้ทราฟฟิกสูง)",
+      "h": "6e61f085"
+    },
+    "4. Runtime & Sources": {
+      "t": "4. รันไทม์และแหล่งดาวน์โหลด",
+      "h": "a5ecb74b"
+    },
+    "443 HTTPS Subdomain": {
+      "t": "ซับโดเมน HTTPS 443",
+      "h": "be0fa411"
+    },
+    "443 Ready": {
+      "t": "พร้อมใช้งาน 443",
+      "h": "4b0cb715"
+    },
+    "5 Minimal Single-Protocol Templates": {
+      "t": "5 เทมเพลตโปรโตคอลเดี่ยวแบบกระชับ",
+      "h": "2e26a2c7"
+    },
+    "5-Level Locale Guard": {
+      "t": "ระบบป้องกันภาษา 5 ระดับ",
+      "h": "cd5a91ce"
+    },
+    "5. High-Risk: China 3-Carrier Unicast Probes": {
+      "t": "5. ความเสี่ยงสูง: ทดสอบ Unicast 3 ผู้ให้บริการจีน",
+      "h": "4a2f8b11"
+    },
+    "6 Probe Signature Counters": {
+      "t": "6 ตัวนับลายเซ็นการโพรบ",
+      "h": "da4433d6"
+    },
+    "6-Digit Code or Recovery Code": {
+      "t": "รหัส 6 หลัก หรือรหัสกู้คืน",
+      "h": "d2662743"
+    },
+    "6-Digit TOTP Code": {
+      "t": "รหัส TOTP 6 หลัก",
+      "h": "90916733"
+    },
+    "6-Dimension Exposure Risk Breakdown (Lower Is Safer)": {
+      "t": "รายละเอียดความเสี่ยงการเปิดเผย 6 มิติ (ยิ่งต่ำยิ่งปลอดภัย)",
+      "h": "2c42866c"
+    },
+    "A diagnostic test is already running": {
+      "t": "กำลังรันการวินิจฉัยอื่นอยู่แล้ว",
+      "h": "e59482e4"
+    },
+    "A diagnostic test is currently running; please wait": {
+      "t": "กำลังทำการทดสอบวินิจฉัยอยู่ โปรดรอสักครู่",
+      "h": "3126d6c8"
+    },
+    "ACME certificate issued": {
+      "t": "ออกใบรับรอง ACME เรียบร้อยแล้ว",
+      "h": "4c135c45"
+    },
+    "AI Control Manual (AI_GUIDE.md)": {
+      "t": "คู่มือควบคุม AI (AI_GUIDE.md)",
+      "h": "0fcfe4c3"
+    },
+    "AI Copy-Paste Relay Loop (Works with Any Web AI)": {
+      "t": "ลูปส่งต่อคัดลอก-วางสำหรับ AI (ใช้ได้กับเว็บ AI ทุกตัว)",
+      "h": "0c7e35c4"
+    },
+    "AI Guide": {
+      "t": "คู่มือ AI",
+      "h": "6347bff3"
+    },
+    "ALPN Hint (optional, e.g. h2,http/1.1)": {
+      "t": "คำแนะนำ ALPN (ไม่บังคับ เช่น h2,http/1.1)",
+      "h": "c202e3e1"
+    },
+    "Accept Disclaimer & Unlock Store Sources": {
+      "t": "ยอมรับข้อจำกัดความรับผิดชอบและปลดล็อกแหล่งคลัง",
+      "h": "7541cd2d"
+    },
+    "Action": {
+      "t": "การดำเนินการ",
+      "h": "0a77a91f"
+    },
+    "Action Needed": {
+      "t": "ต้องดำเนินการ",
+      "h": "fdee146c"
+    },
+    "Actions": {
+      "t": "การดำเนินการ",
+      "h": "e65fb504"
+    },
+    "Active": {
+      "t": "ทำงานอยู่",
+      "h": "1f89134f"
+    },
+    "Active Probe Intensity": {
+      "t": "ความเข้มข้นของการโพรบเชิงรุก",
+      "h": "9725e388"
+    },
+    "Active VPS": {
+      "t": "VPS ที่ใช้งานอยู่",
+      "h": "f4a40f60"
+    },
+    "Add & Apply": {
+      "t": "เพิ่มและปรับใช้",
+      "h": "a5120662"
+    },
+    "Add / Update": {
+      "t": "เพิ่ม / อัปเดต",
+      "h": "73307c2a"
+    },
+    "Add Custom Store Source": {
+      "t": "เพิ่มแหล่งคลังแบบกำหนดเอง",
+      "h": "ed9e9c87"
+    },
+    "Add Custom Store URL (Sub-tab 4)": {
+      "t": "เพิ่ม URL คลังกำหนดเอง (แท็บย่อย 4)",
+      "h": "bdd52300"
+    },
+    "Add Custom Third-Party Store Source (HTTPS Only)": {
+      "t": "เพิ่มแหล่งคลังบุคคลที่สามแบบกำหนดเอง (HTTPS เท่านั้น)",
+      "h": "0687b951"
+    },
+    "Add Hopping Rule": {
+      "t": "เพิ่มกฎกระโดดพอร์ต",
+      "h": "9b7c18db"
+    },
+    "Add Kernel NAT Port-Hopping Rule": {
+      "t": "เพิ่มกฎกระโดดพอร์ต NAT ของเคอร์เนล",
+      "h": "6a037d63"
+    },
+    "Add Mid-Nginx Multi-Domain HTTPS Site": {
+      "t": "เพิ่มเว็บไซต์ HTTPS หลายโดเมนบน Mid-Nginx",
+      "h": "9e42d497"
+    },
+    "Add Remote Umbramux Server": {
+      "t": "เพิ่มเซิร์ฟเวอร์ Umbramux ระยะไกล",
+      "h": "d9a509ba"
+    },
+    "Add Rule": {
+      "t": "เพิ่มกฎ",
+      "h": "5c14c342"
+    },
+    "Additional Domains / Wildcard SANs (comma-separated, optional)": {
+      "t": "โดเมนเพิ่มเติม / Wildcard SAN (คั่นด้วยจุลภาค, ไม่บังคับ)",
+      "h": "43fa4da1"
+    },
+    "Additional Domains / Wildcard or IP SANs (comma-separated, optional)": {
+      "t": "โดเมนเพิ่มเติม / Wildcard หรือ IP SAN (คั่นด้วยเครื่องหมายจุลภาค ไม่บังคับ)",
+      "h": "4a3adefb"
+    },
+    "Address & Port": {
+      "t": "ที่อยู่และพอร์ต",
+      "h": "cb55c7a0"
+    },
+    "Admin & Network Utils": {
+      "t": "เครื่องมือผู้ดูแลและเครือข่าย",
+      "h": "4b335445"
+    },
+    "Administrator Credentials": {
+      "t": "ข้อมูลรับรองผู้ดูแลระบบ",
+      "h": "ae1eb578"
+    },
+    "Administrator Password": {
+      "t": "รหัสผ่านผู้ดูแลระบบ",
+      "h": "b81a5083"
+    },
+    "Administrator Username": {
+      "t": "ชื่อผู้ใช้ผู้ดูแลระบบ",
+      "h": "336c868a"
+    },
+    "Aether — Essay No. 1887": {
+      "t": "Aether — Essay No. 1887",
+      "h": "ad280e4a"
+    },
+    "Aggregate nodes from local + remote VPS hosts into one unified client subscription file.": {
+      "t": "รวมโหนดจาก VPS ในเครื่องและระยะไกลเข้าเป็นไฟล์การสมัครรับข้อมูลไคลเอนต์เดียว",
+      "h": "a78d7deb"
+    },
+    "All Pieces": {
+      "t": "ชิ้นส่วนทั้งหมด",
+      "h": "f5cad067"
+    },
+    "All TLS/REALITY nodes run on port 443 with valid SNI configuration": {
+      "t": "โหนด TLS/REALITY ทั้งหมดทำงานบนพอร์ต 443 พร้อมการกำหนดค่า SNI ที่ถูกต้อง",
+      "h": "1b6f28fd"
+    },
+    "All configs, certificates, and container links are healthy.": {
+      "t": "การตั้งค่า ใบรับรอง และการเชื่อมโยงคอนเทนเนอร์ทั้งหมดอยู่ในสถานะปกติ",
+      "h": "e6c8bf71"
+    },
+    "All scopes healthy": {
+      "t": "ทุกขอบเขตทำงานปกติ",
+      "h": "84708bf4"
+    },
+    "Allow Source CIDRs (comma-separated)": {
+      "t": "อนุญาต CIDR ต้นทาง (คั่นด้วยจุลภาค)",
+      "h": "9ec3b878"
+    },
+    "Allow self-signed certificate for lab testing (not recommended for public 443)": {
+      "t": "อนุญาตใบรับรองที่ลงนามด้วยตนเองสำหรับการทดสอบในห้องแล็บ (ไม่แนะนำสำหรับพอร์ต 443 สาธารณะ)",
+      "h": "345f9b1a"
+    },
+    "Allowed Host Whitelist (comma-separated, blank = any)": {
+      "t": "รายการโฮสต์ที่อนุญาต (คั่นด้วยจุลภาค, เว้นว่าง = ทั้งหมด)",
+      "h": "8ab2968d"
+    },
+    "Also switch edition to Full": {
+      "t": "เปลี่ยนเอดิชันเป็น Full ด้วย",
+      "h": "8df537fe"
+    },
+    "Also unlock App & Runtime Full": {
+      "t": "ปลดล็อกแอปและรันไทม์ฉบับเต็มด้วย",
+      "h": "f7e50a94"
+    },
+    "Announcements": {
+      "t": "ประกาศ",
+      "h": "3f2266eb"
+    },
+    "Any": {
+      "t": "ทั้งหมด",
+      "h": "8eb61aed"
+    },
+    "AnyTLS Password (blank = auto)": {
+      "t": "รหัสผ่าน AnyTLS (เว้นว่าง = อัตโนมัติ)",
+      "h": "32204032"
+    },
+    "App & Runtime": {
+      "t": "แอปและรันไทม์",
+      "h": "dd5230ca"
+    },
+    "App & Runtime Edition & Cache": {
+      "t": "รุ่นและแคชของแอปและรันไทม์",
+      "h": "f1dc3580"
+    },
+    "App & Runtime Edition (Tab 03)": {
+      "t": "รุ่นของแอปและรันไทม์ (แท็บ 03)",
+      "h": "ac6a7013"
+    },
+    "App & Runtime Full": {
+      "t": "แอปและรันไทม์ฉบับเต็ม",
+      "h": "2ac68227"
+    },
+    "App & Runtime Full (C++/Rust/PHP, MariaDB/Postgres/MySQL, HAProxy/Apache)": {
+      "t": "แอปและรันไทม์ฉบับเต็ม (C++/Rust/PHP, MariaDB/Postgres/MySQL, HAProxy/Apache)",
+      "h": "73c0e5dc"
+    },
+    "App & Runtime Full (Compilers & Full DBs)": {
+      "t": "แอปและรันไทม์ฉบับเต็ม (คอมไพเลอร์และฐานข้อมูลเต็มรูปแบบ)",
+      "h": "cb1ab784"
+    },
+    "App & Runtime Standard": {
+      "t": "แอปและรันไทม์รุ่นมาตรฐาน",
+      "h": "66ffa50f"
+    },
+    "App Full Active (Switch to Std)": {
+      "t": "แอปฉบับเต็มเปิดใช้งานอยู่ (สลับเป็นมาตรฐาน)",
+      "h": "d6447f86"
+    },
+    "App Standard (Nginx/Caddy, Python/Node/Go/Bash, Redis)": {
+      "t": "แอปมาตรฐาน (Nginx/Caddy, Python/Node/Go/Bash, Redis)",
+      "h": "266bc84e"
+    },
+    "App Store · 3rd-Party": {
+      "t": "คลังแอป · บุคคลที่สาม",
+      "h": "c6095fa2"
+    },
+    "App Store · Built-in": {
+      "t": "คลังแอป · ในตัว",
+      "h": "7de6da2c"
+    },
+    "Appearance Studio": {
+      "t": "สตูดิโอรูปลักษณ์",
+      "h": "f80a840b"
+    },
+    "Appearance reset to System Default": {
+      "t": "รีเซ็ตรูปลักษณ์เป็นค่าเริ่มต้นของระบบแล้ว",
+      "h": "32ffdb53"
+    },
+    "Appearance settings saved": {
+      "t": "บันทึกการตั้งค่ารูปลักษณ์แล้ว",
+      "h": "5eae3bcb"
+    },
+    "Apply": {
+      "t": "ปรับใช้",
+      "h": "ca77bbdb"
+    },
+    "Apply & Hot Reload": {
+      "t": "ปรับใช้และโหลดซ้ำทันที",
+      "h": "3495152f"
+    },
+    "Apply Across Fleet": {
+      "t": "นำไปใช้ทั้งฟลีต",
+      "h": "81b24afc"
+    },
+    "Apply Kernel NAT": {
+      "t": "ปรับใช้ NAT เคอร์เนล",
+      "h": "7fa58ce3"
+    },
+    "Apply Languages": {
+      "t": "นำภาษาไปใช้",
+      "h": "e830512c"
+    },
+    "Apply as Camouflage Index": {
+      "t": "ใช้เป็นหน้าแรกสำหรับพรางตัว",
+      "h": "6403a3db"
+    },
+    "Apply this core/v1 spec? (An automatic rollback snapshot is created first.)": {
+      "t": "ต้องการนำสเปก core/v1 นี้ไปใช้หรือไม่? (ระบบจะสร้างสแนปช็อตย้อนกลับอัตโนมัติก่อน)",
+      "h": "950b46ef"
+    },
+    "Apply to Linux Kernel": {
+      "t": "ปรับใช้กับเคอร์เนล Linux",
+      "h": "0b28795b"
+    },
+    "Architecture": {
+      "t": "สถาปัตยกรรม",
+      "h": "590c76e2"
+    },
+    "Authentication & Identity": {
+      "t": "การยืนยันตัวตนและข้อมูลประจำตัว",
+      "h": "660f89b3"
+    },
+    "Auto Contrast": {
+      "t": "คอนทราสต์อัตโนมัติ",
+      "h": "9f7fa7c0"
+    },
+    "Auto-Generated WireGuard Peers": {
+      "t": "จำนวนไคลเอนต์ WireGuard ที่สร้างอัตโนมัติ",
+      "h": "20c08779"
+    },
+    "Auto-bind HTTPS subdomain via Tab 04 Port 443 (mid-nginx)": {
+      "t": "ผูกซับโดเมน HTTPS อัตโนมัติผ่านแท็บ 04 พอร์ต 443 (mid-nginx)",
+      "h": "4bfe2b92"
+    },
+    "Auto-detect host IP": {
+      "t": "ตรวจจับ IP โฮสต์อัตโนมัติ",
+      "h": "a66d6b55"
+    },
+    "Auto-detect host IP if blank": {
+      "t": "ตรวจจับ IP โฮสต์อัตโนมัติหากเว้นว่าง",
+      "h": "027f34b2"
+    },
+    "Auto-filled if blank": {
+      "t": "กรอกอัตโนมัติหากเว้นว่าง",
+      "h": "ab047f3a"
+    },
+    "Auto-generated if blank": {
+      "t": "สร้างอัตโนมัติหากเว้นว่าง",
+      "h": "d08b4afb"
+    },
+    "Auto-match SNI certificate if blank": {
+      "t": "จับคู่ใบรับรอง SNI อัตโนมัติหากเว้นว่าง",
+      "h": "67870caa"
+    },
+    "Auto-match TLS Cert Manager": {
+      "t": "จับคู่ตัวจัดการใบรับรอง TLS อัตโนมัติ",
+      "h": "1653ff30"
+    },
+    "Average Loss": {
+      "t": "อัตราแพ็กเก็ตสูญหายเฉลี่ย",
+      "h": "5952dd47"
+    },
+    "Average RTT": {
+      "t": "ค่าความหน่วงเฉลี่ย (RTT)",
+      "h": "848ba3de"
+    },
+    "BGP Route & ASN": {
+      "t": "เส้นทาง BGP และ ASN",
+      "h": "9e4a8bd3"
+    },
+    "Back": {
+      "t": "กลับ",
+      "h": "c2954bc2"
+    },
+    "Back to Language Settings": {
+      "t": "กลับไปยังการตั้งค่าภาษา",
+      "h": "9bd66178"
+    },
+    "Back to Parameters": {
+      "t": "กลับไปยังพารามิเตอร์",
+      "h": "1080fbb5"
+    },
+    "Back to Workshop": {
+      "t": "กลับไปยังเวิร์กช็อป",
+      "h": "106cf110"
+    },
+    "Backbone Classification": {
+      "t": "การจำแนกเครือข่ายหลัก",
+      "h": "7e428d9c"
+    },
+    "Backend Target": {
+      "t": "ปลายทางแบ็กเอนด์",
+      "h": "ff7b4a60"
+    },
+    "Base OS / Image": {
+      "t": "ระบบปฏิบัติการ / อิมเมจพื้นฐาน",
+      "h": "24ab7b66"
+    },
+    "Bind 443 Domain": {
+      "t": "ผูกโดเมน 443",
+      "h": "70b7f6dd"
+    },
+    "Bind 443 HTTPS": {
+      "t": "ผูก 443 HTTPS",
+      "h": "658e0246"
+    },
+    "Bind 443 HTTPS Domain (optional)": {
+      "t": "ผูกโดเมน 443 HTTPS (ไม่บังคับ)",
+      "h": "e5535a75"
+    },
+    "Bind TLS & Fallback": {
+      "t": "ผูก TLS และ Fallback",
+      "h": "f176e365"
+    },
+    "Bind to 443": {
+      "t": "ผูกกับ 443",
+      "h": "18d32e9a"
+    },
+    "Blank = local VPS public IP": {
+      "t": "เว้นว่าง = IP สาธารณะของ VPS ในเครื่อง",
+      "h": "d3358d38"
+    },
+    "Blank = local host IP": {
+      "t": "เว้นว่าง = IP โฮสต์ในเครื่อง",
+      "h": "68ac2fc2"
+    },
+    "Blank uses image default ENTRYPOINT/CMD": {
+      "t": "เว้นว่างเพื่อใช้ค่าเริ่มต้น ENTRYPOINT/CMD ของอิมเมจ",
+      "h": "eef3694c"
+    },
+    "Block CN & private egress (anti-return ACL)": {
+      "t": "บล็อก CN และทราฟฟิกขาออกส่วนตัว (ACL ป้องกันการย้อนกลับ)",
+      "h": "e4f68b55"
+    },
+    "Blocked (In Use)": {
+      "t": "ถูกบล็อก (กำลังใช้งาน)",
+      "h": "74117b9e"
+    },
+    "Blocked by Strict Scan Mode": {
+      "t": "ถูกบล็อกโดยโหมดสแกนเข้มงวด",
+      "h": "808063d1"
+    },
+    "Both": {
+      "t": "ทั้งคู่",
+      "h": "516318c2"
+    },
+    "Bound Targets": {
+      "t": "ปลายทางที่ผูกไว้",
+      "h": "7a1be555"
+    },
+    "Browser Language Detected": {
+      "t": "ตรวจพบภาษาของเบราว์เซอร์",
+      "h": "4f85ebcf"
+    },
+    "Build": {
+      "t": "สร้าง",
+      "h": "95967543"
+    },
+    "Build Docker Stack": {
+      "t": "สร้าง Docker Stack",
+      "h": "4a167e3d"
+    },
+    "Build in Core Studio": {
+      "t": "สร้างใน Core Studio",
+      "h": "a4b1a739"
+    },
+    "Build via PassWall": {
+      "t": "สร้างผ่าน PassWall",
+      "h": "1b0badcc"
+    },
+    "Building full AI Kickoff Prompt...": {
+      "t": "กำลังสร้างพรอมต์เริ่มต้นสำหรับ AI...",
+      "h": "8124639f"
+    },
+    "Built-in Static Camouflage Site Templates (/srv/webroot)": {
+      "t": "เทมเพลตเว็บไซต์พรางตัวแบบสแตติกในตัว (/srv/webroot)",
+      "h": "471d3fc9"
+    },
+    "Built-in artistic demo page. For high-stealth deployments, use a custom static site instead.": {
+      "t": "หน้าสาธิตเชิงศิลปะในตัว สำหรับการติดตั้งที่ต้องการความพรางตัวสูง โปรดใช้เว็บไซต์สแตติกแบบกำหนดเองแทน",
+      "h": "68ebbccb"
+    },
+    "C/C++ Build Toolchain": {
+      "t": "ชุดเครื่องมือคอมไพล์ C/C++",
+      "h": "74683865"
+    },
+    "CPU / Mem / NetIO": {
+      "t": "CPU / หน่วยความจำ / เครือข่าย",
+      "h": "c20b8afb"
+    },
+    "Cached": {
+      "t": "แคชไว้แล้ว",
+      "h": "2c905533"
+    },
+    "Cached Only": {
+      "t": "เฉพาะที่แคชไว้",
+      "h": "87a206a3"
+    },
+    "Camouflage / TLS SNI Domain": {
+      "t": "โดเมนพรางตัว / TLS SNI",
+      "h": "8605cf3b"
+    },
+    "Camouflage Site Mode": {
+      "t": "โหมดเว็บไซต์พรางตัว",
+      "h": "bd53403b"
+    },
+    "Camouflage Upstream URL": {
+      "t": "URL อัปสตรีมสำหรับพรางตัว",
+      "h": "9d7291cb"
+    },
+    "Cancel": {
+      "t": "ยกเลิก",
+      "h": "35afca3b"
+    },
+    "Cancel Edit": {
+      "t": "ยกเลิกการแก้ไข",
+      "h": "a04d0ad5"
+    },
+    "Carrier (Unicast Target)": {
+      "t": "ผู้ให้บริการ (เป้าหมาย Unicast)",
+      "h": "179ee9cc"
+    },
+    "CasaOS Compatible (casaos-v1)": {
+      "t": "รองรับ CasaOS (casaos-v1)",
+      "h": "c5d0f1d0"
+    },
+    "CasaOS x-casaos": {
+      "t": "CasaOS x-casaos",
+      "h": "07177b90"
+    }
+  }
+}

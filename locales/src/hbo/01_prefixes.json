@@ -1,0 +1,848 @@
+{
+  "prefixes": [
+    [
+      "Port Topology (",
+      "מפת שערים ("
+    ],
+    [
+      "TLS Cert Manager (",
+      "מנהל תעודות TLS ("
+    ],
+    [
+      "Mid-Nginx Sites (",
+      "אתרי mid-nginx ("
+    ],
+    [
+      "NAT Hopping (",
+      "דילוג NAT ("
+    ],
+    [
+      "Active Probes (",
+      "גישושים פעילים ("
+    ],
+    [
+      "Expert (",
+      "מומחה ("
+    ],
+    [
+      "Identities & Quota (",
+      "זהויות וקצבה ("
+    ],
+    [
+      "03 Web & Runtime (",
+      "03 רשת וריצה ("
+    ],
+    [
+      "03 App & Runtime (",
+      "03 יישום וריצה ("
+    ],
+    [
+      "05 Docker & Sandbox (",
+      "05 Docker ועיר מקלט ("
+    ],
+    [
+      "Deployed Proxy Kernels (",
+      "גרעיני שליח מופקדים ("
+    ],
+    [
+      "Exported Nodes & Multi-Client Subscriptions (",
+      "צמתים מוצאים ומנויים מרובי-לקוחות ("
+    ],
+    [
+      "Deployed App & Web Stacks (",
+      "מערכות יישום ורשת מופקדות ("
+    ],
+    [
+      "Standalone Web & Runtime Containers (",
+      "כלי רשת וריצה עצמאיים ("
+    ],
+    [
+      "Built-In Minimal Official Templates (",
+      "תבניות רשמיות קצרות מובנות ("
+    ],
+    [
+      "Deployed Template Apps (",
+      "יישומי תבנית מופקדים ("
+    ],
+    [
+      "Deployed Third-Party Apps (",
+      "יישומי צד שלישי מופקדים ("
+    ],
+    [
+      "External Community Store Catalog (",
+      "רשומת אוצר הקהילה החיצוני ("
+    ],
+    [
+      "Auto-Detected Environment Variables (",
+      "משתני סביבה שנמצאו מאליהם ("
+    ],
+    [
+      "Active Third-Party Download Sources (",
+      "מקורות הורדה פעילים של צד שלישי ("
+    ],
+    [
+      "Single-Module Standalone Catalog (",
+      "רשומה עצמאית חד-יחידתית ("
+    ],
+    [
+      "Standard Baseline (",
+      "יסוד תקני ("
+    ],
+    [
+      "Full Extensions (",
+      "הרחבות המהדורה המלאה ("
+    ],
+    [
+      "Pull Selected (",
+      "משוך נבחרים ("
+    ],
+    [
+      "All Host Docker Containers (",
+      "כל כלי Docker במארח ("
+    ],
+    [
+      "Local Docker Images (",
+      "צלמי Docker מקומיים ("
+    ],
+    [
+      "External Imports, App Store & Blank Linux Sandboxes (",
+      "ייבוא חיצוני, אוצר יישומים וערי מקלט Linux ריקות ("
+    ],
+    [
+      "External Imports & Blank Linux Sandboxes (",
+      "ייבוא חיצוני וערי מקלט Linux ריקות ("
+    ],
+    [
+      "All (",
+      "הכול ("
+    ],
+    [
+      "Clear (",
+      "נקה ("
+    ],
+    [
+      "Loading (",
+      "טוען ("
+    ],
+    [
+      "Syntax Check: ",
+      "בחינת תחביר: "
+    ],
+    [
+      "Deploy Template: ",
+      "הפקדת תבנית: "
+    ],
+    [
+      "Template Deployed: ",
+      "תבנית הופקדה: "
+    ],
+    [
+      "Deploy Third-Party App: ",
+      "הפקדת יישום צד שלישי: "
+    ],
+    [
+      "Third-Party App Deployed: ",
+      "יישום צד שלישי הופקד: "
+    ],
+    [
+      "Stack Preview: ",
+      "תצוגת מערכה: "
+    ],
+    [
+      "Stack Built: ",
+      "מערכה נבנתה: "
+    ],
+    [
+      "Build Complete: ",
+      "הבנייה נשלמה: "
+    ],
+    [
+      "Create Instance: ",
+      "יצירת מופע: "
+    ],
+    [
+      "Runtime Build Result: ",
+      "תוצאת בניית ריצה: "
+    ],
+    [
+      "Node Export: ",
+      "הוצאת צומת: "
+    ],
+    [
+      "Unable to reach target server (",
+      "אין גישה אל שרת היעד ("
+    ],
+    [
+      "Quick Add Hop Range to ",
+      "הוספה מהירה של תחום דילוג אל "
+    ],
+    [
+      "Deployed template: ",
+      "תבנית הופקדה: "
+    ],
+    [
+      "Deployed third-party app: ",
+      "יישום צד שלישי הופקד: "
+    ],
+    [
+      "Template deploy failed: ",
+      "הפקדת התבנית נכשלה: "
+    ],
+    [
+      "Third-party deploy failed: ",
+      "הפקדת יישום צד שלישי נכשלה: "
+    ],
+    [
+      "Scan failed: ",
+      "הסריקה נכשלה: "
+    ],
+    [
+      "Build failed: ",
+      "הבנייה נכשלה: "
+    ],
+    [
+      "Deploy failed: ",
+      "ההפקדה נכשלה: "
+    ],
+    [
+      "Delete failed: ",
+      "המחייה נכשלה: "
+    ],
+    [
+      "Save failed: ",
+      "השמירה נכשלה: "
+    ],
+    [
+      "Create failed: ",
+      "היצירה נכשלה: "
+    ],
+    [
+      "Restart failed: ",
+      "ההפעלה מחדש נכשלה: "
+    ],
+    [
+      "Pull failed: ",
+      "המשיכה נכשלה: "
+    ],
+    [
+      "Supplement pull failed: ",
+      "משיכת ההשלמה נכשלה: "
+    ],
+    [
+      "Remote fetch failed: ",
+      "ההבאה המרוחקת נכשלה: "
+    ],
+    [
+      "Fetch & scan failed: ",
+      "ההבאה והסריקה נכשלו: "
+    ],
+    [
+      "Catalog sync failed: ",
+      "סנכרון הרשומה נכשל: "
+    ],
+    [
+      "Update source failed: ",
+      "חידוש המקור נכשל: "
+    ],
+    [
+      "Removed instance: ",
+      "מופע הוסר: "
+    ],
+    [
+      "Removed web stack: ",
+      "מערכת רשת הוסרה: "
+    ],
+    [
+      "Removed store source: ",
+      "מקור אוצר הוסר: "
+    ],
+    [
+      "Added custom store source: ",
+      "מקור אוצר מותאם נוסף: "
+    ],
+    [
+      "Switched active server to: ",
+      "השרת הפעיל הוחלף אל: "
+    ],
+    [
+      "Applied stack preset: ",
+      "מתכונת המערכה קוימה: "
+    ],
+    [
+      "Created and started instance: ",
+      "מופע נוצר והופעל: "
+    ],
+    [
+      "Created instance: ",
+      "מופע נוצר: "
+    ],
+    [
+      "Image pulled: ",
+      "צלם נמשך: "
+    ],
+    [
+      "Image removed: ",
+      "צלם הוסר: "
+    ],
+    [
+      "Services (",
+      "שירותים ("
+    ],
+    [
+      "Images (",
+      "צלמים ("
+    ],
+    [
+      "Detected ENV Vars (",
+      "משתני ENV שנמצאו ("
+    ],
+    [
+      "Enabled source: ",
+      "מקור הופעל: "
+    ],
+    [
+      "Disabled source: ",
+      "מקור הושבת: "
+    ],
+    [
+      "Show Advanced Settings (",
+      "הראה תכונות עמוקות ("
+    ],
+    [
+      "Select Proxy Kernel (",
+      "בחר לב השליח ("
+    ],
+    [
+      "Select Protocol & Endpoint (",
+      "בחר חק וקצה ("
+    ],
+    [
+      "Proxy Full & Legacy (",
+      "שליח מלא וישן ("
+    ],
+    [
+      "Proxy Cache ",
+      "אוצר השליח "
+    ],
+    [
+      "App Cache ",
+      "אוצר המלאכה "
+    ],
+    [
+      "App Standard (",
+      "מלאכה כחק ("
+    ],
+    [
+      "App Full Extensions (",
+      "מלוא מוספי המלאכה ("
+    ],
+    [
+      "Live Config Preview: ",
+      "מראה התכונה החיה: "
+    ],
+    [
+      "Exposure risk scorer error: ",
+      "שגגת מונה סכנת החשיפה: "
+    ],
+    [
+      "Active Instances & Nodes (",
+      "מופעים וצמתים חיים ("
+    ],
+    [
+      "Active Proxy Instances (",
+      "מופעי שליח חיים ("
+    ],
+    [
+      "Kernel Manager (",
+      "מנהל הלבבות ("
+    ],
+    [
+      "More & Legacy Kernels (",
+      "לבבות נוספים וישנים ("
+    ],
+    [
+      "▸ Show More & Legacy Kernels (",
+      "▸ הראה לבבות נוספים וישנים ("
+    ],
+    [
+      "Active Proxy TLS & Fallback Bindings (",
+      "קשרי TLS ומפלט פעילים לשליח ("
+    ],
+    [
+      "Proxy Kernels (",
+      "לבבות השליח ("
+    ],
+    [
+      "App & Runtime (",
+      "מלאכה וזמן ריצה ("
+    ],
+    [
+      "Cached Only (",
+      "באוצר בלבד ("
+    ],
+    [
+      "Unified Docker Cache & Kernel Overview (",
+      "מראה אחד לאוצר Docker וללבבות ("
+    ],
+    [
+      "Uninstalling module ",
+      "הסרת החלק "
+    ],
+    [
+      "Removed cached image for ",
+      "הוסרה תמונת האוצר של "
+    ],
+    [
+      "One-Step Proxy TLS & Fallback Bindings (",
+      "קשרי TLS ומפלט לשליח בצעד אחד ("
+    ],
+    [
+      "Shared Camouflage Webroot Files (",
+      "כתבי שורש רשת למסווה המשותף ("
+    ],
+    [
+      "Bind TLS & Fallback: ",
+      "קשור TLS ומפלט: "
+    ],
+    [
+      "Users & Identities (",
+      "אנשים ושמות ("
+    ],
+    [
+      "Edit Identity: ",
+      "ערוך שם: "
+    ],
+    [
+      "ACME issuance failed: ",
+      "כשלה הוצאת ACME: "
+    ],
+    [
+      "AI bundle export failed: ",
+      "כשלה הוצאת צרור AI: "
+    ],
+    [
+      "Action failed: ",
+      "כשל המעשה: "
+    ],
+    [
+      "Adapter not found for kernel: ",
+      "לא נמצא מתאם ללב: "
+    ],
+    [
+      "Add failed: ",
+      "כשלה ההוספה: "
+    ],
+    [
+      "Add rule failed: ",
+      "כשלה הוספת החק: "
+    ],
+    [
+      "Applied custom language: ",
+      "הוחלה לשון נבחרת: "
+    ],
+    [
+      "Applied static camouflage template: ",
+      "הוחלה תבנית מסווה עומדת: "
+    ],
+    [
+      "Apply failed: ",
+      "כשלה ההחלה: "
+    ],
+    [
+      "Auto-fix failed: ",
+      "כשל התיקון מאליו: "
+    ],
+    [
+      "Batch action failed: ",
+      "כשל מעשה הצבר: "
+    ],
+    [
+      "Cannot enable identity: ",
+      "אין לאפשר את השם: "
+    ],
+    [
+      "Cert distribution failed: ",
+      "כשלה הפצת התעודה: "
+    ],
+    [
+      "Check failed: ",
+      "כשלה הבדיקה: "
+    ],
+    [
+      "Config update failed: ",
+      "כשל חידוש התכונה: "
+    ],
+    [
+      "Container action failed: ",
+      "כשל המעשה בכלי: "
+    ],
+    [
+      "Convert failed: ",
+      "כשלה ההפיכה: "
+    ],
+    [
+      "Create sandbox failed: ",
+      "כשלה יצירת חצר החול: "
+    ],
+    [
+      "Diff failed: ",
+      "כשלה ההשוואה: "
+    ],
+    [
+      "Disable failed: ",
+      "כשלה ההשבתה: "
+    ],
+    [
+      "Download failed: ",
+      "כשלה ההורדה: "
+    ],
+    [
+      "Editing Managed Instance: ",
+      "עריכת המופע הנהוג: "
+    ],
+    [
+      "Enable BBR failed: ",
+      "כשלה הפעלת BBR: "
+    ],
+    [
+      "Execution failed: ",
+      "כשלה העשייה: "
+    ],
+    [
+      "Export failed: ",
+      "כשלה ההוצאה: "
+    ],
+    [
+      "External probe failed: ",
+      "כשלה הבחינה מן החוץ: "
+    ],
+    [
+      "Failed to add hopping rule: ",
+      "כשל בהוספת חק הדילוג: "
+    ],
+    [
+      "Failed to add source: ",
+      "כשל בהוספת המקור: "
+    ],
+    [
+      "Failed to apply custom language: ",
+      "כשל בהחלת הלשון הנבחרת: "
+    ],
+    [
+      "Failed to generate QR: ",
+      "כשל ביצירת QR: "
+    ],
+    [
+      "Failed to generate share link: ",
+      "כשל ביצירת קשר השיתוף: "
+    ],
+    [
+      "Failed to load AI Guide: ",
+      "כשל בטעינת מורה AI: "
+    ],
+    [
+      "Failed to load custom language library: ",
+      "כשל בטעינת אוצר הלשונות הנבחרות: "
+    ],
+    [
+      "Failed to load file content: ",
+      "כשל בטעינת תוכן הכתב: "
+    ],
+    [
+      "Failed to load file: ",
+      "כשל בטעינת הכתב: "
+    ],
+    [
+      "Failed to load identities: ",
+      "כשל בטעינת השמות: "
+    ],
+    [
+      "Failed to load instance config: ",
+      "כשל בטעינת תכונת המופע: "
+    ],
+    [
+      "Failed to load proxy kernel catalog: ",
+      "כשל בטעינת ספר לבבות השליח: "
+    ],
+    [
+      "Failed to load quick templates: ",
+      "כשל בטעינת התבניות המהירות: "
+    ],
+    [
+      "Failed to load sandbox catalog: ",
+      "כשל בטעינת ספר חצר החול: "
+    ],
+    [
+      "Failed to load scoped tokens: ",
+      "כשל בטעינת האותות התחומים: "
+    ],
+    [
+      "Failed to load snapshots: ",
+      "כשל בטעינת המראות החתומים: "
+    ],
+    [
+      "Failed to load unified cache overview: ",
+      "כשל בטעינת המראה האחד לאוצר: "
+    ],
+    [
+      "Failed to open Escape Hatch: ",
+      "כשל בפתיחת פתח המפלט: "
+    ],
+    [
+      "Failed to prepare Compose deploy wizard: ",
+      "כשל בהכנת מדריך פריסת Compose: "
+    ],
+    [
+      "Failed to remove source: ",
+      "כשל בהסרת המקור: "
+    ],
+    [
+      "Failed to update disclaimer state: ",
+      "כשל בחידוש מצב ההסתייגות: "
+    ],
+    [
+      "Failed to update strict scan mode: ",
+      "כשל בחידוש אופן הסריקה הקשה: "
+    ],
+    [
+      "Fleet apply halted: ",
+      "נעצרה החלת המחנה: "
+    ],
+    [
+      "Hardening applied: ",
+      "הוחל החיזוק: "
+    ],
+    [
+      "Hardening failed: ",
+      "כשל החיזוק: "
+    ],
+    [
+      "Import failed: ",
+      "כשלה ההבאה: "
+    ],
+    [
+      "Imported Compose stack: ",
+      "הובאה ערימת Compose: "
+    ],
+    [
+      "Imported and started Compose stack: ",
+      "הובאה והופעלה ערימת Compose: "
+    ],
+    [
+      "Imported and started external app: ",
+      "הובאה והופעלה מלאכה מן החוץ: "
+    ],
+    [
+      "Imported external app: ",
+      "הובאה מלאכה מן החוץ: "
+    ],
+    [
+      "Invalid JSON payload: ",
+      "משא JSON פסול: "
+    ],
+    [
+      "Invalid JSON: ",
+      "JSON פסול: "
+    ],
+    [
+      "Kickoff prompt failed: ",
+      "כשל דבר הפתיחה: "
+    ],
+    [
+      "Mode switch failed: ",
+      "כשלה חליפת האופן: "
+    ],
+    [
+      "Overview diagnostic failed: ",
+      "כשלה בדיקת המראה הכללי: "
+    ],
+    [
+      "Password update failed: ",
+      "כשל חידוש מילת הסתר: "
+    ],
+    [
+      "Ping failed: ",
+      "כשל הקריאה (ping): "
+    ],
+    [
+      "Policy update failed: ",
+      "כשל חידוש המדיניות: "
+    ],
+    [
+      "Poll failed: ",
+      "כשלה הדרישה: "
+    ],
+    [
+      "Preview failed: ",
+      "כשל המראה המקדים: "
+    ],
+    [
+      "Probe failed: ",
+      "כשלה הבחינה: "
+    ],
+    [
+      "Promote failed: ",
+      "כשלה העלאה למעלה: "
+    ],
+    [
+      "Proxy edition update failed: ",
+      "כשל חידוש מהדורת השליח: "
+    ],
+    [
+      "Prune failed: ",
+      "כשל הזמירה: "
+    ],
+    [
+      "Query failed: ",
+      "כשלה השאילה: "
+    ],
+    [
+      "Regeneration failed: ",
+      "כשלה היצירה מחדש: "
+    ],
+    [
+      "Remove custom source failed: ",
+      "כשלה הסרת המקור הנבחר: "
+    ],
+    [
+      "Remove failed: ",
+      "כשלה ההסרה: "
+    ],
+    [
+      "Removed container: ",
+      "הוסר הכלי: "
+    ],
+    [
+      "Renewal failed: ",
+      "כשל החידוש: "
+    ],
+    [
+      "Reorder failed: ",
+      "כשל סידור המחודש: "
+    ],
+    [
+      "Reset failed: ",
+      "כשלה ההשבה לראשית: "
+    ],
+    [
+      "Resolve failed: ",
+      "כשלה ההכרעה: "
+    ],
+    [
+      "Restore failed: ",
+      "כשלה ההשבה: "
+    ],
+    [
+      "Revoke failed: ",
+      "כשל הביטול: "
+    ],
+    [
+      "Rollback failed: ",
+      "כשלה ההחזרה לאחור: "
+    ],
+    [
+      "Rotation failed: ",
+      "כשל הסיבוב: "
+    ],
+    [
+      "SQLite import failed: ",
+      "כשלה הבאת SQLite: "
+    ],
+    [
+      "Save custom source failed: ",
+      "כשלה שמירת המקור הנבחר: "
+    ],
+    [
+      "Save theme failed: ",
+      "כשלה שמירת המראה: "
+    ],
+    [
+      "Schema load failed: ",
+      "כשלה טעינת התבנית: "
+    ],
+    [
+      "Snapshot failed: ",
+      "כשלה לקיחת המראה החתום: "
+    ],
+    [
+      "Spec export failed: ",
+      "כשלה הוצאת המפרט: "
+    ],
+    [
+      "Speedtest failed: ",
+      "כשלה בדיקת המהירות: "
+    ],
+    [
+      "Subscription aggregation failed: ",
+      "כשל איסוף הבריתות: "
+    ],
+    [
+      "Switch failed: ",
+      "כשלה החליפה: "
+    ],
+    [
+      "TLS bind failed: ",
+      "כשל קשר TLS: "
+    ],
+    [
+      "Template not found: ",
+      "לא נמצאה התבנית: "
+    ],
+    [
+      "Template reset failed: ",
+      "כשלה השבת התבנית לראשית: "
+    ],
+    [
+      "Token creation failed: ",
+      "כשלה יצירת האות: "
+    ],
+    [
+      "Trace failed: ",
+      "כשלה ההליכה בעקבות: "
+    ],
+    [
+      "Uninstall failed: ",
+      "כשלה ההסרה מן היסוד: "
+    ],
+    [
+      "Unlock check failed: ",
+      "כשלה בדיקת הפתיחה: "
+    ],
+    [
+      "Unlock failed: ",
+      "כשלה הפתיחה: "
+    ],
+    [
+      "Update failed: ",
+      "כשל החידוש: "
+    ],
+    [
+      "Update rule failed: ",
+      "כשל חידוש החק: "
+    ],
+    [
+      "Upgrade failed: ",
+      "כשלה ההגבהה: "
+    ],
+    [
+      "Username update failed: ",
+      "כשל חידוש שם המשתמש: "
+    ],
+    [
+      "Username updated to: ",
+      "שם המשתמש חודש אל: "
+    ],
+    [
+      "Validation failed: ",
+      "כשל האימות: "
+    ],
+    [
+      "Verification failed: ",
+      "כשלה ההוכחה: "
+    ],
+    [
+      "Wallpaper upload failed: ",
+      "כשלה העלאת תמונת הקיר: "
+    ]
+  ]
+}

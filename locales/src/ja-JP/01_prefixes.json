@@ -1,0 +1,848 @@
+{
+  "prefixes": [
+    [
+      "Port Topology (",
+      "ポートトポロジー ("
+    ],
+    [
+      "TLS Cert Manager (",
+      "TLS 証明書管理 ("
+    ],
+    [
+      "Mid-Nginx Sites (",
+      "mid-nginx サイト ("
+    ],
+    [
+      "NAT Hopping (",
+      "NAT ホッピング ("
+    ],
+    [
+      "Active Probes (",
+      "アクティブプローブ ("
+    ],
+    [
+      "Expert (",
+      "エキスパート ("
+    ],
+    [
+      "Identities & Quota (",
+      "ID・クォータ ("
+    ],
+    [
+      "03 Web & Runtime (",
+      "03 Web・ランタイム ("
+    ],
+    [
+      "03 App & Runtime (",
+      "03 アプリ・ランタイム ("
+    ],
+    [
+      "05 Docker & Sandbox (",
+      "05 Docker・サンドボックス ("
+    ],
+    [
+      "Deployed Proxy Kernels (",
+      "配備済みプロキシカーネル ("
+    ],
+    [
+      "Exported Nodes & Multi-Client Subscriptions (",
+      "出力済みノード・マルチクライアント購読 ("
+    ],
+    [
+      "Deployed App & Web Stacks (",
+      "配備済みアプリ・Web スタック ("
+    ],
+    [
+      "Standalone Web & Runtime Containers (",
+      "単体 Web・ランタイムコンテナ ("
+    ],
+    [
+      "Built-In Minimal Official Templates (",
+      "内蔵ミニマル公式テンプレート ("
+    ],
+    [
+      "Deployed Template Apps (",
+      "配備済みテンプレートアプリ ("
+    ],
+    [
+      "Deployed Third-Party Apps (",
+      "配備済みサードパーティアプリ ("
+    ],
+    [
+      "External Community Store Catalog (",
+      "外部コミュニティストアカタログ ("
+    ],
+    [
+      "Auto-Detected Environment Variables (",
+      "自動検出された環境変数 ("
+    ],
+    [
+      "Active Third-Party Download Sources (",
+      "有効な外部ダウンロードソース ("
+    ],
+    [
+      "Single-Module Standalone Catalog (",
+      "単一モジュール単体カタログ ("
+    ],
+    [
+      "Standard Baseline (",
+      "標準ベースライン ("
+    ],
+    [
+      "Full Extensions (",
+      "フル拡張 ("
+    ],
+    [
+      "Pull Selected (",
+      "選択分をプル ("
+    ],
+    [
+      "All Host Docker Containers (",
+      "全ホスト Docker コンテナ ("
+    ],
+    [
+      "Local Docker Images (",
+      "ローカル Docker イメージ ("
+    ],
+    [
+      "External Imports, App Store & Blank Linux Sandboxes (",
+      "外部取込・アプリストア・空白 Linux サンドボックス ("
+    ],
+    [
+      "External Imports & Blank Linux Sandboxes (",
+      "外部取込・空白 Linux サンドボックス ("
+    ],
+    [
+      "All (",
+      "すべて ("
+    ],
+    [
+      "Clear (",
+      "クリア ("
+    ],
+    [
+      "Loading (",
+      "読込中 ("
+    ],
+    [
+      "Syntax Check: ",
+      "構文チェック: "
+    ],
+    [
+      "Deploy Template: ",
+      "テンプレート配備: "
+    ],
+    [
+      "Template Deployed: ",
+      "テンプレート配備完了: "
+    ],
+    [
+      "Deploy Third-Party App: ",
+      "外部アプリ配備: "
+    ],
+    [
+      "Third-Party App Deployed: ",
+      "外部アプリ配備完了: "
+    ],
+    [
+      "Stack Preview: ",
+      "スタックプレビュー: "
+    ],
+    [
+      "Stack Built: ",
+      "スタック構築完了: "
+    ],
+    [
+      "Build Complete: ",
+      "ビルド完了: "
+    ],
+    [
+      "Create Instance: ",
+      "インスタンス作成: "
+    ],
+    [
+      "Runtime Build Result: ",
+      "ランタイムビルド結果: "
+    ],
+    [
+      "Node Export: ",
+      "ノード出力: "
+    ],
+    [
+      "Unable to reach target server (",
+      "対象サーバーへ到達できません ("
+    ],
+    [
+      "Quick Add Hop Range to ",
+      "ホップ範囲をクイック追加: "
+    ],
+    [
+      "Deployed template: ",
+      "テンプレートを配備しました: "
+    ],
+    [
+      "Deployed third-party app: ",
+      "外部アプリを配備しました: "
+    ],
+    [
+      "Template deploy failed: ",
+      "テンプレート配備失敗: "
+    ],
+    [
+      "Third-party deploy failed: ",
+      "外部アプリ配備失敗: "
+    ],
+    [
+      "Scan failed: ",
+      "スキャン失敗: "
+    ],
+    [
+      "Build failed: ",
+      "ビルド失敗: "
+    ],
+    [
+      "Deploy failed: ",
+      "配備失敗: "
+    ],
+    [
+      "Delete failed: ",
+      "削除失敗: "
+    ],
+    [
+      "Save failed: ",
+      "保存失敗: "
+    ],
+    [
+      "Create failed: ",
+      "作成失敗: "
+    ],
+    [
+      "Restart failed: ",
+      "再起動失敗: "
+    ],
+    [
+      "Pull failed: ",
+      "プル失敗: "
+    ],
+    [
+      "Supplement pull failed: ",
+      "補完プル失敗: "
+    ],
+    [
+      "Remote fetch failed: ",
+      "リモート取得失敗: "
+    ],
+    [
+      "Fetch & scan failed: ",
+      "取得・スキャン失敗: "
+    ],
+    [
+      "Catalog sync failed: ",
+      "カタログ同期失敗: "
+    ],
+    [
+      "Update source failed: ",
+      "ソース更新失敗: "
+    ],
+    [
+      "Removed instance: ",
+      "インスタンスを削除しました: "
+    ],
+    [
+      "Removed web stack: ",
+      "Web スタックを削除しました: "
+    ],
+    [
+      "Removed store source: ",
+      "ストアソースを削除しました: "
+    ],
+    [
+      "Added custom store source: ",
+      "カスタムストアソースを追加しました: "
+    ],
+    [
+      "Switched active server to: ",
+      "アクティブサーバーを切替: "
+    ],
+    [
+      "Applied stack preset: ",
+      "スタックプリセットを適用: "
+    ],
+    [
+      "Created and started instance: ",
+      "インスタンスを作成・起動しました: "
+    ],
+    [
+      "Created instance: ",
+      "インスタンスを作成しました: "
+    ],
+    [
+      "Image pulled: ",
+      "イメージをプルしました: "
+    ],
+    [
+      "Image removed: ",
+      "イメージを削除しました: "
+    ],
+    [
+      "Services (",
+      "サービス ("
+    ],
+    [
+      "Images (",
+      "イメージ ("
+    ],
+    [
+      "Detected ENV Vars (",
+      "検出された環境変数 ("
+    ],
+    [
+      "Enabled source: ",
+      "ソースを有効化しました: "
+    ],
+    [
+      "Disabled source: ",
+      "ソースを無効化しました: "
+    ],
+    [
+      "Show Advanced Settings (",
+      "詳細設定を表示 ("
+    ],
+    [
+      "Select Proxy Kernel (",
+      "プロキシカーネルを選択 ("
+    ],
+    [
+      "Select Protocol & Endpoint (",
+      "プロトコルとエンドポイントを選択 ("
+    ],
+    [
+      "Proxy Full & Legacy (",
+      "プロキシ Full & レガシー ("
+    ],
+    [
+      "Proxy Cache ",
+      "プロキシキャッシュ "
+    ],
+    [
+      "App Cache ",
+      "アプリキャッシュ "
+    ],
+    [
+      "App Standard (",
+      "アプリ Standard ("
+    ],
+    [
+      "App Full Extensions (",
+      "アプリ Full 拡張機能 ("
+    ],
+    [
+      "Live Config Preview: ",
+      "ライブ設定プレビュー: "
+    ],
+    [
+      "Exposure risk scorer error: ",
+      "露出リスク評価エラー: "
+    ],
+    [
+      "Active Instances & Nodes (",
+      "稼働中のインスタンス & ノード ("
+    ],
+    [
+      "Active Proxy Instances (",
+      "稼働中のプロキシインスタンス ("
+    ],
+    [
+      "Kernel Manager (",
+      "カーネルマネージャー ("
+    ],
+    [
+      "More & Legacy Kernels (",
+      "その他のカーネル & レガシーカーネル ("
+    ],
+    [
+      "▸ Show More & Legacy Kernels (",
+      "▸ その他のカーネル & レガシーカーネルを表示 ("
+    ],
+    [
+      "Active Proxy TLS & Fallback Bindings (",
+      "有効なプロキシ TLS & フォールバックバインディング ("
+    ],
+    [
+      "Proxy Kernels (",
+      "プロキシカーネル ("
+    ],
+    [
+      "App & Runtime (",
+      "アプリ & ランタイム ("
+    ],
+    [
+      "Cached Only (",
+      "キャッシュ済みのみ ("
+    ],
+    [
+      "Unified Docker Cache & Kernel Overview (",
+      "統合 Docker キャッシュ & カーネル概要 ("
+    ],
+    [
+      "Uninstalling module ",
+      "モジュールをアンインストール中: "
+    ],
+    [
+      "Removed cached image for ",
+      "キャッシュイメージを削除しました: "
+    ],
+    [
+      "One-Step Proxy TLS & Fallback Bindings (",
+      "ワンステップ プロキシ TLS & フォールバックバインディング ("
+    ],
+    [
+      "Shared Camouflage Webroot Files (",
+      "共有偽装 Webroot ファイル ("
+    ],
+    [
+      "Bind TLS & Fallback: ",
+      "TLS & フォールバックをバインド: "
+    ],
+    [
+      "Users & Identities (",
+      "ユーザー & ID ("
+    ],
+    [
+      "Edit Identity: ",
+      "ID を編集: "
+    ],
+    [
+      "ACME issuance failed: ",
+      "ACME 発行に失敗しました: "
+    ],
+    [
+      "AI bundle export failed: ",
+      "AI バンドルのエクスポートに失敗しました: "
+    ],
+    [
+      "Action failed: ",
+      "操作に失敗しました: "
+    ],
+    [
+      "Adapter not found for kernel: ",
+      "カーネルのアダプターが見つかりません: "
+    ],
+    [
+      "Add failed: ",
+      "追加に失敗しました: "
+    ],
+    [
+      "Add rule failed: ",
+      "ルールの追加に失敗しました: "
+    ],
+    [
+      "Applied custom language: ",
+      "カスタム言語を適用しました: "
+    ],
+    [
+      "Applied static camouflage template: ",
+      "静的偽装テンプレートを適用しました: "
+    ],
+    [
+      "Apply failed: ",
+      "適用に失敗しました: "
+    ],
+    [
+      "Auto-fix failed: ",
+      "自動修復に失敗しました: "
+    ],
+    [
+      "Batch action failed: ",
+      "一括操作に失敗しました: "
+    ],
+    [
+      "Cannot enable identity: ",
+      "ID を有効化できません: "
+    ],
+    [
+      "Cert distribution failed: ",
+      "証明書の配布に失敗しました: "
+    ],
+    [
+      "Check failed: ",
+      "チェックに失敗しました: "
+    ],
+    [
+      "Config update failed: ",
+      "設定の更新に失敗しました: "
+    ],
+    [
+      "Container action failed: ",
+      "コンテナ操作に失敗しました: "
+    ],
+    [
+      "Convert failed: ",
+      "変換に失敗しました: "
+    ],
+    [
+      "Create sandbox failed: ",
+      "サンドボックスの作成に失敗しました: "
+    ],
+    [
+      "Diff failed: ",
+      "差分取得に失敗しました: "
+    ],
+    [
+      "Disable failed: ",
+      "無効化に失敗しました: "
+    ],
+    [
+      "Download failed: ",
+      "ダウンロードに失敗しました: "
+    ],
+    [
+      "Editing Managed Instance: ",
+      "管理対象インスタンスを編集中: "
+    ],
+    [
+      "Enable BBR failed: ",
+      "BBR の有効化に失敗しました: "
+    ],
+    [
+      "Execution failed: ",
+      "実行に失敗しました: "
+    ],
+    [
+      "Export failed: ",
+      "エクスポートに失敗しました: "
+    ],
+    [
+      "External probe failed: ",
+      "外部プローブに失敗しました: "
+    ],
+    [
+      "Failed to add hopping rule: ",
+      "ホッピングルールの追加に失敗しました: "
+    ],
+    [
+      "Failed to add source: ",
+      "ソースの追加に失敗しました: "
+    ],
+    [
+      "Failed to apply custom language: ",
+      "カスタム言語の適用に失敗しました: "
+    ],
+    [
+      "Failed to generate QR: ",
+      "QR コードの生成に失敗しました: "
+    ],
+    [
+      "Failed to generate share link: ",
+      "共有リンクの生成に失敗しました: "
+    ],
+    [
+      "Failed to load AI Guide: ",
+      "AI ガイドの読み込みに失敗しました: "
+    ],
+    [
+      "Failed to load custom language library: ",
+      "カスタム言語ライブラリの読み込みに失敗しました: "
+    ],
+    [
+      "Failed to load file content: ",
+      "ファイル内容の読み込みに失敗しました: "
+    ],
+    [
+      "Failed to load file: ",
+      "ファイルの読み込みに失敗しました: "
+    ],
+    [
+      "Failed to load identities: ",
+      "ID 一覧の読み込みに失敗しました: "
+    ],
+    [
+      "Failed to load instance config: ",
+      "インスタンス設定の読み込みに失敗しました: "
+    ],
+    [
+      "Failed to load proxy kernel catalog: ",
+      "プロキシカーネルカタログの読み込みに失敗しました: "
+    ],
+    [
+      "Failed to load quick templates: ",
+      "クイックテンプレートの読み込みに失敗しました: "
+    ],
+    [
+      "Failed to load sandbox catalog: ",
+      "サンドボックスカタログの読み込みに失敗しました: "
+    ],
+    [
+      "Failed to load scoped tokens: ",
+      "スコープ付きトークンの読み込みに失敗しました: "
+    ],
+    [
+      "Failed to load snapshots: ",
+      "スナップショットの読み込みに失敗しました: "
+    ],
+    [
+      "Failed to load unified cache overview: ",
+      "統合キャッシュ概要の読み込みに失敗しました: "
+    ],
+    [
+      "Failed to open Escape Hatch: ",
+      "エスケープハッチを開けませんでした: "
+    ],
+    [
+      "Failed to prepare Compose deploy wizard: ",
+      "Compose デプロイウィザードの準備に失敗しました: "
+    ],
+    [
+      "Failed to remove source: ",
+      "ソースの削除に失敗しました: "
+    ],
+    [
+      "Failed to update disclaimer state: ",
+      "免責事項の状態更新に失敗しました: "
+    ],
+    [
+      "Failed to update strict scan mode: ",
+      "厳格スキャンモードの更新に失敗しました: "
+    ],
+    [
+      "Fleet apply halted: ",
+      "フリート適用が停止しました: "
+    ],
+    [
+      "Hardening applied: ",
+      "セキュリティ強化を適用しました: "
+    ],
+    [
+      "Hardening failed: ",
+      "セキュリティ強化に失敗しました: "
+    ],
+    [
+      "Import failed: ",
+      "インポートに失敗しました: "
+    ],
+    [
+      "Imported Compose stack: ",
+      "Compose スタックをインポートしました: "
+    ],
+    [
+      "Imported and started Compose stack: ",
+      "Compose スタックをインポートして起動しました: "
+    ],
+    [
+      "Imported and started external app: ",
+      "外部アプリをインポートして起動しました: "
+    ],
+    [
+      "Imported external app: ",
+      "外部アプリをインポートしました: "
+    ],
+    [
+      "Invalid JSON payload: ",
+      "無効な JSON ペイロード: "
+    ],
+    [
+      "Invalid JSON: ",
+      "無効な JSON: "
+    ],
+    [
+      "Kickoff prompt failed: ",
+      "キックオフプロンプトの生成に失敗しました: "
+    ],
+    [
+      "Mode switch failed: ",
+      "モードの切り替えに失敗しました: "
+    ],
+    [
+      "Overview diagnostic failed: ",
+      "概要診断に失敗しました: "
+    ],
+    [
+      "Password update failed: ",
+      "パスワードの更新に失敗しました: "
+    ],
+    [
+      "Ping failed: ",
+      "Ping に失敗しました: "
+    ],
+    [
+      "Policy update failed: ",
+      "ポリシーの更新に失敗しました: "
+    ],
+    [
+      "Poll failed: ",
+      "ポーリングに失敗しました: "
+    ],
+    [
+      "Preview failed: ",
+      "プレビューに失敗しました: "
+    ],
+    [
+      "Probe failed: ",
+      "プローブに失敗しました: "
+    ],
+    [
+      "Promote failed: ",
+      "昇格に失敗しました: "
+    ],
+    [
+      "Proxy edition update failed: ",
+      "プロキシエディションの更新に失敗しました: "
+    ],
+    [
+      "Prune failed: ",
+      "クリーンアップに失敗しました: "
+    ],
+    [
+      "Query failed: ",
+      "クエリに失敗しました: "
+    ],
+    [
+      "Regeneration failed: ",
+      "再生成に失敗しました: "
+    ],
+    [
+      "Remove custom source failed: ",
+      "カスタムソースの削除に失敗しました: "
+    ],
+    [
+      "Remove failed: ",
+      "削除に失敗しました: "
+    ],
+    [
+      "Removed container: ",
+      "コンテナを削除しました: "
+    ],
+    [
+      "Renewal failed: ",
+      "更新に失敗しました: "
+    ],
+    [
+      "Reorder failed: ",
+      "並べ替えに失敗しました: "
+    ],
+    [
+      "Reset failed: ",
+      "リセットに失敗しました: "
+    ],
+    [
+      "Resolve failed: ",
+      "解決に失敗しました: "
+    ],
+    [
+      "Restore failed: ",
+      "復元に失敗しました: "
+    ],
+    [
+      "Revoke failed: ",
+      "失効に失敗しました: "
+    ],
+    [
+      "Rollback failed: ",
+      "ロールバックに失敗しました: "
+    ],
+    [
+      "Rotation failed: ",
+      "ローテーションに失敗しました: "
+    ],
+    [
+      "SQLite import failed: ",
+      "SQLite インポートに失敗しました: "
+    ],
+    [
+      "Save custom source failed: ",
+      "カスタムソースの保存に失敗しました: "
+    ],
+    [
+      "Save theme failed: ",
+      "テーマの保存に失敗しました: "
+    ],
+    [
+      "Schema load failed: ",
+      "スキーマの読み込みに失敗しました: "
+    ],
+    [
+      "Snapshot failed: ",
+      "スナップショットの作成に失敗しました: "
+    ],
+    [
+      "Spec export failed: ",
+      "仕様のエクスポートに失敗しました: "
+    ],
+    [
+      "Speedtest failed: ",
+      "速度テストに失敗しました: "
+    ],
+    [
+      "Subscription aggregation failed: ",
+      "サブスクリプションの集約に失敗しました: "
+    ],
+    [
+      "Switch failed: ",
+      "切り替えに失敗しました: "
+    ],
+    [
+      "TLS bind failed: ",
+      "TLS バインドに失敗しました: "
+    ],
+    [
+      "Template not found: ",
+      "テンプレートが見つかりません: "
+    ],
+    [
+      "Template reset failed: ",
+      "テンプレートのリセットに失敗しました: "
+    ],
+    [
+      "Token creation failed: ",
+      "トークンの作成に失敗しました: "
+    ],
+    [
+      "Trace failed: ",
+      "トレースに失敗しました: "
+    ],
+    [
+      "Uninstall failed: ",
+      "アンインストールに失敗しました: "
+    ],
+    [
+      "Unlock check failed: ",
+      "ロック解除チェックに失敗しました: "
+    ],
+    [
+      "Unlock failed: ",
+      "ロック解除に失敗しました: "
+    ],
+    [
+      "Update failed: ",
+      "更新に失敗しました: "
+    ],
+    [
+      "Update rule failed: ",
+      "ルールの更新に失敗しました: "
+    ],
+    [
+      "Upgrade failed: ",
+      "アップグレードに失敗しました: "
+    ],
+    [
+      "Username update failed: ",
+      "ユーザー名の更新に失敗しました: "
+    ],
+    [
+      "Username updated to: ",
+      "ユーザー名を更新しました: "
+    ],
+    [
+      "Validation failed: ",
+      "検証に失敗しました: "
+    ],
+    [
+      "Verification failed: ",
+      "確認に失敗しました: "
+    ],
+    [
+      "Wallpaper upload failed: ",
+      "壁紙のアップロードに失敗しました: "
+    ]
+  ]
+}

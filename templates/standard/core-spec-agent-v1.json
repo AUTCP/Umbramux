@@ -1,0 +1,36 @@
+{
+  "schema_version": "core/v1",
+  "cluster": {
+    "role": "agent",
+    "node_id": "edge-agent-01",
+    "region": "ap-northeast",
+    "master_endpoint": "https://console.example.com",
+    "labels": {
+      "tier": "edge"
+    }
+  },
+  "panel": {
+    "mode": "random_high_port",
+    "tls_tier": "self_signed",
+    "panel_path": "/p-agent-local",
+    "sub_path": "/s-agent-feed",
+    "decoy_mode": "404",
+    "edition": "standard"
+  },
+  "ports": [
+    {
+      "port": 443,
+      "protocol": "tcp",
+      "mode": "direct",
+      "default_action": "drop",
+      "probe_monitoring": true
+    },
+    {
+      "port": 443,
+      "protocol": "udp",
+      "mode": "direct",
+      "default_action": "drop",
+      "probe_monitoring": true
+    }
+  ]
+}

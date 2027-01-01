@@ -1,0 +1,14 @@
+[Unit]
+Description=Umbramux System Core - Host Outer L4 Port Router (umbramux-portd)
+After=network-online.target docker.service
+Wants=network-online.target docker.service
+
+[Service]
+Type=simple
+ExecStart=/opt/umbramux/components/umbramux-core/umbramux-portd --data-dir /opt/umbramux serve
+Restart=on-failure
+RestartSec=2s
+LimitNOFILE=1048576
+
+[Install]
+WantedBy=multi-user.target

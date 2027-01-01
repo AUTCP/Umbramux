@@ -1,0 +1,1012 @@
+{
+  "phrases": {
+    "Ignore Client Bandwidth (use BBR)": {
+      "t": "클라이언트 대역폭 무시 (BBR 사용)",
+      "h": "b44f3857"
+    },
+    "Image & Size": {
+      "t": "이미지 및 크기",
+      "h": "7066bbb9"
+    },
+    "Image exceeds 5 MB limit": {
+      "t": "이미지가 5 MB 제한을 초과했습니다",
+      "h": "ea2be974"
+    },
+    "Import Compose Stack": {
+      "t": "Compose 스택 가져오기",
+      "h": "c49ced98"
+    },
+    "Import External Docker Image": {
+      "t": "외부 Docker 이미지 가져오기",
+      "h": "3deb9e68"
+    },
+    "Independent Subscription Path (sub_path)": {
+      "t": "독립 구독 경로 (sub_path)",
+      "h": "d1a03b6c"
+    },
+    "Infrastructure / IP Reputation": {
+      "t": "인프라 / IP 평판",
+      "h": "2a93b187"
+    },
+    "Ingress": {
+      "t": "인그레스",
+      "h": "70240878"
+    },
+    "Ingress Interface (optional)": {
+      "t": "인그레스 인터페이스 (선택 사항)",
+      "h": "225e0bc6"
+    },
+    "Ingress Route Strategy": {
+      "t": "인그레스 라우팅 전략",
+      "h": "4909d472"
+    },
+    "Initial Packages (pre-filled from components above; add or remove freely)": {
+      "t": "초기 패키지 (위 구성 요소에서 자동 입력됨; 자유롭게 추가 또는 제거 가능)",
+      "h": "306e3ab2"
+    },
+    "Inject Egress Block (-40)": {
+      "t": "아웃바운드 차단 주입 (-40)",
+      "h": "199ce56c"
+    },
+    "Injected Database Connection Variables": {
+      "t": "주입된 데이터베이스 연결 변수",
+      "h": "864141cb"
+    },
+    "Inline Exec": {
+      "t": "인라인 실행",
+      "h": "d70a8735"
+    },
+    "Inspect & Deploy": {
+      "t": "검사 및 배포",
+      "h": "6855b160"
+    },
+    "Inspect Map": {
+      "t": "맵 보기",
+      "h": "bfbc4b41"
+    },
+    "Inspect local Docker image cache vs. Standard/Full catalog. Supplement individual missing kernels or databases on demand without switching to Full or reinstalling.": {
+      "t": "로컬 Docker 이미지 캐시와 Standard/Full 카탈로그를 비교합니다. Full로 전환하거나 재설치하지 않고도 누락된 개별 커널이나 데이터베이스를 필요에 따라 보충할 수 있습니다.",
+      "h": "6ee00bb6"
+    },
+    "Install": {
+      "t": "설치",
+      "h": "b50cbd40"
+    },
+    "Instance": {
+      "t": "인스턴스",
+      "h": "055831b2"
+    },
+    "Instance ID": {
+      "t": "인스턴스 ID",
+      "h": "b222e42b"
+    },
+    "Instance name already exists; enable Docker overwrite or rename the instance": {
+      "t": "인스턴스 이름이 이미 존재합니다. Docker 덮어쓰기를 활성화하거나 이름을 변경하세요",
+      "h": "6219753d"
+    },
+    "Instances": {
+      "t": "인스턴스",
+      "h": "2ad652d3"
+    },
+    "Interactive Easter Egg (Not an active interface language)": {
+      "t": "대화형 이스터 에그 (활성 UI 언어가 아님)",
+      "h": "7917d802"
+    },
+    "Interactive Keys:": {
+      "t": "대화형 단축키:",
+      "h": "0e5f4d11"
+    },
+    "Interactive Topology": {
+      "t": "대화형 토폴로지",
+      "h": "50370ba0"
+    },
+    "Interface": {
+      "t": "인터페이스",
+      "h": "7d000dd0"
+    },
+    "Interface MTU (0 = auto)": {
+      "t": "인터페이스 MTU (0 = 자동)",
+      "h": "67eae0c1"
+    },
+    "Interface Theme (Appearance)": {
+      "t": "인터페이스 테마 (외관)",
+      "h": "b5caeb62"
+    },
+    "Internal Container Port (umbramux-net)": {
+      "t": "컨테이너 내부 포트 (umbramux-net)",
+      "h": "8177ebf0"
+    },
+    "Internal HTTP fallback (internal_http)": {
+      "t": "내부 HTTP 폴백 (internal_http)",
+      "h": "271120f7"
+    },
+    "Internal Port": {
+      "t": "내부 포트",
+      "h": "7361aa1b"
+    },
+    "Internal Service Port (for Tab 04 443 binding, default 8080)": {
+      "t": "내부 서비스 포트 (탭 04 443 바인딩용, 기본값 8080)",
+      "h": "c0901cf0"
+    },
+    "Internal VPN Subnet": {
+      "t": "내부 VPN 서브넷",
+      "h": "8760edcd"
+    },
+    "Internal Web UI Port": {
+      "t": "내부 Web UI 포트",
+      "h": "e4821ab7"
+    },
+    "Invalid JSON": {
+      "t": "잘못된 JSON",
+      "h": "152abda2"
+    },
+    "Invariant: one domain on a given port maps to exactly one backend": {
+      "t": "불변 조건: 특정 포트의 도메인 하나는 정확히 하나의 백엔드에 매핑됩니다",
+      "h": "99915d3b"
+    },
+    "Issue ACME": {
+      "t": "ACME 발급",
+      "h": "a2e97ee6"
+    },
+    "Issue ACME Cert": {
+      "t": "ACME 인증서 발급",
+      "h": "1929119c"
+    },
+    "Issue Certificate": {
+      "t": "인증서 발급",
+      "h": "b33fa177"
+    },
+    "Issue Let's Encrypt / ZeroSSL ACME Certificate": {
+      "t": "Let's Encrypt / ZeroSSL ACME 인증서 발급",
+      "h": "6378e5b4"
+    },
+    "Issue Scoped Token": {
+      "t": "범위 제한 토큰 발급",
+      "h": "019726f5"
+    },
+    "Issuing ACME certificate...": {
+      "t": "ACME 인증서 발급 중...",
+      "h": "9a4ae402"
+    },
+    "JSON Envelope": {
+      "t": "JSON 엔벨로프",
+      "h": "e95efe91"
+    },
+    "Keep Current": {
+      "t": "현재 유지",
+      "h": "8a9fbc9d"
+    },
+    "Kernel": {
+      "t": "커널",
+      "h": "0ff98bf8"
+    },
+    "Kernel & Component Supplement Assistant": {
+      "t": "커널 및 컴포넌트 보완 도우미",
+      "h": "cd364444"
+    },
+    "Kernel & Module Uninstall Result": {
+      "t": "커널 및 모듈 제거 결과",
+      "h": "01fe2361"
+    },
+    "Kernel & Runtime Edition": {
+      "t": "커널 및 런타임 에디션",
+      "h": "50bc03c0"
+    },
+    "Kernel Edition (Lazy-Pull)": {
+      "t": "커널 에디션 (온디맨드 풀)",
+      "h": "a114a00b"
+    },
+    "Kernel Manager": {
+      "t": "커널 관리자",
+      "h": "b3869317"
+    },
+    "Kernel Manager (Install / Uninstall)": {
+      "t": "커널 관리자 (설치 / 제거)",
+      "h": "ddffd7a8"
+    },
+    "Kernel NAT Hop": {
+      "t": "커널 NAT 홉",
+      "h": "19619528"
+    },
+    "Kernel State": {
+      "t": "커널 상태",
+      "h": "cd3d1a2d"
+    },
+    "Kernel Supplement Pull Result": {
+      "t": "커널 보충 풀 결과",
+      "h": "9ebfbda7"
+    },
+    "Key": {
+      "t": "키",
+      "h": "cd1ac90c"
+    },
+    "L4 SNI Pass": {
+      "t": "L4 SNI 패스스루",
+      "h": "b132faca"
+    },
+    "Language": {
+      "t": "언어",
+      "h": "9a73db9b"
+    },
+    "Language & Appearance": {
+      "t": "언어 및 외관",
+      "h": "47d4c995"
+    },
+    "Language & Theme": {
+      "t": "언어 및 테마",
+      "h": "264fbd50"
+    },
+    "Language Pack (A–Z)": {
+      "t": "언어 팩 (A–Z)",
+      "h": "648b7be3"
+    },
+    "Language Runtimes (Multi Select)": {
+      "t": "언어 런타임 (다중 선택)",
+      "h": "ab832cbe"
+    },
+    "Last Seen": {
+      "t": "최근 감지",
+      "h": "bb68a138"
+    },
+    "Launch Core Studio": {
+      "t": "Core Studio 실행",
+      "h": "1db9ce15"
+    },
+    "Launch Core Studio Modal": {
+      "t": "Core Studio 모달 열기",
+      "h": "afe821e8"
+    },
+    "Launch PassWall Builder": {
+      "t": "PassWall 빌더 열기",
+      "h": "a4942320"
+    },
+    "Layer": {
+      "t": "계층",
+      "h": "afdc1b96"
+    },
+    "Least-Privilege Scoped Tokens (AI & Automation)": {
+      "t": "최소 권한 범위 제한 토큰 (AI 및 자동화)",
+      "h": "14f87f30"
+    },
+    "Legacy Protocol Converter & 3x-ui / v2 Migration": {
+      "t": "레거시 프로토콜 변환 및 3x-ui / v2 마이그레이션",
+      "h": "4ac7d3ef"
+    },
+    "Level-2 Submenu": {
+      "t": "2단계 하위 메뉴",
+      "h": "e2a38817"
+    },
+    "Light": {
+      "t": "라이트",
+      "h": "8ad2f8cf"
+    },
+    "Light (Monochrome)": {
+      "t": "라이트 (모노크롬)",
+      "h": "c83abd09"
+    },
+    "Light Base": {
+      "t": "라이트 베이스",
+      "h": "81e692f0"
+    },
+    "Light Text": {
+      "t": "밝은 텍스트",
+      "h": "62450886"
+    },
+    "Listening": {
+      "t": "수신 대기 중",
+      "h": "1dd4ab8a"
+    },
+    "Live Interactive PTY": {
+      "t": "실시간 대화형 PTY",
+      "h": "4427783c"
+    },
+    "Live Logs": {
+      "t": "실시간 로그",
+      "h": "aae601fe"
+    },
+    "Live Logs (SSE)": {
+      "t": "실시간 로그 (SSE)",
+      "h": "fe5be86e"
+    },
+    "Live Wiring:": {
+      "t": "실시간 연결 상태:",
+      "h": "bccd1733"
+    },
+    "Load High-Risk Sample": {
+      "t": "고위험 샘플 불러오기",
+      "h": "59c0fced"
+    },
+    "Load Local core/v1": {
+      "t": "로컬 core/v1 로드",
+      "h": "0566ff6f"
+    },
+    "Load Safe Sample": {
+      "t": "안전 샘플 불러오기",
+      "h": "936ef3b8"
+    },
+    "Load or paste a core/v1 JSON spec first.": {
+      "t": "먼저 core/v1 JSON 명세를 로드하거나 붙여넣으세요.",
+      "h": "075a047a"
+    },
+    "Loading Control Console...": {
+      "t": "제어 콘솔 로드 중...",
+      "h": "4ae2391f"
+    },
+    "Loading...": {
+      "t": "불러오는 중...",
+      "h": "17b11033"
+    },
+    "Local Certificate": {
+      "t": "로컬 인증서",
+      "h": "2998c85f"
+    },
+    "Local panel fallback (panel_backend)": {
+      "t": "로컬 패널 폴백 (panel_backend)",
+      "h": "9995f2f0"
+    },
+    "Locale Engine & Dual-Track Guide": {
+      "t": "로케일 엔진 및 듀얼 트랙 가이드",
+      "h": "be9d599f"
+    },
+    "Localhost Only (127.0.0.1)": {
+      "t": "로컬호스트 전용 (127.0.0.1)",
+      "h": "01dd81d4"
+    },
+    "Location & Origin": {
+      "t": "위치 및 출처",
+      "h": "4996493e"
+    },
+    "Lock Domain & Apply": {
+      "t": "도메인 잠금 및 적용",
+      "h": "a26c7d7c"
+    },
+    "Lock Panel to Localhost (-50)": {
+      "t": "패널을 Localhost로 제한 (-50)",
+      "h": "6d3c5291"
+    },
+    "Locked": {
+      "t": "잠김",
+      "h": "406a5eb3"
+    },
+    "Locked Domain / SNI": {
+      "t": "잠금 도메인 / SNI",
+      "h": "e11b1dd4"
+    },
+    "Logs": {
+      "t": "로그",
+      "h": "51a96da6"
+    },
+    "Low GPU": {
+      "t": "저성능 GPU",
+      "h": "a9991703"
+    },
+    "Low Risk (Green)": {
+      "t": "낮은 위험 (초록)",
+      "h": "8d9e259a"
+    },
+    "Manage Hopping": {
+      "t": "호핑 관리",
+      "h": "d082b21d"
+    },
+    "Manage Kernel Images →": {
+      "t": "커널 이미지 관리 →",
+      "h": "14691b89"
+    },
+    "Manage Mid-Nginx": {
+      "t": "mid-nginx 관리",
+      "h": "c52ec281"
+    },
+    "Manage Proxies": {
+      "t": "프록시 관리",
+      "h": "996d23e6"
+    },
+    "Manage Store Sources": {
+      "t": "스토어 소스 관리",
+      "h": "d715fed5"
+    },
+    "Manage port-hopping rules": {
+      "t": "포트 호핑 규칙 관리",
+      "h": "ac7c1124"
+    },
+    "Managed Agent (agent)": {
+      "t": "관리형 에이전트 (agent)",
+      "h": "775f541f"
+    },
+    "Manual Secret (Base32)": {
+      "t": "수동 시크릿 (Base32)",
+      "h": "8e67ca28"
+    },
+    "Masquerade HTTP Status Code": {
+      "t": "위장 HTTP 상태 코드",
+      "h": "c29d085a"
+    },
+    "Masquerade Mode": {
+      "t": "위장 모드",
+      "h": "2d8e68ba"
+    },
+    "Masquerade Upstream URL": {
+      "t": "위장 업스트림 URL",
+      "h": "5b6550f9"
+    },
+    "Master Endpoint (optional for agents)": {
+      "t": "마스터 엔드포인트 (에이전트 선택 사항)",
+      "h": "07de475e"
+    },
+    "Match Domain / SNI (*.single / **.multi)": {
+      "t": "일치 도메인 / SNI (*.단일 / **.다중)",
+      "h": "ec9b30f0"
+    },
+    "Max Download Bandwidth (Mbps, 0 = auto)": {
+      "t": "최대 다운로드 대역폭 (Mbps, 0 = 자동)",
+      "h": "a422722d"
+    },
+    "Max Upload Bandwidth (Mbps, 0 = auto)": {
+      "t": "최대 업로드 대역폭 (Mbps, 0 = 자동)",
+      "h": "079649b2"
+    },
+    "Mid-Nginx Upstream:": {
+      "t": "mid-nginx 업스트림:",
+      "h": "7f1d49d9"
+    },
+    "Mid-Nginx camouflage site (mid_nginx)": {
+      "t": "mid-nginx 위장 사이트 (mid_nginx)",
+      "h": "61f0c86f"
+    },
+    "Mid-Nginx site created and bound to 443 SNI lock": {
+      "t": "mid-nginx 사이트가 생성되어 443 SNI 잠금에 바인딩되었습니다",
+      "h": "e0164745"
+    },
+    "Mid-Nginx site removed": {
+      "t": "mid-nginx 사이트가 제거되었습니다",
+      "h": "d7956ffb"
+    },
+    "Mind-Map": {
+      "t": "마인드맵",
+      "h": "c82e16b2"
+    },
+    "Mind-Map →": {
+      "t": "마인드맵 →",
+      "h": "96751b74"
+    },
+    "Minimal Built-In Template Slots (5 Official Upstream Images)": {
+      "t": "최소 내장 템플릿 슬롯 (공식 업스트림 이미지 5개)",
+      "h": "f2b8dd05"
+    },
+    "Minimum TLS Version": {
+      "t": "최소 TLS 버전",
+      "h": "5b5091f2"
+    },
+    "Mirror applies to Docker Hub images; ghcr.io and lscr.io remain direct unless overridden per module below.": {
+      "t": "미러는 Docker Hub 이미지에 적용되며, 아래에서 모듈별로 재정의하지 않는 한 ghcr.io 및 lscr.io는 직접 연결됩니다.",
+      "h": "48e108d7"
+    },
+    "Missing Only": {
+      "t": "미캐시만 보기",
+      "h": "02289bd7"
+    },
+    "Mode & Fallback": {
+      "t": "모드 및 폴백",
+      "h": "385ed6b6"
+    },
+    "Mode 1: direct — Single container binds host port directly": {
+      "t": "모드 1: direct — 단일 컨테이너가 호스트 포트를 직접 바인딩",
+      "h": "4d6d278c"
+    },
+    "Mode 2: mux — 1-to-1 domain SNI/Host router + independent fallback": {
+      "t": "모드 2: mux — 1:1 도메인 SNI/Host 라우터 + 독립 폴백",
+      "h": "99b8d9d4"
+    },
+    "Mode 3: Expert Nginx Config Override": {
+      "t": "모드 3: 전문가 Nginx 설정 덮어쓰기",
+      "h": "84f58ebf"
+    },
+    "Mode 3: raw — Custom expert Nginx snippet": {
+      "t": "모드 3: raw — 전문가 사용자 지정 Nginx 스니펫",
+      "h": "05d8ed1b"
+    },
+    "Mode A: Preset Mode (6)": {
+      "t": "모드 A: 프리셋 모드 (6)",
+      "h": "ec723d72"
+    },
+    "Mode B: Full Custom Mode": {
+      "t": "모드 B: 전체 사용자 지정 모드",
+      "h": "6f4aa449"
+    },
+    "Moderate Risk (Yellow - Caution During Sensitive Periods)": {
+      "t": "보통 위험 (노랑 - 민감 기간 주의)",
+      "h": "ed00de87"
+    },
+    "Module": {
+      "t": "모듈",
+      "h": "c4fc60bd"
+    },
+    "Module ID": {
+      "t": "모듈 ID",
+      "h": "cf3c732a"
+    },
+    "Monochrome Theme": {
+      "t": "모노크롬 테마",
+      "h": "3cd3f455"
+    },
+    "Monochrome theme follows system": {
+      "t": "모노크롬 테마가 시스템 설정을 따릅니다",
+      "h": "b1498da8"
+    },
+    "Monthly Quota (GB)": {
+      "t": "월간 할당량 (GB)",
+      "h": "879ecaaa"
+    },
+    "Monthly Quota (GB, 0 = unlimited)": {
+      "t": "월간 할당량 (GB, 0 = 무제한)",
+      "h": "36de9804"
+    },
+    "Monthly Reset Day (1-28)": {
+      "t": "월간 초기화 일자 (1-28)",
+      "h": "d3b919d6"
+    },
+    "Monthly Usage / Quota": {
+      "t": "월간 사용량 / 할당량",
+      "h": "4a8b72d0"
+    },
+    "Monthly usage reset and archived": {
+      "t": "월간 사용량이 초기화 및 보관되었습니다",
+      "h": "e45b949f"
+    },
+    "Multi-Thread Down (4x)": {
+      "t": "멀티스레드 다운로드 (4x)",
+      "h": "8f3df1ee"
+    },
+    "Multi-VPS Server Manager": {
+      "t": "멀티 VPS 서버 관리자",
+      "h": "c5182c30"
+    },
+    "Multi-VPS Vertical Control & Fleet Topology": {
+      "t": "다중 VPS 수직 제어 및 플릿 토폴로지",
+      "h": "bc54fa1a"
+    },
+    "NAT Hop": {
+      "t": "NAT 홉",
+      "h": "39532393"
+    },
+    "Name": {
+      "t": "이름",
+      "h": "0fe07306"
+    },
+    "Never triggers high-risk CN probes or heavy bandwidth speedtests automatically.": {
+      "t": "고위험 CN 프로브나 대용량 대역폭 속도 테스트를 자동으로 실행하지 않습니다.",
+      "h": "68255814"
+    },
+    "New Username (3-32 chars: letters, digits, . _ -)": {
+      "t": "새 사용자명 (3–32자: 영문, 숫자, . _ -)",
+      "h": "d9bd8e1f"
+    },
+    "New password (min 6 chars)": {
+      "t": "새 비밀번호 (최소 6자)",
+      "h": "f93ba4c8"
+    },
+    "No Docker containers found on host": {
+      "t": "호스트에서 Docker 컨테이너를 찾을 수 없습니다",
+      "h": "e4bdccdf"
+    },
+    "No Routing Branches": {
+      "t": "라우팅 분기 없음",
+      "h": "72a6c6c4"
+    },
+    "No TLS certificates registered yet": {
+      "t": "등록된 TLS 인증서가 아직 없습니다",
+      "h": "7c458ba5"
+    },
+    "No active ports with bound services yet. Click \"+ Add Port\" or reveal idle default ports (443 / 80).": {
+      "t": "아직 서비스가 바인딩된 활성 포트가 없습니다. \"+ 포트 추가\"를 클릭하거나 유휴 기본 포트(443 / 80)를 표시하세요.",
+      "h": "223bedbb"
+    },
+    "No active proxy core instances yet (new blueprints block CN return traffic by default)": {
+      "t": "활성 프록시 코어 인스턴스가 아직 없습니다 (새 블루프린트는 기본적으로 CN 반환 트래픽을 차단합니다)",
+      "h": "7d4c31c1"
+    },
+    "No active proxy instances deployed yet": {
+      "t": "배포된 활성 프록시 인스턴스가 아직 없습니다",
+      "h": "e1d994d4"
+    },
+    "No auto HTTP reverse-proxy routes (static or worker-only stack)": {
+      "t": "자동 HTTP 리버스 프록시 경로 없음 (정적 또는 워커 전용 스택)",
+      "h": "7594f119"
+    },
+    "No bound domains or containers yet": {
+      "t": "아직 바인딩된 도메인이나 컨테이너가 없습니다",
+      "h": "15cc5e92"
+    },
+    "No cert needed": {
+      "t": "인증서 불필요",
+      "h": "8c5be09d"
+    },
+    "No command output yet.": {
+      "t": "명령어 출력이 아직 없습니다.",
+      "h": "6a30b218"
+    },
+    "No custom module overrides configured (using upstream defaults or global mirror)": {
+      "t": "구성된 사용자 지정 모듈 재정의가 없습니다 (업스트림 기본값 또는 전역 미러 사용 중)",
+      "h": "09fec7cd"
+    },
+    "No domain locks active": {
+      "t": "활성 도메인 잠금이 없습니다",
+      "h": "f07779a4"
+    },
+    "No elevated host privileges or sensitive mounts detected.": {
+      "t": "상승된 호스트 권한이나 민감한 마운트가 감지되지 않았습니다.",
+      "h": "447ddcff"
+    },
+    "No elevated permission or host-exposure findings detected.": {
+      "t": "상승된 권한 또는 호스트 노출 항목이 감지되지 않았습니다.",
+      "h": "28a0f2ca"
+    },
+    "No entries found.": {
+      "t": "항목을 찾을 수 없습니다.",
+      "h": "f29ef988"
+    },
+    "No exportable node records yet": {
+      "t": "내보낼 수 있는 노드 기록이 아직 없습니다",
+      "h": "afe64884"
+    },
+    "No external store sources are enabled yet. Toggle an optional preset source below or add your own custom HTTPS catalog URL in Sub-tab 4.": {
+      "t": "아직 활성화된 외부 스토어 소스가 없습니다. 아래의 선택적 사전 설정 소스를 켜거나 하위 탭 4에서 사용자 지정 HTTPS 카탈로그 URL을 추가하세요.",
+      "h": "21ebae5f"
+    },
+    "No files in /srv/webroot yet. Apply a template above or create index.html.": {
+      "t": "/srv/webroot에 파일이 아직 없습니다. 위에서 템플릿을 적용하거나 index.html을 생성하세요.",
+      "h": "dd4f11b1"
+    },
+    "No high-risk probe sources in the last 24h": {
+      "t": "최근 24시간 내 고위험 프로브 소스가 없습니다",
+      "h": "36c33090"
+    },
+    "No hopping rules targeting this port yet.": {
+      "t": "이 포트를 대상으로 하는 포트 호핑 규칙이 아직 없습니다.",
+      "h": "fb149cee"
+    },
+    "No local certificates": {
+      "t": "로컬 인증서가 없습니다",
+      "h": "7bb784f7"
+    },
+    "No local images found": {
+      "t": "로컬 이미지를 찾을 수 없습니다",
+      "h": "6d773f01"
+    },
+    "No matching applications found in enabled sources. Try Refresh Catalog, broaden your search, or paste a direct Compose URL below.": {
+      "t": "활성화된 소스에서 일치하는 애플리케이션을 찾을 수 없습니다. 카탈로그 새로고침을 시도하거나, 검색어를 넓히거나, 아래에 Compose URL을 직접 붙여넣으세요.",
+      "h": "5f595daf"
+    },
+    "No matching cached modules": {
+      "t": "일치하는 캐시된 모듈이 없습니다",
+      "h": "d6910adc"
+    },
+    "No matching client identities. Create one below or adjust search/status filters.": {
+      "t": "일치하는 클라이언트 자격증명이 없습니다. 아래에서 새로 만들거나 검색/상태 필터를 조정하세요.",
+      "h": "5e0bf069"
+    },
+    "No modules selected.": {
+      "t": "선택된 모듈이 없습니다.",
+      "h": "2ab5427a"
+    },
+    "No port-hopping rules configured": {
+      "t": "구성된 포트 호핑 규칙이 없습니다",
+      "h": "4bc5b908"
+    },
+    "No probe data returned": {
+      "t": "반환된 프로브 데이터가 없습니다",
+      "h": "385b3dbf"
+    },
+    "No proxy kernels available": {
+      "t": "사용 가능한 프록시 커널이 없습니다",
+      "h": "ef390247"
+    },
+    "No proxy nodes configured yet": {
+      "t": "구성된 프록시 노드가 아직 없습니다",
+      "h": "de6dca3f"
+    },
+    "No public SSH source IPs detected (local or non-SSH environment)": {
+      "t": "공인 SSH 소스 IP가 감지되지 않았습니다 (로컬 또는 비-SSH 환경)",
+      "h": "fc86f106"
+    },
+    "No scoped tokens created yet.": {
+      "t": "생성된 범위 제한 토큰이 아직 없습니다.",
+      "h": "e56b8f24"
+    },
+    "No snapshots yet": {
+      "t": "아직 스냅샷이 없습니다",
+      "h": "47bb8b61"
+    },
+    "No spec snapshots yet": {
+      "t": "아직 사양 스냅샷이 없습니다",
+      "h": "0a6a7a12"
+    },
+    "No structural changes detected.": {
+      "t": "구조적 변경 사항이 감지되지 않았습니다.",
+      "h": "2a08a088"
+    },
+    "No user custom locale files detected yet.": {
+      "t": "감지된 사용자 지정 언어 파일이 아직 없습니다.",
+      "h": "2611b6f7"
+    },
+    "Node / Instance Name (blank = auto)": {
+      "t": "노드 / 인스턴스 이름 (비우면 자동)",
+      "h": "68b226dd"
+    },
+    "Node Name (blank = auto)": {
+      "t": "노드 이름 (비우면 자동)",
+      "h": "9158a1bb"
+    },
+    "Node Region Tag (optional)": {
+      "t": "노드 지역 태그 (선택 사항)",
+      "h": "376e7876"
+    },
+    "Node Role (node_role)": {
+      "t": "노드 역할 (node_role)",
+      "h": "9312541f"
+    },
+    "Node Tag": {
+      "t": "노드 태그",
+      "h": "c81c731d"
+    },
+    "Node removed": {
+      "t": "노드가 제거되었습니다",
+      "h": "380c828d"
+    },
+    "None": {
+      "t": "없음",
+      "h": "304ff7fb"
+    },
+    "Not Installed": {
+      "t": "미설치",
+      "h": "f2eeef0c"
+    },
+    "Note": {
+      "t": "메모",
+      "h": "1440c15d"
+    },
+    "One-Click VPS Health Overview (Pass / Fail Summary)": {
+      "t": "원클릭 VPS 상태 개요 (정상 / 이상 요약)",
+      "h": "c6bf6a57"
+    },
+    "One-Shot Bash": {
+      "t": "원샷 bash",
+      "h": "a1e67ee0"
+    },
+    "Ookla Speedtest": {
+      "t": "Ookla 속도 테스트",
+      "h": "78265024"
+    },
+    "Open 5 Quick Templates": {
+      "t": "5종 빠른 템플릿 열기",
+      "h": "0156dd36"
+    },
+    "Open Core Studio": {
+      "t": "Core Studio 열기",
+      "h": "b73c2b86"
+    },
+    "Open Custom Composer": {
+      "t": "사용자 지정 컴포저 열기",
+      "h": "2f0d7c92"
+    },
+    "Open Custom PassWall Builder": {
+      "t": "사용자 지정 PassWall 빌더 열기",
+      "h": "b36f312a"
+    },
+    "Open Mid-Nginx Manager": {
+      "t": "mid-nginx 관리자 열기",
+      "h": "4e5fd68d"
+    },
+    "Open Migration Tools": {
+      "t": "마이그레이션 도구 열기",
+      "h": "3f74ddf6"
+    },
+    "Open More & Legacy Kernels (8)": {
+      "t": "추가 및 레거시 커널 열기 (8)",
+      "h": "bf6f96b2"
+    },
+    "Open Pop-out Console Window ↗": {
+      "t": "별도 콘솔 창 열기 ↗",
+      "h": "bf0c17ff"
+    },
+    "Open Port Topology": {
+      "t": "포트 토폴로지 열기",
+      "h": "31d7da11"
+    },
+    "Open Source Settings": {
+      "t": "소스 설정 열기",
+      "h": "e94c752f"
+    },
+    "Open TLS Manager": {
+      "t": "TLS 관리자 열기",
+      "h": "f7584a1f"
+    },
+    "Open Tab 06 Settings": {
+      "t": "탭 06 설정 열기",
+      "h": "9d611009"
+    },
+    "Open Web UI ↗": {
+      "t": "Web UI 열기 ↗",
+      "h": "ba882d2a"
+    },
+    "Open in Tab 03": {
+      "t": "탭 03에서 열기",
+      "h": "0c05ef64"
+    },
+    "Operational Exposure": {
+      "t": "운영 노출도",
+      "h": "94e11f3c"
+    },
+    "Option 1: Overwrite & remove conflicting Docker container/instance": {
+      "t": "옵션 1: 충돌하는 Docker 컨테이너/인스턴스 덮어쓰기 및 제거",
+      "h": "a58c48a5"
+    },
+    "Optional Component umbramux-features Not Installed": {
+      "t": "선택 구성 요소 umbramux-features가 설치되지 않았습니다",
+      "h": "a42031aa"
+    },
+    "Optional core/v1 JSON Payload (for config check / diff / apply)": {
+      "t": "선택적 core/v1 JSON 페이로드 (설정 확인 / 비교 / 적용용)",
+      "h": "59c279af"
+    },
+    "Optional remote node_id": {
+      "t": "선택적 원격 node_id",
+      "h": "d7765559"
+    },
+    "Optional: Apply Camouflage Site Template to /srv/webroot": {
+      "t": "선택 사항: /srv/webroot에 위장 사이트 템플릿 적용",
+      "h": "fb8a72ec"
+    },
+    "Or deploy a proxy in Tab 02 to auto-wire": {
+      "t": "또는 탭 02에서 프록시를 배포하여 자동 연결",
+      "h": "c007c1dc"
+    },
+    "Ordered route rule added": {
+      "t": "순서 기반 라우팅 규칙이 추가되었습니다",
+      "h": "e37bb83d"
+    },
+    "Outer Port Manager v3 (Host Go)": {
+      "t": "외부 포트 매니저 v3 (Host Go)",
+      "h": "3c521398"
+    },
+    "Over-Quota Policy": {
+      "t": "할당량 초과 정책",
+      "h": "9ea4995c"
+    },
+    "Overview": {
+      "t": "개요",
+      "h": "6a494fba"
+    },
+    "Overview (One-Click Check)": {
+      "t": "개요 (원클릭 점검)",
+      "h": "42db0252"
+    },
+    "Overview diagnostic complete": {
+      "t": "개요 진단이 완료되었습니다",
+      "h": "8a95bfa0"
+    },
+    "Owner": {
+      "t": "소유자",
+      "h": "9b22be74"
+    },
+    "Package Status": {
+      "t": "패키지 상태",
+      "h": "bc05ff83"
+    },
+    "Padding Profile": {
+      "t": "패딩 프로필",
+      "h": "ece36dbf"
+    },
+    "Panel": {
+      "t": "패널",
+      "h": "a17337e5"
+    },
+    "Panel & Cert Center": {
+      "t": "패널 및 인증서 센터",
+      "h": "b53a02fc"
+    },
+    "Panel Entry Path (panel_path)": {
+      "t": "패널 진입 경로 (panel_path)",
+      "h": "a7babe3b"
+    },
+    "Panel Exposure Mode, Edition & Locale": {
+      "t": "패널 노출 모드, 에디션 및 언어",
+      "h": "d690d42f"
+    },
+    "Panel HTTPS Domain (required for 443 sync or ACME)": {
+      "t": "패널 HTTPS 도메인 (443 동기화 또는 ACME 필수)",
+      "h": "18e00622"
+    },
+    "Panel Mode": {
+      "t": "패널 모드",
+      "h": "ace1cc78"
+    },
+    "Panel TLS Certificate Tier": {
+      "t": "패널 TLS 인증서 등급",
+      "h": "4cf00e95"
+    },
+    "Panel bound strictly to 127.0.0.1 (access via SSH tunnel or encrypted proxy)": {
+      "t": "패널이 127.0.0.1에만 엄격하게 바인딩되었습니다 (SSH 터널 또는 암호화된 프록시를 통해 접근)",
+      "h": "2c2ca04f"
+    },
+    "Panel bound strictly to loopback address": {
+      "t": "패널이 루프백 주소에만 엄격하게 바인딩되었습니다",
+      "h": "5af4b03f"
+    },
+    "Panel hardening applied; restart umbramux-portd / umbramux-core to apply new listener": {
+      "t": "패널 보안 강화가 적용되었습니다. 새 리스너를 적용하려면 umbramux-portd / umbramux-core를 재시작하세요",
+      "h": "9ef0230e"
+    },
+    "Panel running in port_443_sync mode (loopback listener behind port 443 HTTPS)": {
+      "t": "패널이 port_443_sync 모드로 실행 중입니다 (443 HTTPS 포트 뒤의 루프백 리스너)",
+      "h": "c500c10c"
+    },
+    "Parse & Import Nodes": {
+      "t": "파싱 및 노드 가져오기",
+      "h": "ca0a9962"
+    },
+    "Pass": {
+      "t": "통과",
+      "h": "e25b9d38"
+    },
+    "PassWall-Style Primary Proxy Builder": {
+      "t": "PassWall 스타일 주력 프록시 빌더",
+      "h": "d1f096a1"
+    },
+    "PassWall-style primary proxy builder + 5 single-protocol quick templates": {
+      "t": "PassWall 스타일 기본 프록시 빌더 + 단일 프로토콜 빠른 템플릿 5개",
+      "h": "2ddf2bd0"
+    },
+    "Password updated; other sessions signed out": {
+      "t": "비밀번호가 변경되어 다른 세션이 로그아웃되었습니다",
+      "h": "035b8a91"
+    },
+    "Paste Full docker-compose.yml": {
+      "t": "전체 docker-compose.yml 붙여넣기",
+      "h": "0742a7d2"
+    },
+    "Paste Source JSON": {
+      "t": "소스 JSON 붙여넣기",
+      "h": "f768a8e5"
+    },
+    "Paste Third-Party docker-compose.yml": {
+      "t": "서드파티 docker-compose.yml 붙여넣기",
+      "h": "aa811441"
+    },
+    "Paste a docker-compose.yml first": {
+      "t": "먼저 docker-compose.yml을 붙여넣으세요",
+      "h": "e3c5b876"
+    },
+    "Paste and scan a Compose YAML first": {
+      "t": "먼저 Compose YAML을 붙여넣고 스캔하세요",
+      "h": "8b6cb4d2"
+    },
+    "Path": {
+      "t": "경로",
+      "h": "eb66e456"
+    },
+    "Peer (Sibling Node)": {
+      "t": "피어 (형제 노드)",
+      "h": "75780fca"
+    },
+    "Peer AllowedIPs (Full or Split Tunnel)": {
+      "t": "피어 AllowedIPs (전체 또는 분할 터널)",
+      "h": "cf2d44c4"
+    },
+    "Peer Caller ID (for reverse policy)": {
+      "t": "피어 발신자 ID (역방향 정책용)",
+      "h": "c8d23b27"
+    },
+    "Peer DNS Servers": {
+      "t": "피어 DNS 서버",
+      "h": "c98f1eaa"
+    },
+    "Peer policy updated": {
+      "t": "피어 정책이 업데이트되었습니다",
+      "h": "55494066"
+    },
+    "Penalty": {
+      "t": "감점",
+      "h": "63768e36"
+    }
+  }
+}

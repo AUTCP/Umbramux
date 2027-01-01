@@ -1,0 +1,1120 @@
+{
+  "phrases": {
+    "Core Studio": {
+      "t": "多核代理工作室",
+      "h": "5676b808"
+    },
+    "Core Studio (Multi-Core Proxy Configurator)": {
+      "t": "多核代理工作室（Schema 驱动多核配置器）",
+      "h": "a892bc77"
+    },
+    "Core Studio multi-core proxy builder + 5 single-protocol quick templates": {
+      "t": "多核代理工作室（Core Studio）＋ 5 项单一协议快速模板",
+      "h": "24daf811"
+    },
+    "Core Studio — Multi-Core Proxy Builder": {
+      "t": "多核代理工作室（Core Studio）",
+      "h": "5f1d805e"
+    },
+    "Create": {
+      "t": "创建",
+      "h": "990de47d"
+    },
+    "Create & Sync Kernel Config": {
+      "t": "创建并同步至内核配置",
+      "h": "5491d093"
+    },
+    "Create Advanced Slot": {
+      "t": "创建进阶槽位",
+      "h": "6bb8f1c7"
+    },
+    "Create Blank Linux Sandbox (Zero-sshd Script Container)": {
+      "t": "创建空白 Linux 沙盒（免 sshd 脚本容器）",
+      "h": "905267fa"
+    },
+    "Create Blank Sandbox": {
+      "t": "创建空白沙盒",
+      "h": "9d302ad0"
+    },
+    "Create Client Identity": {
+      "t": "创建客户端身份",
+      "h": "4b1806fa"
+    },
+    "Create External App": {
+      "t": "创建外部应用",
+      "h": "ec1968c7"
+    },
+    "Create Slot": {
+      "t": "创建进阶槽位",
+      "h": "3530ebdb"
+    },
+    "Create Snapshot": {
+      "t": "创建快照",
+      "h": "d76cad1f"
+    },
+    "Create Standalone": {
+      "t": "创建独立实例",
+      "h": "b61069c8"
+    },
+    "Created": {
+      "t": "创建时间",
+      "h": "09de135b"
+    },
+    "Critical Risk (Red - Immediate Hardening Required)": {
+      "t": "极高风险（红灯・请立即加固）",
+      "h": "a3d24f02"
+    },
+    "Curated official-image templates & deployed app cards": {
+      "t": "精选官方镜像模板与已部署应用卡片",
+      "h": "aa8443c7"
+    },
+    "Curated zero-bloat official upstream images with automatic umbramux-net isolation, mirror support, and one-click Tab 04 443 HTTPS subdomain or high-port publishing.": {
+      "t": "精选零膨胀官方上游镜像，自动隔离于 umbramux-net、支持镜像加速，并可一键绑定分页 04 的 443 HTTPS 子域名或高端口发布。",
+      "h": "864ee895"
+    },
+    "Current 6-Digit Code or Recovery Code": {
+      "t": "当前 6 位数验证码或复原码",
+      "h": "1cd43a3e"
+    },
+    "Current Administrator Password": {
+      "t": "当前管理员密码",
+      "h": "1c77fa04"
+    },
+    "Current Edition & Docker Cache": {
+      "t": "当前规格与本地镜像缓存",
+      "h": "7936d270"
+    },
+    "Current password": {
+      "t": "当前密码",
+      "h": "8eedf1f3"
+    },
+    "Currently self-signed. For public websites or VVT nodes, upgrade to an ACME CA certificate.": {
+      "t": "当前为自签证书；若用于公开网站或 VVT 节点，建议升级为 ACME 正式证书。",
+      "h": "a01a1de1"
+    },
+    "Custom": {
+      "t": "自定义",
+      "h": "9525b78e"
+    },
+    "Custom Command (optional, space-separated)": {
+      "t": "自定义启动命令（可选，空白分隔）",
+      "h": "a4430e80"
+    },
+    "Custom Docker Image Ref or HTTPS URL": {
+      "t": "自定义 Docker 镜像地址或 HTTPS 下载网址",
+      "h": "b1e38003"
+    },
+    "Custom Image Ref / URL": {
+      "t": "自定义镜像地址 / 网址",
+      "h": "4277c7ba"
+    },
+    "Custom Language Library [20]": {
+      "t": "自定义语言库 [20]",
+      "h": "32d11dfb"
+    },
+    "Custom Language Library [Level 2]": {
+      "t": "自定义语言库 [二级菜单]",
+      "h": "2e217b55"
+    },
+    "Custom Mode B: Background Wallpaper (Mutually Exclusive w/ Gradient)": {
+      "t": "自定义模式 B：背景壁纸（与渐变互斥）",
+      "h": "9af0a035"
+    },
+    "Custom Password / PSK (blank = auto)": {
+      "t": "自定义密码／PSK（留空自动生成）",
+      "h": "c576879b"
+    },
+    "Custom Stack Composer (Upgraded Puzzle Selector)": {
+      "t": "自定义选择单（升级版栈拼图）",
+      "h": "f61a2214"
+    },
+    "Custom UUID (blank = auto)": {
+      "t": "自定义 UUID（留空自动生成）",
+      "h": "a460b378"
+    },
+    "Custom UUID / Password (blank = auto)": {
+      "t": "自定义 UUID／密码（留空自动生成）",
+      "h": "e609d9c4"
+    },
+    "Customize in Mode B": {
+      "t": "在模式 B 自定义",
+      "h": "c9fd9a3c"
+    },
+    "DNS API Env Vars (KEY=VALUE per line, dns mode only)": {
+      "t": "DNS API 环境变量（每行 KEY=VALUE，仅 dns 模式）",
+      "h": "0b3a4afe"
+    },
+    "DNS Provider Code (dns mode only, e.g. dns_cf)": {
+      "t": "DNS 供应商代码（仅 dns 模式，如 dns_cf）",
+      "h": "3e298714"
+    },
+    "DRIFT": {
+      "t": "已漂移",
+      "h": "03893944"
+    },
+    "Dark": {
+      "t": "黑色",
+      "h": "45570065"
+    },
+    "Dark (Monochrome)": {
+      "t": "深色（黑白极简）",
+      "h": "4caa9aab"
+    },
+    "Dark Base": {
+      "t": "深色基底",
+      "h": "2e9141c2"
+    },
+    "Dark Text": {
+      "t": "深色文字",
+      "h": "74df6dc8"
+    },
+    "Database CLI Clients": {
+      "t": "数据库命令行工具组",
+      "h": "6b25bd4a"
+    },
+    "Databases & Addons (Internal Only)": {
+      "t": "数据库与附加组件（仅内网）",
+      "h": "c4b554ba"
+    },
+    "Days Left": {
+      "t": "剩余天数",
+      "h": "718d8b4b"
+    },
+    "Declarative Core Spec (core/v1)": {
+      "t": "宣告式核心配置文件引擎 (core/v1)",
+      "h": "e4d1c7e5"
+    },
+    "Default Fallback Rule": {
+      "t": "默认回落规则",
+      "h": "5fc80d46"
+    },
+    "Default Server IP (optional)": {
+      "t": "默认服务器 IP（可选）",
+      "h": "7cc9ccdd"
+    },
+    "Default backend passthrough (default_backend)": {
+      "t": "默认后端透传 (default_backend)",
+      "h": "ed695859"
+    },
+    "Delete": {
+      "t": "删除",
+      "h": "5797ea6a"
+    },
+    "Delete Port": {
+      "t": "删除端口",
+      "h": "6da35019"
+    },
+    "Delete Stack": {
+      "t": "删除栈",
+      "h": "362db04e"
+    },
+    "Delete this Mid-Nginx site and release its 443 domain lock?": {
+      "t": "确定要删除此 Mid-Nginx 站点并释放其 443 域名锁定？",
+      "h": "989b44f9"
+    },
+    "Delete this identity and remove it from the proxy kernel?": {
+      "t": "确定要删除此身分并从代理内核移除？",
+      "h": "e7136f4d"
+    },
+    "Delete this node record?": {
+      "t": "确定要删除此节点记录？",
+      "h": "5fede700"
+    },
+    "Delete this remote server registration?": {
+      "t": "确定要删除此远程服务器登录？",
+      "h": "ebae75d9"
+    },
+    "Demo Only": {
+      "t": "仅供示范",
+      "h": "d5a6e604"
+    },
+    "Deny Source CIDRs (comma-separated)": {
+      "t": "封锁来源 CIDR 黑名单（逗号分隔）",
+      "h": "eee0677f"
+    },
+    "Deploy Scanned Compose →": {
+      "t": "部署此份扫描通过的 Compose →",
+      "h": "6a045960"
+    },
+    "Deploy Template": {
+      "t": "部署此模板",
+      "h": "d780a11c"
+    },
+    "Deploy Third-Party App": {
+      "t": "确认部署第三方应用",
+      "h": "061fa579"
+    },
+    "Deployment complete": {
+      "t": "部署完成",
+      "h": "e3265111"
+    },
+    "Description (optional)": {
+      "t": "说明备注（可选）",
+      "h": "31e71764"
+    },
+    "Detail": {
+      "t": "详情",
+      "h": "344473b4"
+    },
+    "Detailed Tests (Individual Probes)": {
+      "t": "进阶分项测试（逐项探针）",
+      "h": "4b6d7251"
+    },
+    "Detected ASNs / Key Hops": {
+      "t": "检测到的 ASN / 关键跳点",
+      "h": "61ba6d34"
+    },
+    "Dev Status": {
+      "t": "开发进度",
+      "h": "ca1dbbbe"
+    },
+    "Diagnostics Component Error": {
+      "t": "体检组件执行异常",
+      "h": "85f749d6"
+    },
+    "Dimension": {
+      "t": "检测维度",
+      "h": "4254dc83"
+    },
+    "Direct Compose URL (compose-url)": {
+      "t": "直接 Compose 网址 (compose-url)",
+      "h": "f175c6ca"
+    },
+    "Direct Host TCP Port (0 = internal only)": {
+      "t": "直接对外 TCP 端口（0 = 仅内网）",
+      "h": "6aaa9645"
+    },
+    "Direct Mainland CN SSH Exposure": {
+      "t": "中国大陆直连 SSH 暴露",
+      "h": "5de44bc0"
+    },
+    "Direct Remote Compose URL (HTTPS / GitHub)": {
+      "t": "直接粘贴远程 Compose 网址（HTTPS / GitHub）",
+      "h": "d6af887f"
+    },
+    "Direct TCP": {
+      "t": "TCP 直连",
+      "h": "1ec2cacb"
+    },
+    "Direct Target Instance (Mode 1 only)": {
+      "t": "直连目标实例（仅模式 1）",
+      "h": "8b9f9acd"
+    },
+    "Directory": {
+      "t": "目录",
+      "h": "94226a28"
+    },
+    "Disable": {
+      "t": "停用",
+      "h": "fe508d03"
+    },
+    "Disable 2FA": {
+      "t": "停用 2FA",
+      "h": "77fea9fc"
+    },
+    "Disable QUIC Path MTU Discovery": {
+      "t": "停用 QUIC Path MTU 探测",
+      "h": "ad923794"
+    },
+    "Disable automatically (disable)": {
+      "t": "自动停用（disable）",
+      "h": "4be08d4d"
+    },
+    "Disabled": {
+      "t": "未启用",
+      "h": "bfce9925"
+    },
+    "Disclaimer Accepted": {
+      "t": "已同意免责声明",
+      "h": "61368bc7"
+    },
+    "Disclaimer Not Accepted": {
+      "t": "尚未同意免责声明",
+      "h": "35f16284"
+    },
+    "Disclaimer revoked and all external sources disabled": {
+      "t": "已撤销免责声明并停用全部外部来源",
+      "h": "23dd0aad"
+    },
+    "Disclosure Level": {
+      "t": "信息揭露层级",
+      "h": "4bef5e1e"
+    },
+    "Disclosure to Peer": {
+      "t": "对端信息揭露层级",
+      "h": "d79215a3"
+    },
+    "Disk Usage (system df)": {
+      "t": "磁盘使用量 (system df)",
+      "h": "6fb4d703"
+    },
+    "Display Name": {
+      "t": "显示名称",
+      "h": "ce42c7ac"
+    },
+    "Distribute Shared / Wildcard TLS Certificate": {
+      "t": "分发共享 / 通配符 TLS 证书",
+      "h": "785d7f1a"
+    },
+    "Docker & Sandbox": {
+      "t": "Docker 与沙盒",
+      "h": "6d8c4bd8"
+    },
+    "Docker Disk Usage (system df)": {
+      "t": "Docker 磁盘使用量 (system df)",
+      "h": "4ffda789"
+    },
+    "Docker Image (image:tag)": {
+      "t": "Docker 镜像 (image:tag)",
+      "h": "9542a5ea"
+    },
+    "Docker Image Registry Mirror (blank = direct upstream)": {
+      "t": "Docker 镜像仓库加速镜像（留空则直连官方）",
+      "h": "8450ee8c"
+    },
+    "Domain (443 SNI Lock)": {
+      "t": "域名（443 SNI 锁定）",
+      "h": "ba7544b0"
+    },
+    "Domain / Edition": {
+      "t": "领域 / 版本",
+      "h": "2d340dde"
+    },
+    "Domain / SAN / Wildcard": {
+      "t": "域名 / SAN / 通配符",
+      "h": "fbda50e7"
+    },
+    "Domain or Public IP": {
+      "t": "域名或公网 IP",
+      "h": "27870dc4"
+    },
+    "Don't Ask Again": {
+      "t": "不再提示",
+      "h": "01086f44"
+    },
+    "Done": {
+      "t": "完成",
+      "h": "8dd31791"
+    },
+    "Download External Pack": {
+      "t": "按需下载外置语言包",
+      "h": "ab5adc59"
+    },
+    "Download File": {
+      "t": "下载文件",
+      "h": "42becb35"
+    },
+    "Download Full .tar.gz Backup": {
+      "t": "下载完整 .tar.gz 备份封存",
+      "h": "f8596a7c"
+    },
+    "Download en-US Reference Template": {
+      "t": "下载英文参考模板 (custom.json)",
+      "h": "433d6d04"
+    },
+    "Downloading external language pack...": {
+      "t": "正在按需下载外置语言包...",
+      "h": "c7422e09"
+    },
+    "Dry-run complete (no changes written)": {
+      "t": "干跑预检完成（未写入任何变更）",
+      "h": "1f0e9fbb"
+    },
+    "Edit": {
+      "t": "编辑",
+      "h": "c2c76cb1"
+    },
+    "Edit /srv/webroot File": {
+      "t": "编辑 /srv/webroot 文件",
+      "h": "d045b5aa"
+    },
+    "Edit Camouflage Webroot File": {
+      "t": "编辑伪装站 Webroot 文件",
+      "h": "e3d2347d"
+    },
+    "Edit Config": {
+      "t": "编辑配置",
+      "h": "bf5eff61"
+    },
+    "Edit Rule": {
+      "t": "编辑规则",
+      "h": "794b5bdd"
+    },
+    "Edit Target": {
+      "t": "编辑目标",
+      "h": "64ca2166"
+    },
+    "Edition Specification & Docker Image Mirror": {
+      "t": "版本规模配置与 Docker 镜像镜像",
+      "h": "ba339ea2"
+    },
+    "Edition tier, image mirror, custom core URLs & store URLs": {
+      "t": "版本分级、镜像加速、自定义内核与商店源网址",
+      "h": "29a0488a"
+    },
+    "Edition updated with no images requested.": {
+      "t": "已更新版本规格（未指定额外拉取镜像）。",
+      "h": "188d478d"
+    },
+    "Egress filter injected; restart affected proxy containers to apply": {
+      "t": "已注入出站过濾规则，请重启受影响的代理容器以应用",
+      "h": "26ca21b7"
+    },
+    "Elapsed 0s": {
+      "t": "已耗时 0 秒",
+      "h": "22bbd570"
+    },
+    "Empty": {
+      "t": "空白",
+      "h": "d1571f8e"
+    },
+    "Empty result (0 items).": {
+      "t": "无回传数据（0 笔）。",
+      "h": "d764f316"
+    },
+    "Enable": {
+      "t": "启用",
+      "h": "8614a9ee"
+    },
+    "Enable 0-RTT QUIC Handshake": {
+      "t": "启用 0-RTT QUIC 握手",
+      "h": "4f0462cc"
+    },
+    "Enable 2FA": {
+      "t": "启用 2FA",
+      "h": "fe751131"
+    },
+    "Enable HTTP/3 (UDP alongside direct TCP)": {
+      "t": "启用 HTTP/3（直连 TCP 时同步打开 UDP）",
+      "h": "93a2e85c"
+    },
+    "Enable Padding in Client URI": {
+      "t": "在客户端连结启用 Padding 填充",
+      "h": "ffa3807f"
+    },
+    "Enable Self-Signed HTTPS (-50)": {
+      "t": "启用自签 HTTPS (-50)",
+      "h": "14afee63"
+    },
+    "Enable Source": {
+      "t": "启用此来源",
+      "h": "4d191857"
+    },
+    "Enable TCP Fast Open (sockopt)": {
+      "t": "启用 TCP Fast Open（sockopt）",
+      "h": "a66f939b"
+    },
+    "Enable Traffic Sniffing": {
+      "t": "启用流量嗅探",
+      "h": "e0b3efe9"
+    },
+    "Enable Traffic Sniffing (HTTP/TLS/QUIC)": {
+      "t": "启用流量嗅探（HTTP/TLS/QUIC）",
+      "h": "7e2d6f29"
+    },
+    "Enabled": {
+      "t": "已启用",
+      "h": "9c86e43e"
+    },
+    "End Port": {
+      "t": "结束端口",
+      "h": "2b6365b9"
+    },
+    "Enter 6-Digit Code from App": {
+      "t": "请输入验证器 App 显示的 6 位数验证码",
+      "h": "c44fe51f"
+    },
+    "Enter a 443 HTTPS subdomain or uncheck 443 auto-bind": {
+      "t": "请填写 443 HTTPS 子域名，或取消勾选自动绑定 443",
+      "h": "64b7c870"
+    },
+    "Enter a command first.": {
+      "t": "请先输入命令。",
+      "h": "800f46fd"
+    },
+    "Enter an HTTPS docker-compose.yml URL first": {
+      "t": "请先输入 HTTPS 格式的 docker-compose.yml 网址",
+      "h": "76f32c11"
+    },
+    "Enter current administrator password": {
+      "t": "请输入当前管理员密码",
+      "h": "e0b899c6"
+    },
+    "Enter current password": {
+      "t": "请输入当前密码",
+      "h": "677b9851"
+    },
+    "Enter current password and a new password of at least 6 characters": {
+      "t": "请输入当前密码与至少 6 位数的新密码",
+      "h": "ff0d37d9"
+    },
+    "Enter current password and a new username of at least 3 characters": {
+      "t": "请输入当前密码与至少 3 字符的新账号",
+      "h": "ac4dc007"
+    },
+    "Enter current web login password": {
+      "t": "请输入当前 Web 登录密码",
+      "h": "6e37be00"
+    },
+    "Enter panel password": {
+      "t": "请输入面板登录密码",
+      "h": "10d895c0"
+    },
+    "Enter password and current 6-digit code": {
+      "t": "请输入密码与当前 6 位数验证码",
+      "h": "9134d0a9"
+    },
+    "Enter password and verification code": {
+      "t": "请输入密码与验证码",
+      "h": "9ff40343"
+    },
+    "Enter the 6-digit code": {
+      "t": "请输入 6 位数验证码",
+      "h": "fdf4a3a5"
+    },
+    "Enter the 6-digit code from your authenticator app or a one-time recovery code.": {
+      "t": "请输入验证器 App 生成的 6 位数验证码，或一次性救援码。",
+      "h": "7fad9b04"
+    },
+    "Entry Port": {
+      "t": "入口端口",
+      "h": "36bf121a"
+    },
+    "Environment Variables": {
+      "t": "环境变量配置",
+      "h": "41f1822b"
+    },
+    "Environment Variables (KEY=VALUE per line)": {
+      "t": "环境变量（每行 KEY=VALUE）",
+      "h": "e4a44f5c"
+    },
+    "Environment Variables (KEY=VALUE per line, optional)": {
+      "t": "环境变量（每行 KEY=VALUE，可选）",
+      "h": "ec5c2d04"
+    },
+    "Error": {
+      "t": "错误",
+      "h": "f38d9cf1"
+    },
+    "Escape Hatch": {
+      "t": "专家逃生舱",
+      "h": "d01ebd10"
+    },
+    "Execute": {
+      "t": "执行",
+      "h": "26c0a538"
+    },
+    "Executing": {
+      "t": "执行中",
+      "h": "b08f21d3"
+    },
+    "Expert Nginx Snippet (Mode 3 raw only)": {
+      "t": "专家 Nginx 片段（仅模式 3 raw）",
+      "h": "93c32309"
+    },
+    "Expert gateway settings saved": {
+      "t": "已保存专家网关配置",
+      "h": "c1a21a37"
+    },
+    "Expires": {
+      "t": "到期时间",
+      "h": "c7aa0523"
+    },
+    "Expiry Date (blank keeps/clear)": {
+      "t": "到期日（留空保留或清除）",
+      "h": "13bca6eb"
+    },
+    "Expiry Date (optional)": {
+      "t": "到期日（可选）",
+      "h": "53c1aabd"
+    },
+    "Explanation & Remediation": {
+      "t": "原因说明与修复建议",
+      "h": "9ccfc33f"
+    },
+    "Export": {
+      "t": "导出",
+      "h": "e86349d3"
+    },
+    "Export Current": {
+      "t": "导出当前配置",
+      "h": "39a61706"
+    },
+    "Exported core/v1 spec": {
+      "t": "已导出 core/v1 宣告式配置",
+      "h": "6712ba3e"
+    },
+    "Exposure Risk Score (Offline Baseline)": {
+      "t": "暴露风险评分（离线基线）",
+      "h": "d0306426"
+    },
+    "Extended Cores (Proxy Full Edition)": {
+      "t": "扩充核心（代理全内核版）",
+      "h": "42d7cf8e"
+    },
+    "External Port": {
+      "t": "对外监听端口",
+      "h": "942f45d9"
+    },
+    "External Port (blank = default)": {
+      "t": "对外端口号（留空为默认）",
+      "h": "4cd599ca"
+    },
+    "External Sync ID": {
+      "t": "外部同步 ID",
+      "h": "824ffeaa"
+    },
+    "External Sync ID (optional)": {
+      "t": "外部同步 ID（可选）",
+      "h": "14bc59b9"
+    },
+    "External app entry not found": {
+      "t": "找不到外部应用项目",
+      "h": "52e6a178"
+    },
+    "External language pack downloaded": {
+      "t": "外置语言包已下载并应用",
+      "h": "7f56a57a"
+    },
+    "External panel disabled (headless_cli mode); zero web attack surface": {
+      "t": "外部面板已停用（headless_cli 模式），零 Web 攻击面",
+      "h": "8c9c1546"
+    },
+    "External site fallback (external_site)": {
+      "t": "外部站点回落 (external_site)",
+      "h": "f91bba77"
+    },
+    "External store catalog updated": {
+      "t": "已更新外部商店目录",
+      "h": "1aef3a9f"
+    },
+    "External store sources, disclaimer gate & Compose scanner": {
+      "t": "外部商店源、免责阈值与 Compose 安全扫描",
+      "h": "2e83bc01"
+    },
+    "Extract Commands": {
+      "t": "擷取命令",
+      "h": "d6b2af68"
+    },
+    "Fallback": {
+      "t": "回落",
+      "h": "5e8479db"
+    },
+    "Fallback Destination": {
+      "t": "回落目标",
+      "h": "20fed0db"
+    },
+    "Fallback Target": {
+      "t": "回落目标",
+      "h": "c6355d54"
+    },
+    "Fallback Target (for non-proxy probes)": {
+      "t": "回落目标（用于非代理探测流量）",
+      "h": "90381a8f"
+    },
+    "Fallback Target (instance ID / host:port / sock)": {
+      "t": "回落目标（实例 ID / host:port / sock）",
+      "h": "640882f0"
+    },
+    "Fastest Region": {
+      "t": "最快地区",
+      "h": "11c95633"
+    },
+    "Fetch, Scan & Deploy": {
+      "t": "拉取、扫描并部署",
+      "h": "e6234e6f"
+    },
+    "Fetching remote Compose via SSRF-safe client...": {
+      "t": "正在透过 SSRF 防护客户端拉取远程 Compose...",
+      "h": "6d4524f6"
+    },
+    "Field": {
+      "t": "字段",
+      "h": "0fb83d07"
+    },
+    "File Content": {
+      "t": "文件内容",
+      "h": "09d716be"
+    },
+    "File path is required": {
+      "t": "请填写文件路径",
+      "h": "13a34197"
+    },
+    "File server / blog": {
+      "t": "文件服务器 / 部落格",
+      "h": "cafee6e9"
+    },
+    "Files": {
+      "t": "文件",
+      "h": "e71d1b30"
+    },
+    "Files / Logs": {
+      "t": "文件 / 日志",
+      "h": "bd810e4c"
+    },
+    "Fill": {
+      "t": "填入",
+      "h": "32184168"
+    },
+    "First-Boot Init Script /workspace/init.sh (optional, runs once)": {
+      "t": "首次启动初始化脚本 /workspace/init.sh（可选，仅执行一次）",
+      "h": "d4712e37"
+    },
+    "Flag alert only (alert)": {
+      "t": "仅标记告警（alert）",
+      "h": "ef5c7f20"
+    },
+    "Fleet Batch core/v1 Provisioning (Auto-Rollback on Partial Failure)": {
+      "t": "集群批次 core/v1 部署（部分失败自动回滚）",
+      "h": "4ff98d72"
+    },
+    "Fleet Dry-Run": {
+      "t": "集群预演",
+      "h": "b4d0f26e"
+    },
+    "Fleet Subscriptions": {
+      "t": "集群统一订阅",
+      "h": "a2452c4d"
+    },
+    "Force (-f)": {
+      "t": "强制 (-f)",
+      "h": "71f8c032"
+    },
+    "Force Refresh": {
+      "t": "强制刷新",
+      "h": "d6e98cf7"
+    },
+    "Force Remove": {
+      "t": "强制移除",
+      "h": "05210e3c"
+    },
+    "Full": {
+      "t": "完整版",
+      "h": "7fa5ff5c"
+    },
+    "Full Custom Mode": {
+      "t": "完全自定义模式",
+      "h": "b00d8cea"
+    },
+    "Full Edition Active": {
+      "t": "当前为完整增强版",
+      "h": "26a61304"
+    },
+    "Full Enhanced Edition": {
+      "t": "完整增强版",
+      "h": "f17040a0"
+    },
+    "Full Enhanced Edition (C++/Rust/PHP, MariaDB/PostgreSQL/MySQL & Legacy)": {
+      "t": "完整增强版（含 C++/Rust/PHP、MariaDB/PostgreSQL/MySQL 与旧版内核）",
+      "h": "16e2033b"
+    },
+    "Full Interactive PTY via SSH (zero sshd; ideal for apt / nano / interactive scripts)": {
+      "t": "透过 SSH 进入完整互动 PTY（免 sshd，适用 apt / nano / 互动脚本）",
+      "h": "bdeb5ed6"
+    },
+    "Full Kernel Edition": {
+      "t": "完整增强版",
+      "h": "5f5ac843"
+    },
+    "Full raw nginx.conf (raw_override mode; validated with nginx -t on apply)": {
+      "t": "完整原始 nginx.conf（raw_override 模式，应用前执行 nginx -t 预检）",
+      "h": "08f081ba"
+    },
+    "Generate / Reset Server Template": {
+      "t": "在服务器生成／重设模板",
+      "h": "5b3d580b"
+    },
+    "Generate QR Code & Secret": {
+      "t": "生成 QR Code 与密钥",
+      "h": "11085bc0"
+    },
+    "Generated Ingress Config": {
+      "t": "自动生成的入口配置文件",
+      "h": "a4467735"
+    },
+    "Generated Reverse-Proxy Routes": {
+      "t": "自动生成的反向代理路由",
+      "h": "334b0fc1"
+    },
+    "Git & Diagnostics": {
+      "t": "Git 与网络诊断工具",
+      "h": "4fee0805"
+    },
+    "GitHub Repository": {
+      "t": "GitHub 保存库",
+      "h": "dd0fcee6"
+    },
+    "Global Config Mode": {
+      "t": "全域配置模式",
+      "h": "4a766c6f"
+    },
+    "Global Proxy Identities (Scale-Ready Repository)": {
+      "t": "全域代理身分数据库（可扩展检索）",
+      "h": "186b7f47"
+    },
+    "Global restart completed": {
+      "t": "全域重启已完成",
+      "h": "f3c31c20"
+    },
+    "Go to Proxy Configurator": {
+      "t": "前往代理建置工作台",
+      "h": "c0d90359"
+    },
+    "Gradient": {
+      "t": "渐变",
+      "h": "993c73c5"
+    },
+    "Guarded": {
+      "t": "已触发保护",
+      "h": "230c6f0f"
+    },
+    "HTTP Path Prefix": {
+      "t": "HTTP 路径前缀",
+      "h": "60f8a144"
+    },
+    "HTTP Path Prefix (optional)": {
+      "t": "HTTP 路径前缀（可选）",
+      "h": "76bb193b"
+    },
+    "HTTPS Catalog URL": {
+      "t": "HTTPS 列表网址",
+      "h": "c536a330"
+    },
+    "Headless CLI (Web UI disabled)": {
+      "t": "纯终端模式（停用外部 Web UI）",
+      "h": "16c34783"
+    },
+    "Hidden Easter Egg (7-Tap Version Trigger)": {
+      "t": "隐藏彩蛋（连点 7 下版本号触发）",
+      "h": "08f536a4"
+    },
+    "Hide": {
+      "t": "隐藏",
+      "h": "e10c7bcd"
+    },
+    "Hide Advanced Settings": {
+      "t": "折叠进阶配置",
+      "h": "422c2616"
+    },
+    "Hide Client IP (hide_ip)": {
+      "t": "隐藏客户端真实 IP（hide_ip）",
+      "h": "a3fbc4b6"
+    },
+    "Hide Preview": {
+      "t": "隐藏预览",
+      "h": "254746e1"
+    },
+    "Hide Proxy Via Header (hide_via)": {
+      "t": "隐藏代理 Via 标头（hide_via）",
+      "h": "8f772dac"
+    },
+    "Hierarchy Role": {
+      "t": "层级角色",
+      "h": "99020da8"
+    },
+    "High GPU": {
+      "t": "高阶 GPU",
+      "h": "4e96b87f"
+    },
+    "High Risk (Orange - Hardening Recommended)": {
+      "t": "高风险（橘灯・建议尽速加固）",
+      "h": "7ec4acbb"
+    },
+    "High-Scrutiny Datacenter ASN Reputation": {
+      "t": "高关注度机房 ASN 信誉",
+      "h": "128f5c2f"
+    },
+    "History": {
+      "t": "快照历史",
+      "h": "7d96597f"
+    },
+    "Hits": {
+      "t": "次数",
+      "h": "cae549bb"
+    },
+    "Hop End Port": {
+      "t": "跳跃结束端口",
+      "h": "42aa3d60"
+    },
+    "Hop Range": {
+      "t": "跳跃端口段",
+      "h": "a825842d"
+    },
+    "Hop Start Port": {
+      "t": "跳跃起始端口",
+      "h": "56de5a47"
+    },
+    "Hopping rule added": {
+      "t": "已添加跳跃规则",
+      "h": "c1b67c98"
+    },
+    "Hopping rule deleted": {
+      "t": "已删除跳跃规则",
+      "h": "7569b273"
+    },
+    "Hops / RTT": {
+      "t": "跳数 / 延迟",
+      "h": "594a70ea"
+    },
+    "Host .db Path": {
+      "t": "宿主机 .db 文件路径",
+      "h": "e70d6b5e"
+    },
+    "How to Run the AI Text-Relay Loop (No API Key Required)": {
+      "t": "如何使用 AI 文字接力模式（无需 API Key）",
+      "h": "e03fbc35"
+    },
+    "Human View": {
+      "t": "人类查看",
+      "h": "9396cb4f"
+    },
+    "Hybrid (/ static + /api/<lang>/ proxy)": {
+      "t": "混合模式（/ 静态页 ＋ /api/\u003clang\u003e/ 反代）",
+      "h": "e03c9435"
+    },
+    "Hysteria 2 Password (blank = auto)": {
+      "t": "Hysteria 2 密码（留空自动生成）",
+      "h": "e7a22362"
+    },
+    "I understand that third-party app store templates are unreviewed external code and accept full responsibility.": {
+      "t": "我了解第三方应用商店模板为未经本项目审查之外部程式码，并愿自行承担全部风险与责任。",
+      "h": "8091d8ee"
+    },
+    "ICMP Ping (RTT + Loss)": {
+      "t": "ICMP Ping（延迟＋遗失率）",
+      "h": "a174c305"
+    },
+    "ISP / Hosting Type": {
+      "t": "电信商 / 机房属性",
+      "h": "ab2892fc"
+    },
+    "Identity / Credential": {
+      "t": "身份 / 证书",
+      "h": "45e8f59b"
+    },
+    "Identity created and synced": {
+      "t": "已创建客户端身份并同步配置",
+      "h": "4126cba8"
+    },
+    "Identity deleted": {
+      "t": "已删除客户端身份",
+      "h": "9bb09cb6"
+    },
+    "Identity updated": {
+      "t": "身分数据已更新",
+      "h": "ca8817ec"
+    },
+    "Idle": {
+      "t": "闲置",
+      "h": "45aa17b3"
+    },
+    "Ignore Client Bandwidth (force BBR)": {
+      "t": "忽略客户端带宽宣告（强制 BBR）",
+      "h": "53e7c613"
+    },
+    "Ignore Client Bandwidth (use BBR)": {
+      "t": "忽略客户端带宽宣告（改用 BBR）",
+      "h": "b44f3857"
+    },
+    "Image & Size": {
+      "t": "镜像与大小",
+      "h": "7066bbb9"
+    },
+    "Image exceeds 5 MB limit": {
+      "t": "图片超过 5 MB 上限",
+      "h": "ea2be974"
+    },
+    "Import Compose Stack": {
+      "t": "导入 Compose 栈",
+      "h": "c49ced98"
+    },
+    "Import External Docker Image": {
+      "t": "导入外部 Docker 镜像",
+      "h": "3deb9e68"
+    },
+    "Independent Subscription Path (sub_path)": {
+      "t": "独立订阅路径 (sub_path)",
+      "h": "d1a03b6c"
+    },
+    "Infrastructure / IP Reputation": {
+      "t": "基础设施 / IP 信誉",
+      "h": "2a93b187"
+    },
+    "Ingress": {
+      "t": "表层入口",
+      "h": "70240878"
+    },
+    "Ingress Interface (optional)": {
+      "t": "入口网卡界面（可选）",
+      "h": "225e0bc6"
+    },
+    "Ingress Route Strategy": {
+      "t": "入口路由策略",
+      "h": "4909d472"
+    },
+    "Initial Packages (pre-filled from components above; add or remove freely)": {
+      "t": "初始安装套件（由上方组件自动预填，可自由增删）",
+      "h": "306e3ab2"
+    },
+    "Inject Egress Block (-40)": {
+      "t": "注入出口防回连规则 (-40)",
+      "h": "199ce56c"
+    },
+    "Injected Database Connection Variables": {
+      "t": "自动注入的数据库连接环境变量",
+      "h": "864141cb"
+    },
+    "Inline Exec": {
+      "t": "页内执行",
+      "h": "d70a8735"
+    },
+    "Inspect & Deploy": {
+      "t": "查看风险并部署",
+      "h": "6855b160"
+    },
+    "Inspect Map": {
+      "t": "查看拓扑",
+      "h": "bfbc4b41"
+    },
+    "Inspect local Docker image cache vs. Standard/Full catalog. Supplement individual missing kernels or databases on demand without switching to Full or reinstalling.": {
+      "t": "实时匹配本地 Docker 镜像缓存与标准／完整目录，可按需单独补齐缺少的内核或数据库，无需重装面板。",
+      "h": "6ee00bb6"
+    },
+    "Install": {
+      "t": "安装",
+      "h": "b50cbd40"
+    },
+    "Instance": {
+      "t": "所属实例",
+      "h": "055831b2"
+    },
+    "Instance ID": {
+      "t": "实例 ID",
+      "h": "b222e42b"
+    },
+    "Instance name already exists; enable Docker overwrite or rename the instance": {
+      "t": "实例名称已存在，请启用 Docker 覆盖或更改实例名称",
+      "h": "6219753d"
+    },
+    "Instances": {
+      "t": "实例",
+      "h": "2ad652d3"
+    },
+    "Interactive Easter Egg (Not an active interface language)": {
+      "t": "互动彩蛋（非可用界面语言）",
+      "h": "7917d802"
+    },
+    "Interactive Keys:": {
+      "t": "互动按键：",
+      "h": "0e5f4d11"
+    },
+    "Interactive Topology": {
+      "t": "互动式拓扑",
+      "h": "50370ba0"
+    },
+    "Interface": {
+      "t": "界面",
+      "h": "7d000dd0"
+    }
+  }
+}

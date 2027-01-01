@@ -1,0 +1,515 @@
+{
+  "meta": {
+    "code": "ms-MY",
+    "name": "Bahasa Melayu (Malaysia)",
+    "dir": "ltr",
+    "fallback": "id-ID",
+    "pack_version": "0.9.6"
+  },
+  "scope_versions": {
+    "cli_1x": 1,
+    "cli_2x": 1,
+    "cli_3x": 1,
+    "cli_4x": 1,
+    "cli_5x": 1,
+    "cli_6x": 1,
+    "cli_7x": 1,
+    "cli_8x": 1,
+    "cli_9x": 1,
+    "cli_core": 1,
+    "console": 1,
+    "tab_apps": 1,
+    "tab_docker": 1,
+    "tab_overview": 1,
+    "tab_ports": 1,
+    "tab_proxy": 1,
+    "tab_settings": 1,
+    "ui_chrome": 1
+  },
+  "cli": {
+    "invalid_choice": {
+      "t": "Pilihan tidak sah. Masukkan kod 2 digit yang tersenarai atau kekunci pakar (c / p / e).",
+      "h": "0a775ccb"
+    },
+    "m_00": {
+      "t": "00. Keluar dari Konsol (Masukkan 00 / 0 / q)",
+      "h": "4701eaf6"
+    },
+    "m_10": {
+      "t": "10. Gambaran Status Sistem \u0026 Imbasan Laluan Lama Hos",
+      "h": "54f0b565"
+    },
+    "m_11": {
+      "t": "11. Doktor Kesihatan Konfigurasi \u0026 Pembaikan Ketidakpadanan Naik Taraf",
+      "h": "b6510641"
+    },
+    "m_12": {
+      "t": "12. Jalankan Semula Wizard Tetapan (Edisi / Panel / Bootstrap)",
+      "h": "05b9939e"
+    },
+    "m_13": {
+      "t": "13. Tukar Bahasa Antara Muka (en-US / zh-TW / Pek Tersuai)",
+      "h": "9c07acf7"
+    },
+    "m_20": {
+      "t": "20. Semak Imbas \u0026 Pasang Modul Kernel (Standard / Full Tarik Atas Permintaan)",
+      "h": "e73b7cd8"
+    },
+    "m_21": {
+      "t": "21. Versi Kernel (Ambil Langsung / Semat Tag Terkini atau Lama)",
+      "h": "0afb9923"
+    },
+    "m_22": {
+      "t": "22. Urus, Mula/Henti atau Buang Instans Kernel",
+      "h": "d422b86b"
+    },
+    "m_23": {
+      "t": "23. Pengurus Docker v2 (Linux Sandbox / Shell Tanpa sshd / Aplikasi Tersuai)",
+      "h": "c88ab43d"
+    },
+    "m_30": {
+      "t": "30. Tetapan Panel \u0026 Tahap HTTPS (Port Tinggi/443/Setempat/CLI)",
+      "h": "66e2004b"
+    },
+    "m_31": {
+      "t": "31. Kelayakan Terperinci, 2FA (TOTP), Root Key \u0026 Nyahkunci Log Masuk",
+      "h": "fe00c6e0"
+    },
+    "m_32": {
+      "t": "32. Pusat Sijil (ACME Dalam Talian / Muat Naik \u0026 Sijil IP / Tandatangan Sendiri / Baharui)",
+      "h": "826c7f79"
+    },
+    "m_40": {
+      "t": "40. Matriks Port Luaran (Mod TCP/UDP, Konflik \u0026 Status Langsung)",
+      "h": "99338064"
+    },
+    "m_41": {
+      "t": "41. Tambah/Padam Port atau Tetapkan 3 Mod (direct / mux / raw)",
+      "h": "067e9a4a"
+    },
+    "m_42": {
+      "t": "42. Urus Peraturan, Keutamaan, Tapak mid-nginx, Konfigurasi Pakar \u0026 Guna",
+      "h": "7b738dfc"
+    },
+    "m_43": {
+      "t": "43. Widget Penilaian Kuar Aktif (Keamatan Kuar 443/80 \u0026 IP Sumber)",
+      "h": "6d719a7d"
+    },
+    "m_44": {
+      "t": "44. Templat Penyamaran Statik \u0026 Pengurus Webroot",
+      "h": "817f0c5f"
+    },
+    "m_45": {
+      "t": "45. Lompatan Port NAT Kernel (Julat UDP cth. 20000-50000 -\u003e 443)",
+      "h": "e6205787"
+    },
+    "m_50": {
+      "t": "50. Pembina Proksi \u0026 7 Templat Protokol Tunggal (VVR/VVT/H2/H2-Hop/WG/Naive/AnyTLS)",
+      "h": "72ed01fd"
+    },
+    "m_51": {
+      "t": "51. Bersihkan atau Buang Nod \u0026 Instans yang Disediakan",
+      "h": "c703079d"
+    },
+    "m_52": {
+      "t": "52. Eksport Pautan Kongsi, QR Code Terminal \u0026 Langganan",
+      "h": "da00fd10"
+    },
+    "m_53": {
+      "t": "53. Migrasi Lama (Import SQLite 3x-ui / Penukar Rentas Kernel)",
+      "h": "a3afe982"
+    },
+    "m_60": {
+      "t": "60. Laluan Kecemasan (Kunci/Nyahkunci / .env / Syot Kilat / Undur Balik)",
+      "h": "5685a74c"
+    },
+    "m_61": {
+      "t": "61. Binaan Runtime Bahasa \u0026 Penjadual Tugas Cron",
+      "h": "a4f19b10"
+    },
+    "m_70": {
+      "t": "70. Log Kontena Langsung \u0026 Perincian Telemetri Sistem",
+      "h": "4d53dc46"
+    },
+    "m_71": {
+      "t": "71. Sandaran \u0026 Pemulihan Arkib Mudah Alih (.tar.gz)",
+      "h": "210145d5"
+    },
+    "m_80": {
+      "t": "80. Hab Diagnostik VPS (Kualiti IP/Nyahsekat/Ping Global/Ujian Kelajuan [Tambahan])",
+      "h": "8706a0cf"
+    },
+    "m_81": {
+      "t": "81. Penilaian Skor Risiko Pendedahan 6 Dimensi",
+      "h": "7120c659"
+    },
+    "m_82": {
+      "t": "82. Kotak Alat Pengukuhan Risiko Pendedahan \u0026 Prob REALITY SNI",
+      "h": "f1ffdbae"
+    },
+    "m_83": {
+      "t": "83. Penalaan Rangkaian Kernel \u0026 Status / Dayakan TCP BBR",
+      "h": "2125b8f7"
+    },
+    "m_90": {
+      "t": "90. Mula Semula Pantas Semua atau Satu Kontena Docker",
+      "h": "352c1ed1"
+    },
+    "m_91": {
+      "t": "91. Mula Semula Daemon Teras Umbramux (systemctl restart umbramux-portd umbramux-core)",
+      "h": "6efe4f1b"
+    },
+    "m_c": {
+      "t": "c.  Helaian Panduan CLI (Papar 10 Domain Perintah 'umbramux' Ringkas)",
+      "h": "989128a9"
+    },
+    "m_e": {
+      "t": "e.  Mod Mentah Pakar (Sunting Fail dalam nano/vi / docker compose Asli)",
+      "h": "3913c838"
+    },
+    "m_p": {
+      "t": "p.  Peta Laluan Fail Cakera \u0026 Panduan Pemulihan Manual (umbramux rescue)",
+      "h": "084dbf0f"
+    },
+    "press_enter": {
+      "t": "Tekan Enter untuk kembali ke menu utama...",
+      "h": "b1ea3fb6"
+    },
+    "press_enter_stay": {
+      "t": "Tekan Enter untuk kekal dalam menu ini...",
+      "h": "e6288346"
+    },
+    "prompt_choice": {
+      "t": "Masukkan pilihan [10-91 / c,p,e / 00]: ",
+      "h": "64fb340c"
+    },
+    "sec_1x": {
+      "t": "-- [1x] Gambaran Sistem, Config Doctor \u0026 Wizard Tetapan -------",
+      "h": "c896354d"
+    },
+    "sec_2x": {
+      "t": "-- [2x] Gedung Aplikasi Kernel \u0026 Pengurus Docker v2 -----------",
+      "h": "501e5866"
+    },
+    "sec_3x": {
+      "t": "-- [3x] Mod Capaian Panel, Sijil TLS \u0026 Kelayakan --------------",
+      "h": "b0b28e8a"
+    },
+    "sec_4x": {
+      "t": "-- [4x] Pengurus Port Luaran Hos v3 (direct/mux/raw/NAT/Probe) ",
+      "h": "4e83bcab"
+    },
+    "sec_5x": {
+      "t": "-- [5x] Pembina Proksi, Templat, Eksport Nod \u0026 Migrasi --------",
+      "h": "ca68d9c0"
+    },
+    "sec_6x": {
+      "t": "-- [6x] Laluan Kecemasan \u0026 Ruang Kerja Runtime Bahasa ---------",
+      "h": "1081adc7"
+    },
+    "sec_7x": {
+      "t": "-- [7x] Log Kontena, Telemetri \u0026 Sandaran/Pemulihan -----------",
+      "h": "ffcc91f3"
+    },
+    "sec_8x": {
+      "t": "-- [8x] Diagnostik VPS, Skor Risiko GFW \u0026 Penalaan BBR --------",
+      "h": "7eca7bb9"
+    },
+    "sec_9x": {
+      "t": "-- [9x] Mula Semula Pantas \u0026 Kawalan Kuasa Perkhidmatan -------",
+      "h": "2e288ab9"
+    },
+    "sec_exp": {
+      "t": "-- [Kekunci Pakar \u0026 Aras Rendah (Tiada Limpahan Slot 2 Digit)] ",
+      "h": "69dd9c3c"
+    }
+  },
+  "ui": {
+    "brand.sub": {
+      "t": "Dek Kawalan Proksi, Port \u0026 Kontena Modular",
+      "h": "4ef42373"
+    },
+    "login.2fa_back": {
+      "t": "← Kembali ke kelayakan",
+      "h": "a83e3119"
+    },
+    "login.2fa_desc": {
+      "t": "Masukkan kod 6 digit daripada aplikasi pengesah anda atau kod pemulihan sekali guna.",
+      "h": "7fad9b04"
+    },
+    "login.2fa_hint": {
+      "t": "TOTP 30s atau kod pemulihan",
+      "h": "c13a6b79"
+    },
+    "login.2fa_label": {
+      "t": "Kod 6 Digit / Kod Pemulihan",
+      "h": "7948e663"
+    },
+    "login.2fa_title": {
+      "t": "Pengesahan Dua Faktor (2FA)",
+      "h": "9fea67c7"
+    },
+    "login.hide": {
+      "t": "Sembunyi",
+      "h": "e10c7bcd"
+    },
+    "login.password": {
+      "t": "Kata Laluan Log Masuk Web",
+      "h": "708f46b9"
+    },
+    "login.password_hint": {
+      "t": "Gunakan kata laluan log masuk Web anda (bukan Root API Key 48 aksara atau token langganan)",
+      "h": "e827da41"
+    },
+    "login.password_ph": {
+      "t": "Masukkan kata laluan panel",
+      "h": "10d895c0"
+    },
+    "login.show": {
+      "t": "Papar",
+      "h": "29742e5c"
+    },
+    "login.submit": {
+      "t": "Log Masuk",
+      "h": "749b9803"
+    },
+    "login.switch_theme": {
+      "t": "Tukar Tema",
+      "h": "f07a303c"
+    },
+    "login.theme_note": {
+      "t": "Tema monokrom mengikut sistem",
+      "h": "b1498da8"
+    },
+    "login.username": {
+      "t": "Nama Pengguna Pentadbir",
+      "h": "336c868a"
+    },
+    "login.username_ph": {
+      "t": "cth. admin_xxxxxx",
+      "h": "2509f085"
+    },
+    "login.verify_submit": {
+      "t": "Sahkan \u0026 Log Masuk",
+      "h": "495f65fe"
+    },
+    "nav.docker": {
+      "t": "Docker \u0026 Sandbox",
+      "h": "6d8c4bd8"
+    },
+    "nav.overview": {
+      "t": "Gambaran Keseluruhan",
+      "h": "6a494fba"
+    },
+    "nav.ports": {
+      "t": "Port \u0026 TLS",
+      "h": "07e84ce8"
+    },
+    "nav.proxy": {
+      "t": "Pengurus Proksi",
+      "h": "665cd290"
+    },
+    "nav.settings": {
+      "t": "Tetapan \u0026 Diagnostik",
+      "h": "ca3d51c6"
+    },
+    "nav.sites": {
+      "t": "Pusat Aplikasi \u0026 Runtime",
+      "h": "c106e353"
+    },
+    "page.docker": {
+      "t": "Docker \u0026 Sandbox",
+      "h": "6d8c4bd8"
+    },
+    "page.overview": {
+      "t": "Gambaran Keseluruhan",
+      "h": "6a494fba"
+    },
+    "page.ports": {
+      "t": "Pengurus Port \u0026 TLS",
+      "h": "0279e7a7"
+    },
+    "page.proxy": {
+      "t": "Pengurus Proksi",
+      "h": "665cd290"
+    },
+    "page.settings": {
+      "t": "Tetapan \u0026 Diagnostik",
+      "h": "ca3d51c6"
+    },
+    "page.sites": {
+      "t": "Pusat Aplikasi \u0026 Runtime",
+      "h": "c106e353"
+    },
+    "sidebar.announcements": {
+      "t": "Pengumuman",
+      "h": "3f2266eb"
+    },
+    "sidebar.arch": {
+      "t": "Seni Bina",
+      "h": "590c76e2"
+    },
+    "sidebar.dev_status": {
+      "t": "Status Pembangunan",
+      "h": "ca1dbbbe"
+    },
+    "sidebar.locale": {
+      "t": "Bahasa Melayu",
+      "h": "1b9ae0bb"
+    },
+    "sidebar.vps": {
+      "t": "VPS Aktif",
+      "h": "f4a40f60"
+    },
+    "theme.dark": {
+      "t": "Tema: Gelap",
+      "h": "2a152734"
+    },
+    "theme.light": {
+      "t": "Tema: Cerah",
+      "h": "13459cfc"
+    },
+    "theme.system": {
+      "t": "Tema: Sistem",
+      "h": "6ce1a8a9"
+    },
+    "toast.copied": {
+      "t": "Disalin ke papan keratan",
+      "h": "bd385078"
+    },
+    "toast.lang_switched": {
+      "t": "Bahasa antara muka dikemas kini",
+      "h": "ee449b69"
+    },
+    "toast.locale_reloaded": {
+      "t": "Status bahasa tersuai dimuat semula",
+      "h": "1af77b0e"
+    },
+    "topbar.manage_vps": {
+      "t": "Urus VPS",
+      "h": "8db032f5"
+    },
+    "topbar.refresh": {
+      "t": "Muat Semula",
+      "h": "0815aad4"
+    },
+    "topbar.sign_out": {
+      "t": "Log Keluar",
+      "h": "28c4a4d0"
+    }
+  },
+  "regex": [
+    [
+      "^CPU Usage \\((\\d+) cores\\)$",
+      "Penggunaan CPU ($1 teras)"
+    ],
+    [
+      "^Memory \\((.+)\\)$",
+      "Memori ($1)"
+    ],
+    [
+      "^Disk \\((.+)\\)$",
+      "Cakera ($1)"
+    ],
+    [
+      "^Active Ports \\((.+)\\)$",
+      "Port Aktif ($1)"
+    ],
+    [
+      "^All Ports \\((.+)\\)$",
+      "Semua Port ($1)"
+    ],
+    [
+      "^Port (\\d+)\\/(TCP|UDP) Mind-Map$",
+      "Peta Sambungan Port $1/$2"
+    ],
+    [
+      "^(\\d+) policies$",
+      "$1 dasar"
+    ],
+    [
+      "^(\\d+) active$",
+      "$1 aktif"
+    ],
+    [
+      "^(\\d+) on$",
+      "$1 dihidupkan"
+    ],
+    [
+      "^(\\d+) External Source\\(s\\)$",
+      "$1 Sumber Luaran"
+    ],
+    [
+      "^Cache (\\d+)\\/(\\d+)$",
+      "Cache $1/$2"
+    ],
+    [
+      "^(\\d+)\\/(\\d+) running$",
+      "$1/$2 berjalan"
+    ],
+    [
+      "^Pulling module (.+)\\.\\.\\.$",
+      "Menarik modul $1..."
+    ],
+    [
+      "^Pulling (\\d+) selected module\\(s\\)\\.\\.\\.$",
+      "Menarik $1 modul dipilih..."
+    ],
+    [
+      "^Fetching & scanning (.+)\\.\\.\\.$",
+      "Mengambil & mengimbas $1..."
+    ],
+    [
+      "^Saved custom source for (.+)$",
+      "Sumber tersuai disimpan untuk $1"
+    ],
+    [
+      "^Removed custom source for (.+)$",
+      "Sumber tersuai dibuang untuk $1"
+    ],
+    [
+      "^(\\d+) / (\\d+) pts · Low Risk \\(Green\\)$",
+      "$1 / $2 mata · Risiko Rendah (Hijau)"
+    ],
+    [
+      "^(\\d+) / (\\d+) pts · Moderate Risk \\(Yellow - Caution During Sensitive Periods\\)$",
+      "$1 / $2 mata · Risiko Sederhana (Kuning - Berhati-hati Semasa Tempoh Sensitif)"
+    ],
+    [
+      "^(\\d+) / (\\d+) pts · High Risk \\(Orange - Hardening Recommended\\)$",
+      "$1 / $2 mata · Risiko Tinggi (Jingga - Pengukuhan Disyorkan)"
+    ],
+    [
+      "^(\\d+) / (\\d+) pts · Critical Risk \\(Red - Immediate Hardening Required\\)$",
+      "$1 / $2 mata · Risiko Kritikal (Merah - Pengukuhan Segera Diperlukan)"
+    ],
+    [
+      "^0 pts ✓$",
+      "0 mata ✓"
+    ],
+    [
+      "^\\+(\\d+) pts$",
+      "+$1 mata"
+    ],
+    [
+      "^(\\d+) proxies · (\\d+) nodes · (\\d+) identities$",
+      "$1 proksi · $2 nod · $3 identiti"
+    ],
+    [
+      "^\\s*/ 100 probe score$",
+      " / 100 skor prob"
+    ],
+    [
+      "^\\s*host containers$",
+      " bekas hos"
+    ],
+    [
+      "^Docker ONLINE$",
+      "Docker DALAM TALIAN"
+    ],
+    [
+      "^Docker OFFLINE$",
+      "Docker LUAR TALIAN"
+    ]
+  ]
+}

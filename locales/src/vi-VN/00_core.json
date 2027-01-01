@@ -1,0 +1,515 @@
+{
+  "meta": {
+    "code": "vi-VN",
+    "name": "Tiếng Việt (Việt Nam)",
+    "dir": "ltr",
+    "fallback": "en-US",
+    "pack_version": "0.9.6"
+  },
+  "scope_versions": {
+    "cli_1x": 1,
+    "cli_2x": 1,
+    "cli_3x": 1,
+    "cli_4x": 1,
+    "cli_5x": 1,
+    "cli_6x": 1,
+    "cli_7x": 1,
+    "cli_8x": 1,
+    "cli_9x": 1,
+    "cli_core": 1,
+    "console": 1,
+    "tab_apps": 1,
+    "tab_docker": 1,
+    "tab_overview": 1,
+    "tab_ports": 1,
+    "tab_proxy": 1,
+    "tab_settings": 1,
+    "ui_chrome": 1
+  },
+  "cli": {
+    "invalid_choice": {
+      "t": "Lựa chọn không hợp lệ. Nhập mã 2 chữ số trong danh sách hoặc phím chuyên gia (c / p / e).",
+      "h": "0a775ccb"
+    },
+    "m_00": {
+      "t": "00. Thoát bảng điều khiển (Nhập 00 / 0 / q)",
+      "h": "4701eaf6"
+    },
+    "m_10": {
+      "t": "10. Tổng quan trạng thái hệ thống \u0026 Quét đường dẫn cũ trên máy chủ",
+      "h": "54f0b565"
+    },
+    "m_11": {
+      "t": "11. Kiểm tra sức khỏe cấu hình \u0026 Sửa lỗi lệch phiên bản nâng cấp",
+      "h": "b6510641"
+    },
+    "m_12": {
+      "t": "12. Chạy lại trình hướng dẫn cài đặt (Phiên bản / Bảng điều khiển / Khởi tạo)",
+      "h": "05b9939e"
+    },
+    "m_13": {
+      "t": "13. Chuyển ngôn ngữ giao diện (en-US / zh-TW / Gói tùy chỉnh)",
+      "h": "9c07acf7"
+    },
+    "m_20": {
+      "t": "20. Duyệt \u0026 Cài đặt mô-đun nhân (Standard / Full kéo theo yêu cầu)",
+      "h": "e73b7cd8"
+    },
+    "m_21": {
+      "t": "21. Phiên bản nhân (Tra cứu trực tiếp / Ghim thẻ mới nhất hoặc cũ)",
+      "h": "0afb9923"
+    },
+    "m_22": {
+      "t": "22. Quản lý, Khởi chạy/Dừng hoặc Xóa các phiên bản nhân",
+      "h": "d422b86b"
+    },
+    "m_23": {
+      "t": "23. Trình quản lý Docker v2 (Linux Sandbox / Shell không sshd / Ứng dụng tùy chỉnh)",
+      "h": "c88ab43d"
+    },
+    "m_30": {
+      "t": "30. Cài đặt bảng điều khiển \u0026 Mức HTTPS (Cổng cao/443/Cục bộ/CLI)",
+      "h": "66e2004b"
+    },
+    "m_31": {
+      "t": "31. Thông tin đăng nhập chi tiết, 2FA (TOTP), Root Key \u0026 Mở khóa đăng nhập",
+      "h": "fe00c6e0"
+    },
+    "m_32": {
+      "t": "32. Trung tâm chứng chỉ (ACME trực tuyến / Tải lên \u0026 Chứng chỉ IP / Tự ký / Gia hạn)",
+      "h": "826c7f79"
+    },
+    "m_40": {
+      "t": "40. Ma trận cổng ngoài (Chế độ TCP/UDP, Xung đột \u0026 Trạng thái trực tiếp)",
+      "h": "99338064"
+    },
+    "m_41": {
+      "t": "41. Thêm/Xóa cổng hoặc đặt 3 chế độ (direct / mux / raw)",
+      "h": "067e9a4a"
+    },
+    "m_42": {
+      "t": "42. Quản lý quy tắc, Độ ưu tiên, Trang mid-nginx, Cấu hình chuyên gia \u0026 Áp dụng",
+      "h": "7b738dfc"
+    },
+    "m_43": {
+      "t": "43. Công cụ đánh giá thăm dò chủ động (Cường độ thăm dò 443/80 \u0026 IP nguồn)",
+      "h": "6d719a7d"
+    },
+    "m_44": {
+      "t": "44. Mẫu trang ngụy trang tĩnh \u0026 Trình quản lý Webroot",
+      "h": "817f0c5f"
+    },
+    "m_45": {
+      "t": "45. Nhảy cổng NAT nhân Linux (Dải UDP vd. 20000-50000 -\u003e 443)",
+      "h": "e6205787"
+    },
+    "m_50": {
+      "t": "50. Trình tạo Proxy \u0026 7 mẫu giao thức đơn (VVR/VVT/H2/H2-Hop/WG/Naive/AnyTLS)",
+      "h": "72ed01fd"
+    },
+    "m_51": {
+      "t": "51. Dọn dẹp hoặc xóa nút \u0026 phiên bản đã triển khai",
+      "h": "c703079d"
+    },
+    "m_52": {
+      "t": "52. Xuất liên kết chia sẻ, QR Code trên terminal \u0026 Đăng ký thuê bao",
+      "h": "da00fd10"
+    },
+    "m_53": {
+      "t": "53. Di chuyển từ bản cũ (Nhập 3x-ui SQLite / Chuyển đổi liên nhân)",
+      "h": "a3afe982"
+    },
+    "m_60": {
+      "t": "60. Cửa thoát hiểm (Khóa/Mở khóa / .env / Bản chụp / Khôi phục)",
+      "h": "5685a74c"
+    },
+    "m_61": {
+      "t": "61. Biên dịch môi trường ngôn ngữ \u0026 Bộ lập lịch tác vụ Cron",
+      "h": "a4f19b10"
+    },
+    "m_70": {
+      "t": "70. Nhật ký container trực tiếp \u0026 Chi tiết đo đạc hệ thống",
+      "h": "4d53dc46"
+    },
+    "m_71": {
+      "t": "71. Sao lưu \u0026 Khôi phục gói lưu trữ di động (.tar.gz)",
+      "h": "210145d5"
+    },
+    "m_80": {
+      "t": "80. Trung tâm chẩn đoán VPS (Chất lượng IP/Mở khóa/Ping toàn cầu/Đo tốc độ [Phụ trợ])",
+      "h": "8706a0cf"
+    },
+    "m_81": {
+      "t": "81. Đánh giá điểm rủi ro lộ diện 6 chiều",
+      "h": "7120c659"
+    },
+    "m_82": {
+      "t": "82. Bộ công cụ tăng cường bảo mật \u0026 dò REALITY SNI",
+      "h": "f1ffdbae"
+    },
+    "m_83": {
+      "t": "83. Tinh chỉnh mạng nhân hệ điều hành \u0026 Trạng thái / Bật TCP BBR",
+      "h": "2125b8f7"
+    },
+    "m_90": {
+      "t": "90. Khởi động lại nhanh toàn bộ hoặc từng container Docker",
+      "h": "352c1ed1"
+    },
+    "m_91": {
+      "t": "91. Khởi động lại dịch vụ lõi Umbramux (systemctl restart umbramux-portd umbramux-core)",
+      "h": "6efe4f1b"
+    },
+    "m_c": {
+      "t": "c.  Bảng tra cứu lệnh CLI (Hiển thị 10 nhóm lệnh 'umbramux' tinh gọn)",
+      "h": "989128a9"
+    },
+    "m_e": {
+      "t": "e.  Chế độ thô chuyên gia (Sửa tệp bằng nano/vi / docker compose gốc)",
+      "h": "3913c838"
+    },
+    "m_p": {
+      "t": "p.  Bản đồ đường dẫn tệp trên đĩa \u0026 Hướng dẫn cứu hộ thủ công (umbramux rescue)",
+      "h": "084dbf0f"
+    },
+    "press_enter": {
+      "t": "Nhấn Enter để quay lại menu chính...",
+      "h": "b1ea3fb6"
+    },
+    "press_enter_stay": {
+      "t": "Nhấn Enter để ở lại menu này...",
+      "h": "e6288346"
+    },
+    "prompt_choice": {
+      "t": "Nhập tùy chọn [10-91 / c,p,e / 00]: ",
+      "h": "64fb340c"
+    },
+    "sec_1x": {
+      "t": "-- [1x] Tổng quan hệ thống, Config Doctor \u0026 Hướng dẫn cài đặt -",
+      "h": "c896354d"
+    },
+    "sec_2x": {
+      "t": "-- [2x] Kho ứng dụng nhân \u0026 Trình quản lý Docker v2 -----------",
+      "h": "501e5866"
+    },
+    "sec_3x": {
+      "t": "-- [3x] Chế độ truy cập bảng điều khiển, Chứng chỉ TLS \u0026 Mật khẩu",
+      "h": "b0b28e8a"
+    },
+    "sec_4x": {
+      "t": "-- [4x] Trình quản lý cổng ngoài v3 (direct/mux/raw/NAT/Probe) -",
+      "h": "4e83bcab"
+    },
+    "sec_5x": {
+      "t": "-- [5x] Trình dựng Proxy, Mẫu nhanh, Xuất nút \u0026 Di chuyển -----",
+      "h": "ca68d9c0"
+    },
+    "sec_6x": {
+      "t": "-- [6x] Cửa thoát hiểm \u0026 Không gian môi trường ngôn ngữ -------",
+      "h": "1081adc7"
+    },
+    "sec_7x": {
+      "t": "-- [7x] Nhật ký container, Đo đạc \u0026 Sao lưu/Khôi phục ---------",
+      "h": "ffcc91f3"
+    },
+    "sec_8x": {
+      "t": "-- [8x] Chẩn đoán VPS, Điểm rủi ro GFW \u0026 Tinh chỉnh BBR -------",
+      "h": "7eca7bb9"
+    },
+    "sec_9x": {
+      "t": "-- [9x] Khởi động lại nhanh \u0026 Điều khiển dịch vụ --------------",
+      "h": "2e288ab9"
+    },
+    "sec_exp": {
+      "t": "-- [Phím chuyên gia \u0026 Cấp thấp (Không tràn ô 2 chữ số)] -------",
+      "h": "69dd9c3c"
+    }
+  },
+  "ui": {
+    "brand.sub": {
+      "t": "Bảng điều khiển Proxy, Cổng \u0026 Container mô-đun",
+      "h": "4ef42373"
+    },
+    "login.2fa_back": {
+      "t": "← Quay lại thông tin đăng nhập",
+      "h": "a83e3119"
+    },
+    "login.2fa_desc": {
+      "t": "Nhập mã 6 chữ số từ ứng dụng xác thực hoặc một mã khôi phục dùng một lần.",
+      "h": "7fad9b04"
+    },
+    "login.2fa_hint": {
+      "t": "TOTP 30 giây hoặc mã khôi phục",
+      "h": "c13a6b79"
+    },
+    "login.2fa_label": {
+      "t": "Mã 6 chữ số / Mã khôi phục",
+      "h": "7948e663"
+    },
+    "login.2fa_title": {
+      "t": "Xác thực hai yếu tố (2FA)",
+      "h": "9fea67c7"
+    },
+    "login.hide": {
+      "t": "Ẩn",
+      "h": "e10c7bcd"
+    },
+    "login.password": {
+      "t": "Mật khẩu đăng nhập Web",
+      "h": "708f46b9"
+    },
+    "login.password_hint": {
+      "t": "Dùng mật khẩu đăng nhập Web (không nhập Root API Key 48 ký tự hoặc mã đăng ký)",
+      "h": "e827da41"
+    },
+    "login.password_ph": {
+      "t": "Nhập mật khẩu bảng điều khiển",
+      "h": "10d895c0"
+    },
+    "login.show": {
+      "t": "Hiện",
+      "h": "29742e5c"
+    },
+    "login.submit": {
+      "t": "Đăng nhập",
+      "h": "749b9803"
+    },
+    "login.switch_theme": {
+      "t": "Đổi giao diện",
+      "h": "f07a303c"
+    },
+    "login.theme_note": {
+      "t": "Giao diện đơn sắc theo hệ thống",
+      "h": "b1498da8"
+    },
+    "login.username": {
+      "t": "Tên đăng nhập quản trị viên",
+      "h": "336c868a"
+    },
+    "login.username_ph": {
+      "t": "vd. admin_xxxxxx",
+      "h": "2509f085"
+    },
+    "login.verify_submit": {
+      "t": "Xác minh \u0026 Đăng nhập",
+      "h": "495f65fe"
+    },
+    "nav.docker": {
+      "t": "Docker \u0026 Sandbox",
+      "h": "6d8c4bd8"
+    },
+    "nav.overview": {
+      "t": "Tổng quan",
+      "h": "6a494fba"
+    },
+    "nav.ports": {
+      "t": "Cổng \u0026 TLS",
+      "h": "07e84ce8"
+    },
+    "nav.proxy": {
+      "t": "Quản lý Proxy",
+      "h": "665cd290"
+    },
+    "nav.settings": {
+      "t": "Cài đặt \u0026 Chẩn đoán",
+      "h": "ca3d51c6"
+    },
+    "nav.sites": {
+      "t": "Ứng dụng \u0026 Runtime",
+      "h": "c106e353"
+    },
+    "page.docker": {
+      "t": "Docker \u0026 Sandbox",
+      "h": "6d8c4bd8"
+    },
+    "page.overview": {
+      "t": "Tổng quan",
+      "h": "6a494fba"
+    },
+    "page.ports": {
+      "t": "Quản lý Cổng \u0026 TLS",
+      "h": "0279e7a7"
+    },
+    "page.proxy": {
+      "t": "Quản lý Proxy",
+      "h": "665cd290"
+    },
+    "page.settings": {
+      "t": "Cài đặt \u0026 Chẩn đoán",
+      "h": "ca3d51c6"
+    },
+    "page.sites": {
+      "t": "Trung tâm Ứng dụng \u0026 Runtime",
+      "h": "c106e353"
+    },
+    "sidebar.announcements": {
+      "t": "Thông báo",
+      "h": "3f2266eb"
+    },
+    "sidebar.arch": {
+      "t": "Kiến trúc",
+      "h": "590c76e2"
+    },
+    "sidebar.dev_status": {
+      "t": "Trạng thái phát triển",
+      "h": "ca1dbbbe"
+    },
+    "sidebar.locale": {
+      "t": "Tiếng Việt",
+      "h": "1b9ae0bb"
+    },
+    "sidebar.vps": {
+      "t": "VPS hiện tại",
+      "h": "f4a40f60"
+    },
+    "theme.dark": {
+      "t": "Giao diện: Tối",
+      "h": "2a152734"
+    },
+    "theme.light": {
+      "t": "Giao diện: Sáng",
+      "h": "13459cfc"
+    },
+    "theme.system": {
+      "t": "Giao diện: Hệ thống",
+      "h": "6ce1a8a9"
+    },
+    "toast.copied": {
+      "t": "Đã sao chép vào bảng nhớ tạm",
+      "h": "bd385078"
+    },
+    "toast.lang_switched": {
+      "t": "Đã cập nhật ngôn ngữ giao diện",
+      "h": "ee449b69"
+    },
+    "toast.locale_reloaded": {
+      "t": "Đã tải lại trạng thái ngôn ngữ tùy chỉnh",
+      "h": "1af77b0e"
+    },
+    "topbar.manage_vps": {
+      "t": "Quản lý VPS",
+      "h": "8db032f5"
+    },
+    "topbar.refresh": {
+      "t": "Làm mới",
+      "h": "0815aad4"
+    },
+    "topbar.sign_out": {
+      "t": "Đăng xuất",
+      "h": "28c4a4d0"
+    }
+  },
+  "regex": [
+    [
+      "^CPU Usage \\((\\d+) cores\\)$",
+      "Mức dùng CPU ($1 lõi)"
+    ],
+    [
+      "^Memory \\((.+)\\)$",
+      "Bộ nhớ ($1)"
+    ],
+    [
+      "^Disk \\((.+)\\)$",
+      "Ổ đĩa ($1)"
+    ],
+    [
+      "^Active Ports \\((.+)\\)$",
+      "Cổng hoạt động ($1)"
+    ],
+    [
+      "^All Ports \\((.+)\\)$",
+      "Tất cả cổng ($1)"
+    ],
+    [
+      "^Port (\\d+)\\/(TCP|UDP) Mind-Map$",
+      "Sơ đồ cổng $1/$2"
+    ],
+    [
+      "^(\\d+) policies$",
+      "$1 chính sách"
+    ],
+    [
+      "^(\\d+) active$",
+      "$1 đang chạy"
+    ],
+    [
+      "^(\\d+) on$",
+      "$1 đang bật"
+    ],
+    [
+      "^(\\d+) External Source\\(s\\)$",
+      "$1 nguồn bên ngoài"
+    ],
+    [
+      "^Cache (\\d+)\\/(\\d+)$",
+      "Bộ đệm $1/$2"
+    ],
+    [
+      "^(\\d+)\\/(\\d+) running$",
+      "$1/$2 đang chạy"
+    ],
+    [
+      "^Pulling module (.+)\\.\\.\\.$",
+      "Đang kéo mô-đun $1..."
+    ],
+    [
+      "^Pulling (\\d+) selected module\\(s\\)\\.\\.\\.$",
+      "Đang kéo $1 mô-đun đã chọn..."
+    ],
+    [
+      "^Fetching & scanning (.+)\\.\\.\\.$",
+      "Đang tải và quét $1..."
+    ],
+    [
+      "^Saved custom source for (.+)$",
+      "Đã lưu nguồn tùy chỉnh cho $1"
+    ],
+    [
+      "^Removed custom source for (.+)$",
+      "Đã xóa nguồn tùy chỉnh cho $1"
+    ],
+    [
+      "^(\\d+) / (\\d+) pts · Low Risk \\(Green\\)$",
+      "$1 / $2 điểm · Rủi ro thấp (Xanh)"
+    ],
+    [
+      "^(\\d+) / (\\d+) pts · Moderate Risk \\(Yellow - Caution During Sensitive Periods\\)$",
+      "$1 / $2 điểm · Rủi ro trung bình (Vàng - Thận trọng trong giai đoạn nhạy cảm)"
+    ],
+    [
+      "^(\\d+) / (\\d+) pts · High Risk \\(Orange - Hardening Recommended\\)$",
+      "$1 / $2 điểm · Rủi ro cao (Cam - Khuyến nghị tăng cường bảo mật)"
+    ],
+    [
+      "^(\\d+) / (\\d+) pts · Critical Risk \\(Red - Immediate Hardening Required\\)$",
+      "$1 / $2 điểm · Rủi ro nghiêm trọng (Đỏ - Cần tăng cường bảo mật ngay)"
+    ],
+    [
+      "^0 pts ✓$",
+      "0 điểm ✓"
+    ],
+    [
+      "^\\+(\\d+) pts$",
+      "+$1 điểm"
+    ],
+    [
+      "^(\\d+) proxies · (\\d+) nodes · (\\d+) identities$",
+      "$1 proxy · $2 nút · $3 danh tính"
+    ],
+    [
+      "^\\s*/ 100 probe score$",
+      " / 100 điểm dò"
+    ],
+    [
+      "^\\s*host containers$",
+      " container trên máy chủ"
+    ],
+    [
+      "^Docker ONLINE$",
+      "Docker TRỰC TUYẾN"
+    ],
+    [
+      "^Docker OFFLINE$",
+      "Docker NGOẠI TUYẾN"
+    ]
+  ]
+}

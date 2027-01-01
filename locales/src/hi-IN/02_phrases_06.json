@@ -1,0 +1,808 @@
+{
+  "phrases": {
+    "Save": {
+      "t": "सहेजें",
+      "h": "4d2d5d68"
+    },
+    "Save & Update Config": {
+      "t": "सहेजें और कॉन्फ़िग अपडेट करें",
+      "h": "09a062b7"
+    },
+    "Save & Verify Connection": {
+      "t": "सहेजें और कनेक्शन सत्यापित करें",
+      "h": "506f01d1"
+    },
+    "Save (Auto Snapshot)": {
+      "t": "सहेजें (ऑटो Snapshot)",
+      "h": "8b718a7c"
+    },
+    "Save .env": {
+      "t": ".env सहेजें",
+      "h": "246035e5"
+    },
+    "Save Appearance": {
+      "t": "रूप-रंग सहेजें",
+      "h": "6c44235a"
+    },
+    "Save Binding": {
+      "t": "बाइंडिंग सहेजें",
+      "h": "a8a930a9"
+    },
+    "Save Changes": {
+      "t": "परिवर्तन सहेजें",
+      "h": "174a0119"
+    },
+    "Save Edition & Mirror": {
+      "t": "Edition और Mirror सहेजें",
+      "h": "300df1db"
+    },
+    "Save Expert Settings": {
+      "t": "विशेषज्ञ सेटिंग्स सहेजें",
+      "h": "7cfcf335"
+    },
+    "Save File": {
+      "t": "फ़ाइल सहेजें",
+      "h": "662c310e"
+    },
+    "Save Panel Config (restart umbramux-portd / umbramux-core if listener changes)": {
+      "t": "पैनल कॉन्फ़िग सहेजें (यदि लिसनर बदले तो umbramux-portd / umbramux-core पुनरारंभ करें)",
+      "h": "820c498d"
+    },
+    "Save Policy": {
+      "t": "पॉलिसी सहेजें",
+      "h": "12ed5962"
+    },
+    "Save Port Policy": {
+      "t": "Port नीति सहेजें",
+      "h": "ab935033"
+    },
+    "Save Stealth & Anti-Leak Policy": {
+      "t": "स्टील्थ और एंटी-लीक नीति सहेजें",
+      "h": "2b399665"
+    },
+    "Save these 8 one-time recovery codes now. They are shown only once (each code works once).": {
+      "t": "इन 8 एक-बार उपयोग होने वाले रिकवरी कोड को अभी सहेजें। ये केवल एक बार दिखाए जाते हैं (प्रत्येक कोड एक बार काम करता है)।",
+      "h": "af2ee2fe"
+    },
+    "Saved .env variables": {
+      "t": ".env वेरिएबल्स सहेजे गए",
+      "h": "2e7047bc"
+    },
+    "Saved Presets:": {
+      "t": "सहेजे गए प्रीसेट:",
+      "h": "8700fc4e"
+    },
+    "Saved and created pre-edit snapshot": {
+      "t": "सहेजा गया और संपादन-पूर्व Snapshot बनाया गया",
+      "h": "a7646745"
+    },
+    "Saved edition and image registry mirror settings": {
+      "t": "संस्करण और इमेज रजिस्ट्री मिरर सेटिंग्स सहेजी गईं",
+      "h": "da3e2e95"
+    },
+    "Saved independent Proxy / App edition and image mirror settings": {
+      "t": "स्वतंत्र प्रॉक्सी / ऐप संस्करण और इमेज मिरर सेटिंग्स सहेजी गईं",
+      "h": "4eabdf5e"
+    },
+    "Scan Compose Security": {
+      "t": "Compose सुरक्षा स्कैन करें",
+      "h": "214a9b4a"
+    },
+    "Scan Result:": {
+      "t": "स्कैन परिणाम:",
+      "h": "ee8271e1"
+    },
+    "Scope": {
+      "t": "स्कोप",
+      "h": "63e6658b"
+    },
+    "Scoped Tokens": {
+      "t": "स्कोप्ड टोकन",
+      "h": "33f3af5d"
+    },
+    "Scoped or Root API Token": {
+      "t": "स्कोप्ड या रूट API टोकन",
+      "h": "bd3d643f"
+    },
+    "Scoped token revoked": {
+      "t": "स्कोप्ड टोकन रद्द किया गया",
+      "h": "fd8c8b6a"
+    },
+    "Scoring methodology inspired by RPRX & the XTLS community.": {
+      "t": "स्कोरिंग पद्धति RPRX और XTLS समुदाय से प्रेरित है।",
+      "h": "ed30f3b5"
+    },
+    "Search": {
+      "t": "खोजें",
+      "h": "c646a2c9"
+    },
+    "Search apps by name or keyword...": {
+      "t": "नाम या कीवर्ड से ऐप खोजें...",
+      "h": "86fdd893"
+    },
+    "Search name, email, ext ID, tag...": {
+      "t": "नाम, ईमेल, बाहरी आईडी, टैग खोजें...",
+      "h": "d457bc4e"
+    },
+    "Secondary & Legacy": {
+      "t": "द्वितीयक और पुराने",
+      "h": "6c9de806"
+    },
+    "Section": {
+      "t": "अनुभाग",
+      "h": "2d877b6c"
+    },
+    "Security & Live Audit": {
+      "t": "सुरक्षा और लाइव ऑडिट",
+      "h": "af822de6"
+    },
+    "Security Audit & BBR": {
+      "t": "सुरक्षा ऑडिट और BBR",
+      "h": "367bc8f4"
+    },
+    "Security Mode": {
+      "t": "सुरक्षा मोड",
+      "h": "4da2adde"
+    },
+    "Security Note:": {
+      "t": "सुरक्षा नोट:",
+      "h": "d70ed199"
+    },
+    "Security, TLS & Camouflage": {
+      "t": "सुरक्षा, TLS और कैमोफ़्लाज़",
+      "h": "ef8dd94e"
+    },
+    "Select 3rd-Party Essentials": {
+      "t": "तृतीय-पक्ष आवश्यक चुनें",
+      "h": "8015c1b8"
+    },
+    "Select Download Sources to Activate Third-Party Store": {
+      "t": "तृतीय-पक्ष स्टोर सक्रिय करने के लिए डाउनलोड स्रोत चुनें",
+      "h": "acb95152"
+    },
+    "Select Missing Standard": {
+      "t": "अनुपलब्ध Standard चुनें",
+      "h": "8136f53e"
+    },
+    "Select Overwrite Actions": {
+      "t": "ओवरराइट क्रियाएँ चुनें",
+      "h": "0d0e1577"
+    },
+    "Select Primary Proxy Kernel": {
+      "t": "प्राथमिक Proxy Kernel चुनें",
+      "h": "5b05cf14"
+    },
+    "Select Protocol & Endpoint": {
+      "t": "प्रोटोकॉल और एंडपॉइंट चुनें",
+      "h": "8a28a8ea"
+    },
+    "Select a PNG, JPEG, or WebP image first": {
+      "t": "पहले कोई PNG, JPEG, या WebP इमेज चुनें",
+      "h": "2b0c1a67"
+    },
+    "Select a local certificate first.": {
+      "t": "पहले कोई स्थानीय प्रमाणपत्र चुनें।",
+      "h": "bc8ea4d2"
+    },
+    "Select a module and enter a custom Docker image ref or HTTPS URL": {
+      "t": "एक मॉड्यूल चुनें और कस्टम Docker इमेज रेफ या HTTPS URL दर्ज करें",
+      "h": "4123ac68"
+    },
+    "Select at least one module to pull": {
+      "t": "पुल करने के लिए कम से कम एक मॉड्यूल चुनें",
+      "h": "93d2059d"
+    },
+    "Select at least one overwrite option, or go back to change port/SNI": {
+      "t": "कम से कम एक ओवरराइट विकल्प चुनें, या पोर्ट/SNI बदलने के लिए वापस जाएँ",
+      "h": "24cc7e70"
+    },
+    "Select at least one puzzle piece above": {
+      "t": "ऊपर कम से कम एक पज़ल पीस चुनें",
+      "h": "c2e9dbca"
+    },
+    "Select your preferred sign-in language and monochrome theme.": {
+      "t": "अपनी पसंदीदा साइन-इन भाषा और मोनोक्रोम थीम चुनें।",
+      "h": "90b81bcb"
+    },
+    "Selected fallback mode requires a target address or instance ID": {
+      "t": "चयनित फ़ॉलबैक मोड के लिए एक टार्गेट पता या इंस्टेंस ID आवश्यक है",
+      "h": "fbd41b56"
+    },
+    "Self-Signed": {
+      "t": "स्व-हस्ताक्षरित",
+      "h": "3184853a"
+    },
+    "Send": {
+      "t": "भेजें",
+      "h": "f28e14cf"
+    },
+    "Server": {
+      "t": "सर्वर",
+      "h": "6d7302f2"
+    },
+    "Server Domain or IP (blank = auto)": {
+      "t": "सर्वर डोमेन या IP (खाली = ऑटो)",
+      "h": "ff3d995f"
+    },
+    "Server Domain or Public IP (blank = auto)": {
+      "t": "सर्वर डोमेन या सार्वजनिक IP (खाली = ऑटो)",
+      "h": "809214c0"
+    },
+    "Server removed": {
+      "t": "सर्वर हटाया गया",
+      "h": "e17f9e82"
+    },
+    "Server-Side Return-to-CN & Private Traffic Blocking": {
+      "t": "सर्वर-साइड रिटर्न-टू-CN और निजी ट्रैफ़िक अवरोधन",
+      "h": "8111e373"
+    },
+    "Session Expired or Unauthorized": {
+      "t": "सत्र समाप्त या अनधिकृत",
+      "h": "ed02f4c7"
+    },
+    "Shadowrocket": {
+      "t": "Shadowrocket",
+      "h": "cec7b2c9"
+    },
+    "Shared with VVT fallback & NaiveProxy file_server camouflage": {
+      "t": "VVT फ़ॉलबैक और NaiveProxy file_server कैमोफ़्लाज़ के साथ साझा किया गया",
+      "h": "52d8ef2d"
+    },
+    "Shell Command (Bash-first; Enter executes)": {
+      "t": "Shell कमांड (Bash प्राथमिक; चलाने के लिए Enter दबाएं)",
+      "h": "bcb1115f"
+    },
+    "Shell: Auto (bash/sh)": {
+      "t": "शेल: स्वतः (bash/sh)",
+      "h": "90d71e83"
+    },
+    "Shell: bash": {
+      "t": "शेल: bash",
+      "h": "c7623545"
+    },
+    "Shell: sh": {
+      "t": "शेल: sh",
+      "h": "650b3838"
+    },
+    "Short note about this external source": {
+      "t": "इस बाहरी स्रोत के बारे में संक्षिप्त नोट",
+      "h": "a25e853a"
+    },
+    "Show": {
+      "t": "दिखाएँ",
+      "h": "29742e5c"
+    },
+    "Show Advanced Settings": {
+      "t": "उन्नत सेटिंग्स दिखाएँ",
+      "h": "029171df"
+    },
+    "Show Raw JSON": {
+      "t": "रॉ JSON दिखाएं",
+      "h": "b339a178"
+    },
+    "Shows only active, listening, or policy-configured ports. Click any port card to enter Layer 2's left-to-right connected mind-map.": {
+      "t": "केवल सक्रिय, लिसनिंग या नीति-कॉन्फ़िगर किए गए पोर्ट दिखाता है। Layer 2 के बाएँ-से-दाएँ जुड़े माइंड-मैप में प्रवेश करने के लिए किसी भी पोर्ट कार्ड पर क्लिक करें।",
+      "h": "5bd9407f"
+    },
+    "Sign In": {
+      "t": "साइन इन करें",
+      "h": "749b9803"
+    },
+    "Sign Out": {
+      "t": "साइन आउट करें",
+      "h": "28c4a4d0"
+    },
+    "Signatures": {
+      "t": "सिग्नेचर",
+      "h": "30f3a55a"
+    },
+    "Silent drop (drop)": {
+      "t": "चुपचाप ड्रॉप करें (drop)",
+      "h": "02d7cafb"
+    },
+    "Sing-box JSON": {
+      "t": "Sing-box JSON",
+      "h": "847c7b0c"
+    },
+    "Single-Thread Down": {
+      "t": "सिंगल-थ्रेड डाउनलोड",
+      "h": "353e5488"
+    },
+    "Single-Thread Up": {
+      "t": "सिंगल-थ्रेड अपलोड",
+      "h": "03040621"
+    },
+    "Size": {
+      "t": "आकार",
+      "h": "a6478e7c"
+    },
+    "Snapshot ID": {
+      "t": "Snapshot ID",
+      "h": "d6224efa"
+    },
+    "Snapshot created": {
+      "t": "Snapshot बनाया गया",
+      "h": "9ef49de1"
+    },
+    "Snapshot note (e.g. pre-edit backup)": {
+      "t": "स्नैपशॉट नोट (जैसे संपादन-पूर्व बैकअप)",
+      "h": "6710e472"
+    },
+    "Snapshots & Rollback": {
+      "t": "Snapshot और Rollback",
+      "h": "bfb8d93c"
+    },
+    "Solid": {
+      "t": "ठोस",
+      "h": "56fbec94"
+    },
+    "Source ID": {
+      "t": "स्रोत ID",
+      "h": "e492eb35"
+    },
+    "Source ID and HTTPS URL are required": {
+      "t": "स्रोत ID और HTTPS URL आवश्यक हैं",
+      "h": "7c546d43"
+    },
+    "Source Kernel": {
+      "t": "स्रोत Kernel",
+      "h": "a3d651bd"
+    },
+    "Stack Name (blank = auto)": {
+      "t": "स्टैक नाम (खाली = ऑटो)",
+      "h": "d456c881"
+    },
+    "Stage 1/1: Initializing probe request...": {
+      "t": "चरण 1/1: प्रोब अनुरोध प्रारंभ किया जा रहा है...",
+      "h": "78ecd758"
+    },
+    "Standalone (standalone)": {
+      "t": "स्टैंडअलोन (standalone)",
+      "h": "c02c127c"
+    },
+    "Standalone Window": {
+      "t": "स्टैंडअलोन विंडो",
+      "h": "9a43330e"
+    },
+    "Standard": {
+      "t": "मानक",
+      "h": "0016ab68"
+    },
+    "Standard 404 Response (404)": {
+      "t": "मानक 404 प्रतिक्रिया (404)",
+      "h": "a516fc6c"
+    },
+    "Standard Edition": {
+      "t": "Standard Edition",
+      "h": "de7885fa"
+    },
+    "Standard Edition (Lean Baseline, all modules ≤ 240MB)": {
+      "t": "मानक संस्करण (हल्का आधार, सभी मॉड्यूल ≤ 240MB)",
+      "h": "8d0f3776"
+    },
+    "Standard Only": {
+      "t": "केवल Standard",
+      "h": "a08e38ea"
+    },
+    "Start": {
+      "t": "शुरू करें",
+      "h": "0ae8097f"
+    },
+    "Start Compose stack immediately on umbramux-net": {
+      "t": "umbramux-net पर Compose स्टैक तुरंत प्रारंभ करें",
+      "h": "88fe24f1"
+    },
+    "Start Port": {
+      "t": "प्रारंभ Port",
+      "h": "6f538c9e"
+    },
+    "Start Stack": {
+      "t": "Stack शुरू करें",
+      "h": "47083b07"
+    },
+    "Start container immediately after deployment": {
+      "t": "परिनियोजन के तुरंत बाद कंटेनर प्रारंभ करें",
+      "h": "fd02757f"
+    },
+    "State": {
+      "t": "अवस्था",
+      "h": "1deca496"
+    },
+    "Static Camouflage Site Templates (/srv/webroot)": {
+      "t": "स्टैटिक छद्म साइट टेम्प्लेट (/srv/webroot)",
+      "h": "f8806cdb"
+    },
+    "Static English Decoy Page (html)": {
+      "t": "स्टैटिक अंग्रेज़ी छद्म पृष्ठ (html)",
+      "h": "4d41b816"
+    },
+    "Static Security Audit:": {
+      "t": "स्टैटिक सुरक्षा ऑडिट:",
+      "h": "74c4aece"
+    },
+    "Status": {
+      "t": "स्थिति",
+      "h": "005ef20f"
+    },
+    "Stealth Paths, Anti-Leak Controls & Isolated Credentials": {
+      "t": "स्टील्थ पथ, एंटी-लीक नियंत्रण और पृथक क्रेडेंशियल",
+      "h": "952eb609"
+    },
+    "Stealth path and anti-leak policy updated": {
+      "t": "स्टील्थ पथ और एंटी-लीक नीति अपडेट की गई",
+      "h": "647e7ebb"
+    },
+    "Step 1: Verify Current Administrator Password": {
+      "t": "चरण 1: वर्तमान व्यवस्थापक पासवर्ड सत्यापित करें",
+      "h": "63da650c"
+    },
+    "Step 2: Scan the QR code with your authenticator app (or enter the Base32 secret manually), then enter the 6-digit code below.": {
+      "t": "चरण 2: अपने ऑथेंटिकेटर ऐप से QR कोड स्कैन करें (या Base32 सीक्रेट मैन्युअल रूप से दर्ज करें), फिर नीचे 6-अंकीय कोड दर्ज करें।",
+      "h": "2f1cc740"
+    },
+    "Stop": {
+      "t": "रोकें",
+      "h": "4b7f7705"
+    },
+    "Stop Stack": {
+      "t": "Stack रोकें",
+      "h": "3fa2d531"
+    },
+    "Strict Mode Override:": {
+      "t": "सख्त मोड ओवरराइड:",
+      "h": "0d07804d"
+    },
+    "Strict Scan Blocked": {
+      "t": "सख्त स्कैन द्वारा अवरुद्ध",
+      "h": "cf424e19"
+    },
+    "Strict Security Scan Mode": {
+      "t": "सख्त सुरक्षा स्कैन मोड",
+      "h": "2162de9e"
+    },
+    "Strict Validate": {
+      "t": "सख्त सत्यापन",
+      "h": "7f6b46fa"
+    },
+    "Strict scan mode requires explicit critical-risk override confirmation": {
+      "t": "सख्त स्कैन मोड के लिए स्पष्ट गंभीर-जोखिम ओवरराइड पुष्टि आवश्यक है",
+      "h": "343abc82"
+    },
+    "Strict security scan mode enabled": {
+      "t": "सख्त सुरक्षा स्कैन मोड सक्षम किया गया",
+      "h": "0bc806d7"
+    },
+    "Strict security scan mode set to advisory": {
+      "t": "सख्त सुरक्षा स्कैन मोड सलाहकारी पर सेट किया गया",
+      "h": "c3a3732a"
+    },
+    "Strictly isolated from the Root API Key; rotating it does not affect panel login or API access.": {
+      "t": "रूट API कुंजी से सख्ती से अलग; इसे घुमाने से पैनल लॉगिन या API पहुँच प्रभावित नहीं होती।",
+      "h": "23350c53"
+    },
+    "Subscription Token (sub_token)": {
+      "t": "सब्सक्रिप्शन Token (sub_token)",
+      "h": "b1a06cea"
+    },
+    "Subscription token rotated": {
+      "t": "सब्सक्रिप्शन Token रोटेट किया गया",
+      "h": "bae3c934"
+    },
+    "Summary": {
+      "t": "सारांश",
+      "h": "414eb5b3"
+    },
+    "Summary of 3 safe diagnostic checks; full JSON payload is available below.": {
+      "t": "3 सुरक्षित निदान जाँचों का सारांश; पूर्ण JSON पेलोड नीचे उपलब्ध है।",
+      "h": "0495f49c"
+    },
+    "Suspicious Hits": {
+      "t": "संदिग्ध हिट्स",
+      "h": "bc21f68c"
+    },
+    "Suspicious Source IP": {
+      "t": "संदिग्ध स्रोत IP",
+      "h": "1ebbd1a8"
+    },
+    "Switch": {
+      "t": "बदलें",
+      "h": "d9f3d991"
+    },
+    "Switch App & Runtime Edition back to Standard? Existing running containers are not deleted.": {
+      "t": "क्या App और Runtime संस्करण को वापस मानक (Standard) पर स्विच करें? वर्तमान में चल रहे कंटेनर हटाए नहीं जाते।",
+      "h": "4ce43d62"
+    },
+    "Switch Back to Proxy Standard": {
+      "t": "Proxy Standard पर वापस जाएँ",
+      "h": "5046a5a2"
+    },
+    "Switch Now": {
+      "t": "अभी स्विच करें",
+      "h": "82cfc64d"
+    },
+    "Switch VPS": {
+      "t": "VPS बदलें",
+      "h": "0ddb689a"
+    },
+    "Switch Web UI immediately to default en-US if a language is unreadable.": {
+      "t": "यदि कोई भाषा पठनीय न हो, तो Web UI को तुरंत डिफ़ॉल्ट en-US पर स्विच करें।",
+      "h": "2b08e8d6"
+    },
+    "Switch to Full Custom Mode": {
+      "t": "पूर्ण कस्टम मोड पर स्विच करें",
+      "h": "de2db0bd"
+    },
+    "Switch to Local VPS": {
+      "t": "स्थानीय VPS पर स्विच करें",
+      "h": "a841aa8a"
+    },
+    "Switched App & Runtime Edition to Standard": {
+      "t": "App और Runtime संस्करण को मानक (Standard) पर स्विच कर दिया गया",
+      "h": "759a6f4d"
+    },
+    "Switched Web UI to English (en-US)": {
+      "t": "Web UI को अंग्रेज़ी (en-US) पर स्विच कर दिया गया",
+      "h": "457b86d8"
+    },
+    "Switched to Proxy Standard Edition": {
+      "t": "Proxy Standard संस्करण पर स्विच कर दिया गया",
+      "h": "7eb58ea0"
+    },
+    "Syncing external store sources...": {
+      "t": "बाहरी स्टोर स्रोत सिंक हो रहे हैं...",
+      "h": "197b5f8c"
+    },
+    "System": {
+      "t": "सिस्टम",
+      "h": "8f3184bc"
+    },
+    "System Config Doctor": {
+      "t": "सिस्टम Config Doctor",
+      "h": "9f84c4c9"
+    },
+    "System Default (Follow OS)": {
+      "t": "सिस्टम डिफ़ॉल्ट (OS का अनुसरण करें)",
+      "h": "366f5c55"
+    },
+    "System en-US reference template written to custom.json": {
+      "t": "सिस्टम en-US संदर्भ टेम्प्लेट custom.json में लिखा गया",
+      "h": "e18a7ae8"
+    },
+    "TCP BBR + fq tuning applied": {
+      "t": "TCP BBR + fq ट्यूनिंग लागू की गई",
+      "h": "d313dc04"
+    },
+    "TCP BBR Congestion Control": {
+      "t": "TCP BBR कंजेशन नियंत्रण",
+      "h": "1a1f775c"
+    },
+    "TCPing 443 (Port Reachability)": {
+      "t": "TCPing 443 (पोर्ट पहुँचयोग्यता)",
+      "h": "b6449fc8"
+    },
+    "TLS & Fallback": {
+      "t": "TLS और फ़ॉलबैक",
+      "h": "e5de31ee"
+    },
+    "TLS / Security": {
+      "t": "TLS / सुरक्षा",
+      "h": "adec5f67"
+    },
+    "TLS Cert": {
+      "t": "TLS प्रमाणपत्र",
+      "h": "ca6da418"
+    },
+    "TLS Cert Domain (blank = match SNI)": {
+      "t": "TLS प्रमाणपत्र डोमेन (खाली = SNI से मिलान करें)",
+      "h": "3c5fe7c3"
+    },
+    "TLS Cert Domain (blank = same as domain above)": {
+      "t": "TLS प्रमाणपत्र डोमेन (खाली = ऊपर दिए गए डोमेन के समान)",
+      "h": "91f13d1f"
+    },
+    "TLS Certificate Domain (from certs/)": {
+      "t": "TLS प्रमाणपत्र डोमेन (certs/ से)",
+      "h": "3b293110"
+    },
+    "TLS Domain / SNI Hostname": {
+      "t": "TLS डोमेन / SNI होस्टनाम",
+      "h": "6ab15678"
+    },
+    "TLS SNI Domain": {
+      "t": "TLS SNI डोमेन",
+      "h": "07ce6446"
+    },
+    "TLS SNI Hostname": {
+      "t": "TLS SNI होस्टनाम",
+      "h": "b3f27ac7"
+    },
+    "TLS certificate actions available via Tab 04.": {
+      "t": "TLS प्रमाणपत्र क्रियाएँ टैब 04 के माध्यम से उपलब्ध हैं।",
+      "h": "ab52f0ec"
+    },
+    "Tag": {
+      "t": "Tag",
+      "h": "f8835433"
+    },
+    "Tags": {
+      "t": "टैग",
+      "h": "76bda0c0"
+    },
+    "Tags (comma-separated)": {
+      "t": "टैग (अल्पविराम से अलग)",
+      "h": "69a6be10"
+    },
+    "Target Address (e.g. my-app:8080 or https://example.org)": {
+      "t": "टार्गेट पता (उदा. my-app:8080 या https://example.org)",
+      "h": "d20de6c1"
+    },
+    "Target Address (e.g. my-app:8080)": {
+      "t": "टार्गेट पता (उदा. my-app:8080)",
+      "h": "4f254307"
+    },
+    "Target Address (e.g. vvr-xray-xx or my-app:8080)": {
+      "t": "टार्गेट पता (उदा. vvr-xray-xx या my-app:8080)",
+      "h": "cc6f691c"
+    },
+    "Target Address:": {
+      "t": "लक्ष्य पता:",
+      "h": "1c648c56"
+    },
+    "Target Host / Group": {
+      "t": "टार्गेट होस्ट / समूह",
+      "h": "82429e30"
+    },
+    "Target Kernel": {
+      "t": "लक्ष्य Kernel",
+      "h": "373c7b2d"
+    },
+    "Target Module": {
+      "t": "लक्ष्य मॉड्यूल",
+      "h": "6770cef0"
+    },
+    "Target Port": {
+      "t": "लक्ष्य Port",
+      "h": "3b661243"
+    },
+    "Target Selector": {
+      "t": "टार्गेट चयनकर्ता",
+      "h": "ba04b7ad"
+    },
+    "Target Selector (all, tag:name, or comma IDs)": {
+      "t": "टार्गेट चयनकर्ता (all, tag:name, या अल्पविराम से अलग ID)",
+      "h": "c88d31ec"
+    },
+    "Target Type": {
+      "t": "लक्ष्य प्रकार",
+      "h": "9667a3b0"
+    },
+    "Template / Inactive": {
+      "t": "टेम्प्लेट / निष्क्रिय",
+      "h": "574973c3"
+    },
+    "Test multi-domain / wildcard cert resolution (e.g. api.v2.example.com)": {
+      "t": "मल्टी-डोमेन / वाइल्डकार्ड प्रमाणपत्र रिज़ॉल्यूशन का परीक्षण करें (उदा. api.v2.example.com)",
+      "h": "145b8a52"
+    },
+    "Text Contrast": {
+      "t": "टेक्स्ट कंट्रास्ट",
+      "h": "085ee658"
+    },
+    "Theme": {
+      "t": "थीम",
+      "h": "4eaf7c92"
+    },
+    "Third-Party App Store Security & Liability Notice": {
+      "t": "तृतीय-पक्ष ऐप स्टोर सुरक्षा और दायित्व सूचना",
+      "h": "3ca5931c"
+    },
+    "Third-Party App Store Sources & Safety Policy": {
+      "t": "तृतीय-पक्ष ऐप स्टोर स्रोत और सुरक्षा नीति",
+      "h": "97d7fc31"
+    },
+    "Third-Party Store": {
+      "t": "तृतीय-पक्ष स्टोर",
+      "h": "c7a987ba"
+    },
+    "Third-party disclaimer accepted": {
+      "t": "तृतीय-पक्ष अस्वीकरण स्वीकार किया गया",
+      "h": "2a677c2b"
+    },
+    "This port serves the Umbramux control deck and API directly. To change port mode, 443 sync, or stealth paths, go to Tab 06 Settings.": {
+      "t": "यह पोर्ट सीधे Umbramux कंट्रोल डेक और API की सेवा देता है। पोर्ट मोड, 443 सिंक या स्टेल्थ पथ बदलने के लिए टैब 06 सेटिंग्स पर जाएँ।",
+      "h": "5dfb2beb"
+    },
+    "Title": {
+      "t": "शीर्षक",
+      "h": "24d471a9"
+    },
+    "Token Label": {
+      "t": "टोकन लेबल",
+      "h": "9954537c"
+    },
+    "Too many attempts or setup expired; generate a fresh QR code": {
+      "t": "बहुत अधिक प्रयास या सेटअप समाप्त हो गया; एक नया QR कोड जनरेट करें",
+      "h": "4206a604"
+    },
+    "Total Cached Images": {
+      "t": "कुल कैश्ड इमेज",
+      "h": "7f2ab48d"
+    },
+    "Traffic Behavior": {
+      "t": "ट्रैफ़िक व्यवहार",
+      "h": "ba2e1e44"
+    },
+    "Transactional Apply": {
+      "t": "ट्रांज़ैक्शनल लागू करें",
+      "h": "7ec79a52"
+    },
+    "Transport & Network": {
+      "t": "ट्रांसपोर्ट और नेटवर्क",
+      "h": "dac4f0f6"
+    },
+    "Transport / Fingerprint": {
+      "t": "ट्रांसपोर्ट / फ़िंगरप्रिंट",
+      "h": "ec789a6f"
+    },
+    "Transport Network": {
+      "t": "ट्रांसपोर्ट नेटवर्क",
+      "h": "4dc24bb4"
+    },
+    "Trigger status and remediation advice for each check": {
+      "t": "प्रत्येक जाँच के लिए ट्रिगर स्थिति और सुधार सलाह",
+      "h": "76f12caf"
+    },
+    "Two-Factor Auth 2FA (TOTP)": {
+      "t": "द्वि-कारक प्रमाणीकरण 2FA (TOTP)",
+      "h": "b77e159c"
+    },
+    "Two-Factor Authentication (2FA)": {
+      "t": "दो-चरणीय प्रमाणीकरण (2FA)",
+      "h": "9fea67c7"
+    },
+    "Type command or click a Pre-fill preset above, then press Enter...": {
+      "t": "कमांड टाइप करें या ऊपर प्री-फ़िल प्रीसेट पर क्लिक करें, फिर Enter दबाएँ...",
+      "h": "5466d0a1"
+    },
+    "UDP (Hysteria 2)": {
+      "t": "UDP (Hysteria 2)",
+      "h": "442cd04e"
+    },
+    "UDP Hop End Port": {
+      "t": "UDP Hop अंतिम Port",
+      "h": "e8fb6b0d"
+    },
+    "UDP Hop Start Port": {
+      "t": "UDP Hop प्रारंभ Port",
+      "h": "5829ce0a"
+    },
+    "UDP Port Hopping (Kernel NAT)": {
+      "t": "UDP Port Hopping (Kernel NAT)",
+      "h": "253a9085"
+    },
+    "UNLOCKED": {
+      "t": "अनलॉक किया गया",
+      "h": "83f3021c"
+    },
+    "Umbramux Control Console": {
+      "t": "Umbramux नियंत्रण कंसोल",
+      "h": "e7158fa4"
+    },
+    "Umbramux Manifest (umbramux-v1)": {
+      "t": "Umbramux मैनिफ़ेस्ट (umbramux-v1)",
+      "h": "30a0ca0d"
+    },
+    "Umbramux Version": {
+      "t": "Umbramux संस्करण",
+      "h": "34353e2c"
+    },
+    "Unbound": {
+      "t": "असंबद्ध",
+      "h": "fc0b173a"
+    },
+    "Unified Cache": {
+      "t": "एकीकृत कैश",
+      "h": "823d73eb"
+    }
+  }
+}

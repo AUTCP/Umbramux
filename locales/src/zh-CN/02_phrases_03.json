@@ -1,0 +1,1080 @@
+{
+  "phrases": {
+    "Interface MTU (0 = auto)": {
+      "t": "界面 MTU（0 为自动）",
+      "h": "67eae0c1"
+    },
+    "Interface Theme (Appearance)": {
+      "t": "界面主题（外观）",
+      "h": "b5caeb62"
+    },
+    "Internal Container Port (umbramux-net)": {
+      "t": "容器内部端口 (umbramux-net)",
+      "h": "8177ebf0"
+    },
+    "Internal HTTP fallback (internal_http)": {
+      "t": "内网 HTTP 服务回落 (internal_http)",
+      "h": "271120f7"
+    },
+    "Internal Port": {
+      "t": "内部端口",
+      "h": "7361aa1b"
+    },
+    "Internal Service Port (for Tab 04 443 binding, default 8080)": {
+      "t": "容器内部服务端口（供分页 04 绑定 443，默认 8080）",
+      "h": "c0901cf0"
+    },
+    "Internal VPN Subnet": {
+      "t": "内部 VPN 网段",
+      "h": "8760edcd"
+    },
+    "Internal Web UI Port": {
+      "t": "容器内部 Web 端口号",
+      "h": "e4821ab7"
+    },
+    "Invalid JSON": {
+      "t": "无效的 JSON",
+      "h": "152abda2"
+    },
+    "Invariant: one domain on a given port maps to exactly one backend": {
+      "t": "不变量：同一端口上每个域名严格一对一对应单一后端",
+      "h": "99915d3b"
+    },
+    "Issue ACME": {
+      "t": "签发 ACME",
+      "h": "a2e97ee6"
+    },
+    "Issue ACME Cert": {
+      "t": "申请 ACME 证书",
+      "h": "1929119c"
+    },
+    "Issue Certificate": {
+      "t": "申请证书",
+      "h": "b33fa177"
+    },
+    "Issue Let's Encrypt / ZeroSSL ACME Certificate": {
+      "t": "申请 Let's Encrypt / ZeroSSL ACME 证书",
+      "h": "6378e5b4"
+    },
+    "Issue Scoped Token": {
+      "t": "签发受限权杖",
+      "h": "019726f5"
+    },
+    "Issuing ACME certificate...": {
+      "t": "正在申请 ACME 证书...",
+      "h": "9a4ae402"
+    },
+    "JSON Envelope": {
+      "t": "JSON 封包",
+      "h": "e95efe91"
+    },
+    "Keep Current": {
+      "t": "保持当前",
+      "h": "8a9fbc9d"
+    },
+    "Kernel": {
+      "t": "内核",
+      "h": "0ff98bf8"
+    },
+    "Kernel & Component Supplement Assistant": {
+      "t": "补全内核／补齐套件助手",
+      "h": "cd364444"
+    },
+    "Kernel & Module Uninstall Result": {
+      "t": "内核与模块卸载结果",
+      "h": "01fe2361"
+    },
+    "Kernel & Runtime Edition": {
+      "t": "内核与执行环境规模",
+      "h": "50bc03c0"
+    },
+    "Kernel Edition (Lazy-Pull)": {
+      "t": "内核与环境规模（按需拉取）",
+      "h": "a114a00b"
+    },
+    "Kernel Manager": {
+      "t": "内核管理",
+      "h": "b3869317"
+    },
+    "Kernel Manager (Install / Uninstall)": {
+      "t": "内核管理（安装 / 卸载）",
+      "h": "ddffd7a8"
+    },
+    "Kernel NAT Hop": {
+      "t": "内核 NAT 跳跃",
+      "h": "19619528"
+    },
+    "Kernel State": {
+      "t": "内核状态",
+      "h": "cd3d1a2d"
+    },
+    "Kernel Supplement Pull Result": {
+      "t": "内核补全拉取结果",
+      "h": "9ebfbda7"
+    },
+    "Key": {
+      "t": "键",
+      "h": "cd1ac90c"
+    },
+    "L4 SNI Pass": {
+      "t": "L4 SNI 透传",
+      "h": "b132faca"
+    },
+    "Language": {
+      "t": "界面语言",
+      "h": "9a73db9b"
+    },
+    "Language & Appearance": {
+      "t": "语言与外观中心",
+      "h": "47d4c995"
+    },
+    "Language & Theme": {
+      "t": "语言与外观",
+      "h": "264fbd50"
+    },
+    "Language Pack (A–Z)": {
+      "t": "语言包 (A–Z 排序)",
+      "h": "648b7be3"
+    },
+    "Language Runtimes (Multi Select)": {
+      "t": "程式执行环境（复选）",
+      "h": "ab832cbe"
+    },
+    "Last Seen": {
+      "t": "最后出现",
+      "h": "bb68a138"
+    },
+    "Launch Core Studio": {
+      "t": "打开多核代理工作室",
+      "h": "1db9ce15"
+    },
+    "Launch Core Studio Modal": {
+      "t": "打开核心工作室窗口",
+      "h": "afe821e8"
+    },
+    "Launch PassWall Builder": {
+      "t": "打开 PassWall 建构器",
+      "h": "a4942320"
+    },
+    "Layer": {
+      "t": "层级",
+      "h": "afdc1b96"
+    },
+    "Least-Privilege Scoped Tokens (AI & Automation)": {
+      "t": "最小权限受限权杖（AI 与自动化）",
+      "h": "14f87f30"
+    },
+    "Legacy Protocol Converter & 3x-ui / v2 Migration": {
+      "t": "旧版协议转换器与 3x-ui / v2 迁移导入",
+      "h": "4ac7d3ef"
+    },
+    "Level-2 Submenu": {
+      "t": "二级菜单",
+      "h": "e2a38817"
+    },
+    "Light": {
+      "t": "白色",
+      "h": "8ad2f8cf"
+    },
+    "Light (Monochrome)": {
+      "t": "浅色（黑白极简）",
+      "h": "c83abd09"
+    },
+    "Light Base": {
+      "t": "浅色基底",
+      "h": "81e692f0"
+    },
+    "Light Text": {
+      "t": "浅色文字",
+      "h": "62450886"
+    },
+    "Listening": {
+      "t": "监听中",
+      "h": "1dd4ab8a"
+    },
+    "Live Interactive PTY": {
+      "t": "实时互动终端 (PTY)",
+      "h": "4427783c"
+    },
+    "Live Logs": {
+      "t": "实时日志",
+      "h": "aae601fe"
+    },
+    "Live Logs (SSE)": {
+      "t": "实时日志 (SSE)",
+      "h": "fe5be86e"
+    },
+    "Live Wiring:": {
+      "t": "实时连接拓扑：",
+      "h": "bccd1733"
+    },
+    "Load High-Risk Sample": {
+      "t": "加载高风险示例",
+      "h": "59c0fced"
+    },
+    "Load Local core/v1": {
+      "t": "加载本地 core/v1",
+      "h": "0566ff6f"
+    },
+    "Load Safe Sample": {
+      "t": "加载安全示例",
+      "h": "936ef3b8"
+    },
+    "Load or paste a core/v1 JSON spec first.": {
+      "t": "请先加载或粘贴 core/v1 JSON 规格。",
+      "h": "075a047a"
+    },
+    "Loading Control Console...": {
+      "t": "正在加载控制主控台...",
+      "h": "4ae2391f"
+    },
+    "Loading...": {
+      "t": "加载中...",
+      "h": "17b11033"
+    },
+    "Local Certificate": {
+      "t": "本地证书",
+      "h": "2998c85f"
+    },
+    "Local panel fallback (panel_backend)": {
+      "t": "本地面板回落 (panel_backend)",
+      "h": "9995f2f0"
+    },
+    "Locale Engine & Dual-Track Guide": {
+      "t": "多语言运行与回退机制说明",
+      "h": "be9d599f"
+    },
+    "Localhost Only (127.0.0.1)": {
+      "t": "仅限本地（127.0.0.1）",
+      "h": "01dd81d4"
+    },
+    "Location & Origin": {
+      "t": "地理位置与归属",
+      "h": "4996493e"
+    },
+    "Lock Domain & Apply": {
+      "t": "锁定域名并应用",
+      "h": "a26c7d7c"
+    },
+    "Lock Panel to Localhost (-50)": {
+      "t": "锁定面板仅限本地 (-50)",
+      "h": "6d3c5291"
+    },
+    "Locked": {
+      "t": "已锁定",
+      "h": "406a5eb3"
+    },
+    "Locked Domain / SNI": {
+      "t": "已锁定域名 / SNI",
+      "h": "e11b1dd4"
+    },
+    "Logs": {
+      "t": "日志",
+      "h": "51a96da6"
+    },
+    "Low GPU": {
+      "t": "低耗能 GPU",
+      "h": "a9991703"
+    },
+    "Low Risk (Green)": {
+      "t": "低风险（绿灯）",
+      "h": "8d9e259a"
+    },
+    "Manage Hopping": {
+      "t": "管理端口跳跃",
+      "h": "d082b21d"
+    },
+    "Manage Kernel Images →": {
+      "t": "管理内核镜像 →",
+      "h": "14691b89"
+    },
+    "Manage Mid-Nginx": {
+      "t": "管理 Mid-Nginx",
+      "h": "c52ec281"
+    },
+    "Manage Proxies": {
+      "t": "管理代理",
+      "h": "996d23e6"
+    },
+    "Manage Store Sources": {
+      "t": "管理商店来源",
+      "h": "d715fed5"
+    },
+    "Manage port-hopping rules": {
+      "t": "管理端口跳跃规则",
+      "h": "ac7c1124"
+    },
+    "Managed Agent (agent)": {
+      "t": "受控节点 (agent)",
+      "h": "775f541f"
+    },
+    "Manual Secret (Base32)": {
+      "t": "手动输入密钥 (Base32)",
+      "h": "8e67ca28"
+    },
+    "Masquerade HTTP Status Code": {
+      "t": "伪装回传 HTTP 状态码",
+      "h": "c29d085a"
+    },
+    "Masquerade Mode": {
+      "t": "伪装站点模式",
+      "h": "2d8e68ba"
+    },
+    "Masquerade Upstream URL": {
+      "t": "反代伪装上游网址",
+      "h": "5b6550f9"
+    },
+    "Master Endpoint (optional for agents)": {
+      "t": "主控端地址（Agent 可选）",
+      "h": "07de475e"
+    },
+    "Match Domain / SNI (*.single / **.multi)": {
+      "t": "匹配域名 / SNI（*.单层 / **.多层）",
+      "h": "ec9b30f0"
+    },
+    "Max Download Bandwidth (Mbps, 0 = auto)": {
+      "t": "最大下行带宽（Mbps，0 为自动）",
+      "h": "a422722d"
+    },
+    "Max Upload Bandwidth (Mbps, 0 = auto)": {
+      "t": "最大上行带宽（Mbps，0 为自动）",
+      "h": "079649b2"
+    },
+    "Mid-Nginx Upstream:": {
+      "t": "Mid-Nginx 上游：",
+      "h": "7f1d49d9"
+    },
+    "Mid-Nginx camouflage site (mid_nginx)": {
+      "t": "Mid-Nginx 伪装站点 (mid_nginx)",
+      "h": "61f0c86f"
+    },
+    "Mid-Nginx site created and bound to 443 SNI lock": {
+      "t": "已创建 Mid-Nginx 站点并锁定 443 SNI",
+      "h": "e0164745"
+    },
+    "Mid-Nginx site removed": {
+      "t": "已移除 Mid-Nginx 站点",
+      "h": "d7956ffb"
+    },
+    "Mind-Map": {
+      "t": "拓扑图",
+      "h": "c82e16b2"
+    },
+    "Mind-Map →": {
+      "t": "拓扑图 →",
+      "h": "96751b74"
+    },
+    "Minimal Built-In Template Slots (5 Official Upstream Images)": {
+      "t": "最小内建模板槽位（5 项官方上游镜像）",
+      "h": "f2b8dd05"
+    },
+    "Minimum TLS Version": {
+      "t": "最低 TLS 版本",
+      "h": "5b5091f2"
+    },
+    "Mirror applies to Docker Hub images; ghcr.io and lscr.io remain direct unless overridden per module below.": {
+      "t": "镜像前缀应用于 Docker Hub 镜像；ghcr.io 与 lscr.io 维持直连（除非于下方单模块覆盖）。",
+      "h": "48e108d7"
+    },
+    "Missing Only": {
+      "t": "仅显示未缓存",
+      "h": "02289bd7"
+    },
+    "Mode & Fallback": {
+      "t": "模式与回落",
+      "h": "385ed6b6"
+    },
+    "Mode 1: direct — Single container binds host port directly": {
+      "t": "模式 1：direct — 单一容器直接绑定宿主端口",
+      "h": "4d6d278c"
+    },
+    "Mode 2: mux — 1-to-1 domain SNI/Host router + independent fallback": {
+      "t": "模式 2：mux — 一对一域名 SNI/Host 分流＋独立回落",
+      "h": "99b8d9d4"
+    },
+    "Mode 3: Expert Nginx Config Override": {
+      "t": "模式 3：专家 Nginx 原始配置覆盖",
+      "h": "84f58ebf"
+    },
+    "Mode 3: raw — Custom expert Nginx snippet": {
+      "t": "模式 3：raw — 专家自定义 Nginx 原始片段",
+      "h": "05d8ed1b"
+    },
+    "Mode A: Preset Mode (6)": {
+      "t": "模式 A：快速默认模式 (6)",
+      "h": "ec723d72"
+    },
+    "Mode B: Full Custom Mode": {
+      "t": "模式 B：全自定义正交模式",
+      "h": "6f4aa449"
+    },
+    "Moderate Risk (Yellow - Caution During Sensitive Periods)": {
+      "t": "中度风险（黄灯・敏感时期请留意）",
+      "h": "ed00de87"
+    },
+    "Module": {
+      "t": "模块",
+      "h": "c4fc60bd"
+    },
+    "Module ID": {
+      "t": "模块代号",
+      "h": "cf3c732a"
+    },
+    "Monochrome Theme": {
+      "t": "黑白外观",
+      "h": "3cd3f455"
+    },
+    "Monochrome theme follows system": {
+      "t": "纯黑白单色主题跟随系统",
+      "h": "b1498da8"
+    },
+    "Monthly Quota (GB)": {
+      "t": "每月流量配额 (GB)",
+      "h": "879ecaaa"
+    },
+    "Monthly Quota (GB, 0 = unlimited)": {
+      "t": "每月流量配额（GB，0 = 无上限）",
+      "h": "36de9804"
+    },
+    "Monthly Reset Day (1-28)": {
+      "t": "每月重置日（1–28）",
+      "h": "d3b919d6"
+    },
+    "Monthly Usage / Quota": {
+      "t": "本月流量 / 配额",
+      "h": "4a8b72d0"
+    },
+    "Monthly usage reset and archived": {
+      "t": "已重置并归档本月流量记录",
+      "h": "e45b949f"
+    },
+    "Multi-Thread Down (4x)": {
+      "t": "多执行绪下载 (4x)",
+      "h": "8f3df1ee"
+    },
+    "Multi-VPS Server Manager": {
+      "t": "多 VPS 节点服务器管理",
+      "h": "c5182c30"
+    },
+    "Multi-VPS Vertical Control & Fleet Topology": {
+      "t": "多 VPS 垂直控制与集群拓扑",
+      "h": "bc54fa1a"
+    },
+    "NAT Hop": {
+      "t": "NAT 跳跃",
+      "h": "39532393"
+    },
+    "Name": {
+      "t": "名称",
+      "h": "0fe07306"
+    },
+    "Never triggers high-risk CN probes or heavy bandwidth speedtests automatically.": {
+      "t": "绝不自动触发高风险回国探测或高流量测速。",
+      "h": "68255814"
+    },
+    "New Username (3-32 chars: letters, digits, . _ -)": {
+      "t": "新账号（3–32 码，限英数及 . _ -）",
+      "h": "d9bd8e1f"
+    },
+    "New password (min 6 chars)": {
+      "t": "新密码（至少 6 码）",
+      "h": "f93ba4c8"
+    },
+    "No Docker containers found on host": {
+      "t": "宿主机上找不到任何 Docker 容器",
+      "h": "e4bdccdf"
+    },
+    "No Routing Branches": {
+      "t": "无分流分支",
+      "h": "72a6c6c4"
+    },
+    "No TLS certificates registered yet": {
+      "t": "尚未登录任何 TLS 证书",
+      "h": "7c458ba5"
+    },
+    "No active ports with bound services yet. Click \"+ Add Port\" or reveal idle default ports (443 / 80).": {
+      "t": "尚无绑定服务的活跃端口，请点「+ 添加端口」或显示闲置默认端口 (443 / 80)。",
+      "h": "223bedbb"
+    },
+    "No active proxy core instances yet (new blueprints block CN return traffic by default)": {
+      "t": "尚无运行中的代理内核实例（新建蓝图默认阻断回国流量）",
+      "h": "7d4c31c1"
+    },
+    "No active proxy instances deployed yet": {
+      "t": "尚未部署任何运行中的代理实例",
+      "h": "e1d994d4"
+    },
+    "No auto HTTP reverse-proxy routes (static or worker-only stack)": {
+      "t": "无自动 HTTP 反向代理路由（纯静态或背景任务栈）",
+      "h": "7594f119"
+    },
+    "No bound domains or containers yet": {
+      "t": "尚无绑定的域名或容器",
+      "h": "15cc5e92"
+    },
+    "No cert needed": {
+      "t": "无需证书",
+      "h": "8c5be09d"
+    },
+    "No command output yet.": {
+      "t": "尚无命令输出。",
+      "h": "6a30b218"
+    },
+    "No custom module overrides configured (using upstream defaults or global mirror)": {
+      "t": "尚未配置自定义模块覆盖（使用上游默认或全域镜像）",
+      "h": "09fec7cd"
+    },
+    "No domain locks active": {
+      "t": "当前无启用中的域名锁定",
+      "h": "f07779a4"
+    },
+    "No elevated host privileges or sensitive mounts detected.": {
+      "t": "未检测到高风险宿主权限或敏感目录挂载。",
+      "h": "447ddcff"
+    },
+    "No elevated permission or host-exposure findings detected.": {
+      "t": "未检测到高权限或敏感宿主机暴露风险。",
+      "h": "28a0f2ca"
+    },
+    "No entries found.": {
+      "t": "找不到项目。",
+      "h": "f29ef988"
+    },
+    "No exportable node records yet": {
+      "t": "尚无可导出的节点记录",
+      "h": "afe64884"
+    },
+    "No external store sources are enabled yet. Toggle an optional preset source below or add your own custom HTTPS catalog URL in Sub-tab 4.": {
+      "t": "当前尚未启用任何外部商店源。可在下方直接打开可选默认源，或至子分页 4 添加自定义 HTTPS 列表网址。",
+      "h": "21ebae5f"
+    },
+    "No files in /srv/webroot yet. Apply a template above or create index.html.": {
+      "t": "/srv/webroot 尚无文件，请应用上方模板或创建 index.html。",
+      "h": "dd4f11b1"
+    },
+    "No high-risk probe sources in the last 24h": {
+      "t": "过去 24 小时内无高风险探测来源",
+      "h": "36c33090"
+    },
+    "No hopping rules targeting this port yet.": {
+      "t": "此端口尚无端口跳跃规则。",
+      "h": "fb149cee"
+    },
+    "No local certificates": {
+      "t": "尚无本地证书",
+      "h": "7bb784f7"
+    },
+    "No local images found": {
+      "t": "找不到本地镜像",
+      "h": "6d773f01"
+    },
+    "No matching applications found in enabled sources. Try Refresh Catalog, broaden your search, or paste a direct Compose URL below.": {
+      "t": "当前启用的来源中找不到相符应用。请尝试重新同步列表、调整搜索关键字，或于下方直接粘贴 Compose 网址。",
+      "h": "5f595daf"
+    },
+    "No matching cached modules": {
+      "t": "没有符合条件的缓存模块",
+      "h": "d6910adc"
+    },
+    "No matching client identities. Create one below or adjust search/status filters.": {
+      "t": "找不到符合条件的客户端身分，请在下方创建或调整筛选条件。",
+      "h": "5e0bf069"
+    },
+    "No modules selected.": {
+      "t": "未勾选任何模块。",
+      "h": "2ab5427a"
+    },
+    "No port-hopping rules configured": {
+      "t": "尚未配置任何端口跳跃规则",
+      "h": "4bc5b908"
+    },
+    "No probe data returned": {
+      "t": "尚无探测记录数据",
+      "h": "385b3dbf"
+    },
+    "No proxy kernels available": {
+      "t": "当前无可用的代理内核",
+      "h": "ef390247"
+    },
+    "No proxy nodes configured yet": {
+      "t": "尚未配置任何代理节点",
+      "h": "de6dca3f"
+    },
+    "No public SSH source IPs detected (local or non-SSH environment)": {
+      "t": "未检测到公网 SSH 来源 IP（本地或非 SSH 环境）",
+      "h": "fc86f106"
+    },
+    "No scoped tokens created yet.": {
+      "t": "尚未创建任何受限权杖。",
+      "h": "e56b8f24"
+    },
+    "No snapshots yet": {
+      "t": "尚无快照",
+      "h": "47bb8b61"
+    },
+    "No spec snapshots yet": {
+      "t": "尚无规格快照",
+      "h": "0a6a7a12"
+    },
+    "No structural changes detected.": {
+      "t": "未检测到结构性变更。",
+      "h": "2a08a088"
+    },
+    "No user custom locale files detected yet.": {
+      "t": "尚未检测到使用者放入的自定义语言文件。",
+      "h": "2611b6f7"
+    },
+    "Node / Instance Name (blank = auto)": {
+      "t": "节点／实例名称（留空自动生成）",
+      "h": "68b226dd"
+    },
+    "Node Name (blank = auto)": {
+      "t": "节点名称（留空自动生成）",
+      "h": "9158a1bb"
+    },
+    "Node Region Tag (optional)": {
+      "t": "节点区域标签（可选）",
+      "h": "376e7876"
+    },
+    "Node Role (node_role)": {
+      "t": "节点角色 (node_role)",
+      "h": "9312541f"
+    },
+    "Node Tag": {
+      "t": "节点标签",
+      "h": "c81c731d"
+    },
+    "Node removed": {
+      "t": "已移除节点记录",
+      "h": "380c828d"
+    },
+    "None": {
+      "t": "无",
+      "h": "304ff7fb"
+    },
+    "Not Installed": {
+      "t": "未安装",
+      "h": "f2eeef0c"
+    },
+    "Note": {
+      "t": "备注",
+      "h": "1440c15d"
+    },
+    "One-Click VPS Health Overview (Pass / Fail Summary)": {
+      "t": "一键 VPS 健康总览（通过／异常摘要）",
+      "h": "c6bf6a57"
+    },
+    "One-Shot Bash": {
+      "t": "单次 Bash 命令",
+      "h": "a1e67ee0"
+    },
+    "Ookla Speedtest": {
+      "t": "Ookla Speedtest 测速",
+      "h": "78265024"
+    },
+    "Open 5 Quick Templates": {
+      "t": "打开 5 项快速模板",
+      "h": "0156dd36"
+    },
+    "Open Core Studio": {
+      "t": "打开多核代理工作室",
+      "h": "b73c2b86"
+    },
+    "Open Custom Composer": {
+      "t": "打开自定义选择单",
+      "h": "2f0d7c92"
+    },
+    "Open Custom PassWall Builder": {
+      "t": "打开自定义 PassWall 建构器",
+      "h": "b36f312a"
+    },
+    "Open Mid-Nginx Manager": {
+      "t": "打开 Mid-Nginx 管理",
+      "h": "4e5fd68d"
+    },
+    "Open Migration Tools": {
+      "t": "打开迁移工具",
+      "h": "3f74ddf6"
+    },
+    "Open More & Legacy Kernels (8)": {
+      "t": "打开更多与旧版内核 (8)",
+      "h": "bf6f96b2"
+    },
+    "Open Pop-out Console Window ↗": {
+      "t": "打开外置独立终端窗口 ↗",
+      "h": "bf0c17ff"
+    },
+    "Open Port Topology": {
+      "t": "打开端口拓扑",
+      "h": "31d7da11"
+    },
+    "Open Source Settings": {
+      "t": "前往来源配置",
+      "h": "e94c752f"
+    },
+    "Open TLS Manager": {
+      "t": "打开 TLS 证书管理",
+      "h": "f7584a1f"
+    },
+    "Open Tab 06 Settings": {
+      "t": "打开分页 06 配置",
+      "h": "9d611009"
+    },
+    "Open Web UI ↗": {
+      "t": "打开管理页 ↗",
+      "h": "ba882d2a"
+    },
+    "Open in Tab 03": {
+      "t": "于分页 03 管理",
+      "h": "0c05ef64"
+    },
+    "Operational Exposure": {
+      "t": "维运面暴露",
+      "h": "94e11f3c"
+    },
+    "Option 1: Overwrite & remove conflicting Docker container/instance": {
+      "t": "选项 1：覆盖并移除冲突的 Docker 容器／实例",
+      "h": "a58c48a5"
+    },
+    "Optional Component umbramux-features Not Installed": {
+      "t": "尚未安装选配组件 umbramux-features",
+      "h": "a42031aa"
+    },
+    "Optional core/v1 JSON Payload (for config check / diff / apply)": {
+      "t": "可选 core/v1 JSON 载荷（用于配置检查 / 差异 / 应用）",
+      "h": "59c279af"
+    },
+    "Optional remote node_id": {
+      "t": "可选远程 node_id",
+      "h": "d7765559"
+    },
+    "Optional: Apply Camouflage Site Template to /srv/webroot": {
+      "t": "选用：应用伪装站模板至 /srv/webroot",
+      "h": "fb8a72ec"
+    },
+    "Or deploy a proxy in Tab 02 to auto-wire": {
+      "t": "或于分页 02 部署代理自动连接",
+      "h": "c007c1dc"
+    },
+    "Ordered route rule added": {
+      "t": "已添加排序路由规则",
+      "h": "e37bb83d"
+    },
+    "Outer Port Manager v3 (Host Go)": {
+      "t": "表层端口管理器 v3 (Host Go)",
+      "h": "3c521398"
+    },
+    "Over-Quota Policy": {
+      "t": "超额处理策略",
+      "h": "9ea4995c"
+    },
+    "Overview": {
+      "t": "系统总览",
+      "h": "6a494fba"
+    },
+    "Overview (One-Click Check)": {
+      "t": "总览（一键快速体检）",
+      "h": "42db0252"
+    },
+    "Overview diagnostic complete": {
+      "t": "总览诊断完成",
+      "h": "8a95bfa0"
+    },
+    "Owner": {
+      "t": "拥有者",
+      "h": "9b22be74"
+    },
+    "Package Status": {
+      "t": "套件完整性状态",
+      "h": "bc05ff83"
+    },
+    "Padding Profile": {
+      "t": "流量填充策略（Padding）",
+      "h": "ece36dbf"
+    },
+    "Panel": {
+      "t": "面板",
+      "h": "a17337e5"
+    },
+    "Panel & Cert Center": {
+      "t": "面板与证书中心",
+      "h": "b53a02fc"
+    },
+    "Panel Entry Path (panel_path)": {
+      "t": "面板隐蔽路径 (panel_path)",
+      "h": "a7babe3b"
+    },
+    "Panel Exposure Mode, Edition & Locale": {
+      "t": "面板暴露模式、版本规模与界面语系",
+      "h": "d690d42f"
+    },
+    "Panel HTTPS Domain (required for 443 sync or ACME)": {
+      "t": "面板 HTTPS 域名（共用 443 或 ACME 必填）",
+      "h": "18e00622"
+    },
+    "Panel Mode": {
+      "t": "面板存取模式",
+      "h": "ace1cc78"
+    },
+    "Panel TLS Certificate Tier": {
+      "t": "面板 TLS 证书层级",
+      "h": "4cf00e95"
+    },
+    "Panel bound strictly to 127.0.0.1 (access via SSH tunnel or encrypted proxy)": {
+      "t": "面板严格绑定 127.0.0.1（仅透过 SSH 通道或加密代理存取）",
+      "h": "2c2ca04f"
+    },
+    "Panel bound strictly to loopback address": {
+      "t": "面板严格绑定本地回环地址",
+      "h": "5af4b03f"
+    },
+    "Panel hardening applied; restart umbramux-portd / umbramux-core to apply new listener": {
+      "t": "面板加固已应用，请重启 umbramux-portd / umbramux-core 以应用新监听地址",
+      "h": "9ef0230e"
+    },
+    "Panel running in port_443_sync mode (loopback listener behind port 443 HTTPS)": {
+      "t": "面板运行于 port_443_sync 模式（443 HTTPS 后方本地回环监听）",
+      "h": "c500c10c"
+    },
+    "Parse & Import Nodes": {
+      "t": "解析并导入节点",
+      "h": "ca0a9962"
+    },
+    "Pass": {
+      "t": "通过",
+      "h": "e25b9d38"
+    },
+    "PassWall-Style Primary Proxy Builder": {
+      "t": "PassWall 风格主力代理建构器",
+      "h": "d1f096a1"
+    },
+    "PassWall-style primary proxy builder + 5 single-protocol quick templates": {
+      "t": "PassWall 风格主力代理建构器 ＋ 5 项单一协议快速模板",
+      "h": "2ddf2bd0"
+    },
+    "Password updated; other sessions signed out": {
+      "t": "密码已更新，其他工作阶段已自动登出",
+      "h": "035b8a91"
+    },
+    "Paste Full docker-compose.yml": {
+      "t": "粘贴完整 docker-compose.yml",
+      "h": "0742a7d2"
+    },
+    "Paste Source JSON": {
+      "t": "粘贴来源 JSON 配置",
+      "h": "f768a8e5"
+    },
+    "Paste Third-Party docker-compose.yml": {
+      "t": "粘贴第三方 docker-compose.yml 内容",
+      "h": "aa811441"
+    },
+    "Paste a docker-compose.yml first": {
+      "t": "请先粘贴 docker-compose.yml 内容",
+      "h": "e3c5b876"
+    },
+    "Paste and scan a Compose YAML first": {
+      "t": "请先粘贴并扫描 Compose YAML",
+      "h": "8b6cb4d2"
+    },
+    "Path": {
+      "t": "路径",
+      "h": "eb66e456"
+    },
+    "Peer (Sibling Node)": {
+      "t": "同级节点（对等节点）",
+      "h": "75780fca"
+    },
+    "Peer AllowedIPs (Full or Split Tunnel)": {
+      "t": "Peer 路由范围 AllowedIPs（全域或分流）",
+      "h": "cf2d44c4"
+    },
+    "Peer Caller ID (for reverse policy)": {
+      "t": "对端呼叫者 ID（用于反向策略）",
+      "h": "c8d23b27"
+    },
+    "Peer DNS Servers": {
+      "t": "Peer 默认 DNS 服务器",
+      "h": "c98f1eaa"
+    },
+    "Peer policy updated": {
+      "t": "对端策略已更新",
+      "h": "55494066"
+    },
+    "Penalty": {
+      "t": "罚分",
+      "h": "63768e36"
+    },
+    "Per-Module Custom Image / Download URLs (CustomCoreURLs)": {
+      "t": "单模块自定义镜像或下载网址 (CustomCoreURLs)",
+      "h": "2a8fae59"
+    },
+    "Performance, QUIC & Sniffing": {
+      "t": "性能、QUIC 与嗅探调参",
+      "h": "f6f848bb"
+    },
+    "Permission Scope": {
+      "t": "权限范围",
+      "h": "eb8bfc62"
+    },
+    "Persistent Keepalive (seconds)": {
+      "t": "长连接保活间隔（秒）",
+      "h": "6cb9d092"
+    },
+    "Pick Internal Container": {
+      "t": "挑选内部容器",
+      "h": "8dab66e6"
+    },
+    "Pick umbramux-net Container": {
+      "t": "挑选 umbramux-net 容器",
+      "h": "b71bb558"
+    },
+    "Ping": {
+      "t": "测试连接",
+      "h": "7fb7f0a9"
+    },
+    "Pinned Image Tag": {
+      "t": "锁定镜像版本 (Tag)",
+      "h": "18ae8a96"
+    },
+    "Pinned Tag": {
+      "t": "锁定版本 (Tag)",
+      "h": "12d2851b"
+    },
+    "Plaintext HTTP Admin Panel Exposure": {
+      "t": "明文 HTTP 管理面板暴露",
+      "h": "9d6129ce"
+    },
+    "Please enter administrator password": {
+      "t": "请输入管理员密码",
+      "h": "4d4cfac1"
+    },
+    "Please enter server name, remote URL, and API token.": {
+      "t": "请输入服务器名称、远程网址与 API 权杖。",
+      "h": "a6b642d6"
+    },
+    "Please sign in from the main Umbramux panel first, then click Refresh.": {
+      "t": "请先在 Umbramux 主面板登录，再点击刷新。",
+      "h": "30096de2"
+    },
+    "Policy": {
+      "t": "策略",
+      "h": "bc1c379f"
+    },
+    "Poll Usage Now": {
+      "t": "立即统计流量",
+      "h": "f4de636f"
+    },
+    "Pop-up blocked by browser; keeping inline Control Console open.": {
+      "t": "浏览器封锁了彈出窗口，已改为保持页内控制主控台打开。",
+      "h": "287b504e"
+    },
+    "Port": {
+      "t": "端口",
+      "h": "e2c53cc6"
+    },
+    "Port 443 & SNI Camouflage Quality": {
+      "t": "443 端口与 SNI 伪装品质",
+      "h": "b6dd3852"
+    },
+    "Port 443 Sync (panel.sock)": {
+      "t": "共用 443 端口同步（panel.sock）",
+      "h": "161d016d"
+    },
+    "Port Mode": {
+      "t": "端口模式",
+      "h": "12bb08d9"
+    },
+    "Port Sync": {
+      "t": "端口同步",
+      "h": "c3231249"
+    },
+    "Port policy deleted": {
+      "t": "已删除端口策略",
+      "h": "f4149469"
+    },
+    "Port-hopping rule added": {
+      "t": "已添加端口跳跃规则",
+      "h": "6e542f84"
+    },
+    "Port/SNI/hopping conflict exists; enable Port rule overwrite or change port/SNI": {
+      "t": "存在端口/SNI/跳跃冲突，请启用端口规则覆盖或更改端口/SNI",
+      "h": "3a1a0bfe"
+    },
+    "Ports": {
+      "t": "端口映射",
+      "h": "b17e90ef"
+    },
+    "Pre-Pull": {
+      "t": "预拉取",
+      "h": "2be5a5a2"
+    },
+    "Pre-flight audit for any third-party docker-compose.yml (checks privileged mode, docker.sock, /opt/umbramux & host mounts, host networking, capabilities, and 80/443 port conflicts).": {
+      "t": "对任何第三方 docker-compose.yml 进行静态权限预检（检测 privileged、docker.sock、/opt/umbramux 与敏感宿主目录挂载、host 网络、特权能力与 80/443 端口冲突）。",
+      "h": "9b974f2b"
+    },
+    "Pre-login display settings": {
+      "t": "登录页显示配置",
+      "h": "aa95e9f5"
+    },
+    "Prefer a dedicated full-screen interactive terminal (live PTY, no accidental close)?": {
+      "t": "偏好独立全萤幕互动终端（实时 PTY、不误关）？",
+      "h": "ff0f64cb"
+    },
+    "Preset": {
+      "t": "默认源",
+      "h": "c91eb13e"
+    },
+    "Preset Mode (6)": {
+      "t": "快速默认 (6)",
+      "h": "beb4e0d4"
+    },
+    "Preset community sources are disabled by default. Accepting the disclaimer is required before enabling any external catalog.": {
+      "t": "默认社群源出厂均为停用，必须先同意安全免责声明才可启用任何外部列表。",
+      "h": "483cc9ff"
+    },
+    "Preview": {
+      "t": "预览",
+      "h": "fdda4cf7"
+    },
+    "Preview Config": {
+      "t": "实时预览配置文件",
+      "h": "3c675a57"
+    },
+    "Preview Diff": {
+      "t": "预览差异 (Diff)",
+      "h": "dd40c9ea"
+    },
+    "Preview Proxy & Compose": {
+      "t": "预览反代与 Compose",
+      "h": "314fa821"
+    },
+    "Preview Share URI:": {
+      "t": "预览分享连结：",
+      "h": "701c4568"
+    },
+    "Preview mid-nginx.conf": {
+      "t": "预览 mid-nginx.conf",
+      "h": "94d3ba8c"
+    },
+    "Previous command is still running...": {
+      "t": "上一条命令仍在执行中...",
+      "h": "5f5a0850"
+    },
+    "Primary Domain (e.g. example.com)": {
+      "t": "主域名（如 example.com）",
+      "h": "b1b5d6cf"
+    },
+    "Primary Domain or Public IP (e.g. example.com or 203.0.113.10)": {
+      "t": "主域名或公网 IP（例如 example.com 或 203.0.113.10）",
+      "h": "58570bd4"
+    },
+    "Primary Internal Port": {
+      "t": "主服务内部端口",
+      "h": "ed867959"
+    },
+    "Primary Kernels": {
+      "t": "主力内核",
+      "h": "5f18ced3"
+    }
+  }
+}

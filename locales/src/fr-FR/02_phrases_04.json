@@ -1,0 +1,1040 @@
+{
+  "phrases": {
+    "Peer policy updated": {
+      "t": "Politique du pair mise à jour",
+      "h": "55494066"
+    },
+    "Penalty": {
+      "t": "Pénalité",
+      "h": "63768e36"
+    },
+    "Per-Module Custom Image / Download URLs (CustomCoreURLs)": {
+      "t": "Images / URL de téléchargement personnalisées par module (CustomCoreURLs)",
+      "h": "2a8fae59"
+    },
+    "Performance, QUIC & Sniffing": {
+      "t": "Performances, QUIC et sniffing",
+      "h": "f6f848bb"
+    },
+    "Permission Scope": {
+      "t": "Portée des permissions",
+      "h": "eb8bfc62"
+    },
+    "Persistent Keepalive (seconds)": {
+      "t": "Keepalive persistant (secondes)",
+      "h": "6cb9d092"
+    },
+    "Pick Internal Container": {
+      "t": "Choisir un conteneur interne",
+      "h": "8dab66e6"
+    },
+    "Pick umbramux-net Container": {
+      "t": "Choisir un conteneur umbramux-net",
+      "h": "b71bb558"
+    },
+    "Ping": {
+      "t": "Ping",
+      "h": "7fb7f0a9"
+    },
+    "Pinned Image Tag": {
+      "t": "Tag d'image épinglé",
+      "h": "18ae8a96"
+    },
+    "Pinned Tag": {
+      "t": "Tag épinglé",
+      "h": "12d2851b"
+    },
+    "Plaintext HTTP Admin Panel Exposure": {
+      "t": "Exposition du panneau d'administration HTTP en clair",
+      "h": "9d6129ce"
+    },
+    "Please enter administrator password": {
+      "t": "Veuillez saisir le mot de passe administrateur",
+      "h": "4d4cfac1"
+    },
+    "Please enter server name, remote URL, and API token.": {
+      "t": "Veuillez saisir le nom du serveur, l'URL distante et le jeton API.",
+      "h": "a6b642d6"
+    },
+    "Please sign in from the main Umbramux panel first, then click Refresh.": {
+      "t": "Veuillez d'abord vous connecter depuis le panneau principal Umbramux, puis cliquez sur Actualiser.",
+      "h": "30096de2"
+    },
+    "Policy": {
+      "t": "Politique",
+      "h": "bc1c379f"
+    },
+    "Poll Usage Now": {
+      "t": "Actualiser l'utilisation maintenant",
+      "h": "f4de636f"
+    },
+    "Pop-up blocked by browser; keeping inline Control Console open.": {
+      "t": "Fenêtre contextuelle bloquée par le navigateur ; la console de contrôle reste ouverte en ligne.",
+      "h": "287b504e"
+    },
+    "Port": {
+      "t": "Port",
+      "h": "e2c53cc6"
+    },
+    "Port 443 & SNI Camouflage Quality": {
+      "t": "Qualité du camouflage Port 443 et SNI",
+      "h": "b6dd3852"
+    },
+    "Port 443 Sync (panel.sock)": {
+      "t": "Synchronisation port 443 (panel.sock)",
+      "h": "161d016d"
+    },
+    "Port Mode": {
+      "t": "Mode du port",
+      "h": "12bb08d9"
+    },
+    "Port Sync": {
+      "t": "Synchro. de port",
+      "h": "c3231249"
+    },
+    "Port policy deleted": {
+      "t": "Politique de port supprimée",
+      "h": "f4149469"
+    },
+    "Port-hopping rule added": {
+      "t": "Règle de saut de port ajoutée",
+      "h": "6e542f84"
+    },
+    "Port/SNI/hopping conflict exists; enable Port rule overwrite or change port/SNI": {
+      "t": "Conflit de port/SNI/saut détecté ; activez l'écrasement de règle de port ou modifiez le port/SNI",
+      "h": "3a1a0bfe"
+    },
+    "Ports": {
+      "t": "Ports",
+      "h": "b17e90ef"
+    },
+    "Pre-Pull": {
+      "t": "Pré-pull",
+      "h": "2be5a5a2"
+    },
+    "Pre-flight audit for any third-party docker-compose.yml (checks privileged mode, docker.sock, /opt/umbramux & host mounts, host networking, capabilities, and 80/443 port conflicts).": {
+      "t": "Audit préalable pour tout docker-compose.yml tiers (vérifie le mode privilégié, docker.sock, /opt/umbramux et les montages hôtes, le réseau hôte, les capacités et les conflits de ports 80/443).",
+      "h": "9b974f2b"
+    },
+    "Pre-login display settings": {
+      "t": "Paramètres d'affichage avant connexion",
+      "h": "aa95e9f5"
+    },
+    "Prefer a dedicated full-screen interactive terminal (live PTY, no accidental close)?": {
+      "t": "Vous préférez un terminal interactif dédié en plein écran (PTY en direct, sans fermeture accidentelle) ?",
+      "h": "ff0f64cb"
+    },
+    "Preset": {
+      "t": "Préréglage",
+      "h": "c91eb13e"
+    },
+    "Preset Mode (6)": {
+      "t": "Mode prédéfini (6)",
+      "h": "beb4e0d4"
+    },
+    "Preset community sources are disabled by default. Accepting the disclaimer is required before enabling any external catalog.": {
+      "t": "Les sources communautaires prédéfinies sont désactivées par défaut. L'acceptation de l'avertissement est requise avant d'activer tout catalogue externe.",
+      "h": "483cc9ff"
+    },
+    "Preview": {
+      "t": "Aperçu",
+      "h": "fdda4cf7"
+    },
+    "Preview Config": {
+      "t": "Aperçu de configuration",
+      "h": "3c675a57"
+    },
+    "Preview Diff": {
+      "t": "Aperçu des différences",
+      "h": "dd40c9ea"
+    },
+    "Preview Proxy & Compose": {
+      "t": "Aperçu proxy \u0026 Compose",
+      "h": "314fa821"
+    },
+    "Preview Share URI:": {
+      "t": "Aperçu de l'URI de partage :",
+      "h": "701c4568"
+    },
+    "Preview mid-nginx.conf": {
+      "t": "Aperçu de mid-nginx.conf",
+      "h": "94d3ba8c"
+    },
+    "Previous command is still running...": {
+      "t": "La commande précédente est toujours en cours...",
+      "h": "5f5a0850"
+    },
+    "Primary Domain (e.g. example.com)": {
+      "t": "Domaine principal (ex. example.com)",
+      "h": "b1b5d6cf"
+    },
+    "Primary Domain or Public IP (e.g. example.com or 203.0.113.10)": {
+      "t": "Domaine principal ou IP publique (ex. example.com ou 203.0.113.10)",
+      "h": "58570bd4"
+    },
+    "Primary Internal Port": {
+      "t": "Port interne principal",
+      "h": "ed867959"
+    },
+    "Primary Kernels": {
+      "t": "Noyaux principaux",
+      "h": "5f18ced3"
+    },
+    "Primary Kernels (5 Modern Standard Cores)": {
+      "t": "Noyaux principaux (5 cœurs standard modernes)",
+      "h": "6de8c00d"
+    },
+    "Primary Kernels (5)": {
+      "t": "Noyaux principaux (5)",
+      "h": "0d88b181"
+    },
+    "Priority (lower matches first)": {
+      "t": "Priorité (la plus basse correspond en premier)",
+      "h": "8b5e310c"
+    },
+    "Private Key PEM (privkey.pem)": {
+      "t": "Clé privée PEM (privkey.pem)",
+      "h": "494d6a7a"
+    },
+    "Probe Resistance Secret Host": {
+      "t": "Hôte secret de résistance aux sondes",
+      "h": "037fda64"
+    },
+    "Probe SNI": {
+      "t": "SNI de sonde",
+      "h": "25d32ac9"
+    },
+    "Project Name": {
+      "t": "Nom du projet",
+      "h": "8beae901"
+    },
+    "Promote to SNI Mux": {
+      "t": "Promouvoir en SNI Mux",
+      "h": "f2618ffe"
+    },
+    "Proto": {
+      "t": "Proto",
+      "h": "45ba8e51"
+    },
+    "Protocol": {
+      "t": "Protocole",
+      "h": "4a57ebd5"
+    },
+    "Protocol / Security": {
+      "t": "Protocole / Sécurité",
+      "h": "bbd8e936"
+    },
+    "Protocol Camouflage": {
+      "t": "Camouflage de protocole",
+      "h": "221adc43"
+    },
+    "Protocol Parameters (Secrets Auto-Generated If Blank)": {
+      "t": "Paramètres du protocole (secrets générés automatiquement si vide)",
+      "h": "2de25e97"
+    },
+    "Provider": {
+      "t": "Fournisseur",
+      "h": "35a888dc"
+    },
+    "Proxy & Identity Quotas": {
+      "t": "Proxy \u0026 Quotas d'identité",
+      "h": "af6a183e"
+    },
+    "Proxy Configurator": {
+      "t": "Configurateur de proxy",
+      "h": "db980fb4"
+    },
+    "Proxy Configurator (Core Studio & Templates)": {
+      "t": "Configurateur de proxy (Core Studio et modèles)",
+      "h": "2201668d"
+    },
+    "Proxy Edition & Cache": {
+      "t": "Édition proxy et cache",
+      "h": "8b5e2c79"
+    },
+    "Proxy Full": {
+      "t": "Proxy Full",
+      "h": "593a7a48"
+    },
+    "Proxy Full (Adds Standalone TUIC, SS-Rust, Mihomo, OpenVPN & Legacy)": {
+      "t": "Proxy Full (ajoute TUIC autonome, SS-Rust, Mihomo, OpenVPN et noyaux hérités)",
+      "h": "68d88236"
+    },
+    "Proxy Full (Includes Standalone & Legacy)": {
+      "t": "Proxy Full (inclut autonomes et hérités)",
+      "h": "3bfffae4"
+    },
+    "Proxy Full Active (Switch to Std)": {
+      "t": "Proxy Full actif (passer en Std)",
+      "h": "bed281bd"
+    },
+    "Proxy Full Edition": {
+      "t": "Proxy Full Edition",
+      "h": "50d83d9a"
+    },
+    "Proxy Full Edition Active": {
+      "t": "Proxy Full Edition active",
+      "h": "f5f8d8a8"
+    },
+    "Proxy Full Edition unlocked": {
+      "t": "Proxy Full Edition déverrouillée",
+      "h": "6090533b"
+    },
+    "Proxy Full Kernels Pack (Locked in Proxy Standard)": {
+      "t": "Pack noyaux Proxy Full (verrouillé dans Proxy Standard)",
+      "h": "97c6d2a4"
+    },
+    "Proxy Full Unlocked": {
+      "t": "Proxy Full déverrouillé",
+      "h": "245c05c5"
+    },
+    "Proxy Kernel Catalog (5 Standard Primary Cores & Independent Proxy Full Pack)": {
+      "t": "Catalogue de noyaux proxy (5 cœurs principaux standard et pack Proxy Full indépendant)",
+      "h": "cbe7caa6"
+    },
+    "Proxy Kernel Catalog (Primary Kernels Use PassWall Builder; Secondary/Legacy Keep Manual Slots)": {
+      "t": "Catalogue des noyaux proxy (les noyaux principaux utilisent le générateur PassWall ; les noyaux secondaires/hérités conservent les slots manuels)",
+      "h": "ce17755a"
+    },
+    "Proxy Kernels Edition (Tab 02)": {
+      "t": "Édition noyaux proxy (onglet 02)",
+      "h": "782c78e7"
+    },
+    "Proxy Manager": {
+      "t": "Gestionnaire de proxy",
+      "h": "665cd290"
+    },
+    "Proxy Password (blank = auto)": {
+      "t": "Mot de passe proxy (vide = auto)",
+      "h": "4113e683"
+    },
+    "Proxy Standard": {
+      "t": "Proxy Standard",
+      "h": "f2cce924"
+    },
+    "Proxy Standard (5 Modern Primary Cores Only)": {
+      "t": "Proxy Standard (5 cœurs principaux modernes uniquement)",
+      "h": "c740b761"
+    },
+    "Proxy Standard (5 Modern Primary)": {
+      "t": "Proxy Standard (5 principaux modernes)",
+      "h": "25edfcff"
+    },
+    "Proxy Standard (5 Primary)": {
+      "t": "Proxy Standard (5 principaux)",
+      "h": "bec9f204"
+    },
+    "Proxy TLS & Built-in Camouflage": {
+      "t": "TLS proxy et camouflage intégré",
+      "h": "77546d0c"
+    },
+    "Proxy TLS & Camouflage": {
+      "t": "TLS proxy et camouflage",
+      "h": "ebb33e50"
+    },
+    "Proxy TLS Certificates (Shared certs/ Store)": {
+      "t": "Certificats TLS proxy (dépôt certs/ partagé)",
+      "h": "e703b8d3"
+    },
+    "Proxy TLS module loading...": {
+      "t": "Chargement du module TLS proxy...",
+      "h": "04faa4f4"
+    },
+    "Proxy Username (blank = auto)": {
+      "t": "Nom d'utilisateur proxy (vide = auto)",
+      "h": "eaa56410"
+    },
+    "Prune Result": {
+      "t": "Résultat du nettoyage",
+      "h": "796dda94"
+    },
+    "Prune Unused": {
+      "t": "Purger les inutilisés",
+      "h": "bbb8a52b"
+    },
+    "Prune all unused dangling Docker images?": {
+      "t": "Supprimer toutes les images Docker orphelines inutilisées ?",
+      "h": "c5ab0d65"
+    },
+    "Prune complete": {
+      "t": "Purge terminée",
+      "h": "58880e52"
+    },
+    "Public ASN unavailable (offline mode or lookup timed out; unscored)": {
+      "t": "ASN public indisponible (mode hors ligne ou délai dépassé ; non noté)",
+      "h": "e6203331"
+    },
+    "Public IP & Live Throughput": {
+      "t": "IP publique \u0026 débit en direct",
+      "h": "10830bdf"
+    },
+    "Pull Image": {
+      "t": "Télécharger l'image",
+      "h": "26cc8f6f"
+    },
+    "Pull Now": {
+      "t": "Télécharger maintenant",
+      "h": "f03cd07a"
+    },
+    "Pulling image...": {
+      "t": "Téléchargement de l'image...",
+      "h": "52c32bc7"
+    },
+    "QR / URI": {
+      "t": "QR / URI",
+      "h": "575dc451"
+    },
+    "QUIC Max Idle Timeout": {
+      "t": "Délai d'inactivité max. QUIC",
+      "h": "d47062a6"
+    },
+    "Quick Actions & 3-Block Status": {
+      "t": "Actions rapides \u0026 état des 3 blocs",
+      "h": "8b48004a"
+    },
+    "Quick English (en-US)": {
+      "t": "Anglais rapide (en-US)",
+      "h": "c85e40cd"
+    },
+    "Quick English Channel": {
+      "t": "Canal anglais rapide",
+      "h": "6e42ff07"
+    },
+    "Quick Lock to Standard:": {
+      "t": "Verrouillage rapide sur Standard :",
+      "h": "f34279ed"
+    },
+    "Quick Pick Instance for Fallback": {
+      "t": "Sélection rapide d'instance pour le repli",
+      "h": "61b80ff7"
+    },
+    "Quick Proxy Templates (5 Single-Protocol)": {
+      "t": "Modèles proxy rapides (5 monoprotocoles)",
+      "h": "41c325cc"
+    },
+    "Quick Single-Protocol Templates (5)": {
+      "t": "Modèles rapides mono-protocole (5)",
+      "h": "aea7de16"
+    },
+    "Quick Templates (5)": {
+      "t": "Modèles rapides (5)",
+      "h": "7e4f746d"
+    },
+    "Quota Alert": {
+      "t": "Alerte de quota",
+      "h": "ec074855"
+    },
+    "REALITY Camouflage SNI": {
+      "t": "SNI de camouflage REALITY",
+      "h": "645dfa1d"
+    },
+    "REALITY Handshake Target (host:port)": {
+      "t": "Cible de handshake REALITY (hôte:port)",
+      "h": "2f3470a9"
+    },
+    "REALITY L4 Raw Passthrough (No X.509 Cert Required)": {
+      "t": "Relais brut L4 REALITY (sans certificat X.509)",
+      "h": "3a67895a"
+    },
+    "REALITY Parameters (No X.509 Cert Required)": {
+      "t": "Paramètres REALITY (sans certificat X.509)",
+      "h": "d8641f5a"
+    },
+    "REALITY SNI Target Inspector (TLS 1.3 + H2)": {
+      "t": "Inspecteur de cible SNI REALITY (TLS 1.3 + H2)",
+      "h": "725e1d66"
+    },
+    "REALITY Short IDs (hex, comma-separated)": {
+      "t": "Short IDs REALITY (hex, séparés par des virgules)",
+      "h": "a7af0464"
+    },
+    "REALITY SpiderX Path": {
+      "t": "Chemin SpiderX REALITY",
+      "h": "dfa4e3e3"
+    },
+    "RPRX 6-Dimension Exposure Breakdown (Lower Is Safer)": {
+      "t": "Analyse d'exposition RPRX en 6 dimensions (plus bas = plus sûr)",
+      "h": "179abeb5"
+    },
+    "RPRX Exposure Score (Offline Baseline)": {
+      "t": "Score d'exposition RPRX (base hors ligne)",
+      "h": "0e939201"
+    },
+    "RPRX Security & BBR": {
+      "t": "Sécurité RPRX \u0026 BBR",
+      "h": "61ad72cd"
+    },
+    "Random High Port (HTTPS enforced)": {
+      "t": "Port haut aléatoire (HTTPS imposé)",
+      "h": "36b20cd3"
+    },
+    "Raw URIs": {
+      "t": "URI brutes",
+      "h": "e1a8bc98"
+    },
+    "Reachable Probes": {
+      "t": "Sondes joignables",
+      "h": "8603f5ab"
+    },
+    "Read Error": {
+      "t": "Erreur de lecture",
+      "h": "a23593af"
+    },
+    "Real-time container stdout/stderr stream (closes automatically when modal closes)": {
+      "t": "Flux stdout/stderr du conteneur en temps réel (se ferme automatiquement à la fermeture de la fenêtre)",
+      "h": "3b154903"
+    },
+    "Rebind 2FA": {
+      "t": "Réassocier la 2FA",
+      "h": "df8e2938"
+    },
+    "Rebinding 2FA requires your current 6-digit code or a recovery code": {
+      "t": "La réassociation 2FA nécessite votre code à 6 chiffres actuel ou un code de récupération",
+      "h": "8395588f"
+    },
+    "Recommendations": {
+      "t": "Recommandations",
+      "h": "7e9ff507"
+    },
+    "Reconnect": {
+      "t": "Reconnecter",
+      "h": "cf289b06"
+    },
+    "Reconnect Stream": {
+      "t": "Reconnecter le flux",
+      "h": "70d1e12a"
+    },
+    "Redacted AI Bundle": {
+      "t": "Paquet IA expurgé",
+      "h": "5d809c57"
+    },
+    "Redacted AI Diagnostic Bundle": {
+      "t": "Paquet de diagnostic IA expurgé",
+      "h": "8d650b2c"
+    },
+    "Redaction Mode": {
+      "t": "Mode d'expurgation",
+      "h": "9264c5f1"
+    },
+    "Reference docker-compose.yml": {
+      "t": "docker-compose.yml de référence",
+      "h": "4871de1b"
+    },
+    "Refresh": {
+      "t": "Actualiser",
+      "h": "0815aad4"
+    },
+    "Refresh Catalog": {
+      "t": "Actualiser le catalogue",
+      "h": "7760ff83"
+    },
+    "Refresh Graph": {
+      "t": "Actualiser le graphe",
+      "h": "53f5c950"
+    },
+    "Refresh Tier": {
+      "t": "Actualiser le niveau",
+      "h": "dae33cc0"
+    },
+    "Regenerate 8 Recovery Codes": {
+      "t": "Régénérer 8 codes de récupération",
+      "h": "1162947c"
+    },
+    "Regenerate Codes": {
+      "t": "Régénérer les codes",
+      "h": "5ae3f27d"
+    },
+    "Regenerated 8 recovery codes": {
+      "t": "8 codes de récupération régénérés",
+      "h": "87a1645a"
+    },
+    "Region Note (optional)": {
+      "t": "Note de région (optionnel)",
+      "h": "d3e29822"
+    },
+    "Regional Latency Chart (sorted fastest to slowest):": {
+      "t": "Graphique de latence régionale (trié du plus rapide au plus lent) :",
+      "h": "0c639d6e"
+    },
+    "Reject Unknown SNI Handshakes": {
+      "t": "Rejeter les handshakes SNI inconnus",
+      "h": "46db0cea"
+    },
+    "Relative File Path": {
+      "t": "Chemin relatif du fichier",
+      "h": "a65c9c4c"
+    },
+    "Reload": {
+      "t": "Recharger",
+      "h": "1a43a2ac"
+    },
+    "Reload Custom Locale": {
+      "t": "Recharger la langue perso",
+      "h": "9833ffcf"
+    },
+    "Reload container immediately after saving": {
+      "t": "Recharger le conteneur immédiatement après l'enregistrement",
+      "h": "5fcd95fb"
+    },
+    "Remote API URL": {
+      "t": "URL de l'API distante",
+      "h": "48802eaa"
+    },
+    "Remote Panel URL (include port, omit /p-xxx)": {
+      "t": "URL du panneau distant (inclure le port, omettre /p-xxx)",
+      "h": "6c5d3ad7"
+    },
+    "Remote Panel URL (omit /p-xxx)": {
+      "t": "URL du panneau distant (omettre /p-xxx)",
+      "h": "6905fe58"
+    },
+    "Remote Root API Key (blank keeps existing on edit)": {
+      "t": "Clé API root distante (vide conserve l'existante lors de la modification)",
+      "h": "63cda2eb"
+    },
+    "Remove": {
+      "t": "Retirer",
+      "h": "21a5901d"
+    },
+    "Remove Wallpaper": {
+      "t": "Supprimer le fond d'écran",
+      "h": "de626eef"
+    },
+    "Remove this certificate record from the cert store?": {
+      "t": "Supprimer cet enregistrement de certificat du dépôt ?",
+      "h": "00711700"
+    },
+    "Removed": {
+      "t": "Supprimé",
+      "h": "70a26e7b"
+    },
+    "Repo ↗": {
+      "t": "Dépôt ↗",
+      "h": "f15703a4"
+    },
+    "Repository": {
+      "t": "Dépôt",
+      "h": "e763c8b5"
+    },
+    "Required Before Enabling Sources": {
+      "t": "Requis avant d'activer les sources",
+      "h": "a5057be3"
+    },
+    "Required:": {
+      "t": "Requis :",
+      "h": "6504f60e"
+    },
+    "Rescan Folder": {
+      "t": "Réanalyser le dossier",
+      "h": "a9415b2f"
+    },
+    "Rescue, Doctor & Spec": {
+      "t": "Secours, Doctor \u0026 Spec",
+      "h": "c7452750"
+    },
+    "Reset": {
+      "t": "Réinitialiser",
+      "h": "0ac8a560"
+    },
+    "Reset Cycle": {
+      "t": "Réinitialiser le cycle",
+      "h": "f1f4f3fe"
+    },
+    "Reset Day (1-28)": {
+      "t": "Jour de réinitialisation (1-28)",
+      "h": "6735c83d"
+    },
+    "Reset Default": {
+      "t": "Rétablir par défaut",
+      "h": "782fae1d"
+    },
+    "Reset config files to module defaults (an automatic snapshot is taken first)?": {
+      "t": "Réinitialiser les fichiers de configuration aux valeurs par défaut du module (un instantané automatique est pris avant) ?",
+      "h": "baf1e115"
+    },
+    "Reset this identity's monthly counters (previous totals will be archived)?": {
+      "t": "Réinitialiser les compteurs mensuels de cette identité (les totaux précédents seront archivés) ?",
+      "h": "a15e403f"
+    },
+    "Reset to Default (en-US) & Standard Menu": {
+      "t": "Réinitialiser sur en-US \u0026 menu standard",
+      "h": "07716c9b"
+    },
+    "Reset to System": {
+      "t": "Réinitialiser sur le système",
+      "h": "f465b312"
+    },
+    "Reset to default config": {
+      "t": "Réinitialiser à la configuration par défaut",
+      "h": "8c57deb2"
+    },
+    "Reset to default language: English (en-US)": {
+      "t": "Réinitialisé à la langue par défaut : English (en-US)",
+      "h": "21cbc19d"
+    },
+    "Resolve Cert": {
+      "t": "Résoudre le certificat",
+      "h": "d7faf5d7"
+    },
+    "Restart": {
+      "t": "Redémarrer",
+      "h": "2f44ed8c"
+    },
+    "Restart All": {
+      "t": "Tout redémarrer",
+      "h": "8c6dba3f"
+    },
+    "Restart all enabled container instances on the active VPS?": {
+      "t": "Redémarrer toutes les instances de conteneur activées sur le VPS actif ?",
+      "h": "94e97003"
+    },
+    "Restore Managed": {
+      "t": "Restaurer la gestion",
+      "h": "cf6008b0"
+    },
+    "Retry": {
+      "t": "Réessayer",
+      "h": "8036af59"
+    },
+    "Reuse Cert Center Host (blank = auto / self-signed)": {
+      "t": "Réutiliser l'hôte du centre de certificats (vide = auto / auto-signé)",
+      "h": "d273e9f5"
+    },
+    "Reverse Control Scope": {
+      "t": "Portée du contrôle inverse",
+      "h": "98782054"
+    },
+    "Review Disclaimer": {
+      "t": "Consulter l'avertissement",
+      "h": "21321424"
+    },
+    "Revoke": {
+      "t": "Révoquer",
+      "h": "2219c453"
+    },
+    "Revoke & Disable All": {
+      "t": "Révoquer \u0026 tout désactiver",
+      "h": "efb1264e"
+    },
+    "Revoke third-party disclaimer and automatically disable all external app store sources?": {
+      "t": "Révoquer l'avertissement tiers et désactiver automatiquement toutes les sources de boutiques d'applications externes ?",
+      "h": "05803d25"
+    },
+    "Revoke this scoped token immediately?": {
+      "t": "Révoquer immédiatement ce jeton à portée limitée ?",
+      "h": "0003a801"
+    },
+    "Revoked": {
+      "t": "Révoqué",
+      "h": "e58fe295"
+    },
+    "Rewrite Host Header on Proxy Masquerade": {
+      "t": "Réécrire l'en-tête Host lors de la mascarade proxy",
+      "h": "577a4c79"
+    },
+    "Role": {
+      "t": "Rôle",
+      "h": "902b7e39"
+    },
+    "Rollback": {
+      "t": "Revenir en arrière",
+      "h": "769c309d"
+    },
+    "Rolled back to snapshot": {
+      "t": "Restauré depuis l'instantané",
+      "h": "7a25cb79"
+    },
+    "Root API Key (Shown Once)": {
+      "t": "Root API Key (affichée une seule fois)",
+      "h": "ab38bae7"
+    },
+    "Root Path / Decoy Response (decoy_mode)": {
+      "t": "Chemin racine / Réponse leurre (decoy_mode)",
+      "h": "bad76439"
+    },
+    "Root Proxy (/ directly to first runtime)": {
+      "t": "Proxy racine (/ directement vers le premier runtime)",
+      "h": "ae676d1e"
+    },
+    "Rotate & Reveal Once": {
+      "t": "Renouveler et afficher une fois",
+      "h": "d8af6702"
+    },
+    "Rotate & Reveal Root API Key (Once)": {
+      "t": "Renouveler \u0026 afficher la Root API Key (une fois)",
+      "h": "e11cf918"
+    },
+    "Rotate Sub Token": {
+      "t": "Renouveler le jeton d'abonnement",
+      "h": "37671841"
+    },
+    "Route rule not found": {
+      "t": "Règle de routage introuvable",
+      "h": "d4538ed1"
+    },
+    "Routing & Egress ACL": {
+      "t": "Routage et ACL de sortie",
+      "h": "a0b5bd2e"
+    },
+    "Rule Name": {
+      "t": "Nom de la règle",
+      "h": "3026a1e2"
+    },
+    "Rule deleted": {
+      "t": "Règle supprimée",
+      "h": "2baf129e"
+    },
+    "Run": {
+      "t": "Exécuter",
+      "h": "8d57e66a"
+    },
+    "Run Aggregate & Preview first.": {
+      "t": "Exécutez d'abord Agréger et prévisualiser.",
+      "h": "dbf3b461"
+    },
+    "Run Cloudflare international speedtest? Free endpoints have bandwidth ceilings and consume ~90MB+ of VPS data.": {
+      "t": "Lancer le test de débit international Cloudflare ? Les points d'accès gratuits ont des plafonds de bande passante et consomment ~90 Mo+ de données VPS.",
+      "h": "cbd1b8bc"
+    },
+    "Run Global Probe": {
+      "t": "Lancer la sonde globale",
+      "h": "2c6cb9ef"
+    },
+    "Run Ookla international speedtest? This consumes significant VPS data.": {
+      "t": "Lancer le test de débit international Ookla ? Cela consomme une quantité importante de données VPS.",
+      "h": "ba6113af"
+    },
+    "Run Overview (~12-25s)": {
+      "t": "Lancer l'aperçu (~12–25 s)",
+      "h": "a465f05c"
+    },
+    "Run Safe Auto-Fix": {
+      "t": "Lancer la réparation automatique sûre",
+      "h": "2e23c288"
+    },
+    "Run Selected Checks": {
+      "t": "Exécuter les vérifications sélectionnées",
+      "h": "e3a0f53c"
+    },
+    "Run at least one command first, or use Copy AI Kickoff Prompt.": {
+      "t": "Exécutez d'abord au moins une commande ou utilisez Copier l'invite de démarrage IA.",
+      "h": "0232a54d"
+    },
+    "Running": {
+      "t": "En cours",
+      "h": "452925ec"
+    },
+    "Running containerized build...": {
+      "t": "Build conteneurisé en cours...",
+      "h": "e00071e9"
+    },
+    "Running diagnostic...": {
+      "t": "Diagnostic en cours...",
+      "h": "884cab97"
+    },
+    "Runs 3 safe checks sequentially:": {
+      "t": "Exécute 3 vérifications sûres à la suite :",
+      "h": "3bf1d756"
+    },
+    "Runtimes": {
+      "t": "Runtimes",
+      "h": "8ee606a8"
+    },
+    "SNI / Cert Domain": {
+      "t": "SNI / Domaine du certificat",
+      "h": "69814168"
+    },
+    "SNI Rule": {
+      "t": "Règle SNI",
+      "h": "d4dd6f63"
+    },
+    "SSH CLI Language (cli_language)": {
+      "t": "Langue SSH CLI (cli_language)",
+      "h": "fe6b42d9"
+    },
+    "SSH Rescue: um-ui -> [30] -> [5] or umbramux sys setting theme reset": {
+      "t": "Secours SSH : um-ui -\u003e [30] -\u003e [5] ou umbramux sys setting theme reset",
+      "h": "f528171c"
+    },
+    "Safe UI mode (?safe_ui=1): GPU effects & custom theme bypassed.": {
+      "t": "Mode UI sûr (?safe_ui=1) : effets GPU et thème personnalisé désactivés.",
+      "h": "94ddf2bc"
+    },
+    "Salamander Obfs Password (optional)": {
+      "t": "Mot de passe d'obfuscation Salamander (optionnel)",
+      "h": "5a93f08d"
+    },
+    "Salamander Password (blank = auto)": {
+      "t": "Mot de passe Salamander (vide = auto)",
+      "h": "c940e6bd"
+    },
+    "Sandbox Name (blank = auto)": {
+      "t": "Nom du bac à sable (vide = auto)",
+      "h": "7bf5c866"
+    },
+    "Save": {
+      "t": "Enregistrer",
+      "h": "4d2d5d68"
+    },
+    "Save & Update Config": {
+      "t": "Enregistrer et mettre à jour la config",
+      "h": "09a062b7"
+    },
+    "Save & Verify Connection": {
+      "t": "Enregistrer \u0026 vérifier la connexion",
+      "h": "506f01d1"
+    },
+    "Save (Auto Snapshot)": {
+      "t": "Enregistrer (instantané auto)",
+      "h": "8b718a7c"
+    },
+    "Save .env": {
+      "t": "Enregistrer .env",
+      "h": "246035e5"
+    },
+    "Save Appearance": {
+      "t": "Enregistrer l'apparence",
+      "h": "6c44235a"
+    },
+    "Save Binding": {
+      "t": "Enregistrer la liaison",
+      "h": "a8a930a9"
+    },
+    "Save Changes": {
+      "t": "Enregistrer les modifications",
+      "h": "174a0119"
+    },
+    "Save Edition & Mirror": {
+      "t": "Enregistrer l'édition \u0026 le miroir",
+      "h": "300df1db"
+    },
+    "Save Expert Settings": {
+      "t": "Enregistrer les paramètres experts",
+      "h": "7cfcf335"
+    },
+    "Save File": {
+      "t": "Enregistrer le fichier",
+      "h": "662c310e"
+    },
+    "Save Panel Config (restart umbramux-portd / umbramux-core if listener changes)": {
+      "t": "Enregistrer la config du panneau (redémarrer umbramux-portd / umbramux-core si l'écoute change)",
+      "h": "820c498d"
+    },
+    "Save Policy": {
+      "t": "Enregistrer la politique",
+      "h": "12ed5962"
+    },
+    "Save Port Policy": {
+      "t": "Enregistrer la politique de port",
+      "h": "ab935033"
+    },
+    "Save Stealth & Anti-Leak Policy": {
+      "t": "Enregistrer la politique furtive \u0026 anti-fuite",
+      "h": "2b399665"
+    },
+    "Save these 8 one-time recovery codes now. They are shown only once (each code works once).": {
+      "t": "Enregistrez ces 8 codes de récupération à usage unique dès maintenant. Ils ne sont affichés qu'une seule fois (chaque code ne fonctionne qu'une fois).",
+      "h": "af2ee2fe"
+    },
+    "Saved .env variables": {
+      "t": "Variables .env enregistrées",
+      "h": "2e7047bc"
+    },
+    "Saved Presets:": {
+      "t": "Préréglages enregistrés :",
+      "h": "8700fc4e"
+    },
+    "Saved and created pre-edit snapshot": {
+      "t": "Enregistré avec instantané préalable",
+      "h": "a7646745"
+    },
+    "Saved edition and image registry mirror settings": {
+      "t": "Paramètres d'édition et de miroir enregistrés",
+      "h": "da3e2e95"
+    },
+    "Saved independent Proxy / App edition and image mirror settings": {
+      "t": "Paramètres indépendants d'édition Proxy / App et de miroir d'images enregistrés",
+      "h": "4eabdf5e"
+    },
+    "Scan Compose Security": {
+      "t": "Analyser la sécurité Compose",
+      "h": "214a9b4a"
+    },
+    "Scan Result:": {
+      "t": "Résultat de l'analyse :",
+      "h": "ee8271e1"
+    },
+    "Scope": {
+      "t": "Portée",
+      "h": "63e6658b"
+    },
+    "Scoped Tokens": {
+      "t": "Jetons à portée limitée",
+      "h": "33f3af5d"
+    },
+    "Scoped or Root API Token": {
+      "t": "Jeton API à portée limitée ou root",
+      "h": "bd3d643f"
+    },
+    "Scoped token revoked": {
+      "t": "Jeton à portée limitée révoqué",
+      "h": "fd8c8b6a"
+    },
+    "Scoring methodology inspired by RPRX & the XTLS community.": {
+      "t": "Méthodologie de notation inspirée de RPRX et de la communauté XTLS.",
+      "h": "ed30f3b5"
+    },
+    "Search": {
+      "t": "Rechercher",
+      "h": "c646a2c9"
+    },
+    "Search apps by name or keyword...": {
+      "t": "Rechercher des apps par nom ou mot-clé...",
+      "h": "86fdd893"
+    },
+    "Search name, email, ext ID, tag...": {
+      "t": "Rechercher nom, e-mail, ID ext., étiquette...",
+      "h": "d457bc4e"
+    },
+    "Secondary & Legacy": {
+      "t": "Secondaire et hérité",
+      "h": "6c9de806"
+    },
+    "Section": {
+      "t": "Section",
+      "h": "2d877b6c"
+    },
+    "Security & Live Audit": {
+      "t": "Sécurité \u0026 Audit en direct",
+      "h": "af822de6"
+    },
+    "Security Audit & BBR": {
+      "t": "Audit de sécurité et BBR",
+      "h": "367bc8f4"
+    },
+    "Security Mode": {
+      "t": "Mode de sécurité",
+      "h": "4da2adde"
+    },
+    "Security Note:": {
+      "t": "Note de sécurité :",
+      "h": "d70ed199"
+    },
+    "Security, TLS & Camouflage": {
+      "t": "Sécurité, TLS et camouflage",
+      "h": "ef8dd94e"
+    },
+    "Select 3rd-Party Essentials": {
+      "t": "Sélectionner les essentiels tiers",
+      "h": "8015c1b8"
+    },
+    "Select Download Sources to Activate Third-Party Store": {
+      "t": "Sélectionnez les sources de téléchargement pour activer la boutique tierce",
+      "h": "acb95152"
+    },
+    "Select Missing Standard": {
+      "t": "Sélectionner le standard manquant",
+      "h": "8136f53e"
+    }
+  }
+}

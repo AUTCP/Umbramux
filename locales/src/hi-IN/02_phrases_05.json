@@ -1,0 +1,776 @@
+{
+  "phrases": {
+    "Port/SNI/hopping conflict exists; enable Port rule overwrite or change port/SNI": {
+      "t": "पोर्ट/SNI/हॉपिंग टकराव मौजूद है; पोर्ट नियम ओवरराइट सक्षम करें या पोर्ट/SNI बदलें",
+      "h": "3a1a0bfe"
+    },
+    "Ports": {
+      "t": "Ports",
+      "h": "b17e90ef"
+    },
+    "Pre-Pull": {
+      "t": "प्री-पुल",
+      "h": "2be5a5a2"
+    },
+    "Pre-flight audit for any third-party docker-compose.yml (checks privileged mode, docker.sock, /opt/umbramux & host mounts, host networking, capabilities, and 80/443 port conflicts).": {
+      "t": "किसी भी तृतीय-पक्ष docker-compose.yml के लिए प्री-फ़्लाइट ऑडिट (privileged मोड, docker.sock, /opt/umbramux और होस्ट माउंट, होस्ट नेटवर्किंग, क्षमताओं और 80/443 पोर्ट टकरावों की जाँच करता है)।",
+      "h": "9b974f2b"
+    },
+    "Pre-login display settings": {
+      "t": "लॉगिन से पहले की डिस्प्ले सेटिंग्स",
+      "h": "aa95e9f5"
+    },
+    "Prefer a dedicated full-screen interactive terminal (live PTY, no accidental close)?": {
+      "t": "क्या आप समर्पित फ़ुल-स्क्रीन इंटरैक्टिव टर्मिनल (लाइव PTY, दुर्घटनावश बंद न होने वाला) पसंद करते हैं?",
+      "h": "ff0f64cb"
+    },
+    "Preset": {
+      "t": "प्रीसेट",
+      "h": "c91eb13e"
+    },
+    "Preset Mode (6)": {
+      "t": "प्रीसेट मोड (6)",
+      "h": "beb4e0d4"
+    },
+    "Preset community sources are disabled by default. Accepting the disclaimer is required before enabling any external catalog.": {
+      "t": "प्रीसेट सामुदायिक स्रोत डिफ़ॉल्ट रूप से अक्षम होते हैं। किसी भी बाहरी कैटलॉग को सक्षम करने से पहले अस्वीकरण स्वीकार करना आवश्यक है।",
+      "h": "483cc9ff"
+    },
+    "Preview": {
+      "t": "पूर्वावलोकन",
+      "h": "fdda4cf7"
+    },
+    "Preview Config": {
+      "t": "कॉन्फ़िग पूर्वावलोकन",
+      "h": "3c675a57"
+    },
+    "Preview Diff": {
+      "t": "Diff पूर्वावलोकन",
+      "h": "dd40c9ea"
+    },
+    "Preview Proxy & Compose": {
+      "t": "Proxy और Compose पूर्वावलोकन",
+      "h": "314fa821"
+    },
+    "Preview Share URI:": {
+      "t": "शेयर URI पूर्वावलोकन:",
+      "h": "701c4568"
+    },
+    "Preview mid-nginx.conf": {
+      "t": "mid-nginx.conf पूर्वावलोकन",
+      "h": "94d3ba8c"
+    },
+    "Previous command is still running...": {
+      "t": "पिछला कमांड अभी भी चल रहा है...",
+      "h": "5f5a0850"
+    },
+    "Primary Domain (e.g. example.com)": {
+      "t": "प्राथमिक Domain (उदा. example.com)",
+      "h": "b1b5d6cf"
+    },
+    "Primary Domain or Public IP (e.g. example.com or 203.0.113.10)": {
+      "t": "प्राथमिक डोमेन या सार्वजनिक IP (उदा. example.com या 203.0.113.10)",
+      "h": "58570bd4"
+    },
+    "Primary Internal Port": {
+      "t": "प्राथमिक आंतरिक पोर्ट",
+      "h": "ed867959"
+    },
+    "Primary Kernels": {
+      "t": "प्राथमिक Kernel",
+      "h": "5f18ced3"
+    },
+    "Primary Kernels (5 Modern Standard Cores)": {
+      "t": "प्राथमिक कर्नेल (5 आधुनिक मानक कोर)",
+      "h": "6de8c00d"
+    },
+    "Primary Kernels (5)": {
+      "t": "प्राथमिक कर्नेल (5)",
+      "h": "0d88b181"
+    },
+    "Priority (lower matches first)": {
+      "t": "प्राथमिकता (कम संख्या पहले मिलान करती है)",
+      "h": "8b5e310c"
+    },
+    "Private Key PEM (privkey.pem)": {
+      "t": "प्राइवेट की PEM (privkey.pem)",
+      "h": "494d6a7a"
+    },
+    "Probe Resistance Secret Host": {
+      "t": "प्रोब रेसिस्टेंस सीक्रेट होस्ट",
+      "h": "037fda64"
+    },
+    "Probe SNI": {
+      "t": "SNI जांचें",
+      "h": "25d32ac9"
+    },
+    "Project Name": {
+      "t": "प्रोजेक्ट नाम",
+      "h": "8beae901"
+    },
+    "Promote to SNI Mux": {
+      "t": "SNI Mux में अपग्रेड करें",
+      "h": "f2618ffe"
+    },
+    "Proto": {
+      "t": "प्रोटोकॉल",
+      "h": "45ba8e51"
+    },
+    "Protocol": {
+      "t": "प्रोटोकॉल",
+      "h": "4a57ebd5"
+    },
+    "Protocol / Security": {
+      "t": "प्रोटोकॉल / सुरक्षा",
+      "h": "bbd8e936"
+    },
+    "Protocol Camouflage": {
+      "t": "प्रोटोकॉल कैमफ़्लाज",
+      "h": "221adc43"
+    },
+    "Protocol Parameters (Secrets Auto-Generated If Blank)": {
+      "t": "प्रोटोकॉल पैरामीटर (खाली होने पर सीक्रेट स्वतः बनेंगे)",
+      "h": "2de25e97"
+    },
+    "Provider": {
+      "t": "प्रदाता",
+      "h": "35a888dc"
+    },
+    "Proxy & Identity Quotas": {
+      "t": "Proxy और पहचान कोटा",
+      "h": "af6a183e"
+    },
+    "Proxy Configurator": {
+      "t": "प्रॉक्सी कॉन्फ़िगरेटर",
+      "h": "db980fb4"
+    },
+    "Proxy Configurator (Core Studio & Templates)": {
+      "t": "प्रॉक्सी कॉन्फ़िगरेटर (Core Studio और टेम्पलेट)",
+      "h": "2201668d"
+    },
+    "Proxy Edition & Cache": {
+      "t": "प्रॉक्सी संस्करण और कैश",
+      "h": "8b5e2c79"
+    },
+    "Proxy Full": {
+      "t": "प्रॉक्सी फ़ुल",
+      "h": "593a7a48"
+    },
+    "Proxy Full (Adds Standalone TUIC, SS-Rust, Mihomo, OpenVPN & Legacy)": {
+      "t": "प्रॉक्सी फ़ुल (स्टैंडअलोन TUIC, SS-Rust, Mihomo, OpenVPN और लेगेसी जोड़ता है)",
+      "h": "68d88236"
+    },
+    "Proxy Full (Includes Standalone & Legacy)": {
+      "t": "प्रॉक्सी फ़ुल (स्टैंडअलोन और लेगेसी शामिल)",
+      "h": "3bfffae4"
+    },
+    "Proxy Full Active (Switch to Std)": {
+      "t": "प्रॉक्सी फ़ुल सक्रिय (मानक पर स्विच करें)",
+      "h": "bed281bd"
+    },
+    "Proxy Full Edition": {
+      "t": "प्रॉक्सी फ़ुल संस्करण",
+      "h": "50d83d9a"
+    },
+    "Proxy Full Edition Active": {
+      "t": "प्रॉक्सी फ़ुल संस्करण सक्रिय",
+      "h": "f5f8d8a8"
+    },
+    "Proxy Full Edition unlocked": {
+      "t": "प्रॉक्सी फ़ुल संस्करण अनलॉक हो गया",
+      "h": "6090533b"
+    },
+    "Proxy Full Kernels Pack (Locked in Proxy Standard)": {
+      "t": "प्रॉक्सी फ़ुल कर्नेल पैक (प्रॉक्सी मानक में लॉक)",
+      "h": "97c6d2a4"
+    },
+    "Proxy Full Unlocked": {
+      "t": "प्रॉक्सी फ़ुल अनलॉक",
+      "h": "245c05c5"
+    },
+    "Proxy Kernel Catalog (5 Standard Primary Cores & Independent Proxy Full Pack)": {
+      "t": "प्रॉक्सी कर्नेल कैटलॉग (5 मानक प्राथमिक कोर और स्वतंत्र प्रॉक्सी फ़ुल पैक)",
+      "h": "cbe7caa6"
+    },
+    "Proxy Kernel Catalog (Primary Kernels Use PassWall Builder; Secondary/Legacy Keep Manual Slots)": {
+      "t": "प्रॉक्सी कर्नेल कैटलॉग (प्राथमिक कर्नेल PassWall बिल्डर का उपयोग करते हैं; द्वितीयक/लेगेसी मैन्युअल स्लॉट रखते हैं)",
+      "h": "ce17755a"
+    },
+    "Proxy Kernels Edition (Tab 02)": {
+      "t": "प्रॉक्सी कर्नेल संस्करण (टैब 02)",
+      "h": "782c78e7"
+    },
+    "Proxy Manager": {
+      "t": "प्रॉक्सी मैनेजर",
+      "h": "665cd290"
+    },
+    "Proxy Password (blank = auto)": {
+      "t": "प्रॉक्सी पासवर्ड (खाली = स्वचालित)",
+      "h": "4113e683"
+    },
+    "Proxy Standard": {
+      "t": "प्रॉक्सी मानक",
+      "h": "f2cce924"
+    },
+    "Proxy Standard (5 Modern Primary Cores Only)": {
+      "t": "प्रॉक्सी मानक (केवल 5 आधुनिक प्राथमिक कोर)",
+      "h": "c740b761"
+    },
+    "Proxy Standard (5 Modern Primary)": {
+      "t": "प्रॉक्सी मानक (5 आधुनिक प्राथमिक)",
+      "h": "25edfcff"
+    },
+    "Proxy Standard (5 Primary)": {
+      "t": "प्रॉक्सी मानक (5 प्राथमिक)",
+      "h": "bec9f204"
+    },
+    "Proxy TLS & Built-in Camouflage": {
+      "t": "प्रॉक्सी TLS और अंतर्निहित कैमफ़्लाज",
+      "h": "77546d0c"
+    },
+    "Proxy TLS & Camouflage": {
+      "t": "प्रॉक्सी TLS और कैमफ़्लाज",
+      "h": "ebb33e50"
+    },
+    "Proxy TLS Certificates (Shared certs/ Store)": {
+      "t": "प्रॉक्सी TLS प्रमाणपत्र (साझा certs/ स्टोर)",
+      "h": "e703b8d3"
+    },
+    "Proxy TLS module loading...": {
+      "t": "प्रॉक्सी TLS मॉड्यूल लोड हो रहा है...",
+      "h": "04faa4f4"
+    },
+    "Proxy Username (blank = auto)": {
+      "t": "प्रॉक्सी उपयोगकर्ता नाम (खाली = स्वचालित)",
+      "h": "eaa56410"
+    },
+    "Prune Result": {
+      "t": "सफाई परिणाम",
+      "h": "796dda94"
+    },
+    "Prune Unused": {
+      "t": "अनुपयोगी साफ करें",
+      "h": "bbb8a52b"
+    },
+    "Prune all unused dangling Docker images?": {
+      "t": "सभी अप्रयुक्त डैंगलिंग Docker इमेज हटाएं?",
+      "h": "c5ab0d65"
+    },
+    "Prune complete": {
+      "t": "सफाई पूर्ण हुई",
+      "h": "58880e52"
+    },
+    "Public ASN unavailable (offline mode or lookup timed out; unscored)": {
+      "t": "सार्वजनिक ASN अनुपलब्ध (ऑफ़लाइन मोड या लुकअप समय समाप्त; अस्कोरित)",
+      "h": "e6203331"
+    },
+    "Public IP & Live Throughput": {
+      "t": "पब्लिक IP और लाइव थ्रूपुट",
+      "h": "10830bdf"
+    },
+    "Pull Image": {
+      "t": "Image पुल करें",
+      "h": "26cc8f6f"
+    },
+    "Pull Now": {
+      "t": "अभी पुल करें",
+      "h": "f03cd07a"
+    },
+    "Pulling image...": {
+      "t": "Image पुल हो रही है...",
+      "h": "52c32bc7"
+    },
+    "QR / URI": {
+      "t": "QR / URI",
+      "h": "575dc451"
+    },
+    "QUIC Max Idle Timeout": {
+      "t": "QUIC अधिकतम निष्क्रिय समय सीमा",
+      "h": "d47062a6"
+    },
+    "Quick Actions & 3-Block Status": {
+      "t": "त्वरित कार्रवाइयां और 3-ब्लॉक स्थिति",
+      "h": "8b48004a"
+    },
+    "Quick English (en-US)": {
+      "t": "त्वरित अंग्रेज़ी (en-US)",
+      "h": "c85e40cd"
+    },
+    "Quick English Channel": {
+      "t": "त्वरित अंग्रेज़ी चैनल",
+      "h": "6e42ff07"
+    },
+    "Quick Lock to Standard:": {
+      "t": "मानक पर त्वरित लॉक:",
+      "h": "f34279ed"
+    },
+    "Quick Pick Instance for Fallback": {
+      "t": "फ़ॉलबैक के लिए त्वरित चयन इंस्टेंस",
+      "h": "61b80ff7"
+    },
+    "Quick Proxy Templates (5 Single-Protocol)": {
+      "t": "त्वरित Proxy टेम्प्लेट (5 सिंगल-प्रोटोकॉल)",
+      "h": "41c325cc"
+    },
+    "Quick Single-Protocol Templates (5)": {
+      "t": "त्वरित सिंगल-प्रोटोकॉल टेम्पलेट (5)",
+      "h": "aea7de16"
+    },
+    "Quick Templates (5)": {
+      "t": "त्वरित टेम्प्लेट (5)",
+      "h": "7e4f746d"
+    },
+    "Quota Alert": {
+      "t": "कोटा अलर्ट",
+      "h": "ec074855"
+    },
+    "REALITY Camouflage SNI": {
+      "t": "REALITY कैमफ़्लाज SNI",
+      "h": "645dfa1d"
+    },
+    "REALITY Handshake Target (host:port)": {
+      "t": "REALITY हैंडशेक लक्ष्य (होस्ट:पोर्ट)",
+      "h": "2f3470a9"
+    },
+    "REALITY L4 Raw Passthrough (No X.509 Cert Required)": {
+      "t": "REALITY L4 रॉ पासथ्रू (X.509 प्रमाणपत्र आवश्यक नहीं)",
+      "h": "3a67895a"
+    },
+    "REALITY Parameters (No X.509 Cert Required)": {
+      "t": "REALITY पैरामीटर (X.509 प्रमाणपत्र आवश्यक नहीं)",
+      "h": "d8641f5a"
+    },
+    "REALITY SNI Target Inspector (TLS 1.3 + H2)": {
+      "t": "REALITY SNI लक्ष्य निरीक्षक (TLS 1.3 + H2)",
+      "h": "725e1d66"
+    },
+    "REALITY Short IDs (hex, comma-separated)": {
+      "t": "REALITY शॉर्ट आईडी (हेक्स, अल्पविराम से अलग)",
+      "h": "a7af0464"
+    },
+    "REALITY SpiderX Path": {
+      "t": "REALITY SpiderX पथ",
+      "h": "dfa4e3e3"
+    },
+    "RPRX 6-Dimension Exposure Breakdown (Lower Is Safer)": {
+      "t": "RPRX 6-आयामी जोखिम विवरण (कम अंक अधिक सुरक्षित)",
+      "h": "179abeb5"
+    },
+    "RPRX Exposure Score (Offline Baseline)": {
+      "t": "RPRX जोखिम स्कोर (ऑफ़लाइन आधार)",
+      "h": "0e939201"
+    },
+    "RPRX Security & BBR": {
+      "t": "RPRX सुरक्षा और BBR",
+      "h": "61ad72cd"
+    },
+    "Random High Port (HTTPS enforced)": {
+      "t": "रैंडम उच्च Port (HTTPS अनिवार्य)",
+      "h": "36b20cd3"
+    },
+    "Raw URIs": {
+      "t": "कच्चे URI",
+      "h": "e1a8bc98"
+    },
+    "Reachable Probes": {
+      "t": "पहुँच योग्य प्रोब्स",
+      "h": "8603f5ab"
+    },
+    "Read Error": {
+      "t": "पढ़ने में त्रुटि",
+      "h": "a23593af"
+    },
+    "Real-time container stdout/stderr stream (closes automatically when modal closes)": {
+      "t": "रीयल-टाइम कंटेनर stdout/stderr स्ट्रीम (मोडल बंद होने पर स्वचालित रूप से बंद हो जाती है)",
+      "h": "3b154903"
+    },
+    "Rebind 2FA": {
+      "t": "2FA पुनः बाइंड करें",
+      "h": "df8e2938"
+    },
+    "Rebinding 2FA requires your current 6-digit code or a recovery code": {
+      "t": "2FA को पुनः जोड़ने के लिए आपका वर्तमान 6-अंकीय कोड या रिकवरी कोड आवश्यक है",
+      "h": "8395588f"
+    },
+    "Recommendations": {
+      "t": "सुझाव",
+      "h": "7e9ff507"
+    },
+    "Reconnect": {
+      "t": "पुनः कनेक्ट करें",
+      "h": "cf289b06"
+    },
+    "Reconnect Stream": {
+      "t": "स्ट्रीम पुनः कनेक्ट करें",
+      "h": "70d1e12a"
+    },
+    "Redacted AI Bundle": {
+      "t": "संपादित AI बंडल",
+      "h": "5d809c57"
+    },
+    "Redacted AI Diagnostic Bundle": {
+      "t": "संपादित AI डायग्नोस्टिक बंडल",
+      "h": "8d650b2c"
+    },
+    "Redaction Mode": {
+      "t": "संपादन मोड",
+      "h": "9264c5f1"
+    },
+    "Reference docker-compose.yml": {
+      "t": "संदर्भ docker-compose.yml",
+      "h": "4871de1b"
+    },
+    "Refresh": {
+      "t": "रीफ्रेश करें",
+      "h": "0815aad4"
+    },
+    "Refresh Catalog": {
+      "t": "कैटलॉग रीफ्रेश करें",
+      "h": "7760ff83"
+    },
+    "Refresh Graph": {
+      "t": "ग्राफ़ रीफ़्रेश करें",
+      "h": "53f5c950"
+    },
+    "Refresh Tier": {
+      "t": "टियर रीफ़्रेश करें",
+      "h": "dae33cc0"
+    },
+    "Regenerate 8 Recovery Codes": {
+      "t": "8 रिकवरी कोड पुनः बनाएं",
+      "h": "1162947c"
+    },
+    "Regenerate Codes": {
+      "t": "कोड पुनः बनाएं",
+      "h": "5ae3f27d"
+    },
+    "Regenerated 8 recovery codes": {
+      "t": "8 नए रिकवरी कोड बनाए गए",
+      "h": "87a1645a"
+    },
+    "Region Note (optional)": {
+      "t": "क्षेत्र नोट (वैकल्पिक)",
+      "h": "d3e29822"
+    },
+    "Regional Latency Chart (sorted fastest to slowest):": {
+      "t": "क्षेत्रीय विलंबता चार्ट (सबसे तेज़ से सबसे धीमे क्रम में):",
+      "h": "0c639d6e"
+    },
+    "Reject Unknown SNI Handshakes": {
+      "t": "अज्ञात SNI हैंडशेक अस्वीकार करें",
+      "h": "46db0cea"
+    },
+    "Relative File Path": {
+      "t": "सापेक्ष फ़ाइल पथ",
+      "h": "a65c9c4c"
+    },
+    "Reload": {
+      "t": "पुनः लोड करें",
+      "h": "1a43a2ac"
+    },
+    "Reload Custom Locale": {
+      "t": "कस्टम भाषा पुनः लोड करें",
+      "h": "9833ffcf"
+    },
+    "Reload container immediately after saving": {
+      "t": "सहेजने के तुरंत बाद कंटेनर पुनः लोड करें",
+      "h": "5fcd95fb"
+    },
+    "Remote API URL": {
+      "t": "रिमोट API URL",
+      "h": "48802eaa"
+    },
+    "Remote Panel URL (include port, omit /p-xxx)": {
+      "t": "रिमोट पैनल URL (पोर्ट शामिल करें, /p-xxx छोड़ दें)",
+      "h": "6c5d3ad7"
+    },
+    "Remote Panel URL (omit /p-xxx)": {
+      "t": "रिमोट पैनल URL (/p-xxx छोड़ दें)",
+      "h": "6905fe58"
+    },
+    "Remote Root API Key (blank keeps existing on edit)": {
+      "t": "रिमोट रूट API कुंजी (खाली रखने पर संपादन के दौरान मौजूदा कुंजी बनी रहती है)",
+      "h": "63cda2eb"
+    },
+    "Remove": {
+      "t": "हटाएं",
+      "h": "21a5901d"
+    },
+    "Remove Wallpaper": {
+      "t": "वॉलपेपर हटाएं",
+      "h": "de626eef"
+    },
+    "Remove this certificate record from the cert store?": {
+      "t": "प्रमाणपत्र स्टोर से इस प्रमाणपत्र रिकॉर्ड को हटाएं?",
+      "h": "00711700"
+    },
+    "Removed": {
+      "t": "हटाया गया",
+      "h": "70a26e7b"
+    },
+    "Repo ↗": {
+      "t": "रिपॉज़िटरी ↗",
+      "h": "f15703a4"
+    },
+    "Repository": {
+      "t": "रिपॉज़िटरी",
+      "h": "e763c8b5"
+    },
+    "Required Before Enabling Sources": {
+      "t": "स्रोत सक्षम करने से पहले आवश्यक",
+      "h": "a5057be3"
+    },
+    "Required:": {
+      "t": "आवश्यक:",
+      "h": "6504f60e"
+    },
+    "Rescan Folder": {
+      "t": "फ़ोल्डर पुनः स्कैन करें",
+      "h": "a9415b2f"
+    },
+    "Rescue, Doctor & Spec": {
+      "t": "रिकवरी, Doctor और स्पेक",
+      "h": "c7452750"
+    },
+    "Reset": {
+      "t": "रीसेट करें",
+      "h": "0ac8a560"
+    },
+    "Reset Cycle": {
+      "t": "चक्र रीसेट करें",
+      "h": "f1f4f3fe"
+    },
+    "Reset Day (1-28)": {
+      "t": "रीसेट दिवस (1-28)",
+      "h": "6735c83d"
+    },
+    "Reset Default": {
+      "t": "डिफ़ॉल्ट रीसेट करें",
+      "h": "782fae1d"
+    },
+    "Reset config files to module defaults (an automatic snapshot is taken first)?": {
+      "t": "कॉन्फ़िग फ़ाइलों को मॉड्यूल डिफ़ॉल्ट पर रीसेट करें (पहले एक स्वचालित स्नैपशॉट लिया जाता है)?",
+      "h": "baf1e115"
+    },
+    "Reset this identity's monthly counters (previous totals will be archived)?": {
+      "t": "इस पहचान के मासिक काउंटर रीसेट करें (पिछले कुल मान संग्रहीत किए जाएंगे)?",
+      "h": "a15e403f"
+    },
+    "Reset to Default (en-US) & Standard Menu": {
+      "t": "डिफ़ॉल्ट (en-US) और मानक मेनू पर रीसेट करें",
+      "h": "07716c9b"
+    },
+    "Reset to System": {
+      "t": "सिस्टम पर रीसेट करें",
+      "h": "f465b312"
+    },
+    "Reset to default config": {
+      "t": "डिफ़ॉल्ट कॉन्फ़िगरेशन पर रीसेट करें",
+      "h": "8c57deb2"
+    },
+    "Reset to default language: English (en-US)": {
+      "t": "डिफ़ॉल्ट भाषा पर रीसेट किया गया: English (en-US)",
+      "h": "21cbc19d"
+    },
+    "Resolve Cert": {
+      "t": "प्रमाणपत्र जांचें",
+      "h": "d7faf5d7"
+    },
+    "Restart": {
+      "t": "पुनः प्रारंभ करें",
+      "h": "2f44ed8c"
+    },
+    "Restart All": {
+      "t": "सभी पुनः प्रारंभ करें",
+      "h": "8c6dba3f"
+    },
+    "Restart all enabled container instances on the active VPS?": {
+      "t": "सक्रिय VPS पर सभी सक्षम कंटेनर इंस्टेंस पुनः प्रारंभ करें?",
+      "h": "94e97003"
+    },
+    "Restore Managed": {
+      "t": "प्रबंधित पुनर्स्थापित करें",
+      "h": "cf6008b0"
+    },
+    "Retry": {
+      "t": "पुनः प्रयास करें",
+      "h": "8036af59"
+    },
+    "Reuse Cert Center Host (blank = auto / self-signed)": {
+      "t": "Cert Center होस्ट का पुन: उपयोग करें (खाली = ऑटो / स्व-हस्ताक्षरित)",
+      "h": "d273e9f5"
+    },
+    "Reverse Control Scope": {
+      "t": "रिवर्स कंट्रोल क्षेत्र",
+      "h": "98782054"
+    },
+    "Review Disclaimer": {
+      "t": "अस्वीकरण देखें",
+      "h": "21321424"
+    },
+    "Revoke": {
+      "t": "रद्द करें",
+      "h": "2219c453"
+    },
+    "Revoke & Disable All": {
+      "t": "वापस लें और सभी अक्षम करें",
+      "h": "efb1264e"
+    },
+    "Revoke third-party disclaimer and automatically disable all external app store sources?": {
+      "t": "तृतीय-पक्ष अस्वीकरण रद्द करें और सभी बाहरी ऐप स्टोर स्रोतों को स्वचालित रूप से अक्षम करें?",
+      "h": "05803d25"
+    },
+    "Revoke this scoped token immediately?": {
+      "t": "इस स्कोप्ड टोकन को तुरंत रद्द करें?",
+      "h": "0003a801"
+    },
+    "Revoked": {
+      "t": "रद्द किया गया",
+      "h": "e58fe295"
+    },
+    "Rewrite Host Header on Proxy Masquerade": {
+      "t": "प्रॉक्सी मास्केरेड पर Host हेडर पुनः लिखें",
+      "h": "577a4c79"
+    },
+    "Role": {
+      "t": "भूमिका",
+      "h": "902b7e39"
+    },
+    "Rollback": {
+      "t": "Rollback करें",
+      "h": "769c309d"
+    },
+    "Rolled back to snapshot": {
+      "t": "Snapshot पर वापस लौटा दिया गया",
+      "h": "7a25cb79"
+    },
+    "Root API Key (Shown Once)": {
+      "t": "Root API Key (केवल एक बार दिखाया जाता है)",
+      "h": "ab38bae7"
+    },
+    "Root Path / Decoy Response (decoy_mode)": {
+      "t": "रूट पथ / छद्म प्रतिक्रिया (decoy_mode)",
+      "h": "bad76439"
+    },
+    "Root Proxy (/ directly to first runtime)": {
+      "t": "रूट Proxy (/ सीधे पहले Runtime पर)",
+      "h": "ae676d1e"
+    },
+    "Rotate & Reveal Once": {
+      "t": "रोटेट करें और एक बार दिखाएं",
+      "h": "d8af6702"
+    },
+    "Rotate & Reveal Root API Key (Once)": {
+      "t": "Root API Key रोटेट करें और एक बार दिखाएं",
+      "h": "e11cf918"
+    },
+    "Rotate Sub Token": {
+      "t": "सब्सक्रिप्शन Token रोटेट करें",
+      "h": "37671841"
+    },
+    "Route rule not found": {
+      "t": "रूट नियम नहीं मिला",
+      "h": "d4538ed1"
+    },
+    "Routing & Egress ACL": {
+      "t": "रूटिंग और इग्रेस ACL",
+      "h": "a0b5bd2e"
+    },
+    "Rule Name": {
+      "t": "नियम का नाम",
+      "h": "3026a1e2"
+    },
+    "Rule deleted": {
+      "t": "नियम हटाया गया",
+      "h": "2baf129e"
+    },
+    "Run": {
+      "t": "चलाएं",
+      "h": "8d57e66a"
+    },
+    "Run Aggregate & Preview first.": {
+      "t": "पहले एकत्रीकरण और पूर्वावलोकन चलाएं।",
+      "h": "dbf3b461"
+    },
+    "Run Cloudflare international speedtest? Free endpoints have bandwidth ceilings and consume ~90MB+ of VPS data.": {
+      "t": "Cloudflare अंतर्राष्ट्रीय स्पीडटेस्ट चलाएं? निःशुल्क एंडपॉइंट में बैंडविड्थ सीमा होती है और यह ~90MB+ VPS डेटा खपत करता है।",
+      "h": "cbd1b8bc"
+    },
+    "Run Global Probe": {
+      "t": "ग्लोबल Probe चलाएं",
+      "h": "2c6cb9ef"
+    },
+    "Run Ookla international speedtest? This consumes significant VPS data.": {
+      "t": "Ookla अंतर्राष्ट्रीय स्पीडटेस्ट चलाएं? इसमें काफ़ी VPS डेटा खपत होता है।",
+      "h": "ba6113af"
+    },
+    "Run Overview (~12-25s)": {
+      "t": "ओवरव्यू चलाएं (~12-25 सेकंड)",
+      "h": "a465f05c"
+    },
+    "Run Safe Auto-Fix": {
+      "t": "सुरक्षित ऑटो-फ़िक्स चलाएं",
+      "h": "2e23c288"
+    },
+    "Run Selected Checks": {
+      "t": "चयनित जांच चलाएं",
+      "h": "e3a0f53c"
+    },
+    "Run at least one command first, or use Copy AI Kickoff Prompt.": {
+      "t": "पहले कम से कम एक कमांड चलाएं, या AI किकऑफ़ प्रॉम्प्ट कॉपी करें का उपयोग करें।",
+      "h": "0232a54d"
+    },
+    "Running": {
+      "t": "चल रहा है",
+      "h": "452925ec"
+    },
+    "Running containerized build...": {
+      "t": "कंटेनरीकृत बिल्ड चल रहा है...",
+      "h": "e00071e9"
+    },
+    "Running diagnostic...": {
+      "t": "डायग्नोस्टिक चल रहा है...",
+      "h": "884cab97"
+    },
+    "Runs 3 safe checks sequentially:": {
+      "t": "क्रमबद्ध रूप से 3 सुरक्षित जाँच चलाता है:",
+      "h": "3bf1d756"
+    },
+    "Runtimes": {
+      "t": "Runtimes",
+      "h": "8ee606a8"
+    },
+    "SNI / Cert Domain": {
+      "t": "SNI / प्रमाणपत्र डोमेन",
+      "h": "69814168"
+    },
+    "SNI Rule": {
+      "t": "SNI नियम",
+      "h": "d4dd6f63"
+    },
+    "SSH CLI Language (cli_language)": {
+      "t": "SSH CLI भाषा (cli_language)",
+      "h": "fe6b42d9"
+    },
+    "SSH Rescue: um-ui -> [30] -> [5] or umbramux sys setting theme reset": {
+      "t": "SSH रेस्क्यू: um-ui -\u003e [30] -\u003e [5] या umbramux sys setting theme reset",
+      "h": "f528171c"
+    },
+    "Safe UI mode (?safe_ui=1): GPU effects & custom theme bypassed.": {
+      "t": "सुरक्षित UI मोड (?safe_ui=1): GPU प्रभाव और कस्टम थीम बायपास किए गए।",
+      "h": "94ddf2bc"
+    },
+    "Salamander Obfs Password (optional)": {
+      "t": "Salamander ऑब्फ़स्केशन पासवर्ड (वैकल्पिक)",
+      "h": "5a93f08d"
+    },
+    "Salamander Password (blank = auto)": {
+      "t": "Salamander पासवर्ड (खाली = स्वतः)",
+      "h": "c940e6bd"
+    },
+    "Sandbox Name (blank = auto)": {
+      "t": "Sandbox नाम (खाली = स्वतः)",
+      "h": "7bf5c866"
+    }
+  }
+}

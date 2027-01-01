@@ -1,0 +1,6483 @@
+{
+  "meta": {
+    "code": "ru-RU",
+    "name": "Русский (Россия)",
+    "dir": "ltr",
+    "fallback": "en-US",
+    "pack_version": "0.9.6"
+  },
+  "scope_versions": {
+    "cli_1x": 1,
+    "cli_2x": 1,
+    "cli_3x": 1,
+    "cli_4x": 1,
+    "cli_5x": 1,
+    "cli_6x": 1,
+    "cli_7x": 1,
+    "cli_8x": 1,
+    "cli_9x": 1,
+    "cli_core": 1,
+    "console": 1,
+    "tab_apps": 1,
+    "tab_docker": 1,
+    "tab_overview": 1,
+    "tab_ports": 1,
+    "tab_proxy": 1,
+    "tab_settings": 1,
+    "ui_chrome": 1
+  },
+  "cli": {
+    "invalid_choice": {
+      "t": "Неверный выбор. Введите двузначный код из списка или клавишу эксперта (c / p / e).",
+      "h": "0a775ccb"
+    },
+    "m_00": {
+      "t": "00. Выйти из консоли (введите 00 / 0 / q)",
+      "h": "4701eaf6"
+    },
+    "m_10": {
+      "t": "10. Обзор состояния системы и сканирование устаревших путей хоста",
+      "h": "54f0b565"
+    },
+    "m_11": {
+      "t": "11. Диагностика конфигурации и исправление несоответствий обновления",
+      "h": "b6510641"
+    },
+    "m_12": {
+      "t": "12. Повторный запуск мастера настройки (Редакция / Панель / Инициализация)",
+      "h": "05b9939e"
+    },
+    "m_13": {
+      "t": "13. Сменить язык интерфейса (en-US / zh-TW / Пользовательский пакет)",
+      "h": "9c07acf7"
+    },
+    "m_20": {
+      "t": "20. Обзор и установка модулей ядер (Standard / Full по требованию)",
+      "h": "e73b7cd8"
+    },
+    "m_21": {
+      "t": "21. Версии ядер (актуальный список / закрепление новых или старых тегов)",
+      "h": "0afb9923"
+    },
+    "m_22": {
+      "t": "22. Управление, запуск/остановка или удаление экземпляров ядер",
+      "h": "d422b86b"
+    },
+    "m_23": {
+      "t": "23. Менеджер Docker v2 (Песочница Linux / Shell без sshd / Свои приложения)",
+      "h": "c88ab43d"
+    },
+    "m_30": {
+      "t": "30. Настройки панели и уровень HTTPS (Высокий порт/443/Локально/CLI)",
+      "h": "66e2004b"
+    },
+    "m_31": {
+      "t": "31. Учётные данные, 2FA (TOTP), Root API Key и разблокировка входа",
+      "h": "fe00c6e0"
+    },
+    "m_32": {
+      "t": "32. Центр сертификатов (Онлайн ACME / Загрузка и IP-серт. / Самоподпис. / Продление)",
+      "h": "826c7f79"
+    },
+    "m_40": {
+      "t": "40. Матрица внешних портов (режимы TCP/UDP, конфликты и текущее состояние)",
+      "h": "99338064"
+    },
+    "m_41": {
+      "t": "41. Добавить/удалить порт или выбрать 3 режима (direct / mux / raw)",
+      "h": "067e9a4a"
+    },
+    "m_42": {
+      "t": "42. Правила, приоритет, сайты mid-nginx, экспертная конфигурация и применение",
+      "h": "7b738dfc"
+    },
+    "m_43": {
+      "t": "43. Виджет оценки активного сканирования (интенсивность на 443/80 и IP)",
+      "h": "6d719a7d"
+    },
+    "m_44": {
+      "t": "44. Статические шаблоны маскировки и менеджер Webroot",
+      "h": "817f0c5f"
+    },
+    "m_45": {
+      "t": "45. Прыжки портов NAT ядра (диапазон UDP, напр. 20000-50000 -\u003e 443)",
+      "h": "e6205787"
+    },
+    "m_50": {
+      "t": "50. Конструктор прокси и 7 шаблонов для одного протокола (VVR/VVT/H2/H2-Hop/WG/Naive/AnyTLS)",
+      "h": "72ed01fd"
+    },
+    "m_51": {
+      "t": "51. Очистка или удаление развёрнутых узлов и экземпляров",
+      "h": "c703079d"
+    },
+    "m_52": {
+      "t": "52. Экспорт ссылок, терминальный QR Code и подписки",
+      "h": "da00fd10"
+    },
+    "m_53": {
+      "t": "53. Миграция со старых систем (импорт SQLite 3x-ui / кросс-ядерный конвертер)",
+      "h": "a3afe982"
+    },
+    "m_60": {
+      "t": "60. Аварийный шлюз (блокировка/разблокировка / .env / снимки / откат)",
+      "h": "5685a74c"
+    },
+    "m_61": {
+      "t": "61. Сборка сред выполнения языков и планировщик задач Cron",
+      "h": "a4f19b10"
+    },
+    "m_70": {
+      "t": "70. Живые журналы контейнеров и подробная телеметрия системы",
+      "h": "4d53dc46"
+    },
+    "m_71": {
+      "t": "71. Резервное копирование и восстановление переносного архива (.tar.gz)",
+      "h": "210145d5"
+    },
+    "m_80": {
+      "t": "80. Центр диагностики VPS (качество IP/разблокировка/глобальный пинг/скорость [Доп.])",
+      "h": "8706a0cf"
+    },
+    "m_81": {
+      "t": "81. Оценка риска раскрытия по 6 измерениям",
+      "h": "7120c659"
+    },
+    "m_82": {
+      "t": "82. Инструменты защиты от рисков раскрытия и проверка REALITY SNI",
+      "h": "f1ffdbae"
+    },
+    "m_83": {
+      "t": "83. Сетевой тюнинг ядра и статус / включение TCP BBR",
+      "h": "2125b8f7"
+    },
+    "m_90": {
+      "t": "90. Быстрый перезапуск всех или одного контейнера Docker",
+      "h": "352c1ed1"
+    },
+    "m_91": {
+      "t": "91. Перезапуск базовых демонов Umbramux (systemctl restart umbramux-portd umbramux-core)",
+      "h": "6efe4f1b"
+    },
+    "m_c": {
+      "t": "c.  Шпаргалка CLI (показать команды 'umbramux' по 10 направлениям)",
+      "h": "989128a9"
+    },
+    "m_e": {
+      "t": "e.  Экспертный сырой режим (правка файлов в nano/vi / нативный docker compose)",
+      "h": "3913c838"
+    },
+    "m_p": {
+      "t": "p.  Карта путей на диске и ручное восстановление (umbramux rescue)",
+      "h": "084dbf0f"
+    },
+    "press_enter": {
+      "t": "Нажмите Enter, чтобы вернуться в главное меню...",
+      "h": "b1ea3fb6"
+    },
+    "press_enter_stay": {
+      "t": "Нажмите Enter, чтобы остаться в этом меню...",
+      "h": "e6288346"
+    },
+    "prompt_choice": {
+      "t": "Введите вариант [10-91 / c,p,e / 00]: ",
+      "h": "64fb340c"
+    },
+    "sec_1x": {
+      "t": "-- [1x] Обзор системы, Config Doctor и мастер настройки ------",
+      "h": "c896354d"
+    },
+    "sec_2x": {
+      "t": "-- [2x] Магазин ядер и Менеджер Docker v2 --------------------",
+      "h": "501e5866"
+    },
+    "sec_3x": {
+      "t": "-- [3x] Режим доступа панели, сертификаты TLS и учётные данные",
+      "h": "b0b28e8a"
+    },
+    "sec_4x": {
+      "t": "-- [4x] Менеджер внешних портов v3 (direct/mux/raw/NAT/Probe) ",
+      "h": "4e83bcab"
+    },
+    "sec_5x": {
+      "t": "-- [5x] Конструктор прокси, шаблоны, экспорт узлов и миграция ",
+      "h": "ca68d9c0"
+    },
+    "sec_6x": {
+      "t": "-- [6x] Аварийный шлюз и среды выполнения языков -------------",
+      "h": "1081adc7"
+    },
+    "sec_7x": {
+      "t": "-- [7x] Журналы контейнеров, телеметрия и резервные копии ----",
+      "h": "ffcc91f3"
+    },
+    "sec_8x": {
+      "t": "-- [8x] Диагностика VPS, оценка рисков GFW и тюнинг BBR ------",
+      "h": "7eca7bb9"
+    },
+    "sec_9x": {
+      "t": "-- [9x] Быстрый перезапуск и управление питанием служб -------",
+      "h": "2e288ab9"
+    },
+    "sec_exp": {
+      "t": "-- [Экспертные и низкоуровневые клавиши (вне 2-значных слотов)]",
+      "h": "69dd9c3c"
+    }
+  },
+  "ui": {
+    "brand.sub": {
+      "t": "Модульная панель управления прокси, портами и контейнерами",
+      "h": "4ef42373"
+    },
+    "login.2fa_back": {
+      "t": "← Назад к логину и паролю",
+      "h": "a83e3119"
+    },
+    "login.2fa_desc": {
+      "t": "Введите 6-значный код из приложения-аутентификатора или одноразовый код восстановления.",
+      "h": "7fad9b04"
+    },
+    "login.2fa_hint": {
+      "t": "30-сек. TOTP или код восстановления",
+      "h": "c13a6b79"
+    },
+    "login.2fa_label": {
+      "t": "6-значный код / код восстановления",
+      "h": "7948e663"
+    },
+    "login.2fa_title": {
+      "t": "Двухфакторная аутентификация (2FA)",
+      "h": "9fea67c7"
+    },
+    "login.hide": {
+      "t": "Скрыть",
+      "h": "e10c7bcd"
+    },
+    "login.password": {
+      "t": "Пароль веб-входа",
+      "h": "708f46b9"
+    },
+    "login.password_hint": {
+      "t": "Используйте пароль веб-входа (не 48-символьный Root API Key и не токен подписки)",
+      "h": "e827da41"
+    },
+    "login.password_ph": {
+      "t": "Введите пароль панели",
+      "h": "10d895c0"
+    },
+    "login.show": {
+      "t": "Показать",
+      "h": "29742e5c"
+    },
+    "login.submit": {
+      "t": "Войти",
+      "h": "749b9803"
+    },
+    "login.switch_theme": {
+      "t": "Сменить тему",
+      "h": "f07a303c"
+    },
+    "login.theme_note": {
+      "t": "Монохромная тема следует системе",
+      "h": "b1498da8"
+    },
+    "login.username": {
+      "t": "Имя администратора",
+      "h": "336c868a"
+    },
+    "login.username_ph": {
+      "t": "напр. admin_xxxxxx",
+      "h": "2509f085"
+    },
+    "login.verify_submit": {
+      "t": "Подтвердить и войти",
+      "h": "495f65fe"
+    },
+    "nav.docker": {
+      "t": "Docker и песочница",
+      "h": "6d8c4bd8"
+    },
+    "nav.overview": {
+      "t": "Обзор",
+      "h": "6a494fba"
+    },
+    "nav.ports": {
+      "t": "Порты и TLS",
+      "h": "07e84ce8"
+    },
+    "nav.proxy": {
+      "t": "Менеджер прокси",
+      "h": "665cd290"
+    },
+    "nav.settings": {
+      "t": "Настройки и диагностика",
+      "h": "ca3d51c6"
+    },
+    "nav.sites": {
+      "t": "Центр приложений и сред",
+      "h": "c106e353"
+    },
+    "page.docker": {
+      "t": "Docker и песочница",
+      "h": "6d8c4bd8"
+    },
+    "page.overview": {
+      "t": "Обзор",
+      "h": "6a494fba"
+    },
+    "page.ports": {
+      "t": "Менеджер портов и TLS",
+      "h": "0279e7a7"
+    },
+    "page.proxy": {
+      "t": "Менеджер прокси",
+      "h": "665cd290"
+    },
+    "page.settings": {
+      "t": "Настройки и диагностика",
+      "h": "ca3d51c6"
+    },
+    "page.sites": {
+      "t": "Центр приложений и сред",
+      "h": "c106e353"
+    },
+    "sidebar.announcements": {
+      "t": "Объявления",
+      "h": "3f2266eb"
+    },
+    "sidebar.arch": {
+      "t": "Архитектура",
+      "h": "590c76e2"
+    },
+    "sidebar.dev_status": {
+      "t": "Статус разработки",
+      "h": "ca1dbbbe"
+    },
+    "sidebar.locale": {
+      "t": "Русский",
+      "h": "1b9ae0bb"
+    },
+    "sidebar.vps": {
+      "t": "Активный VPS",
+      "h": "f4a40f60"
+    },
+    "theme.dark": {
+      "t": "Тема: Тёмная",
+      "h": "2a152734"
+    },
+    "theme.light": {
+      "t": "Тема: Светлая",
+      "h": "13459cfc"
+    },
+    "theme.system": {
+      "t": "Тема: Системная",
+      "h": "6ce1a8a9"
+    },
+    "toast.copied": {
+      "t": "Скопировано в буфер обмена",
+      "h": "bd385078"
+    },
+    "toast.lang_switched": {
+      "t": "Язык интерфейса обновлён",
+      "h": "ee449b69"
+    },
+    "toast.locale_reloaded": {
+      "t": "Статус пользовательского языка обновлён",
+      "h": "1af77b0e"
+    },
+    "topbar.manage_vps": {
+      "t": "Управление VPS",
+      "h": "8db032f5"
+    },
+    "topbar.refresh": {
+      "t": "Обновить",
+      "h": "0815aad4"
+    },
+    "topbar.sign_out": {
+      "t": "Выйти",
+      "h": "28c4a4d0"
+    }
+  },
+  "phrases": {
+    "+ 443 Site (mid-nginx)": {
+      "t": "+ Сайт 443 (mid-nginx)",
+      "h": "7d0611fc"
+    },
+    "+ Add 443 Domain Site": {
+      "t": "+ Добавить доменный сайт 443",
+      "h": "7deaf35b"
+    },
+    "+ Add First SNI / Domain Rule": {
+      "t": "+ Добавить первое правило SNI / домена",
+      "h": "e0feb8c0"
+    },
+    "+ Add Port": {
+      "t": "+ Добавить порт",
+      "h": "89cf7a60"
+    },
+    "+ Add Route Rule": {
+      "t": "+ Добавить правило маршрута",
+      "h": "a124ef5a"
+    },
+    "+ Blank Linux Sandbox": {
+      "t": "+ Чистая песочница Linux",
+      "h": "7b800029"
+    },
+    "+ Build Proxy": {
+      "t": "+ Собрать прокси",
+      "h": "4fda88ce"
+    },
+    "+ Build Proxy (Core Studio)": {
+      "t": "+ Собрать прокси (Core Studio)",
+      "h": "14104488"
+    },
+    "+ Build Proxy (PassWall Mode)": {
+      "t": "+ Собрать прокси (режим PassWall)",
+      "h": "29dee9dd"
+    },
+    "+ Create / Edit File": {
+      "t": "+ Создать / изменить файл",
+      "h": "3a542109"
+    },
+    "+ Full Custom Mode": {
+      "t": "+ Полная настройка",
+      "h": "117f60f1"
+    },
+    "+ Import Image": {
+      "t": "+ Импорт образа",
+      "h": "1b59c52e"
+    },
+    "+ Issue ACME Cert": {
+      "t": "+ Выпустить сертификат ACME",
+      "h": "9087dd45"
+    },
+    "+ Launch Core Studio": {
+      "t": "+ Запустить Core Studio",
+      "h": "48380ed6"
+    },
+    "+ Open Proxy Configurator": {
+      "t": "+ Открыть конфигуратор прокси",
+      "h": "8159e3e3"
+    },
+    "+ Paste docker-compose.yml": {
+      "t": "+ Вставить docker-compose.yml",
+      "h": "84a95dbe"
+    },
+    "+ Upload Custom / IP Cert": {
+      "t": "+ Загрузить свой / IP-сертификат",
+      "h": "6689772a"
+    },
+    "/ 100 probe score": {
+      "t": "/ 100 баллов зондирования",
+      "h": "f46490dd"
+    },
+    "0 (use 443 reverse proxy)": {
+      "t": "0 (использовать обратный прокси 443)",
+      "h": "73cf7ccc"
+    },
+    "0. No External TLS (localhost / CLI only)": {
+      "t": "0. Без внешнего TLS (только localhost / CLI)",
+      "h": "0f2b081b"
+    },
+    "02 Proxy Manager (Core Studio & Dedicated Proxy Kernels)": {
+      "t": "02 Менеджер прокси (Core Studio и выделенные ядра прокси)",
+      "h": "0e226215"
+    },
+    "02 Proxy Manager (Dedicated Proxy Kernels & Full Config Generation)": {
+      "t": "02 Менеджер прокси (выделенные ядра и полная генерация конфигураций)",
+      "h": "3a7891d9"
+    },
+    "03 App & Runtime Center": {
+      "t": "03 Центр приложений и сред",
+      "h": "9b259dd2"
+    },
+    "04 Mid-Nginx L7 Routes →": {
+      "t": "04 Маршруты L7 mid-nginx →",
+      "h": "3e790da5"
+    },
+    "05 Docker & Sandbox": {
+      "t": "05 Docker и песочница",
+      "h": "1f2a237b"
+    },
+    "1. Choose Base Linux Distribution (OS & Package Manager)": {
+      "t": "1. Выберите базовый дистрибутив Linux (ОС и пакетный менеджер)",
+      "h": "33637476"
+    },
+    "1. Domain ACME Certificate": {
+      "t": "1. Доменный сертификат ACME",
+      "h": "44f26473"
+    },
+    "1. IP Quality & Risk": {
+      "t": "1. Качество IP и риски",
+      "h": "6799092b"
+    },
+    "1. IP Quality (Native/Broadcast + BGP + Risk)": {
+      "t": "1. Качество IP (нативный/вещательный + BGP + риск)",
+      "h": "9cce2ece"
+    },
+    "1. Import 3x-ui / x-ui SQLite Database": {
+      "t": "1. Импорт базы SQLite из 3x-ui / x-ui",
+      "h": "3dff18ea"
+    },
+    "1. Missing-Pack Fallback: If an external pack is missing or corrupted, Umbramux falls back automatically without blank screens or crashes.": {
+      "t": "1. Резервный переход при отсутствии пакета: если внешний языковой пакет отсутствует или повреждён, Umbramux автоматически откатывается без пустых экранов и сбоев.",
+      "h": "bb3dc569"
+    },
+    "1. Template Apps": {
+      "t": "1. Шаблонные приложения",
+      "h": "a03d7414"
+    },
+    "2. 5-Level Guard: Isolated across File -> Surface (CLI/UI) -> 18 Module Scopes -> Per-Key/Regex -> FNV-1a src_hash Drift Check; an updated module falls back only within itself.": {
+      "t": "2. 5-уровневая защита: изоляция по цепочке Файл -\u003e Интерфейс (CLI/UI) -\u003e 18 областей модулей -\u003e По ключу/Regex -\u003e Проверка расхождения FNV-1a src_hash; обновлённый модуль откатывается только внутри себя.",
+      "h": "605d72e9"
+    },
+    "2. Cross-Kernel JSON Converter": {
+      "t": "2. Кросс-ядерный JSON-конвертер",
+      "h": "146fca81"
+    },
+    "2. Global 8-Region External Probe (APAC + US/EU)": {
+      "t": "2. Глобальный внешний зонд по 8 регионам (APAC + США/ЕС)",
+      "h": "130a558e"
+    },
+    "2. Global 8-Region Probe (TW/HK/JP/SG/KR/US/DE/GB)": {
+      "t": "2. Глобальный тест по 8 регионам (TW/HK/JP/SG/KR/US/DE/GB)",
+      "h": "c7f94394"
+    },
+    "2. Select Pre-Installed Components (auto-filled below; freely editable)": {
+      "t": "2. Выберите предустановленные компоненты (заполняются ниже; свободно редактируются)",
+      "h": "c1fc3ecb"
+    },
+    "2. Self-Signed ECDSA (not for VVT)": {
+      "t": "2. Самоподписанный ECDSA (не подходит для VVT)",
+      "h": "bf28efdd"
+    },
+    "2. Third-Party Apps": {
+      "t": "2. Сторонние приложения",
+      "h": "50ca7963"
+    },
+    "24h Connections": {
+      "t": "Подключения за 24 ч",
+      "h": "6f027750"
+    },
+    "2FA disabled": {
+      "t": "2FA отключена",
+      "h": "f5caf430"
+    },
+    "2FA enabled successfully": {
+      "t": "2FA успешно включена",
+      "h": "d75d52c2"
+    },
+    "3-Carrier Active Ping (Risky)": {
+      "t": "Активный пинг 3 операторов (рискованно)",
+      "h": "ca731fb4"
+    },
+    "3-Carrier Return Trace (Traceroute/ASN)": {
+      "t": "Обратная трассировка 3 операторов (Traceroute/ASN)",
+      "h": "29e82af0"
+    },
+    "3. 10-Service Streaming & AI Unlocks": {
+      "t": "3. Проверка разблокировки 10 стриминг- и ИИ-сервисов",
+      "h": "8d0b9b8c"
+    },
+    "3. CA-Issued IP Certificate": {
+      "t": "3. IP-сертификат, выданный УЦ",
+      "h": "421eb440"
+    },
+    "3. Chinese Fallback Chain: zh-TW falls back to built-in latest zh-CN first before en-US (and ms-MY -> id-ID -> en-US).": {
+      "t": "3. Цепочка отката для китайского языка: zh-TW сначала откатывается к встроенному актуальному zh-CN, а затем к en-US (и ms-MY -\u003e id-ID -\u003e en-US).",
+      "h": "ac20aa98"
+    },
+    "3. Custom Composer & Supplement": {
+      "t": "3. Свой стек и доустановка ядер",
+      "h": "fd4301dc"
+    },
+    "3. Streaming & AI Service Unlock Check (Local Direct)": {
+      "t": "3. Проверка разблокировки стриминга и ИИ-сервисов (напрямую)",
+      "h": "dbfd77e0"
+    },
+    "3x-ui / v2 Migration": {
+      "t": "Миграция 3x-ui / v2",
+      "h": "58f50556"
+    },
+    "3x-ui / v2ray Legacy Migration": {
+      "t": "Миграция со старых версий 3x-ui / v2ray",
+      "h": "d5f6da65"
+    },
+    "4. Dual-Track System: Track 1 (Built-in · Latest) embeds en-US, zh-CN & zh-TW synced every release; Track 2 (Plugin · compatible) bundles external plugins frozen between major syncs and guarded automatically.": {
+      "t": "4. Двухконтурная система: Контур 1 (Встроенный · Актуальный) содержит en-US, zh-CN и zh-TW с синхронизацией в каждом релизе; Контур 2 (Плагин · совместимый) объединяет внешние плагины, замороженные между крупными синхронизациями и защищённые автоматически.",
+      "h": "869c7731"
+    },
+    "4. International Speedtest (High Traffic Usage)": {
+      "t": "4. Международный тест скорости (высокий расход трафика)",
+      "h": "6e61f085"
+    },
+    "4. Runtime & Sources": {
+      "t": "4. Среды и источники",
+      "h": "a5ecb74b"
+    },
+    "443 HTTPS Subdomain": {
+      "t": "Поддомен HTTPS 443",
+      "h": "be0fa411"
+    },
+    "443 Ready": {
+      "t": "Готово к 443",
+      "h": "4b0cb715"
+    },
+    "5 Minimal Single-Protocol Templates": {
+      "t": "5 минимальных однопротокольных шаблонов",
+      "h": "2e26a2c7"
+    },
+    "5-Level Locale Guard": {
+      "t": "5-уровневая защита локализации",
+      "h": "cd5a91ce"
+    },
+    "5. High-Risk: China 3-Carrier Unicast Probes": {
+      "t": "5. Высокий риск: зонды 3 операторов Китая",
+      "h": "4a2f8b11"
+    },
+    "6 Probe Signature Counters": {
+      "t": "6 счётчиков сигнатур зондирования",
+      "h": "da4433d6"
+    },
+    "6-Digit Code or Recovery Code": {
+      "t": "6-значный код или код восстановления",
+      "h": "d2662743"
+    },
+    "6-Digit TOTP Code": {
+      "t": "6-значный код TOTP",
+      "h": "90916733"
+    },
+    "6-Dimension Exposure Risk Breakdown (Lower Is Safer)": {
+      "t": "Разбор риска уязвимости по 6 измерениям (меньше — безопаснее)",
+      "h": "2c42866c"
+    },
+    "A diagnostic test is already running": {
+      "t": "Диагностический тест уже выполняется",
+      "h": "e59482e4"
+    },
+    "A diagnostic test is currently running; please wait": {
+      "t": "Сейчас выполняется диагностический тест; пожалуйста, подождите",
+      "h": "3126d6c8"
+    },
+    "ACME certificate issued": {
+      "t": "Сертификат ACME выпущен",
+      "h": "4c135c45"
+    },
+    "AI Control Manual (AI_GUIDE.md)": {
+      "t": "Руководство по управлению ИИ (AI_GUIDE.md)",
+      "h": "0fcfe4c3"
+    },
+    "AI Copy-Paste Relay Loop (Works with Any Web AI)": {
+      "t": "Цикл обмена с ИИ через копирование-вставку (работает с любым веб-ИИ)",
+      "h": "0c7e35c4"
+    },
+    "AI Guide": {
+      "t": "Руководство по ИИ",
+      "h": "6347bff3"
+    },
+    "ALPN Hint (optional, e.g. h2,http/1.1)": {
+      "t": "Подсказка ALPN (необязательно, напр. h2,http/1.1)",
+      "h": "c202e3e1"
+    },
+    "Accept Disclaimer & Unlock Store Sources": {
+      "t": "Принять отказ от ответственности и открыть источники",
+      "h": "7541cd2d"
+    },
+    "Action": {
+      "t": "Действие",
+      "h": "0a77a91f"
+    },
+    "Action Needed": {
+      "t": "Требуется действие",
+      "h": "fdee146c"
+    },
+    "Actions": {
+      "t": "Действия",
+      "h": "e65fb504"
+    },
+    "Active": {
+      "t": "Активен",
+      "h": "1f89134f"
+    },
+    "Active Probe Intensity": {
+      "t": "Интенсивность активного сканирования",
+      "h": "9725e388"
+    },
+    "Active VPS": {
+      "t": "Активный VPS",
+      "h": "f4a40f60"
+    },
+    "Add & Apply": {
+      "t": "Добавить и применить",
+      "h": "a5120662"
+    },
+    "Add / Update": {
+      "t": "Добавить / обновить",
+      "h": "73307c2a"
+    },
+    "Add Custom Store Source": {
+      "t": "Добавить источник магазина",
+      "h": "ed9e9c87"
+    },
+    "Add Custom Store URL (Sub-tab 4)": {
+      "t": "Добавить URL пользовательского каталога (вкладка 4)",
+      "h": "bdd52300"
+    },
+    "Add Custom Third-Party Store Source (HTTPS Only)": {
+      "t": "Добавить сторонний источник каталога (только HTTPS)",
+      "h": "0687b951"
+    },
+    "Add Hopping Rule": {
+      "t": "Добавить правило прыжков",
+      "h": "9b7c18db"
+    },
+    "Add Kernel NAT Port-Hopping Rule": {
+      "t": "Добавить правило NAT-прыжков портов ядра",
+      "h": "6a037d63"
+    },
+    "Add Mid-Nginx Multi-Domain HTTPS Site": {
+      "t": "Добавить мультидоменный HTTPS-сайт mid-nginx",
+      "h": "9e42d497"
+    },
+    "Add Remote Umbramux Server": {
+      "t": "Добавить удалённый сервер Umbramux",
+      "h": "d9a509ba"
+    },
+    "Add Rule": {
+      "t": "Добавить правило",
+      "h": "5c14c342"
+    },
+    "Additional Domains / Wildcard SANs (comma-separated, optional)": {
+      "t": "Дополнительные домены / wildcard SAN (через запятую, необязательно)",
+      "h": "43fa4da1"
+    },
+    "Additional Domains / Wildcard or IP SANs (comma-separated, optional)": {
+      "t": "Дополнительные домены / подстановочные знаки или IP SAN (через запятую, необязательно)",
+      "h": "4a3adefb"
+    },
+    "Address & Port": {
+      "t": "Адрес и порт",
+      "h": "cb55c7a0"
+    },
+    "Admin & Network Utils": {
+      "t": "Администрирование и сетевые утилиты",
+      "h": "4b335445"
+    },
+    "Administrator Credentials": {
+      "t": "Учётные данные администратора",
+      "h": "ae1eb578"
+    },
+    "Administrator Password": {
+      "t": "Пароль администратора",
+      "h": "b81a5083"
+    },
+    "Administrator Username": {
+      "t": "Имя пользователя администратора",
+      "h": "336c868a"
+    },
+    "Aether — Essay No. 1887": {
+      "t": "Aether — Essay No. 1887",
+      "h": "ad280e4a"
+    },
+    "Aggregate nodes from local + remote VPS hosts into one unified client subscription file.": {
+      "t": "Объединить узлы с локального и удалённых VPS-хостов в один единый файл клиентской подписки.",
+      "h": "a78d7deb"
+    },
+    "All Pieces": {
+      "t": "Все элементы",
+      "h": "f5cad067"
+    },
+    "All TLS/REALITY nodes run on port 443 with valid SNI configuration": {
+      "t": "Все узлы TLS/REALITY работают на порту 443 с корректной конфигурацией SNI",
+      "h": "1b6f28fd"
+    },
+    "All configs, certificates, and container links are healthy.": {
+      "t": "Все конфигурации, сертификаты и связи контейнеров в норме.",
+      "h": "e6c8bf71"
+    },
+    "All scopes healthy": {
+      "t": "Все области исправны",
+      "h": "84708bf4"
+    },
+    "Allow Source CIDRs (comma-separated)": {
+      "t": "Разрешённые CIDR источников (через запятую)",
+      "h": "9ec3b878"
+    },
+    "Allow self-signed certificate for lab testing (not recommended for public 443)": {
+      "t": "Разрешить самоподписанный сертификат для лабораторных тестов (не рекомендуется для публичного порта 443)",
+      "h": "345f9b1a"
+    },
+    "Allowed Host Whitelist (comma-separated, blank = any)": {
+      "t": "Белый список хостов (через запятую, пусто = любой)",
+      "h": "8ab2968d"
+    },
+    "Also switch edition to Full": {
+      "t": "Также переключить редакцию на Full",
+      "h": "8df537fe"
+    },
+    "Also unlock App & Runtime Full": {
+      "t": "Также разблокировать полную версию App \u0026 Runtime",
+      "h": "f7e50a94"
+    },
+    "Announcements": {
+      "t": "Объявления",
+      "h": "3f2266eb"
+    },
+    "Any": {
+      "t": "Любой",
+      "h": "8eb61aed"
+    },
+    "AnyTLS Password (blank = auto)": {
+      "t": "Пароль AnyTLS (пусто = авто)",
+      "h": "32204032"
+    },
+    "App & Runtime": {
+      "t": "Приложения и среды",
+      "h": "dd5230ca"
+    },
+    "App & Runtime Edition & Cache": {
+      "t": "Редакция и кэш App \u0026 Runtime",
+      "h": "f1dc3580"
+    },
+    "App & Runtime Edition (Tab 03)": {
+      "t": "Редакция App \u0026 Runtime (вкладка 03)",
+      "h": "ac6a7013"
+    },
+    "App & Runtime Full": {
+      "t": "App \u0026 Runtime Полная",
+      "h": "2ac68227"
+    },
+    "App & Runtime Full (C++/Rust/PHP, MariaDB/Postgres/MySQL, HAProxy/Apache)": {
+      "t": "App \u0026 Runtime Полная (C++/Rust/PHP, MariaDB/Postgres/MySQL, HAProxy/Apache)",
+      "h": "73c0e5dc"
+    },
+    "App & Runtime Full (Compilers & Full DBs)": {
+      "t": "App \u0026 Runtime Полная (компиляторы и полные СУБД)",
+      "h": "cb1ab784"
+    },
+    "App & Runtime Standard": {
+      "t": "App \u0026 Runtime Стандартная",
+      "h": "66ffa50f"
+    },
+    "App Full Active (Switch to Std)": {
+      "t": "Активна полная App (переключить на стандартную)",
+      "h": "d6447f86"
+    },
+    "App Standard (Nginx/Caddy, Python/Node/Go/Bash, Redis)": {
+      "t": "App Стандартная (Nginx/Caddy, Python/Node/Go/Bash, Redis)",
+      "h": "266bc84e"
+    },
+    "App Store · 3rd-Party": {
+      "t": "Магазин · Сторонние",
+      "h": "c6095fa2"
+    },
+    "App Store · Built-in": {
+      "t": "Магазин · Встроенные",
+      "h": "7de6da2c"
+    },
+    "Appearance Studio": {
+      "t": "Студия оформления",
+      "h": "f80a840b"
+    },
+    "Appearance reset to System Default": {
+      "t": "Оформление сброшено к системным настройкам по умолчанию",
+      "h": "32ffdb53"
+    },
+    "Appearance settings saved": {
+      "t": "Настройки оформления сохранены",
+      "h": "5eae3bcb"
+    },
+    "Apply": {
+      "t": "Применить",
+      "h": "ca77bbdb"
+    },
+    "Apply & Hot Reload": {
+      "t": "Применить и перезагрузить",
+      "h": "3495152f"
+    },
+    "Apply Across Fleet": {
+      "t": "Применить ко всему парку",
+      "h": "81b24afc"
+    },
+    "Apply Kernel NAT": {
+      "t": "Применить NAT ядра",
+      "h": "7fa58ce3"
+    },
+    "Apply Languages": {
+      "t": "Применить языки",
+      "h": "e830512c"
+    },
+    "Apply as Camouflage Index": {
+      "t": "Применить как главную маскировку",
+      "h": "6403a3db"
+    },
+    "Apply this core/v1 spec? (An automatic rollback snapshot is created first.)": {
+      "t": "Применить эту спецификацию core/v1? (Сначала будет создан автоматический снимок для отката.)",
+      "h": "950b46ef"
+    },
+    "Apply to Linux Kernel": {
+      "t": "Применить к ядру Linux",
+      "h": "0b28795b"
+    },
+    "Architecture": {
+      "t": "Архитектура",
+      "h": "590c76e2"
+    },
+    "Authentication & Identity": {
+      "t": "Аутентификация и идентификация",
+      "h": "660f89b3"
+    },
+    "Auto Contrast": {
+      "t": "Автоконтраст",
+      "h": "9f7fa7c0"
+    },
+    "Auto-Generated WireGuard Peers": {
+      "t": "Автогенерируемые пиры WireGuard",
+      "h": "20c08779"
+    },
+    "Auto-bind HTTPS subdomain via Tab 04 Port 443 (mid-nginx)": {
+      "t": "Автоматически привязать HTTPS-поддомен через вкладку 04 Порт 443 (mid-nginx)",
+      "h": "4bfe2b92"
+    },
+    "Auto-detect host IP": {
+      "t": "Автоопределение IP хоста",
+      "h": "a66d6b55"
+    },
+    "Auto-detect host IP if blank": {
+      "t": "Автоопределение IP хоста, если пусто",
+      "h": "027f34b2"
+    },
+    "Auto-filled if blank": {
+      "t": "Автозаполнение, если пусто",
+      "h": "ab047f3a"
+    },
+    "Auto-generated if blank": {
+      "t": "Автогенерация, если пусто",
+      "h": "d08b4afb"
+    },
+    "Auto-match SNI certificate if blank": {
+      "t": "Автоподбор SNI-сертификата, если пусто",
+      "h": "67870caa"
+    },
+    "Auto-match TLS Cert Manager": {
+      "t": "Автоподбор из менеджера сертификатов TLS",
+      "h": "1653ff30"
+    },
+    "Average Loss": {
+      "t": "Средняя потеря пакетов",
+      "h": "5952dd47"
+    },
+    "Average RTT": {
+      "t": "Средний RTT",
+      "h": "848ba3de"
+    },
+    "BGP Route & ASN": {
+      "t": "Маршрут BGP и ASN",
+      "h": "9e4a8bd3"
+    },
+    "Back": {
+      "t": "Назад",
+      "h": "c2954bc2"
+    },
+    "Back to Language Settings": {
+      "t": "Назад к настройкам языка",
+      "h": "9bd66178"
+    },
+    "Back to Parameters": {
+      "t": "Назад к параметрам",
+      "h": "1080fbb5"
+    },
+    "Back to Workshop": {
+      "t": "Назад в мастерскую",
+      "h": "106cf110"
+    },
+    "Backbone Classification": {
+      "t": "Классификация магистрали",
+      "h": "7e428d9c"
+    },
+    "Backend Target": {
+      "t": "Целевой бэкенд",
+      "h": "ff7b4a60"
+    },
+    "Base OS / Image": {
+      "t": "Базовая ОС / образ",
+      "h": "24ab7b66"
+    },
+    "Bind 443 Domain": {
+      "t": "Привязать домен 443",
+      "h": "70b7f6dd"
+    },
+    "Bind 443 HTTPS": {
+      "t": "Привязать 443 HTTPS",
+      "h": "658e0246"
+    },
+    "Bind 443 HTTPS Domain (optional)": {
+      "t": "Привязать домен HTTPS 443 (необязательно)",
+      "h": "e5535a75"
+    },
+    "Bind TLS & Fallback": {
+      "t": "Привязать TLS и резервный маршрут",
+      "h": "f176e365"
+    },
+    "Bind to 443": {
+      "t": "Привязать к 443",
+      "h": "18d32e9a"
+    },
+    "Blank = local VPS public IP": {
+      "t": "Пусто = публичный IP локального VPS",
+      "h": "d3358d38"
+    },
+    "Blank = local host IP": {
+      "t": "Пусто = IP локального хоста",
+      "h": "68ac2fc2"
+    },
+    "Blank uses image default ENTRYPOINT/CMD": {
+      "t": "Если пусто, используется ENTRYPOINT/CMD образа по умолчанию",
+      "h": "eef3694c"
+    },
+    "Block CN & private egress (anti-return ACL)": {
+      "t": "Блокировать исходящий трафик в CN и частные сети (анти-возвратный ACL)",
+      "h": "e4f68b55"
+    },
+    "Blocked (In Use)": {
+      "t": "Заблокировано (используется)",
+      "h": "74117b9e"
+    },
+    "Blocked by Strict Scan Mode": {
+      "t": "Заблокировано строгим режимом сканирования",
+      "h": "808063d1"
+    },
+    "Both": {
+      "t": "Оба",
+      "h": "516318c2"
+    },
+    "Bound Targets": {
+      "t": "Привязанные цели",
+      "h": "7a1be555"
+    },
+    "Browser Language Detected": {
+      "t": "Обнаружен язык браузера",
+      "h": "4f85ebcf"
+    },
+    "Build": {
+      "t": "Собрать",
+      "h": "95967543"
+    },
+    "Build Docker Stack": {
+      "t": "Собрать стек Docker",
+      "h": "4a167e3d"
+    },
+    "Build in Core Studio": {
+      "t": "Собрать в Core Studio",
+      "h": "a4b1a739"
+    },
+    "Build via PassWall": {
+      "t": "Собрать через PassWall",
+      "h": "1b0badcc"
+    },
+    "Building full AI Kickoff Prompt...": {
+      "t": "Формирование полного стартового промпта для ИИ...",
+      "h": "8124639f"
+    },
+    "Built-in Static Camouflage Site Templates (/srv/webroot)": {
+      "t": "Встроенные шаблоны статических сайтов маскировки (/srv/webroot)",
+      "h": "471d3fc9"
+    },
+    "Built-in artistic demo page. For high-stealth deployments, use a custom static site instead.": {
+      "t": "Встроенная демонстрационная страница. Для развёртываний с высокой скрытностью используйте собственный статический сайт.",
+      "h": "68ebbccb"
+    },
+    "C/C++ Build Toolchain": {
+      "t": "Инструментарий сборки C/C++",
+      "h": "74683865"
+    },
+    "CPU / Mem / NetIO": {
+      "t": "CPU / Память / Сеть",
+      "h": "c20b8afb"
+    },
+    "Cached": {
+      "t": "В кэше",
+      "h": "2c905533"
+    },
+    "Cached Only": {
+      "t": "Только в кэше",
+      "h": "87a206a3"
+    },
+    "Camouflage / TLS SNI Domain": {
+      "t": "Домен маскировки / TLS SNI",
+      "h": "8605cf3b"
+    },
+    "Camouflage Site Mode": {
+      "t": "Режим сайта маскировки",
+      "h": "bd53403b"
+    },
+    "Camouflage Upstream URL": {
+      "t": "Upstream URL для маскировки",
+      "h": "9d7291cb"
+    },
+    "Cancel": {
+      "t": "Отмена",
+      "h": "35afca3b"
+    },
+    "Cancel Edit": {
+      "t": "Отменить правку",
+      "h": "a04d0ad5"
+    },
+    "Carrier (Unicast Target)": {
+      "t": "Оператор (цель Unicast)",
+      "h": "179ee9cc"
+    },
+    "CasaOS Compatible (casaos-v1)": {
+      "t": "Совместимость с CasaOS (casaos-v1)",
+      "h": "c5d0f1d0"
+    },
+    "CasaOS x-casaos": {
+      "t": "CasaOS x-casaos",
+      "h": "07177b90"
+    },
+    "CasaOS x-casaos Detected": {
+      "t": "Обнаружен CasaOS x-casaos",
+      "h": "a25dfa9e"
+    },
+    "Catalog Format": {
+      "t": "Формат каталога",
+      "h": "394774cb"
+    },
+    "Certificate Chain PEM (fullchain.pem)": {
+      "t": "Цепочка сертификатов PEM (fullchain.pem)",
+      "h": "67fc8ab2"
+    },
+    "Certificate imported into shared store": {
+      "t": "Сертификат импортирован в общее хранилище",
+      "h": "fc06c4e6"
+    },
+    "Challenge Mode": {
+      "t": "Режим проверки",
+      "h": "a1396981"
+    },
+    "Challenge Mode (IP certs require standalone or webroot on port 80)": {
+      "t": "Режим проверки (IP-сертификаты требуют standalone или webroot на порту 80)",
+      "h": "ba7f7efd"
+    },
+    "Change Administrator Username": {
+      "t": "Изменить имя администратора",
+      "h": "63ee7d94"
+    },
+    "Change Username": {
+      "t": "Изменить имя пользователя",
+      "h": "8f31d94f"
+    },
+    "Check": {
+      "t": "Проверить",
+      "h": "592c8de7"
+    },
+    "Check (Cached)": {
+      "t": "Проверить (кэш)",
+      "h": "e1deaadc"
+    },
+    "Check Conflicts & Build": {
+      "t": "Проверить конфликты и собрать",
+      "h": "74d01d72"
+    },
+    "Check Conflicts & Deploy": {
+      "t": "Проверить конфликты и развернуть",
+      "h": "888213c9"
+    },
+    "Check Renewals": {
+      "t": "Проверить продления",
+      "h": "14308150"
+    },
+    "Check the acknowledgement box before accepting the third-party disclaimer": {
+      "t": "Установите флажок подтверждения перед принятием отказа от ответственности",
+      "h": "41043302"
+    },
+    "Child (Managed Node)": {
+      "t": "Дочерний (управляемый узел)",
+      "h": "03dcfe4d"
+    },
+    "Cipher Method": {
+      "t": "Метод шифрования",
+      "h": "1fcb90b3"
+    },
+    "Clash / Mihomo YAML": {
+      "t": "Clash / Mihomo YAML",
+      "h": "27750165"
+    },
+    "Clear": {
+      "t": "Очистить",
+      "h": "04a57fc2"
+    },
+    "Clear 429 Lock": {
+      "t": "Сбросить блокировку 429",
+      "h": "f258970a"
+    },
+    "Cleared all Web UI 429 login lockout counters": {
+      "t": "Все счётчики блокировок входа 429 в Web UI сброшены",
+      "h": "36764016"
+    },
+    "Click Load Local core/v1 or paste a core/v1 JSON spec...": {
+      "t": "Нажмите «Загрузить локальный core/v1» или вставьте спецификацию JSON core/v1...",
+      "h": "ffddc83e"
+    },
+    "Click Show to reveal": {
+      "t": "Нажмите «Показать», чтобы отобразить",
+      "h": "4de9c692"
+    },
+    "Click any port card to open its connected mind-map": {
+      "t": "Нажмите на любую карточку порта, чтобы открыть карту связей",
+      "h": "7d2006f7"
+    },
+    "Click to edit fallback action or switch to silent drop": {
+      "t": "Нажмите для изменения действия fallback или перехода к тихому сбросу",
+      "h": "b94ba696"
+    },
+    "Click to switch direct / mux / raw mode": {
+      "t": "Нажмите для переключения режима direct / mux / raw",
+      "h": "643415e4"
+    },
+    "Click to toggle IP visibility": {
+      "t": "Нажмите, чтобы переключить видимость IP",
+      "h": "b9a2a767"
+    },
+    "Client Config JSON (NaiveProxy / Portable):": {
+      "t": "Конфигурация клиента JSON (NaiveProxy / портативная):",
+      "h": "9866e574"
+    },
+    "Client Fingerprint & Transport Hygiene": {
+      "t": "Гигиена отпечатка клиента и транспорта",
+      "h": "c96cae42"
+    },
+    "Client Format": {
+      "t": "Формат клиента",
+      "h": "e3f4d1f9"
+    },
+    "Client Link Scheme": {
+      "t": "Схема клиентской ссылки",
+      "h": "35fb57dd"
+    },
+    "Client fingerprint and transport parameters are compliant": {
+      "t": "Отпечаток клиента и параметры транспорта соответствуют требованиям",
+      "h": "2e9dda8d"
+    },
+    "Close": {
+      "t": "Закрыть",
+      "h": "cd86acc3"
+    },
+    "Close Window": {
+      "t": "Закрыть окно",
+      "h": "c8b458e9"
+    },
+    "Cloudflare Single/Multi Speedtest": {
+      "t": "Тест скорости Cloudflare (одно-/многопоточный)",
+      "h": "12ca42ff"
+    },
+    "Color Temperature": {
+      "t": "Цветовая температура",
+      "h": "fdea6762"
+    },
+    "Combine ingress, language runtimes, and private databases with live cache awareness and one-click 443 HTTPS wiring.": {
+      "t": "Объединяйте входные точки, среды выполнения и приватные базы данных с отслеживанием кэша и привязкой HTTPS 443 в один клик.",
+      "h": "fdb1842d"
+    },
+    "Command (Up/Down for history, Enter to run)": {
+      "t": "Команда (Вверх/Вниз — история, Enter — выполнить)",
+      "h": "36d0c954"
+    },
+    "Command executed cleanly": {
+      "t": "Команда выполнена успешно",
+      "h": "3226e949"
+    },
+    "Compiled nginx.conf Preview": {
+      "t": "Предпросмотр скомпилированного nginx.conf",
+      "h": "9c608b1e"
+    },
+    "Component ID": {
+      "t": "ID компонента",
+      "h": "73baba5d"
+    },
+    "Component Name": {
+      "t": "Название компонента",
+      "h": "b9e52e43"
+    },
+    "Compose Static Security & Permission Scanner": {
+      "t": "Статический сканер безопасности и прав Compose",
+      "h": "0a0b7a8e"
+    },
+    "Compose security scan completed": {
+      "t": "Сканирование безопасности Compose завершено",
+      "h": "de4d3b91"
+    },
+    "Composite Risk Score": {
+      "t": "Совокупная оценка риска",
+      "h": "64520c4d"
+    },
+    "Configure & Build": {
+      "t": "Настроить и собрать",
+      "h": "a6e72925"
+    },
+    "Configure & Deploy": {
+      "t": "Настроить и развернуть",
+      "h": "da7ab884"
+    },
+    "Configure 443/TCP Mux": {
+      "t": "Настроить 443/TCP Mux",
+      "h": "a086cd38"
+    },
+    "Configure NaiveProxy": {
+      "t": "Настроить NaiveProxy",
+      "h": "c54a4e3e"
+    },
+    "Confirm & Build Stack": {
+      "t": "Подтвердить и собрать стек",
+      "h": "27809b6d"
+    },
+    "Confirm Change": {
+      "t": "Подтвердить изменение",
+      "h": "6c729335"
+    },
+    "Confirm Disable": {
+      "t": "Подтвердить отключение",
+      "h": "22b92ccb"
+    },
+    "Confirm Overwrite & Deploy": {
+      "t": "Подтвердить перезапись и развернуть",
+      "h": "1629373b"
+    },
+    "Confirm Rotation": {
+      "t": "Подтвердить ротацию",
+      "h": "5696b7d7"
+    },
+    "Conflict Confirmation & Dual Overwrite": {
+      "t": "Подтверждение конфликта и двойная перезапись",
+      "h": "c8bf5d15"
+    },
+    "Congestion Control": {
+      "t": "Контроль перегрузки",
+      "h": "f4c4de53"
+    },
+    "Connecting to log stream...": {
+      "t": "Подключение к потоку журналов...",
+      "h": "92b94c80"
+    },
+    "Connecting...": {
+      "t": "Подключение...",
+      "h": "c4d22f83"
+    },
+    "Console": {
+      "t": "Консоль",
+      "h": "5edb76ca"
+    },
+    "Console Window": {
+      "t": "Окно консоли",
+      "h": "55574202"
+    },
+    "Console Window ↗": {
+      "t": "Окно консоли ↗",
+      "h": "e77eda6b"
+    },
+    "Console ↗": {
+      "t": "Консоль ↗",
+      "h": "1582d033"
+    },
+    "Consolidated Multi-VPS Node Subscription": {
+      "t": "Объединённая подписка на узлы нескольких VPS",
+      "h": "5acc6470"
+    },
+    "Contact Email (optional)": {
+      "t": "Контактный email (необязательно)",
+      "h": "cc11ce56"
+    },
+    "Container": {
+      "t": "Контейнер",
+      "h": "b23d4718"
+    },
+    "Container Console": {
+      "t": "Консоль контейнера",
+      "h": "f2e32511"
+    },
+    "Control Console": {
+      "t": "Консоль управления",
+      "h": "aebb6863"
+    },
+    "Control Console (Ctrl+K)": {
+      "t": "Консоль управления (Ctrl+K)",
+      "h": "0cab0c1b"
+    },
+    "Control Standard vs. Full catalog visibility and optional Docker Hub mirror prefix applied automatically during pulls and compose generation.": {
+      "t": "Управление видимостью каталога Standard vs. Full и необязательным префиксом зеркала Docker Hub, применяемым автоматически при загрузке образов и генерации compose.",
+      "h": "520ccb9f"
+    },
+    "Controller Master (master)": {
+      "t": "Мастер-контроллер (master)",
+      "h": "f9cec57a"
+    },
+    "Convert": {
+      "t": "Конвертировать",
+      "h": "92e29218"
+    },
+    "Cool": {
+      "t": "Холодный",
+      "h": "706a76dc"
+    },
+    "Copy": {
+      "t": "Копировать",
+      "h": "658f3664"
+    },
+    "Copy All 8 Recovery Codes": {
+      "t": "Копировать все 8 кодов восстановления",
+      "h": "7180dd94"
+    },
+    "Copy CLI": {
+      "t": "Копировать CLI",
+      "h": "8531923e"
+    },
+    "Copy Cmd": {
+      "t": "Копировать команду",
+      "h": "bc7f5c1c"
+    },
+    "Copy Docker": {
+      "t": "Копировать Docker",
+      "h": "05468508"
+    },
+    "Copy JSON": {
+      "t": "Копировать JSON",
+      "h": "e595bc8e"
+    },
+    "Copy Manual": {
+      "t": "Копировать руководство",
+      "h": "6cb9259a"
+    },
+    "Copy Output": {
+      "t": "Копировать вывод",
+      "h": "aa881981"
+    },
+    "Copy Raw JSON": {
+      "t": "Копировать сырой JSON",
+      "h": "b4914620"
+    },
+    "Copy Root API Key": {
+      "t": "Копировать Root API Key",
+      "h": "5a84ec03"
+    },
+    "Copy Secret": {
+      "t": "Копировать секрет",
+      "h": "effb6090"
+    },
+    "Copy Share URI": {
+      "t": "Копировать URI",
+      "h": "3fccdcfd"
+    },
+    "Copy Token Now (Shown Once):": {
+      "t": "Скопируйте токен сейчас (показывается один раз):",
+      "h": "fb2f2c70"
+    },
+    "Copy and store this Root API Key now. It will never be displayed again after closing this window.": {
+      "t": "Скопируйте и сохраните этот корневой API-ключ прямо сейчас. После закрытия этого окна он больше не будет показан.",
+      "h": "46f07e21"
+    },
+    "Copy for AI (Last 2 Turns)": {
+      "t": "Копировать для ИИ (последние 2 шага)",
+      "h": "14abd7e8"
+    },
+    "Copy otpauth URI": {
+      "t": "Копировать URI otpauth",
+      "h": "68339c95"
+    },
+    "Core CLI & HTTPS": {
+      "t": "Основной CLI и HTTPS",
+      "h": "9117c823"
+    },
+    "Core Spec Snapshots (core/v1)": {
+      "t": "Снимки спецификации ядра (core/v1)",
+      "h": "e1a7682c"
+    },
+    "Core Studio": {
+      "t": "Core Studio",
+      "h": "5676b808"
+    },
+    "Core Studio (Multi-Core Proxy Configurator)": {
+      "t": "Core Studio (мультиядерный конфигуратор прокси)",
+      "h": "a892bc77"
+    },
+    "Core Studio multi-core proxy builder + 5 single-protocol quick templates": {
+      "t": "Мультиядерный конструктор прокси Core Studio + 5 быстрых однопротокольных шаблонов",
+      "h": "24daf811"
+    },
+    "Core Studio — Multi-Core Proxy Builder": {
+      "t": "Core Studio — мультиядерный конструктор прокси",
+      "h": "5f1d805e"
+    },
+    "Create": {
+      "t": "Создать",
+      "h": "990de47d"
+    },
+    "Create & Sync Kernel Config": {
+      "t": "Создать и синхронизировать конфигурацию ядра",
+      "h": "5491d093"
+    },
+    "Create Advanced Slot": {
+      "t": "Создать расширенный слот",
+      "h": "6bb8f1c7"
+    },
+    "Create Blank Linux Sandbox (Zero-sshd Script Container)": {
+      "t": "Создать чистую песочницу Linux (контейнер без sshd)",
+      "h": "905267fa"
+    },
+    "Create Blank Sandbox": {
+      "t": "Создать чистую песочницу",
+      "h": "9d302ad0"
+    },
+    "Create Client Identity": {
+      "t": "Создать учётную запись клиента",
+      "h": "4b1806fa"
+    },
+    "Create External App": {
+      "t": "Создать внешнее приложение",
+      "h": "ec1968c7"
+    },
+    "Create Slot": {
+      "t": "Создать слот",
+      "h": "3530ebdb"
+    },
+    "Create Snapshot": {
+      "t": "Создать снимок",
+      "h": "d76cad1f"
+    },
+    "Create Standalone": {
+      "t": "Создать автономно",
+      "h": "b61069c8"
+    },
+    "Created": {
+      "t": "Создано",
+      "h": "09de135b"
+    },
+    "Critical Risk (Red - Immediate Hardening Required)": {
+      "t": "Критический риск (красный — требуется немедленное усиление защиты)",
+      "h": "a3d24f02"
+    },
+    "Curated official-image templates & deployed app cards": {
+      "t": "Кураторские шаблоны официальных образов и карточки развёрнутых приложений",
+      "h": "aa8443c7"
+    },
+    "Curated zero-bloat official upstream images with automatic umbramux-net isolation, mirror support, and one-click Tab 04 443 HTTPS subdomain or high-port publishing.": {
+      "t": "Кураторские минималистичные официальные образы с автоматической изоляцией в umbramux-net, поддержкой зеркал и публикацией в один клик на поддомене HTTPS 443 (вкладка 04) или высоком порту.",
+      "h": "864ee895"
+    },
+    "Current 6-Digit Code or Recovery Code": {
+      "t": "Текущий 6-значный код или код восстановления",
+      "h": "1cd43a3e"
+    },
+    "Current Administrator Password": {
+      "t": "Текущий пароль администратора",
+      "h": "1c77fa04"
+    },
+    "Current Edition & Docker Cache": {
+      "t": "Текущая редакция и кэш Docker",
+      "h": "7936d270"
+    },
+    "Current password": {
+      "t": "Текущий пароль",
+      "h": "8eedf1f3"
+    },
+    "Currently self-signed. For public websites or VVT nodes, upgrade to an ACME CA certificate.": {
+      "t": "Сейчас используется самоподписанный сертификат. Для публичных сайтов или узлов VVT перейдите на сертификат ACME CA.",
+      "h": "a01a1de1"
+    },
+    "Custom": {
+      "t": "Пользовательский",
+      "h": "9525b78e"
+    },
+    "Custom Command (optional, space-separated)": {
+      "t": "Пользовательская команда (необязательно, через пробел)",
+      "h": "a4430e80"
+    },
+    "Custom Docker Image Ref or HTTPS URL": {
+      "t": "Пользовательский образ Docker или HTTPS URL",
+      "h": "b1e38003"
+    },
+    "Custom Image Ref / URL": {
+      "t": "Пользовательский образ / URL",
+      "h": "4277c7ba"
+    },
+    "Custom Language Library [20]": {
+      "t": "Библиотека пользовательских языков [20]",
+      "h": "32d11dfb"
+    },
+    "Custom Language Library [Level 2]": {
+      "t": "Библиотека пользовательских языков [Уровень 2]",
+      "h": "2e217b55"
+    },
+    "Custom Mode B: Background Wallpaper (Mutually Exclusive w/ Gradient)": {
+      "t": "Пользовательский режим B: фоновые обои (взаимоисключающий с градиентом)",
+      "h": "9af0a035"
+    },
+    "Custom Password / PSK (blank = auto)": {
+      "t": "Пользовательский пароль / PSK (пусто = авто)",
+      "h": "c576879b"
+    },
+    "Custom Stack Composer (Upgraded Puzzle Selector)": {
+      "t": "Конструктор стеков (улучшенный выбор модулей)",
+      "h": "f61a2214"
+    },
+    "Custom UUID (blank = auto)": {
+      "t": "Свой UUID (пусто = авто)",
+      "h": "a460b378"
+    },
+    "Custom UUID / Password (blank = auto)": {
+      "t": "Пользовательский UUID / пароль (пусто = авто)",
+      "h": "e609d9c4"
+    },
+    "Customize in Mode B": {
+      "t": "Настроить в режиме B",
+      "h": "c9fd9a3c"
+    },
+    "DNS API Env Vars (KEY=VALUE per line, dns mode only)": {
+      "t": "Переменные окружения DNS API (KEY=VALUE на строку, только режим dns)",
+      "h": "0b3a4afe"
+    },
+    "DNS Provider Code (dns mode only, e.g. dns_cf)": {
+      "t": "Код DNS-провайдера (только режим dns, напр. dns_cf)",
+      "h": "3e298714"
+    },
+    "DRIFT": {
+      "t": "РАСХОЖДЕНИЕ",
+      "h": "03893944"
+    },
+    "Dark": {
+      "t": "Тёмная",
+      "h": "45570065"
+    },
+    "Dark (Monochrome)": {
+      "t": "Тёмная (монохромная)",
+      "h": "4caa9aab"
+    },
+    "Dark Base": {
+      "t": "Тёмная основа",
+      "h": "2e9141c2"
+    },
+    "Dark Text": {
+      "t": "Тёмный текст",
+      "h": "74df6dc8"
+    },
+    "Database CLI Clients": {
+      "t": "CLI-клиенты баз данных",
+      "h": "6b25bd4a"
+    },
+    "Databases & Addons (Internal Only)": {
+      "t": "Базы данных и дополнения (только внутренние)",
+      "h": "c4b554ba"
+    },
+    "Days Left": {
+      "t": "Осталось дней",
+      "h": "718d8b4b"
+    },
+    "Declarative Core Spec (core/v1)": {
+      "t": "Декларативная спецификация ядра (core/v1)",
+      "h": "e4d1c7e5"
+    },
+    "Default Fallback Rule": {
+      "t": "Правило отката по умолчанию",
+      "h": "5fc80d46"
+    },
+    "Default Server IP (optional)": {
+      "t": "IP сервера по умолчанию (необязательно)",
+      "h": "7cc9ccdd"
+    },
+    "Default backend passthrough (default_backend)": {
+      "t": "Проброс на бэкенд по умолчанию (default_backend)",
+      "h": "ed695859"
+    },
+    "Delete": {
+      "t": "Удалить",
+      "h": "5797ea6a"
+    },
+    "Delete Port": {
+      "t": "Удалить порт",
+      "h": "6da35019"
+    },
+    "Delete Stack": {
+      "t": "Удалить стек",
+      "h": "362db04e"
+    },
+    "Delete this Mid-Nginx site and release its 443 domain lock?": {
+      "t": "Удалить этот сайт mid-nginx и освободить блокировку его домена на порту 443?",
+      "h": "989b44f9"
+    },
+    "Delete this identity and remove it from the proxy kernel?": {
+      "t": "Удалить эту учётную запись и убрать её из ядра прокси?",
+      "h": "e7136f4d"
+    },
+    "Delete this node record?": {
+      "t": "Удалить эту запись узла?",
+      "h": "5fede700"
+    },
+    "Delete this remote server registration?": {
+      "t": "Удалить регистрацию этого удалённого сервера?",
+      "h": "ebae75d9"
+    },
+    "Demo Only": {
+      "t": "Только демо",
+      "h": "d5a6e604"
+    },
+    "Deny Source CIDRs (comma-separated)": {
+      "t": "Запрещённые CIDR источников (через запятую)",
+      "h": "eee0677f"
+    },
+    "Deploy Scanned Compose →": {
+      "t": "Развернуть проверенный Compose →",
+      "h": "6a045960"
+    },
+    "Deploy Template": {
+      "t": "Развернуть шаблон",
+      "h": "d780a11c"
+    },
+    "Deploy Third-Party App": {
+      "t": "Развернуть стороннее приложение",
+      "h": "061fa579"
+    },
+    "Deployment complete": {
+      "t": "Развёртывание завершено",
+      "h": "e3265111"
+    },
+    "Description (optional)": {
+      "t": "Описание (необязательно)",
+      "h": "31e71764"
+    },
+    "Detail": {
+      "t": "Подробности",
+      "h": "344473b4"
+    },
+    "Detailed Tests (Individual Probes)": {
+      "t": "Подробные тесты (отдельные проверки)",
+      "h": "4b6d7251"
+    },
+    "Detected ASNs / Key Hops": {
+      "t": "Обнаруженные ASN / ключевые узлы",
+      "h": "61ba6d34"
+    },
+    "Dev Status": {
+      "t": "Статус разработки",
+      "h": "ca1dbbbe"
+    },
+    "Diagnostics Component Error": {
+      "t": "Ошибка компонента диагностики",
+      "h": "85f749d6"
+    },
+    "Dimension": {
+      "t": "Измерение",
+      "h": "4254dc83"
+    },
+    "Direct Compose URL (compose-url)": {
+      "t": "Прямой URL Compose (compose-url)",
+      "h": "f175c6ca"
+    },
+    "Direct Host TCP Port (0 = internal only)": {
+      "t": "Прямой TCP-порт хоста (0 = только внутренний)",
+      "h": "6aaa9645"
+    },
+    "Direct Mainland CN SSH Exposure": {
+      "t": "Прямой доступ по SSH из материкового CN",
+      "h": "5de44bc0"
+    },
+    "Direct Remote Compose URL (HTTPS / GitHub)": {
+      "t": "Прямой удалённый URL Compose (HTTPS / GitHub)",
+      "h": "d6af887f"
+    },
+    "Direct TCP": {
+      "t": "Прямой TCP",
+      "h": "1ec2cacb"
+    },
+    "Direct Target Instance (Mode 1 only)": {
+      "t": "Прямой целевой экземпляр (только режим 1)",
+      "h": "8b9f9acd"
+    },
+    "Directory": {
+      "t": "Каталог",
+      "h": "94226a28"
+    },
+    "Disable": {
+      "t": "Отключить",
+      "h": "fe508d03"
+    },
+    "Disable 2FA": {
+      "t": "Отключить 2FA",
+      "h": "77fea9fc"
+    },
+    "Disable QUIC Path MTU Discovery": {
+      "t": "Отключить обнаружение Path MTU для QUIC",
+      "h": "ad923794"
+    },
+    "Disable automatically (disable)": {
+      "t": "Отключать автоматически (disable)",
+      "h": "4be08d4d"
+    },
+    "Disabled": {
+      "t": "Отключено",
+      "h": "bfce9925"
+    },
+    "Disclaimer Accepted": {
+      "t": "Условия приняты",
+      "h": "61368bc7"
+    },
+    "Disclaimer Not Accepted": {
+      "t": "Условия не приняты",
+      "h": "35f16284"
+    },
+    "Disclaimer revoked and all external sources disabled": {
+      "t": "Согласие отозвано, все внешние источники отключены",
+      "h": "23dd0aad"
+    },
+    "Disclosure Level": {
+      "t": "Уровень раскрытия",
+      "h": "4bef5e1e"
+    },
+    "Disclosure to Peer": {
+      "t": "Раскрытие для узла-партнёра",
+      "h": "d79215a3"
+    },
+    "Disk Usage (system df)": {
+      "t": "Использование диска (system df)",
+      "h": "6fb4d703"
+    },
+    "Display Name": {
+      "t": "Отображаемое имя",
+      "h": "ce42c7ac"
+    },
+    "Distribute Shared / Wildcard TLS Certificate": {
+      "t": "Распределить общий / wildcard TLS-сертификат",
+      "h": "785d7f1a"
+    },
+    "Docker & Sandbox": {
+      "t": "Docker и песочница",
+      "h": "6d8c4bd8"
+    },
+    "Docker Disk Usage (system df)": {
+      "t": "Использование диска Docker (system df)",
+      "h": "4ffda789"
+    },
+    "Docker Image (image:tag)": {
+      "t": "Образ Docker (image:tag)",
+      "h": "9542a5ea"
+    },
+    "Docker Image Registry Mirror (blank = direct upstream)": {
+      "t": "Зеркало реестра образов Docker (пусто = напрямую)",
+      "h": "8450ee8c"
+    },
+    "Domain (443 SNI Lock)": {
+      "t": "Домен (блокировка SNI на порту 443)",
+      "h": "ba7544b0"
+    },
+    "Domain / Edition": {
+      "t": "Домен / редакция",
+      "h": "2d340dde"
+    },
+    "Domain / SAN / Wildcard": {
+      "t": "Домен / SAN / Wildcard",
+      "h": "fbda50e7"
+    },
+    "Domain or Public IP": {
+      "t": "Домен или публичный IP",
+      "h": "27870dc4"
+    },
+    "Don't Ask Again": {
+      "t": "Больше не спрашивать",
+      "h": "01086f44"
+    },
+    "Done": {
+      "t": "Готово",
+      "h": "8dd31791"
+    },
+    "Download External Pack": {
+      "t": "Скачать внешний пакет",
+      "h": "ab5adc59"
+    },
+    "Download File": {
+      "t": "Скачать файл",
+      "h": "42becb35"
+    },
+    "Download Full .tar.gz Backup": {
+      "t": "Скачать полную резервную копию .tar.gz",
+      "h": "f8596a7c"
+    },
+    "Download en-US Reference Template": {
+      "t": "Скачать эталонный шаблон en-US",
+      "h": "433d6d04"
+    },
+    "Downloading external language pack...": {
+      "t": "Загрузка внешнего языкового пакета...",
+      "h": "c7422e09"
+    },
+    "Dry-run complete (no changes written)": {
+      "t": "Пробный запуск завершён (изменения не записаны)",
+      "h": "1f0e9fbb"
+    },
+    "Edit": {
+      "t": "Изменить",
+      "h": "c2c76cb1"
+    },
+    "Edit /srv/webroot File": {
+      "t": "Редактировать файл /srv/webroot",
+      "h": "d045b5aa"
+    },
+    "Edit Camouflage Webroot File": {
+      "t": "Редактировать файл маскировочного webroot",
+      "h": "e3d2347d"
+    },
+    "Edit Config": {
+      "t": "Редактировать конфигурацию",
+      "h": "bf5eff61"
+    },
+    "Edit Rule": {
+      "t": "Изменить правило",
+      "h": "794b5bdd"
+    },
+    "Edit Target": {
+      "t": "Изменить цель",
+      "h": "64ca2166"
+    },
+    "Edition Specification & Docker Image Mirror": {
+      "t": "Редакция и зеркало образов Docker",
+      "h": "ba339ea2"
+    },
+    "Edition tier, image mirror, custom core URLs & store URLs": {
+      "t": "Уровень редакции, зеркало образов, пользовательские URL ядер и каталогов",
+      "h": "29a0488a"
+    },
+    "Edition updated with no images requested.": {
+      "t": "Редакция обновлена без загрузки образов.",
+      "h": "188d478d"
+    },
+    "Egress filter injected; restart affected proxy containers to apply": {
+      "t": "Фильтр исходящего трафика добавлен; перезапустите затронутые прокси-контейнеры для применения",
+      "h": "26ca21b7"
+    },
+    "Elapsed 0s": {
+      "t": "Прошло 0с",
+      "h": "22bbd570"
+    },
+    "Empty": {
+      "t": "Пусто",
+      "h": "d1571f8e"
+    },
+    "Empty result (0 items).": {
+      "t": "Пустой результат (0 элементов).",
+      "h": "d764f316"
+    },
+    "Enable": {
+      "t": "Включить",
+      "h": "8614a9ee"
+    },
+    "Enable 0-RTT QUIC Handshake": {
+      "t": "Включить рукопожатие QUIC 0-RTT",
+      "h": "4f0462cc"
+    },
+    "Enable 2FA": {
+      "t": "Включить 2FA",
+      "h": "fe751131"
+    },
+    "Enable HTTP/3 (UDP alongside direct TCP)": {
+      "t": "Включить HTTP/3 (UDP параллельно с прямым TCP)",
+      "h": "93a2e85c"
+    },
+    "Enable Padding in Client URI": {
+      "t": "Включить заполнение (padding) в клиентском URI",
+      "h": "ffa3807f"
+    },
+    "Enable Self-Signed HTTPS (-50)": {
+      "t": "Включить самоподписанный HTTPS (-50)",
+      "h": "14afee63"
+    },
+    "Enable Source": {
+      "t": "Включить источник",
+      "h": "4d191857"
+    },
+    "Enable TCP Fast Open (sockopt)": {
+      "t": "Включить TCP Fast Open (sockopt)",
+      "h": "a66f939b"
+    },
+    "Enable Traffic Sniffing": {
+      "t": "Включить сниффинг трафика",
+      "h": "e0b3efe9"
+    },
+    "Enable Traffic Sniffing (HTTP/TLS/QUIC)": {
+      "t": "Включить сниффинг трафика (HTTP/TLS/QUIC)",
+      "h": "7e2d6f29"
+    },
+    "Enabled": {
+      "t": "Включено",
+      "h": "9c86e43e"
+    },
+    "End Port": {
+      "t": "Конечный порт",
+      "h": "2b6365b9"
+    },
+    "Enter 6-Digit Code from App": {
+      "t": "Введите 6-значный код из приложения",
+      "h": "c44fe51f"
+    },
+    "Enter a 443 HTTPS subdomain or uncheck 443 auto-bind": {
+      "t": "Укажите поддомен HTTPS 443 или снимите автопривязку 443",
+      "h": "64b7c870"
+    },
+    "Enter a command first.": {
+      "t": "Сначала введите команду.",
+      "h": "800f46fd"
+    },
+    "Enter an HTTPS docker-compose.yml URL first": {
+      "t": "Сначала введите HTTPS URL файла docker-compose.yml",
+      "h": "76f32c11"
+    },
+    "Enter current administrator password": {
+      "t": "Введите текущий пароль администратора",
+      "h": "e0b899c6"
+    },
+    "Enter current password": {
+      "t": "Введите текущий пароль",
+      "h": "677b9851"
+    },
+    "Enter current password and a new password of at least 6 characters": {
+      "t": "Введите текущий пароль и новый пароль не менее 6 символов",
+      "h": "ff0d37d9"
+    },
+    "Enter current password and a new username of at least 3 characters": {
+      "t": "Введите текущий пароль и новое имя пользователя не менее 3 символов",
+      "h": "ac4dc007"
+    },
+    "Enter current web login password": {
+      "t": "Введите текущий пароль входа в веб-панель",
+      "h": "6e37be00"
+    },
+    "Enter panel password": {
+      "t": "Введите пароль панели",
+      "h": "10d895c0"
+    },
+    "Enter password and current 6-digit code": {
+      "t": "Введите пароль и текущий 6-значный код",
+      "h": "9134d0a9"
+    },
+    "Enter password and verification code": {
+      "t": "Введите пароль и код подтверждения",
+      "h": "9ff40343"
+    },
+    "Enter the 6-digit code": {
+      "t": "Введите 6-значный код",
+      "h": "fdf4a3a5"
+    },
+    "Enter the 6-digit code from your authenticator app or a one-time recovery code.": {
+      "t": "Введите 6-значный код из приложения-аутентификатора или одноразовый код восстановления.",
+      "h": "7fad9b04"
+    },
+    "Entry Port": {
+      "t": "Входной порт",
+      "h": "36bf121a"
+    },
+    "Environment Variables": {
+      "t": "Переменные окружения",
+      "h": "41f1822b"
+    },
+    "Environment Variables (KEY=VALUE per line)": {
+      "t": "Переменные окружения (KEY=VALUE на строку)",
+      "h": "e4a44f5c"
+    },
+    "Environment Variables (KEY=VALUE per line, optional)": {
+      "t": "Переменные окружения (KEY=VALUE на строку, необязательно)",
+      "h": "ec5c2d04"
+    },
+    "Error": {
+      "t": "Ошибка",
+      "h": "f38d9cf1"
+    },
+    "Escape Hatch": {
+      "t": "Аварийный шлюз",
+      "h": "d01ebd10"
+    },
+    "Execute": {
+      "t": "Выполнить",
+      "h": "26c0a538"
+    },
+    "Executing": {
+      "t": "Выполняется",
+      "h": "b08f21d3"
+    },
+    "Expert Nginx Snippet (Mode 3 raw only)": {
+      "t": "Экспертный фрагмент Nginx (только режим 3 raw)",
+      "h": "93c32309"
+    },
+    "Expert gateway settings saved": {
+      "t": "Экспертные настройки шлюза сохранены",
+      "h": "c1a21a37"
+    },
+    "Expires": {
+      "t": "Истекает",
+      "h": "c7aa0523"
+    },
+    "Expiry Date (blank keeps/clear)": {
+      "t": "Дата истечения (пусто — сохранить/очистить)",
+      "h": "13bca6eb"
+    },
+    "Expiry Date (optional)": {
+      "t": "Дата истечения (необязательно)",
+      "h": "53c1aabd"
+    },
+    "Explanation & Remediation": {
+      "t": "Пояснение и рекомендации по исправлению",
+      "h": "9ccfc33f"
+    },
+    "Export": {
+      "t": "Экспорт",
+      "h": "e86349d3"
+    },
+    "Export Current": {
+      "t": "Экспортировать текущее",
+      "h": "39a61706"
+    },
+    "Exported core/v1 spec": {
+      "t": "Спецификация core/v1 экспортирована",
+      "h": "6712ba3e"
+    },
+    "Exposure Risk Score (Offline Baseline)": {
+      "t": "Оценка риска раскрытия (автономная база)",
+      "h": "d0306426"
+    },
+    "Extended Cores (Proxy Full Edition)": {
+      "t": "Расширенные ядра (полная редакция прокси)",
+      "h": "42d7cf8e"
+    },
+    "External Port": {
+      "t": "Внешний порт",
+      "h": "942f45d9"
+    },
+    "External Port (blank = default)": {
+      "t": "Внешний порт (пусто = по умолчанию)",
+      "h": "4cd599ca"
+    },
+    "External Sync ID": {
+      "t": "Внешний ID синхронизации",
+      "h": "824ffeaa"
+    },
+    "External Sync ID (optional)": {
+      "t": "Внешний ID синхронизации (необязательно)",
+      "h": "14bc59b9"
+    },
+    "External app entry not found": {
+      "t": "Запись внешнего приложения не найдена",
+      "h": "52e6a178"
+    },
+    "External language pack downloaded": {
+      "t": "Внешний языковой пакет загружен",
+      "h": "7f56a57a"
+    },
+    "External panel disabled (headless_cli mode); zero web attack surface": {
+      "t": "Внешняя панель отключена (режим headless_cli); нулевая поверхность веб-атак",
+      "h": "8c9c1546"
+    },
+    "External site fallback (external_site)": {
+      "t": "Fallback на внешний сайт (external_site)",
+      "h": "f91bba77"
+    },
+    "External store catalog updated": {
+      "t": "Каталог внешних магазинов обновлён",
+      "h": "1aef3a9f"
+    },
+    "External store sources, disclaimer gate & Compose scanner": {
+      "t": "Источники внешних каталогов, принятие ответственности и сканер Compose",
+      "h": "2e83bc01"
+    },
+    "Extract Commands": {
+      "t": "Извлечь команды",
+      "h": "d6b2af68"
+    },
+    "Fallback": {
+      "t": "Резервный переход (Fallback)",
+      "h": "5e8479db"
+    },
+    "Fallback Destination": {
+      "t": "Назначение отката",
+      "h": "20fed0db"
+    },
+    "Fallback Target": {
+      "t": "Целевой адрес fallback",
+      "h": "c6355d54"
+    },
+    "Fallback Target (for non-proxy probes)": {
+      "t": "Целевой адрес fallback (для не-прокси запросов)",
+      "h": "90381a8f"
+    },
+    "Fallback Target (instance ID / host:port / sock)": {
+      "t": "Цель fallback (ID экземпляра / host:port / sock)",
+      "h": "640882f0"
+    },
+    "Fastest Region": {
+      "t": "Самый быстрый регион",
+      "h": "11c95633"
+    },
+    "Fetch, Scan & Deploy": {
+      "t": "Загрузить, проверить и развернуть",
+      "h": "e6234e6f"
+    },
+    "Fetching remote Compose via SSRF-safe client...": {
+      "t": "Загрузка удалённого Compose через клиент с защитой от SSRF...",
+      "h": "6d4524f6"
+    },
+    "Field": {
+      "t": "Поле",
+      "h": "0fb83d07"
+    },
+    "File Content": {
+      "t": "Содержимое файла",
+      "h": "09d716be"
+    },
+    "File path is required": {
+      "t": "Необходимо указать путь к файлу",
+      "h": "13a34197"
+    },
+    "File server / blog": {
+      "t": "Файловый сервер / блог",
+      "h": "cafee6e9"
+    },
+    "Files": {
+      "t": "Файлы",
+      "h": "e71d1b30"
+    },
+    "Files / Logs": {
+      "t": "Файлы / журналы",
+      "h": "bd810e4c"
+    },
+    "Fill": {
+      "t": "Заполнить",
+      "h": "32184168"
+    },
+    "First-Boot Init Script /workspace/init.sh (optional, runs once)": {
+      "t": "Скрипт инициализации при первом запуске /workspace/init.sh (необязательно, выполняется один раз)",
+      "h": "d4712e37"
+    },
+    "Flag alert only (alert)": {
+      "t": "Только пометить предупреждением (alert)",
+      "h": "ef5c7f20"
+    },
+    "Fleet Batch core/v1 Provisioning (Auto-Rollback on Partial Failure)": {
+      "t": "Пакетное развёртывание core/v1 по флоту (автооткат при частичном сбое)",
+      "h": "4ff98d72"
+    },
+    "Fleet Dry-Run": {
+      "t": "Пробный запуск по флоту",
+      "h": "b4d0f26e"
+    },
+    "Fleet Subscriptions": {
+      "t": "Подписки флота",
+      "h": "a2452c4d"
+    },
+    "Force (-f)": {
+      "t": "Принудительно (-f)",
+      "h": "71f8c032"
+    },
+    "Force Refresh": {
+      "t": "Принудительно обновить",
+      "h": "d6e98cf7"
+    },
+    "Force Remove": {
+      "t": "Удалить принудительно",
+      "h": "05210e3c"
+    },
+    "Full": {
+      "t": "Полный",
+      "h": "7fa5ff5c"
+    },
+    "Full Custom Mode": {
+      "t": "Полный пользовательский режим",
+      "h": "b00d8cea"
+    },
+    "Full Edition Active": {
+      "t": "Активна полная редакция",
+      "h": "26a61304"
+    },
+    "Full Enhanced Edition": {
+      "t": "Полная расширенная редакция",
+      "h": "f17040a0"
+    },
+    "Full Enhanced Edition (C++/Rust/PHP, MariaDB/PostgreSQL/MySQL & Legacy)": {
+      "t": "Полная расширенная редакция (C++/Rust/PHP, MariaDB/PostgreSQL/MySQL и старые ядра)",
+      "h": "16e2033b"
+    },
+    "Full Interactive PTY via SSH (zero sshd; ideal for apt / nano / interactive scripts)": {
+      "t": "Полный интерактивный PTY через SSH (без sshd; идеально для apt / nano / скриптов)",
+      "h": "bdeb5ed6"
+    },
+    "Full Kernel Edition": {
+      "t": "Полная редакция ядра",
+      "h": "5f5ac843"
+    },
+    "Full raw nginx.conf (raw_override mode; validated with nginx -t on apply)": {
+      "t": "Полный необработанный nginx.conf (режим raw_override; проверяется через nginx -t при применении)",
+      "h": "08f081ba"
+    },
+    "Generate / Reset Server Template": {
+      "t": "Создать / сбросить шаблон сервера",
+      "h": "5b3d580b"
+    },
+    "Generate QR Code & Secret": {
+      "t": "Создать QR Code и секрет",
+      "h": "11085bc0"
+    },
+    "Generated Ingress Config": {
+      "t": "Сгенерированная конфигурация входа",
+      "h": "a4467735"
+    },
+    "Generated Reverse-Proxy Routes": {
+      "t": "Сгенерированные маршруты обратного прокси",
+      "h": "334b0fc1"
+    },
+    "Git & Diagnostics": {
+      "t": "Git и диагностика",
+      "h": "4fee0805"
+    },
+    "GitHub Repository": {
+      "t": "Репозиторий GitHub",
+      "h": "dd0fcee6"
+    },
+    "Global Config Mode": {
+      "t": "Глобальный режим конфигурации",
+      "h": "4a766c6f"
+    },
+    "Global Proxy Identities (Scale-Ready Repository)": {
+      "t": "Глобальные учётные записи прокси (масштабируемый репозиторий)",
+      "h": "186b7f47"
+    },
+    "Global restart completed": {
+      "t": "Глобальный перезапуск завершён",
+      "h": "f3c31c20"
+    },
+    "Go to Proxy Configurator": {
+      "t": "Перейти в конфигуратор прокси",
+      "h": "c0d90359"
+    },
+    "Gradient": {
+      "t": "Градиент",
+      "h": "993c73c5"
+    },
+    "Guarded": {
+      "t": "Защищённый",
+      "h": "230c6f0f"
+    },
+    "HTTP Path Prefix": {
+      "t": "Префикс пути HTTP",
+      "h": "60f8a144"
+    },
+    "HTTP Path Prefix (optional)": {
+      "t": "Префикс пути HTTP (необязательно)",
+      "h": "76bb193b"
+    },
+    "HTTPS Catalog URL": {
+      "t": "HTTPS URL каталога",
+      "h": "c536a330"
+    },
+    "Headless CLI (Web UI disabled)": {
+      "t": "Автономный CLI (Web UI отключён)",
+      "h": "16c34783"
+    },
+    "Hidden Easter Egg (7-Tap Version Trigger)": {
+      "t": "Скрытая пасхалка (7 нажатий на версию)",
+      "h": "08f536a4"
+    },
+    "Hide": {
+      "t": "Скрыть",
+      "h": "e10c7bcd"
+    },
+    "Hide Advanced Settings": {
+      "t": "Скрыть расширенные настройки",
+      "h": "422c2616"
+    },
+    "Hide Client IP (hide_ip)": {
+      "t": "Скрыть IP клиента (hide_ip)",
+      "h": "a3fbc4b6"
+    },
+    "Hide Preview": {
+      "t": "Скрыть предпросмотр",
+      "h": "254746e1"
+    },
+    "Hide Proxy Via Header (hide_via)": {
+      "t": "Скрыть заголовок Via прокси (hide_via)",
+      "h": "8f772dac"
+    },
+    "Hierarchy Role": {
+      "t": "Роль в иерархии",
+      "h": "99020da8"
+    },
+    "High GPU": {
+      "t": "Высокая нагрузка на GPU",
+      "h": "4e96b87f"
+    },
+    "High Risk (Orange - Hardening Recommended)": {
+      "t": "Высокий риск (оранжевый — рекомендуется усиление защиты)",
+      "h": "7ec4acbb"
+    },
+    "High-Scrutiny Datacenter ASN Reputation": {
+      "t": "Репутация ASN дата-центра с повышенным контролем",
+      "h": "128f5c2f"
+    },
+    "History": {
+      "t": "История",
+      "h": "7d96597f"
+    },
+    "Hits": {
+      "t": "Срабатывания",
+      "h": "cae549bb"
+    },
+    "Hop End Port": {
+      "t": "Конечный порт прыжка",
+      "h": "42aa3d60"
+    },
+    "Hop Range": {
+      "t": "Диапазон прыжков",
+      "h": "a825842d"
+    },
+    "Hop Start Port": {
+      "t": "Начальный порт прыжка",
+      "h": "56de5a47"
+    },
+    "Hopping rule added": {
+      "t": "Правило прыжков добавлено",
+      "h": "c1b67c98"
+    },
+    "Hopping rule deleted": {
+      "t": "Правило прыжков удалено",
+      "h": "7569b273"
+    },
+    "Hops / RTT": {
+      "t": "Хопы / RTT",
+      "h": "594a70ea"
+    },
+    "Host .db Path": {
+      "t": "Путь к .db на хосте",
+      "h": "e70d6b5e"
+    },
+    "How to Run the AI Text-Relay Loop (No API Key Required)": {
+      "t": "Как запустить цикл ретрансляции текста с ИИ (ключ API не требуется)",
+      "h": "e03fbc35"
+    },
+    "Human View": {
+      "t": "Удобный вид",
+      "h": "9396cb4f"
+    },
+    "Hybrid (/ static + /api/<lang>/ proxy)": {
+      "t": "Гибридный (/ статика + /api/\u003clang\u003e/ прокси)",
+      "h": "e03c9435"
+    },
+    "Hysteria 2 Password (blank = auto)": {
+      "t": "Пароль Hysteria 2 (пусто = авто)",
+      "h": "e7a22362"
+    },
+    "I understand that third-party app store templates are unreviewed external code and accept full responsibility.": {
+      "t": "Я понимаю, что сторонние шаблоны магазинов приложений являются непроверенным внешним кодом, и принимаю полную ответственность.",
+      "h": "8091d8ee"
+    },
+    "ICMP Ping (RTT + Loss)": {
+      "t": "ICMP пинг (RTT + потери)",
+      "h": "a174c305"
+    },
+    "ISP / Hosting Type": {
+      "t": "Провайдер / тип хостинга",
+      "h": "ab2892fc"
+    },
+    "Identity / Credential": {
+      "t": "Учётная запись / учётные данные",
+      "h": "45e8f59b"
+    },
+    "Identity created and synced": {
+      "t": "Учётная запись создана и синхронизирована",
+      "h": "4126cba8"
+    },
+    "Identity deleted": {
+      "t": "Учётная запись удалена",
+      "h": "9bb09cb6"
+    },
+    "Identity updated": {
+      "t": "Учётная запись обновлена",
+      "h": "ca8817ec"
+    },
+    "Idle": {
+      "t": "Ожидание",
+      "h": "45aa17b3"
+    },
+    "Ignore Client Bandwidth (force BBR)": {
+      "t": "Игнорировать полосу клиента (принудительный BBR)",
+      "h": "53e7c613"
+    },
+    "Ignore Client Bandwidth (use BBR)": {
+      "t": "Игнорировать полосу клиента (использовать BBR)",
+      "h": "b44f3857"
+    },
+    "Image & Size": {
+      "t": "Образ и размер",
+      "h": "7066bbb9"
+    },
+    "Image exceeds 5 MB limit": {
+      "t": "Размер изображения превышает лимит 5 МБ",
+      "h": "ea2be974"
+    },
+    "Import Compose Stack": {
+      "t": "Импортировать стек Compose",
+      "h": "c49ced98"
+    },
+    "Import External Docker Image": {
+      "t": "Импортировать внешний образ Docker",
+      "h": "3deb9e68"
+    },
+    "Independent Subscription Path (sub_path)": {
+      "t": "Независимый путь подписки (sub_path)",
+      "h": "d1a03b6c"
+    },
+    "Infrastructure / IP Reputation": {
+      "t": "Инфраструктура / репутация IP",
+      "h": "2a93b187"
+    },
+    "Ingress": {
+      "t": "Вход (Ingress)",
+      "h": "70240878"
+    },
+    "Ingress Interface (optional)": {
+      "t": "Входной интерфейс (необязательно)",
+      "h": "225e0bc6"
+    },
+    "Ingress Route Strategy": {
+      "t": "Стратегия входящей маршрутизации",
+      "h": "4909d472"
+    },
+    "Initial Packages (pre-filled from components above; add or remove freely)": {
+      "t": "Начальные пакеты (заполнено из выбранных выше компонентов; можно свободно менять)",
+      "h": "306e3ab2"
+    },
+    "Inject Egress Block (-40)": {
+      "t": "Внедрить блокировку исходящего трафика (-40)",
+      "h": "199ce56c"
+    },
+    "Injected Database Connection Variables": {
+      "t": "Внедрённые переменные подключения к базе данных",
+      "h": "864141cb"
+    },
+    "Inline Exec": {
+      "t": "Встроенное выполнение",
+      "h": "d70a8735"
+    },
+    "Inspect & Deploy": {
+      "t": "Проверить и развернуть",
+      "h": "6855b160"
+    },
+    "Inspect Map": {
+      "t": "Открыть карту",
+      "h": "bfbc4b41"
+    },
+    "Inspect local Docker image cache vs. Standard/Full catalog. Supplement individual missing kernels or databases on demand without switching to Full or reinstalling.": {
+      "t": "Сравните локальный кэш образов Docker с каталогом Standard/Full. Докачивайте отдельные недостающие ядра или базы данных по требованию без перехода на Full и переустановки.",
+      "h": "6ee00bb6"
+    },
+    "Install": {
+      "t": "Установить",
+      "h": "b50cbd40"
+    },
+    "Instance": {
+      "t": "Экземпляр",
+      "h": "055831b2"
+    },
+    "Instance ID": {
+      "t": "ID экземпляра",
+      "h": "b222e42b"
+    },
+    "Instance name already exists; enable Docker overwrite or rename the instance": {
+      "t": "Имя экземпляра уже существует; включите перезапись Docker или переименуйте экземпляр",
+      "h": "6219753d"
+    },
+    "Instances": {
+      "t": "Экземпляры",
+      "h": "2ad652d3"
+    },
+    "Interactive Easter Egg (Not an active interface language)": {
+      "t": "Интерактивная пасхалка (не является активным языком интерфейса)",
+      "h": "7917d802"
+    },
+    "Interactive Keys:": {
+      "t": "Интерактивные клавиши:",
+      "h": "0e5f4d11"
+    },
+    "Interactive Topology": {
+      "t": "Интерактивная топология",
+      "h": "50370ba0"
+    },
+    "Interface": {
+      "t": "Интерфейс",
+      "h": "7d000dd0"
+    },
+    "Interface MTU (0 = auto)": {
+      "t": "MTU интерфейса (0 = авто)",
+      "h": "67eae0c1"
+    },
+    "Interface Theme (Appearance)": {
+      "t": "Тема интерфейса (оформление)",
+      "h": "b5caeb62"
+    },
+    "Internal Container Port (umbramux-net)": {
+      "t": "Внутренний порт контейнера (umbramux-net)",
+      "h": "8177ebf0"
+    },
+    "Internal HTTP fallback (internal_http)": {
+      "t": "Внутренний HTTP fallback (internal_http)",
+      "h": "271120f7"
+    },
+    "Internal Port": {
+      "t": "Внутренний порт",
+      "h": "7361aa1b"
+    },
+    "Internal Service Port (for Tab 04 443 binding, default 8080)": {
+      "t": "Внутренний порт сервиса (для привязки 443 во вкладке 04, по умолчанию 8080)",
+      "h": "c0901cf0"
+    },
+    "Internal VPN Subnet": {
+      "t": "Внутренняя подсеть VPN",
+      "h": "8760edcd"
+    },
+    "Internal Web UI Port": {
+      "t": "Внутренний порт веб-UI",
+      "h": "e4821ab7"
+    },
+    "Invalid JSON": {
+      "t": "Некорректный JSON",
+      "h": "152abda2"
+    },
+    "Invariant: one domain on a given port maps to exactly one backend": {
+      "t": "Инвариант: один домен на данном порту привязан ровно к одному бэкенду",
+      "h": "99915d3b"
+    },
+    "Issue ACME": {
+      "t": "Выпустить ACME",
+      "h": "a2e97ee6"
+    },
+    "Issue ACME Cert": {
+      "t": "Выпустить ACME",
+      "h": "1929119c"
+    },
+    "Issue Certificate": {
+      "t": "Выпустить сертификат",
+      "h": "b33fa177"
+    },
+    "Issue Let's Encrypt / ZeroSSL ACME Certificate": {
+      "t": "Выпустить сертификат ACME Let's Encrypt / ZeroSSL",
+      "h": "6378e5b4"
+    },
+    "Issue Scoped Token": {
+      "t": "Выпустить ограниченный токен",
+      "h": "019726f5"
+    },
+    "Issuing ACME certificate...": {
+      "t": "Выпуск сертификата ACME...",
+      "h": "9a4ae402"
+    },
+    "JSON Envelope": {
+      "t": "Конверт JSON",
+      "h": "e95efe91"
+    },
+    "Keep Current": {
+      "t": "Оставить текущее",
+      "h": "8a9fbc9d"
+    },
+    "Kernel": {
+      "t": "Ядро",
+      "h": "0ff98bf8"
+    },
+    "Kernel & Component Supplement Assistant": {
+      "t": "Помощник доустановки ядер и компонентов",
+      "h": "cd364444"
+    },
+    "Kernel & Module Uninstall Result": {
+      "t": "Результат удаления ядра и модулей",
+      "h": "01fe2361"
+    },
+    "Kernel & Runtime Edition": {
+      "t": "Редакция ядра и среды выполнения",
+      "h": "50bc03c0"
+    },
+    "Kernel Edition (Lazy-Pull)": {
+      "t": "Редакция ядра (ленивая загрузка)",
+      "h": "a114a00b"
+    },
+    "Kernel Manager": {
+      "t": "Менеджер ядер",
+      "h": "b3869317"
+    },
+    "Kernel Manager (Install / Uninstall)": {
+      "t": "Менеджер ядер (установка / удаление)",
+      "h": "ddffd7a8"
+    },
+    "Kernel NAT Hop": {
+      "t": "Прыжок NAT на уровне ядра",
+      "h": "19619528"
+    },
+    "Kernel State": {
+      "t": "Состояние ядра",
+      "h": "cd3d1a2d"
+    },
+    "Kernel Supplement Pull Result": {
+      "t": "Результат дозагрузки ядра",
+      "h": "9ebfbda7"
+    },
+    "Key": {
+      "t": "Ключ",
+      "h": "cd1ac90c"
+    },
+    "L4 SNI Pass": {
+      "t": "Пропуск L4 SNI",
+      "h": "b132faca"
+    },
+    "Language": {
+      "t": "Язык",
+      "h": "9a73db9b"
+    },
+    "Language & Appearance": {
+      "t": "Язык и оформление",
+      "h": "47d4c995"
+    },
+    "Language & Theme": {
+      "t": "Язык и тема",
+      "h": "264fbd50"
+    },
+    "Language Pack (A–Z)": {
+      "t": "Языковой пакет (A–Z)",
+      "h": "648b7be3"
+    },
+    "Language Runtimes (Multi Select)": {
+      "t": "Среды выполнения языков (множественный выбор)",
+      "h": "ab832cbe"
+    },
+    "Last Seen": {
+      "t": "Последняя активность",
+      "h": "bb68a138"
+    },
+    "Launch Core Studio": {
+      "t": "Запустить Core Studio",
+      "h": "1db9ce15"
+    },
+    "Launch Core Studio Modal": {
+      "t": "Открыть окно Core Studio",
+      "h": "afe821e8"
+    },
+    "Launch PassWall Builder": {
+      "t": "Запустить конструктор PassWall",
+      "h": "a4942320"
+    },
+    "Layer": {
+      "t": "Слой",
+      "h": "afdc1b96"
+    },
+    "Least-Privilege Scoped Tokens (AI & Automation)": {
+      "t": "Ограниченные токены с минимальными привилегиями (ИИ и автоматизация)",
+      "h": "14f87f30"
+    },
+    "Legacy Protocol Converter & 3x-ui / v2 Migration": {
+      "t": "Конвертер старых протоколов и миграция 3x-ui / v2",
+      "h": "4ac7d3ef"
+    },
+    "Level-2 Submenu": {
+      "t": "Подменю 2-го уровня",
+      "h": "e2a38817"
+    },
+    "Light": {
+      "t": "Светлая",
+      "h": "8ad2f8cf"
+    },
+    "Light (Monochrome)": {
+      "t": "Светлая (монохромная)",
+      "h": "c83abd09"
+    },
+    "Light Base": {
+      "t": "Светлая основа",
+      "h": "81e692f0"
+    },
+    "Light Text": {
+      "t": "Светлый текст",
+      "h": "62450886"
+    },
+    "Listening": {
+      "t": "Прослушивается",
+      "h": "1dd4ab8a"
+    },
+    "Live Interactive PTY": {
+      "t": "Интерактивный PTY в реальном времени",
+      "h": "4427783c"
+    },
+    "Live Logs": {
+      "t": "Живые журналы",
+      "h": "aae601fe"
+    },
+    "Live Logs (SSE)": {
+      "t": "Живые журналы (SSE)",
+      "h": "fe5be86e"
+    },
+    "Live Wiring:": {
+      "t": "Активные привязки:",
+      "h": "bccd1733"
+    },
+    "Load High-Risk Sample": {
+      "t": "Загрузить пример высокого риска",
+      "h": "59c0fced"
+    },
+    "Load Local core/v1": {
+      "t": "Загрузить локальный core/v1",
+      "h": "0566ff6f"
+    },
+    "Load Safe Sample": {
+      "t": "Загрузить безопасный пример",
+      "h": "936ef3b8"
+    },
+    "Load or paste a core/v1 JSON spec first.": {
+      "t": "Сначала загрузите или вставьте спецификацию core/v1 в формате JSON.",
+      "h": "075a047a"
+    },
+    "Loading Control Console...": {
+      "t": "Загрузка консоли управления...",
+      "h": "4ae2391f"
+    },
+    "Loading...": {
+      "t": "Загрузка...",
+      "h": "17b11033"
+    },
+    "Local Certificate": {
+      "t": "Локальный сертификат",
+      "h": "2998c85f"
+    },
+    "Local panel fallback (panel_backend)": {
+      "t": "Fallback на локальную панель (panel_backend)",
+      "h": "9995f2f0"
+    },
+    "Locale Engine & Dual-Track Guide": {
+      "t": "Движок локализации и руководство по двум режимам",
+      "h": "be9d599f"
+    },
+    "Localhost Only (127.0.0.1)": {
+      "t": "Только localhost (127.0.0.1)",
+      "h": "01dd81d4"
+    },
+    "Location & Origin": {
+      "t": "Местоположение и происхождение",
+      "h": "4996493e"
+    },
+    "Lock Domain & Apply": {
+      "t": "Закрепить домен и применить",
+      "h": "a26c7d7c"
+    },
+    "Lock Panel to Localhost (-50)": {
+      "t": "Привязать панель к Localhost (-50)",
+      "h": "6d3c5291"
+    },
+    "Locked": {
+      "t": "Заблокировано",
+      "h": "406a5eb3"
+    },
+    "Locked Domain / SNI": {
+      "t": "Заблокированный домен / SNI",
+      "h": "e11b1dd4"
+    },
+    "Logs": {
+      "t": "Журналы",
+      "h": "51a96da6"
+    },
+    "Low GPU": {
+      "t": "Низкая нагрузка на GPU",
+      "h": "a9991703"
+    },
+    "Low Risk (Green)": {
+      "t": "Низкий риск (зелёный)",
+      "h": "8d9e259a"
+    },
+    "Manage Hopping": {
+      "t": "Управление хоппингом",
+      "h": "d082b21d"
+    },
+    "Manage Kernel Images →": {
+      "t": "Управление образами ядер →",
+      "h": "14691b89"
+    },
+    "Manage Mid-Nginx": {
+      "t": "Управление Mid-Nginx",
+      "h": "c52ec281"
+    },
+    "Manage Proxies": {
+      "t": "Управление прокси",
+      "h": "996d23e6"
+    },
+    "Manage Store Sources": {
+      "t": "Управление источниками магазина",
+      "h": "d715fed5"
+    },
+    "Manage port-hopping rules": {
+      "t": "Управление правилами порт-хоппинга",
+      "h": "ac7c1124"
+    },
+    "Managed Agent (agent)": {
+      "t": "Управляемый агент (agent)",
+      "h": "775f541f"
+    },
+    "Manual Secret (Base32)": {
+      "t": "Секрет вручную (Base32)",
+      "h": "8e67ca28"
+    },
+    "Masquerade HTTP Status Code": {
+      "t": "HTTP-код статуса маскировки",
+      "h": "c29d085a"
+    },
+    "Masquerade Mode": {
+      "t": "Режим маскировки",
+      "h": "2d8e68ba"
+    },
+    "Masquerade Upstream URL": {
+      "t": "Upstream URL маскировки",
+      "h": "5b6550f9"
+    },
+    "Master Endpoint (optional for agents)": {
+      "t": "Конечная точка мастера (необязательно для агентов)",
+      "h": "07de475e"
+    },
+    "Match Domain / SNI (*.single / **.multi)": {
+      "t": "Соответствие домену / SNI (*.single / **.multi)",
+      "h": "ec9b30f0"
+    },
+    "Max Download Bandwidth (Mbps, 0 = auto)": {
+      "t": "Макс. скорость загрузки (Мбит/с, 0 = авто)",
+      "h": "a422722d"
+    },
+    "Max Upload Bandwidth (Mbps, 0 = auto)": {
+      "t": "Макс. скорость отдачи (Мбит/с, 0 = авто)",
+      "h": "079649b2"
+    },
+    "Mid-Nginx Upstream:": {
+      "t": "Апстрим Mid-Nginx:",
+      "h": "7f1d49d9"
+    },
+    "Mid-Nginx camouflage site (mid_nginx)": {
+      "t": "Сайт-прикрытие Mid-Nginx (mid_nginx)",
+      "h": "61f0c86f"
+    },
+    "Mid-Nginx site created and bound to 443 SNI lock": {
+      "t": "Сайт mid-nginx создан и привязан к блокировке 443 SNI",
+      "h": "e0164745"
+    },
+    "Mid-Nginx site removed": {
+      "t": "Сайт mid-nginx удалён",
+      "h": "d7956ffb"
+    },
+    "Mind-Map": {
+      "t": "Карта связей",
+      "h": "c82e16b2"
+    },
+    "Mind-Map →": {
+      "t": "Карта связей →",
+      "h": "96751b74"
+    },
+    "Minimal Built-In Template Slots (5 Official Upstream Images)": {
+      "t": "Минимальные встроенные слоты шаблонов (5 официальных апстрим-образов)",
+      "h": "f2b8dd05"
+    },
+    "Minimum TLS Version": {
+      "t": "Минимальная версия TLS",
+      "h": "5b5091f2"
+    },
+    "Mirror applies to Docker Hub images; ghcr.io and lscr.io remain direct unless overridden per module below.": {
+      "t": "Зеркало применяется к образам Docker Hub; ghcr.io и lscr.io остаются прямыми, если не переопределены для конкретного модуля ниже.",
+      "h": "48e108d7"
+    },
+    "Missing Only": {
+      "t": "Только отсутствующие",
+      "h": "02289bd7"
+    },
+    "Mode & Fallback": {
+      "t": "Режим и откат",
+      "h": "385ed6b6"
+    },
+    "Mode 1: direct — Single container binds host port directly": {
+      "t": "Режим 1: direct — один контейнер напрямую занимает порт хоста",
+      "h": "4d6d278c"
+    },
+    "Mode 2: mux — 1-to-1 domain SNI/Host router + independent fallback": {
+      "t": "Режим 2: mux — маршрутизатор SNI/Host 1-к-1 + независимый откат",
+      "h": "99b8d9d4"
+    },
+    "Mode 3: Expert Nginx Config Override": {
+      "t": "Режим 3: Экспертное переопределение конфигурации Nginx",
+      "h": "84f58ebf"
+    },
+    "Mode 3: raw — Custom expert Nginx snippet": {
+      "t": "Режим 3: raw — свой экспертный фрагмент Nginx",
+      "h": "05d8ed1b"
+    },
+    "Mode A: Preset Mode (6)": {
+      "t": "Режим A: Предустановки (6)",
+      "h": "ec723d72"
+    },
+    "Mode B: Full Custom Mode": {
+      "t": "Режим B: Полный пользовательский режим",
+      "h": "6f4aa449"
+    },
+    "Moderate Risk (Yellow - Caution During Sensitive Periods)": {
+      "t": "Умеренный риск (жёлтый — осторожность в чувствительные периоды)",
+      "h": "ed00de87"
+    },
+    "Module": {
+      "t": "Модуль",
+      "h": "c4fc60bd"
+    },
+    "Module ID": {
+      "t": "ID модуля",
+      "h": "cf3c732a"
+    },
+    "Monochrome Theme": {
+      "t": "Монохромная тема",
+      "h": "3cd3f455"
+    },
+    "Monochrome theme follows system": {
+      "t": "Монохромная тема следует системным настройкам",
+      "h": "b1498da8"
+    },
+    "Monthly Quota (GB)": {
+      "t": "Месячная квота (ГБ)",
+      "h": "879ecaaa"
+    },
+    "Monthly Quota (GB, 0 = unlimited)": {
+      "t": "Месячная квота (ГБ, 0 = безлимит)",
+      "h": "36de9804"
+    },
+    "Monthly Reset Day (1-28)": {
+      "t": "День сброса в месяце (1–28)",
+      "h": "d3b919d6"
+    },
+    "Monthly Usage / Quota": {
+      "t": "Месячный расход / квота",
+      "h": "4a8b72d0"
+    },
+    "Monthly usage reset and archived": {
+      "t": "Месячный расход сброшен и заархивирован",
+      "h": "e45b949f"
+    },
+    "Multi-Thread Down (4x)": {
+      "t": "Многопоточная загрузка (4x)",
+      "h": "8f3df1ee"
+    },
+    "Multi-VPS Server Manager": {
+      "t": "Менеджер серверов Multi-VPS",
+      "h": "c5182c30"
+    },
+    "Multi-VPS Vertical Control & Fleet Topology": {
+      "t": "Вертикальное управление несколькими VPS и топология флота",
+      "h": "bc54fa1a"
+    },
+    "NAT Hop": {
+      "t": "Прыжок NAT",
+      "h": "39532393"
+    },
+    "Name": {
+      "t": "Имя",
+      "h": "0fe07306"
+    },
+    "Never triggers high-risk CN probes or heavy bandwidth speedtests automatically.": {
+      "t": "Никогда автоматически не запускает рискованные проверки CN или тяжёлые тесты скорости.",
+      "h": "68255814"
+    },
+    "New Username (3-32 chars: letters, digits, . _ -)": {
+      "t": "Новое имя пользователя (3–32 символа: буквы, цифры, . _ -)",
+      "h": "d9bd8e1f"
+    },
+    "New password (min 6 chars)": {
+      "t": "Новый пароль (мин. 6 символов)",
+      "h": "f93ba4c8"
+    },
+    "No Docker containers found on host": {
+      "t": "На хосте не найдено контейнеров Docker",
+      "h": "e4bdccdf"
+    },
+    "No Routing Branches": {
+      "t": "Нет веток маршрутизации",
+      "h": "72a6c6c4"
+    },
+    "No TLS certificates registered yet": {
+      "t": "Сертификаты TLS ещё не зарегистрированы",
+      "h": "7c458ba5"
+    },
+    "No active ports with bound services yet. Click \"+ Add Port\" or reveal idle default ports (443 / 80).": {
+      "t": "Пока нет активных портов с привязанными сервисами. Нажмите «+ Добавить порт» или покажите свободные порты по умолчанию (443 / 80).",
+      "h": "223bedbb"
+    },
+    "No active proxy core instances yet (new blueprints block CN return traffic by default)": {
+      "t": "Активных экземпляров ядра прокси пока нет (новые шаблоны по умолчанию блокируют обратный трафик в CN)",
+      "h": "7d4c31c1"
+    },
+    "No active proxy instances deployed yet": {
+      "t": "Активные экземпляры прокси ещё не развёрнуты",
+      "h": "e1d994d4"
+    },
+    "No auto HTTP reverse-proxy routes (static or worker-only stack)": {
+      "t": "Нет автоматических HTTP-маршрутов обратного прокси (статический стек или только воркеры)",
+      "h": "7594f119"
+    },
+    "No bound domains or containers yet": {
+      "t": "Привязанных доменов или контейнеров пока нет",
+      "h": "15cc5e92"
+    },
+    "No cert needed": {
+      "t": "Сертификат не требуется",
+      "h": "8c5be09d"
+    },
+    "No command output yet.": {
+      "t": "Вывода команд пока нет.",
+      "h": "6a30b218"
+    },
+    "No custom module overrides configured (using upstream defaults or global mirror)": {
+      "t": "Пользовательские переопределения модулей не заданы (используются значения upstream по умолчанию или глобальное зеркало)",
+      "h": "09fec7cd"
+    },
+    "No domain locks active": {
+      "t": "Активных блокировок доменов нет",
+      "h": "f07779a4"
+    },
+    "No elevated host privileges or sensitive mounts detected.": {
+      "t": "Повышенные привилегии хоста или чувствительные монтирования не обнаружены.",
+      "h": "447ddcff"
+    },
+    "No elevated permission or host-exposure findings detected.": {
+      "t": "Замечания о повышенных правах или открытом доступе к хосту не обнаружены.",
+      "h": "28a0f2ca"
+    },
+    "No entries found.": {
+      "t": "Записи не найдены.",
+      "h": "f29ef988"
+    },
+    "No exportable node records yet": {
+      "t": "Записей узлов для экспорта пока нет",
+      "h": "afe64884"
+    },
+    "No external store sources are enabled yet. Toggle an optional preset source below or add your own custom HTTPS catalog URL in Sub-tab 4.": {
+      "t": "Внешние источники магазина пока не включены. Включите один из предустановленных источников ниже или добавьте собственный HTTPS URL каталога на подвкладке 4.",
+      "h": "21ebae5f"
+    },
+    "No files in /srv/webroot yet. Apply a template above or create index.html.": {
+      "t": "В /srv/webroot пока нет файлов. Примените шаблон выше или создайте index.html.",
+      "h": "dd4f11b1"
+    },
+    "No high-risk probe sources in the last 24h": {
+      "t": "За последние 24 ч высокорисковых источников проверок не обнаружено",
+      "h": "36c33090"
+    },
+    "No hopping rules targeting this port yet.": {
+      "t": "Правил прыжков для этого порта пока нет.",
+      "h": "fb149cee"
+    },
+    "No local certificates": {
+      "t": "Локальные сертификаты отсутствуют",
+      "h": "7bb784f7"
+    },
+    "No local images found": {
+      "t": "Локальные образы не найдены",
+      "h": "6d773f01"
+    },
+    "No matching applications found in enabled sources. Try Refresh Catalog, broaden your search, or paste a direct Compose URL below.": {
+      "t": "Включённые источники не содержат подходящих приложений. Попробуйте обновить каталог, расширить поиск или вставить прямой URL Compose ниже.",
+      "h": "5f595daf"
+    },
+    "No matching cached modules": {
+      "t": "Подходящих кэшированных модулей нет",
+      "h": "d6910adc"
+    },
+    "No matching client identities. Create one below or adjust search/status filters.": {
+      "t": "Подходящие учётные записи клиентов не найдены. Создайте новую ниже или измените фильтры поиска/статуса.",
+      "h": "5e0bf069"
+    },
+    "No modules selected.": {
+      "t": "Модули не выбраны.",
+      "h": "2ab5427a"
+    },
+    "No port-hopping rules configured": {
+      "t": "Правила смены портов не настроены",
+      "h": "4bc5b908"
+    },
+    "No probe data returned": {
+      "t": "Данные зондирования не получены",
+      "h": "385b3dbf"
+    },
+    "No proxy kernels available": {
+      "t": "Нет доступных ядер прокси",
+      "h": "ef390247"
+    },
+    "No proxy nodes configured yet": {
+      "t": "Узлы прокси ещё не настроены",
+      "h": "de6dca3f"
+    },
+    "No public SSH source IPs detected (local or non-SSH environment)": {
+      "t": "Публичные IP-адреса источников SSH не обнаружены (локальная или не-SSH среда)",
+      "h": "fc86f106"
+    },
+    "No scoped tokens created yet.": {
+      "t": "Ограниченные токены ещё не созданы.",
+      "h": "e56b8f24"
+    },
+    "No snapshots yet": {
+      "t": "Снимков пока нет",
+      "h": "47bb8b61"
+    },
+    "No spec snapshots yet": {
+      "t": "Снимков спецификаций пока нет",
+      "h": "0a6a7a12"
+    },
+    "No structural changes detected.": {
+      "t": "Структурных изменений не обнаружено.",
+      "h": "2a08a088"
+    },
+    "No user custom locale files detected yet.": {
+      "t": "Пользовательские файлы локализации ещё не обнаружены.",
+      "h": "2611b6f7"
+    },
+    "Node / Instance Name (blank = auto)": {
+      "t": "Имя узла / экземпляра (пусто = авто)",
+      "h": "68b226dd"
+    },
+    "Node Name (blank = auto)": {
+      "t": "Имя узла (пусто = авто)",
+      "h": "9158a1bb"
+    },
+    "Node Region Tag (optional)": {
+      "t": "Тег региона узла (необязательно)",
+      "h": "376e7876"
+    },
+    "Node Role (node_role)": {
+      "t": "Роль узла (node_role)",
+      "h": "9312541f"
+    },
+    "Node Tag": {
+      "t": "Тег узла",
+      "h": "c81c731d"
+    },
+    "Node removed": {
+      "t": "Узел удалён",
+      "h": "380c828d"
+    },
+    "None": {
+      "t": "Нет",
+      "h": "304ff7fb"
+    },
+    "Not Installed": {
+      "t": "Не установлено",
+      "h": "f2eeef0c"
+    },
+    "Note": {
+      "t": "Примечание",
+      "h": "1440c15d"
+    },
+    "One-Click VPS Health Overview (Pass / Fail Summary)": {
+      "t": "Обзор состояния VPS в один клик (сводка «пройдено / ошибка»)",
+      "h": "c6bf6a57"
+    },
+    "One-Shot Bash": {
+      "t": "Одноразовый Bash",
+      "h": "a1e67ee0"
+    },
+    "Ookla Speedtest": {
+      "t": "Тест скорости Ookla",
+      "h": "78265024"
+    },
+    "Open 5 Quick Templates": {
+      "t": "Открыть 5 быстрых шаблонов",
+      "h": "0156dd36"
+    },
+    "Open Core Studio": {
+      "t": "Открыть Core Studio",
+      "h": "b73c2b86"
+    },
+    "Open Custom Composer": {
+      "t": "Открыть конструктор стеков",
+      "h": "2f0d7c92"
+    },
+    "Open Custom PassWall Builder": {
+      "t": "Открыть конструктор PassWall",
+      "h": "b36f312a"
+    },
+    "Open Mid-Nginx Manager": {
+      "t": "Открыть менеджер mid-nginx",
+      "h": "4e5fd68d"
+    },
+    "Open Migration Tools": {
+      "t": "Открыть инструменты миграции",
+      "h": "3f74ddf6"
+    },
+    "Open More & Legacy Kernels (8)": {
+      "t": "Открыть дополнительные и устаревшие ядра (8)",
+      "h": "bf6f96b2"
+    },
+    "Open Pop-out Console Window ↗": {
+      "t": "Открыть отдельное окно консоли ↗",
+      "h": "bf0c17ff"
+    },
+    "Open Port Topology": {
+      "t": "Открыть топологию портов",
+      "h": "31d7da11"
+    },
+    "Open Source Settings": {
+      "t": "Открыть настройки источников",
+      "h": "e94c752f"
+    },
+    "Open TLS Manager": {
+      "t": "Открыть менеджер TLS",
+      "h": "f7584a1f"
+    },
+    "Open Tab 06 Settings": {
+      "t": "Открыть вкладку 06 «Настройки»",
+      "h": "9d611009"
+    },
+    "Open Web UI ↗": {
+      "t": "Открыть Web UI ↗",
+      "h": "ba882d2a"
+    },
+    "Open in Tab 03": {
+      "t": "Открыть во вкладке 03",
+      "h": "0c05ef64"
+    },
+    "Operational Exposure": {
+      "t": "Операционная доступность",
+      "h": "94e11f3c"
+    },
+    "Option 1: Overwrite & remove conflicting Docker container/instance": {
+      "t": "Вариант 1: перезаписать и удалить конфликтующий контейнер/экземпляр Docker",
+      "h": "a58c48a5"
+    },
+    "Optional Component umbramux-features Not Installed": {
+      "t": "Дополнительный компонент umbramux-features не установлен",
+      "h": "a42031aa"
+    },
+    "Optional core/v1 JSON Payload (for config check / diff / apply)": {
+      "t": "Необязательная полезная нагрузка core/v1 JSON (для проверки / diff / применения конфигурации)",
+      "h": "59c279af"
+    },
+    "Optional remote node_id": {
+      "t": "Необязательный удалённый node_id",
+      "h": "d7765559"
+    },
+    "Optional: Apply Camouflage Site Template to /srv/webroot": {
+      "t": "Необязательно: применить шаблон сайта-маскировки в /srv/webroot",
+      "h": "fb8a72ec"
+    },
+    "Or deploy a proxy in Tab 02 to auto-wire": {
+      "t": "Или разверните прокси на вкладке 02 для автоматической привязки",
+      "h": "c007c1dc"
+    },
+    "Ordered route rule added": {
+      "t": "Упорядоченное правило маршрута добавлено",
+      "h": "e37bb83d"
+    },
+    "Outer Port Manager v3 (Host Go)": {
+      "t": "Менеджер внешних портов v3 (хост Go)",
+      "h": "3c521398"
+    },
+    "Over-Quota Policy": {
+      "t": "Политика при превышении квоты",
+      "h": "9ea4995c"
+    },
+    "Overview": {
+      "t": "Обзор",
+      "h": "6a494fba"
+    },
+    "Overview (One-Click Check)": {
+      "t": "Обзор (проверка в один клик)",
+      "h": "42db0252"
+    },
+    "Overview diagnostic complete": {
+      "t": "Обзорная диагностика завершена",
+      "h": "8a95bfa0"
+    },
+    "Owner": {
+      "t": "Владелец",
+      "h": "9b22be74"
+    },
+    "Package Status": {
+      "t": "Статус пакета",
+      "h": "bc05ff83"
+    },
+    "Padding Profile": {
+      "t": "Профиль заполнения (padding)",
+      "h": "ece36dbf"
+    },
+    "Panel": {
+      "t": "Панель",
+      "h": "a17337e5"
+    },
+    "Panel & Cert Center": {
+      "t": "Панель и центр сертификатов",
+      "h": "b53a02fc"
+    },
+    "Panel Entry Path (panel_path)": {
+      "t": "Путь входа в панель (panel_path)",
+      "h": "a7babe3b"
+    },
+    "Panel Exposure Mode, Edition & Locale": {
+      "t": "Режим панели, редакция и язык",
+      "h": "d690d42f"
+    },
+    "Panel HTTPS Domain (required for 443 sync or ACME)": {
+      "t": "HTTPS-домен панели (требуется для синхронизации 443 или ACME)",
+      "h": "18e00622"
+    },
+    "Panel Mode": {
+      "t": "Режим панели",
+      "h": "ace1cc78"
+    },
+    "Panel TLS Certificate Tier": {
+      "t": "Уровень TLS-сертификата панели",
+      "h": "4cf00e95"
+    },
+    "Panel bound strictly to 127.0.0.1 (access via SSH tunnel or encrypted proxy)": {
+      "t": "Панель привязана строго к 127.0.0.1 (доступ через SSH-туннель или зашифрованный прокси)",
+      "h": "2c2ca04f"
+    },
+    "Panel bound strictly to loopback address": {
+      "t": "Панель привязана строго к адресу обратной петли (loopback)",
+      "h": "5af4b03f"
+    },
+    "Panel hardening applied; restart umbramux-portd / umbramux-core to apply new listener": {
+      "t": "Усиление защиты панели применено; перезапустите umbramux-portd / umbramux-core для применения нового слушателя",
+      "h": "9ef0230e"
+    },
+    "Panel running in port_443_sync mode (loopback listener behind port 443 HTTPS)": {
+      "t": "Панель работает в режиме port_443_sync (loopback-слушатель за HTTPS на порту 443)",
+      "h": "c500c10c"
+    },
+    "Parse & Import Nodes": {
+      "t": "Разобрать и импортировать узлы",
+      "h": "ca0a9962"
+    },
+    "Pass": {
+      "t": "Пройдено",
+      "h": "e25b9d38"
+    },
+    "PassWall-Style Primary Proxy Builder": {
+      "t": "Основной конструктор прокси в стиле PassWall",
+      "h": "d1f096a1"
+    },
+    "PassWall-style primary proxy builder + 5 single-protocol quick templates": {
+      "t": "Конструктор основных прокси в стиле PassWall + 5 быстрых шаблонов для одного протокола",
+      "h": "2ddf2bd0"
+    },
+    "Password updated; other sessions signed out": {
+      "t": "Пароль обновлён; остальные сеансы завершены",
+      "h": "035b8a91"
+    },
+    "Paste Full docker-compose.yml": {
+      "t": "Вставьте полный docker-compose.yml",
+      "h": "0742a7d2"
+    },
+    "Paste Source JSON": {
+      "t": "Вставьте исходный JSON",
+      "h": "f768a8e5"
+    },
+    "Paste Third-Party docker-compose.yml": {
+      "t": "Вставьте сторонний docker-compose.yml",
+      "h": "aa811441"
+    },
+    "Paste a docker-compose.yml first": {
+      "t": "Сначала вставьте docker-compose.yml",
+      "h": "e3c5b876"
+    },
+    "Paste and scan a Compose YAML first": {
+      "t": "Сначала вставьте и просканируйте Compose YAML",
+      "h": "8b6cb4d2"
+    },
+    "Path": {
+      "t": "Путь",
+      "h": "eb66e456"
+    },
+    "Peer (Sibling Node)": {
+      "t": "Пир (одноранговый узел)",
+      "h": "75780fca"
+    },
+    "Peer AllowedIPs (Full or Split Tunnel)": {
+      "t": "AllowedIPs пира (полный или раздельный туннель)",
+      "h": "cf2d44c4"
+    },
+    "Peer Caller ID (for reverse policy)": {
+      "t": "Идентификатор вызывающего пира (для обратной политики)",
+      "h": "c8d23b27"
+    },
+    "Peer DNS Servers": {
+      "t": "DNS-серверы пира",
+      "h": "c98f1eaa"
+    },
+    "Peer policy updated": {
+      "t": "Политика пира обновлена",
+      "h": "55494066"
+    },
+    "Penalty": {
+      "t": "Штраф",
+      "h": "63768e36"
+    },
+    "Per-Module Custom Image / Download URLs (CustomCoreURLs)": {
+      "t": "Пользовательские образы / URL загрузки для модулей (CustomCoreURLs)",
+      "h": "2a8fae59"
+    },
+    "Performance, QUIC & Sniffing": {
+      "t": "Производительность, QUIC и сниффинг",
+      "h": "f6f848bb"
+    },
+    "Permission Scope": {
+      "t": "Область разрешений",
+      "h": "eb8bfc62"
+    },
+    "Persistent Keepalive (seconds)": {
+      "t": "Постоянное поддержание соединения (сек)",
+      "h": "6cb9d092"
+    },
+    "Pick Internal Container": {
+      "t": "Выбрать внутренний контейнер",
+      "h": "8dab66e6"
+    },
+    "Pick umbramux-net Container": {
+      "t": "Выбрать контейнер umbramux-net",
+      "h": "b71bb558"
+    },
+    "Ping": {
+      "t": "Пинг",
+      "h": "7fb7f0a9"
+    },
+    "Pinned Image Tag": {
+      "t": "Закреплённый тег образа",
+      "h": "18ae8a96"
+    },
+    "Pinned Tag": {
+      "t": "Закреплённый тег",
+      "h": "12d2851b"
+    },
+    "Plaintext HTTP Admin Panel Exposure": {
+      "t": "Незашифрованный HTTP-доступ к панели администратора",
+      "h": "9d6129ce"
+    },
+    "Please enter administrator password": {
+      "t": "Пожалуйста, введите пароль администратора",
+      "h": "4d4cfac1"
+    },
+    "Please enter server name, remote URL, and API token.": {
+      "t": "Пожалуйста, введите имя сервера, удалённый URL и API-токен.",
+      "h": "a6b642d6"
+    },
+    "Please sign in from the main Umbramux panel first, then click Refresh.": {
+      "t": "Сначала войдите через основную панель Umbramux, затем нажмите «Обновить».",
+      "h": "30096de2"
+    },
+    "Policy": {
+      "t": "Политика",
+      "h": "bc1c379f"
+    },
+    "Poll Usage Now": {
+      "t": "Опросить использование сейчас",
+      "h": "f4de636f"
+    },
+    "Pop-up blocked by browser; keeping inline Control Console open.": {
+      "t": "Всплывающее окно заблокировано браузером; встроенная консоль управления остаётся открытой.",
+      "h": "287b504e"
+    },
+    "Port": {
+      "t": "Порт",
+      "h": "e2c53cc6"
+    },
+    "Port 443 & SNI Camouflage Quality": {
+      "t": "Качество маскировки порта 443 и SNI",
+      "h": "b6dd3852"
+    },
+    "Port 443 Sync (panel.sock)": {
+      "t": "Синхронизация порта 443 (panel.sock)",
+      "h": "161d016d"
+    },
+    "Port Mode": {
+      "t": "Режим порта",
+      "h": "12bb08d9"
+    },
+    "Port Sync": {
+      "t": "Синхронизация портов",
+      "h": "c3231249"
+    },
+    "Port policy deleted": {
+      "t": "Политика порта удалена",
+      "h": "f4149469"
+    },
+    "Port-hopping rule added": {
+      "t": "Правило порт-хоппинга добавлено",
+      "h": "6e542f84"
+    },
+    "Port/SNI/hopping conflict exists; enable Port rule overwrite or change port/SNI": {
+      "t": "Обнаружен конфликт порта/SNI/хоппинга; включите перезапись правила порта или измените порт/SNI",
+      "h": "3a1a0bfe"
+    },
+    "Ports": {
+      "t": "Порты",
+      "h": "b17e90ef"
+    },
+    "Pre-Pull": {
+      "t": "Предзагрузка",
+      "h": "2be5a5a2"
+    },
+    "Pre-flight audit for any third-party docker-compose.yml (checks privileged mode, docker.sock, /opt/umbramux & host mounts, host networking, capabilities, and 80/443 port conflicts).": {
+      "t": "Предварительная проверка любого стороннего docker-compose.yml (привилегированный режим, docker.sock, монтирование /opt/umbramux и хоста, сеть хоста, capabilities и конфликты портов 80/443).",
+      "h": "9b974f2b"
+    },
+    "Pre-login display settings": {
+      "t": "Настройки отображения до входа",
+      "h": "aa95e9f5"
+    },
+    "Prefer a dedicated full-screen interactive terminal (live PTY, no accidental close)?": {
+      "t": "Предпочитаете отдельный полноэкранный интерактивный терминал (живой PTY без случайного закрытия)?",
+      "h": "ff0f64cb"
+    },
+    "Preset": {
+      "t": "Пресет",
+      "h": "c91eb13e"
+    },
+    "Preset Mode (6)": {
+      "t": "Режим пресетов (6)",
+      "h": "beb4e0d4"
+    },
+    "Preset community sources are disabled by default. Accepting the disclaimer is required before enabling any external catalog.": {
+      "t": "Предустановленные источники сообщества отключены по умолчанию. Перед включением любого внешнего каталога требуется принять отказ от ответственности.",
+      "h": "483cc9ff"
+    },
+    "Preview": {
+      "t": "Предпросмотр",
+      "h": "fdda4cf7"
+    },
+    "Preview Config": {
+      "t": "Предпросмотр конфигурации",
+      "h": "3c675a57"
+    },
+    "Preview Diff": {
+      "t": "Предпросмотр отличий",
+      "h": "dd40c9ea"
+    },
+    "Preview Proxy & Compose": {
+      "t": "Предпросмотр прокси и Compose",
+      "h": "314fa821"
+    },
+    "Preview Share URI:": {
+      "t": "Предпросмотр URI для отправки:",
+      "h": "701c4568"
+    },
+    "Preview mid-nginx.conf": {
+      "t": "Предпросмотр mid-nginx.conf",
+      "h": "94d3ba8c"
+    },
+    "Previous command is still running...": {
+      "t": "Предыдущая команда ещё выполняется...",
+      "h": "5f5a0850"
+    },
+    "Primary Domain (e.g. example.com)": {
+      "t": "Основной домен (напр. example.com)",
+      "h": "b1b5d6cf"
+    },
+    "Primary Domain or Public IP (e.g. example.com or 203.0.113.10)": {
+      "t": "Основной домен или публичный IP (например, example.com или 203.0.113.10)",
+      "h": "58570bd4"
+    },
+    "Primary Internal Port": {
+      "t": "Основной внутренний порт",
+      "h": "ed867959"
+    },
+    "Primary Kernels": {
+      "t": "Основные ядра",
+      "h": "5f18ced3"
+    },
+    "Primary Kernels (5 Modern Standard Cores)": {
+      "t": "Основные ядра (5 современных стандартных ядер)",
+      "h": "6de8c00d"
+    },
+    "Primary Kernels (5)": {
+      "t": "Основные ядра (5)",
+      "h": "0d88b181"
+    },
+    "Priority (lower matches first)": {
+      "t": "Приоритет (меньшее значение совпадает раньше)",
+      "h": "8b5e310c"
+    },
+    "Private Key PEM (privkey.pem)": {
+      "t": "Закрытый ключ PEM (privkey.pem)",
+      "h": "494d6a7a"
+    },
+    "Probe Resistance Secret Host": {
+      "t": "Секретный хост защиты от зондирования",
+      "h": "037fda64"
+    },
+    "Probe SNI": {
+      "t": "Проверочный SNI",
+      "h": "25d32ac9"
+    },
+    "Project Name": {
+      "t": "Имя проекта",
+      "h": "8beae901"
+    },
+    "Promote to SNI Mux": {
+      "t": "Перевести в SNI Mux",
+      "h": "f2618ffe"
+    },
+    "Proto": {
+      "t": "Прот.",
+      "h": "45ba8e51"
+    },
+    "Protocol": {
+      "t": "Протокол",
+      "h": "4a57ebd5"
+    },
+    "Protocol / Security": {
+      "t": "Протокол / защита",
+      "h": "bbd8e936"
+    },
+    "Protocol Camouflage": {
+      "t": "Маскировка протокола",
+      "h": "221adc43"
+    },
+    "Protocol Parameters (Secrets Auto-Generated If Blank)": {
+      "t": "Параметры протокола (секреты создаются автоматически, если пусто)",
+      "h": "2de25e97"
+    },
+    "Provider": {
+      "t": "Провайдер",
+      "h": "35a888dc"
+    },
+    "Proxy & Identity Quotas": {
+      "t": "Прокси и квоты клиентов",
+      "h": "af6a183e"
+    },
+    "Proxy Configurator": {
+      "t": "Конфигуратор прокси",
+      "h": "db980fb4"
+    },
+    "Proxy Configurator (Core Studio & Templates)": {
+      "t": "Конфигуратор прокси (Core Studio и шаблоны)",
+      "h": "2201668d"
+    },
+    "Proxy Edition & Cache": {
+      "t": "Издание прокси и кэш",
+      "h": "8b5e2c79"
+    },
+    "Proxy Full": {
+      "t": "Proxy Full",
+      "h": "593a7a48"
+    },
+    "Proxy Full (Adds Standalone TUIC, SS-Rust, Mihomo, OpenVPN & Legacy)": {
+      "t": "Proxy Full (добавляет автономные TUIC, SS-Rust, Mihomo, OpenVPN и устаревшие)",
+      "h": "68d88236"
+    },
+    "Proxy Full (Includes Standalone & Legacy)": {
+      "t": "Proxy Full (включает автономные и устаревшие ядра)",
+      "h": "3bfffae4"
+    },
+    "Proxy Full Active (Switch to Std)": {
+      "t": "Proxy Full активна (переключиться на Standard)",
+      "h": "bed281bd"
+    },
+    "Proxy Full Edition": {
+      "t": "Издание Proxy Full",
+      "h": "50d83d9a"
+    },
+    "Proxy Full Edition Active": {
+      "t": "Издание Proxy Full активно",
+      "h": "f5f8d8a8"
+    },
+    "Proxy Full Edition unlocked": {
+      "t": "Издание Proxy Full разблокировано",
+      "h": "6090533b"
+    },
+    "Proxy Full Kernels Pack (Locked in Proxy Standard)": {
+      "t": "Пакет ядер Proxy Full (заблокирован в Proxy Standard)",
+      "h": "97c6d2a4"
+    },
+    "Proxy Full Unlocked": {
+      "t": "Proxy Full разблокирован",
+      "h": "245c05c5"
+    },
+    "Proxy Kernel Catalog (5 Standard Primary Cores & Independent Proxy Full Pack)": {
+      "t": "Каталог ядер прокси (5 стандартных основных ядер и независимый пакет Proxy Full)",
+      "h": "cbe7caa6"
+    },
+    "Proxy Kernel Catalog (Primary Kernels Use PassWall Builder; Secondary/Legacy Keep Manual Slots)": {
+      "t": "Каталог ядер прокси (основные ядра используют конструктор PassWall; вторичные/устаревшие сохраняют ручные слоты)",
+      "h": "ce17755a"
+    },
+    "Proxy Kernels Edition (Tab 02)": {
+      "t": "Издание ядер прокси (вкладка 02)",
+      "h": "782c78e7"
+    },
+    "Proxy Manager": {
+      "t": "Менеджер прокси",
+      "h": "665cd290"
+    },
+    "Proxy Password (blank = auto)": {
+      "t": "Пароль прокси (пусто = авто)",
+      "h": "4113e683"
+    },
+    "Proxy Standard": {
+      "t": "Proxy Standard",
+      "h": "f2cce924"
+    },
+    "Proxy Standard (5 Modern Primary Cores Only)": {
+      "t": "Proxy Standard (только 5 современных основных ядер)",
+      "h": "c740b761"
+    },
+    "Proxy Standard (5 Modern Primary)": {
+      "t": "Proxy Standard (5 современных основных)",
+      "h": "25edfcff"
+    },
+    "Proxy Standard (5 Primary)": {
+      "t": "Proxy Standard (5 основных)",
+      "h": "bec9f204"
+    },
+    "Proxy TLS & Built-in Camouflage": {
+      "t": "TLS для прокси и встроенная маскировка",
+      "h": "77546d0c"
+    },
+    "Proxy TLS & Camouflage": {
+      "t": "TLS и маскировка прокси",
+      "h": "ebb33e50"
+    },
+    "Proxy TLS Certificates (Shared certs/ Store)": {
+      "t": "TLS-сертификаты прокси (общее хранилище certs/)",
+      "h": "e703b8d3"
+    },
+    "Proxy TLS module loading...": {
+      "t": "Загрузка модуля TLS для прокси...",
+      "h": "04faa4f4"
+    },
+    "Proxy Username (blank = auto)": {
+      "t": "Имя пользователя прокси (пусто = авто)",
+      "h": "eaa56410"
+    },
+    "Prune Result": {
+      "t": "Результат очистки",
+      "h": "796dda94"
+    },
+    "Prune Unused": {
+      "t": "Очистить неиспользуемое",
+      "h": "bbb8a52b"
+    },
+    "Prune all unused dangling Docker images?": {
+      "t": "Удалить все неиспользуемые висячие образы Docker?",
+      "h": "c5ab0d65"
+    },
+    "Prune complete": {
+      "t": "Очистка завершена",
+      "h": "58880e52"
+    },
+    "Public ASN unavailable (offline mode or lookup timed out; unscored)": {
+      "t": "Публичный ASN недоступен (офлайн-режим или таймаут запроса; без оценки)",
+      "h": "e6203331"
+    },
+    "Public IP & Live Throughput": {
+      "t": "Публичный IP и живой трафик",
+      "h": "10830bdf"
+    },
+    "Pull Image": {
+      "t": "Скачать образ",
+      "h": "26cc8f6f"
+    },
+    "Pull Now": {
+      "t": "Скачать сейчас",
+      "h": "f03cd07a"
+    },
+    "Pulling image...": {
+      "t": "Загрузка образа...",
+      "h": "52c32bc7"
+    },
+    "QR / URI": {
+      "t": "QR / URI",
+      "h": "575dc451"
+    },
+    "QUIC Max Idle Timeout": {
+      "t": "Максимальный таймаут простоя QUIC",
+      "h": "d47062a6"
+    },
+    "Quick Actions & 3-Block Status": {
+      "t": "Быстрые действия и статус 3 блоков",
+      "h": "8b48004a"
+    },
+    "Quick English (en-US)": {
+      "t": "Быстрый английский (en-US)",
+      "h": "c85e40cd"
+    },
+    "Quick English Channel": {
+      "t": "Канал быстрого английского",
+      "h": "6e42ff07"
+    },
+    "Quick Lock to Standard:": {
+      "t": "Быстрая блокировка на Standard:",
+      "h": "f34279ed"
+    },
+    "Quick Pick Instance for Fallback": {
+      "t": "Быстрый выбор экземпляра для резервного переключения",
+      "h": "61b80ff7"
+    },
+    "Quick Proxy Templates (5 Single-Protocol)": {
+      "t": "Быстрые шаблоны прокси (5 однопротокольных)",
+      "h": "41c325cc"
+    },
+    "Quick Single-Protocol Templates (5)": {
+      "t": "Быстрые шаблоны с одним протоколом (5)",
+      "h": "aea7de16"
+    },
+    "Quick Templates (5)": {
+      "t": "Быстрые шаблоны (5)",
+      "h": "7e4f746d"
+    },
+    "Quota Alert": {
+      "t": "Оповещение о квоте",
+      "h": "ec074855"
+    },
+    "REALITY Camouflage SNI": {
+      "t": "SNI маскировки REALITY",
+      "h": "645dfa1d"
+    },
+    "REALITY Handshake Target (host:port)": {
+      "t": "Цель рукопожатия REALITY (host:port)",
+      "h": "2f3470a9"
+    },
+    "REALITY L4 Raw Passthrough (No X.509 Cert Required)": {
+      "t": "Сквозной L4-проброс REALITY (сертификат X.509 не нужен)",
+      "h": "3a67895a"
+    },
+    "REALITY Parameters (No X.509 Cert Required)": {
+      "t": "Параметры REALITY (сертификат X.509 не нужен)",
+      "h": "d8641f5a"
+    },
+    "REALITY SNI Target Inspector (TLS 1.3 + H2)": {
+      "t": "Инспектор целевого SNI для REALITY (TLS 1.3 + H2)",
+      "h": "725e1d66"
+    },
+    "REALITY Short IDs (hex, comma-separated)": {
+      "t": "REALITY Short IDs (hex, через запятую)",
+      "h": "a7af0464"
+    },
+    "REALITY SpiderX Path": {
+      "t": "Путь REALITY SpiderX",
+      "h": "dfa4e3e3"
+    },
+    "RPRX 6-Dimension Exposure Breakdown (Lower Is Safer)": {
+      "t": "6-мерная детализация риска RPRX (чем ниже, тем безопаснее)",
+      "h": "179abeb5"
+    },
+    "RPRX Exposure Score (Offline Baseline)": {
+      "t": "Оценка уязвимости RPRX (офлайн-база)",
+      "h": "0e939201"
+    },
+    "RPRX Security & BBR": {
+      "t": "Безопасность RPRX и BBR",
+      "h": "61ad72cd"
+    },
+    "Random High Port (HTTPS enforced)": {
+      "t": "Случайный высокий порт (строгий HTTPS)",
+      "h": "36b20cd3"
+    },
+    "Raw URIs": {
+      "t": "Исходные URI",
+      "h": "e1a8bc98"
+    },
+    "Reachable Probes": {
+      "t": "Доступные пробы",
+      "h": "8603f5ab"
+    },
+    "Read Error": {
+      "t": "Ошибка чтения",
+      "h": "a23593af"
+    },
+    "Real-time container stdout/stderr stream (closes automatically when modal closes)": {
+      "t": "Поток stdout/stderr контейнера в реальном времени (закрывается автоматически при закрытии окна)",
+      "h": "3b154903"
+    },
+    "Rebind 2FA": {
+      "t": "Перепривязать 2FA",
+      "h": "df8e2938"
+    },
+    "Rebinding 2FA requires your current 6-digit code or a recovery code": {
+      "t": "Для перепривязки 2FA требуется текущий 6-значный код или код восстановления",
+      "h": "8395588f"
+    },
+    "Recommendations": {
+      "t": "Рекомендации",
+      "h": "7e9ff507"
+    },
+    "Reconnect": {
+      "t": "Переподключиться",
+      "h": "cf289b06"
+    },
+    "Reconnect Stream": {
+      "t": "Переподключить поток",
+      "h": "70d1e12a"
+    },
+    "Redacted AI Bundle": {
+      "t": "Обезличенный AI-пакет",
+      "h": "5d809c57"
+    },
+    "Redacted AI Diagnostic Bundle": {
+      "t": "Обезличенный диагностический AI-пакет",
+      "h": "8d650b2c"
+    },
+    "Redaction Mode": {
+      "t": "Режим обезличивания",
+      "h": "9264c5f1"
+    },
+    "Reference docker-compose.yml": {
+      "t": "Эталонный docker-compose.yml",
+      "h": "4871de1b"
+    },
+    "Refresh": {
+      "t": "Обновить",
+      "h": "0815aad4"
+    },
+    "Refresh Catalog": {
+      "t": "Обновить каталог",
+      "h": "7760ff83"
+    },
+    "Refresh Graph": {
+      "t": "Обновить граф",
+      "h": "53f5c950"
+    },
+    "Refresh Tier": {
+      "t": "Обновить уровень",
+      "h": "dae33cc0"
+    },
+    "Regenerate 8 Recovery Codes": {
+      "t": "Перегенерировать 8 кодов восстановления",
+      "h": "1162947c"
+    },
+    "Regenerate Codes": {
+      "t": "Пересоздать коды",
+      "h": "5ae3f27d"
+    },
+    "Regenerated 8 recovery codes": {
+      "t": "8 кодов восстановления перегенерированы",
+      "h": "87a1645a"
+    },
+    "Region Note (optional)": {
+      "t": "Примечание к региону (необязательно)",
+      "h": "d3e29822"
+    },
+    "Regional Latency Chart (sorted fastest to slowest):": {
+      "t": "График региональной задержки (от самой быстрой к самой медленной):",
+      "h": "0c639d6e"
+    },
+    "Reject Unknown SNI Handshakes": {
+      "t": "Отклонять рукопожатия с неизвестным SNI",
+      "h": "46db0cea"
+    },
+    "Relative File Path": {
+      "t": "Относительный путь к файлу",
+      "h": "a65c9c4c"
+    },
+    "Reload": {
+      "t": "Перезагрузить",
+      "h": "1a43a2ac"
+    },
+    "Reload Custom Locale": {
+      "t": "Перезагрузить свой язык",
+      "h": "9833ffcf"
+    },
+    "Reload container immediately after saving": {
+      "t": "Перезагрузить контейнер сразу после сохранения",
+      "h": "5fcd95fb"
+    },
+    "Remote API URL": {
+      "t": "Удалённый API URL",
+      "h": "48802eaa"
+    },
+    "Remote Panel URL (include port, omit /p-xxx)": {
+      "t": "Удалённый URL панели (с портом, без /p-xxx)",
+      "h": "6c5d3ad7"
+    },
+    "Remote Panel URL (omit /p-xxx)": {
+      "t": "URL удалённой панели (без /p-xxx)",
+      "h": "6905fe58"
+    },
+    "Remote Root API Key (blank keeps existing on edit)": {
+      "t": "Удалённый корневой API-ключ (пусто = сохранить текущий при редактировании)",
+      "h": "63cda2eb"
+    },
+    "Remove": {
+      "t": "Удалить",
+      "h": "21a5901d"
+    },
+    "Remove Wallpaper": {
+      "t": "Удалить обои",
+      "h": "de626eef"
+    },
+    "Remove this certificate record from the cert store?": {
+      "t": "Удалить эту запись сертификата из хранилища сертификатов?",
+      "h": "00711700"
+    },
+    "Removed": {
+      "t": "Удалено",
+      "h": "70a26e7b"
+    },
+    "Repo ↗": {
+      "t": "Репозиторий ↗",
+      "h": "f15703a4"
+    },
+    "Repository": {
+      "t": "Репозиторий",
+      "h": "e763c8b5"
+    },
+    "Required Before Enabling Sources": {
+      "t": "Требуется перед включением источников",
+      "h": "a5057be3"
+    },
+    "Required:": {
+      "t": "Обязательно:",
+      "h": "6504f60e"
+    },
+    "Rescan Folder": {
+      "t": "Пересканировать папку",
+      "h": "a9415b2f"
+    },
+    "Rescue, Doctor & Spec": {
+      "t": "Восстановление, Doctor и Spec",
+      "h": "c7452750"
+    },
+    "Reset": {
+      "t": "Сброс",
+      "h": "0ac8a560"
+    },
+    "Reset Cycle": {
+      "t": "Сбросить цикл",
+      "h": "f1f4f3fe"
+    },
+    "Reset Day (1-28)": {
+      "t": "День сброса (1–28)",
+      "h": "6735c83d"
+    },
+    "Reset Default": {
+      "t": "Сбросить по умолчанию",
+      "h": "782fae1d"
+    },
+    "Reset config files to module defaults (an automatic snapshot is taken first)?": {
+      "t": "Сбросить файлы конфигурации к значениям модуля по умолчанию (сначала будет создан автоматический снимок)?",
+      "h": "baf1e115"
+    },
+    "Reset this identity's monthly counters (previous totals will be archived)?": {
+      "t": "Сбросить месячные счётчики этой учётной записи (предыдущие итоги будут архивированы)?",
+      "h": "a15e403f"
+    },
+    "Reset to Default (en-US) & Standard Menu": {
+      "t": "Сбросить на en-US и стандартное меню",
+      "h": "07716c9b"
+    },
+    "Reset to System": {
+      "t": "Сбросить к системным",
+      "h": "f465b312"
+    },
+    "Reset to default config": {
+      "t": "Сбросить к конфигурации по умолчанию",
+      "h": "8c57deb2"
+    },
+    "Reset to default language: English (en-US)": {
+      "t": "Язык сброшен на стандартный: English (en-US)",
+      "h": "21cbc19d"
+    },
+    "Resolve Cert": {
+      "t": "Проверить сертификат",
+      "h": "d7faf5d7"
+    },
+    "Restart": {
+      "t": "Перезапуск",
+      "h": "2f44ed8c"
+    },
+    "Restart All": {
+      "t": "Перезапустить всё",
+      "h": "8c6dba3f"
+    },
+    "Restart all enabled container instances on the active VPS?": {
+      "t": "Перезапустить все включённые экземпляры контейнеров на активном VPS?",
+      "h": "94e97003"
+    },
+    "Restore Managed": {
+      "t": "Восстановить управляемый",
+      "h": "cf6008b0"
+    },
+    "Retry": {
+      "t": "Повторить",
+      "h": "8036af59"
+    },
+    "Reuse Cert Center Host (blank = auto / self-signed)": {
+      "t": "Повторно использовать хост центра сертификатов (пусто = авто / самоподписанный)",
+      "h": "d273e9f5"
+    },
+    "Reverse Control Scope": {
+      "t": "Область обратного управления",
+      "h": "98782054"
+    },
+    "Review Disclaimer": {
+      "t": "Прочесть отказ от ответственности",
+      "h": "21321424"
+    },
+    "Revoke": {
+      "t": "Отозвать",
+      "h": "2219c453"
+    },
+    "Revoke & Disable All": {
+      "t": "Отозвать и отключить всё",
+      "h": "efb1264e"
+    },
+    "Revoke third-party disclaimer and automatically disable all external app store sources?": {
+      "t": "Отозвать отказ от ответственности за сторонние приложения и автоматически отключить все внешние источники магазина приложений?",
+      "h": "05803d25"
+    },
+    "Revoke this scoped token immediately?": {
+      "t": "Немедленно отозвать этот ограниченный токен?",
+      "h": "0003a801"
+    },
+    "Revoked": {
+      "t": "Отозвано",
+      "h": "e58fe295"
+    },
+    "Rewrite Host Header on Proxy Masquerade": {
+      "t": "Перезаписывать заголовок Host при маскировке прокси",
+      "h": "577a4c79"
+    },
+    "Role": {
+      "t": "Роль",
+      "h": "902b7e39"
+    },
+    "Rollback": {
+      "t": "Откатить",
+      "h": "769c309d"
+    },
+    "Rolled back to snapshot": {
+      "t": "Откат к снимку выполнен",
+      "h": "7a25cb79"
+    },
+    "Root API Key (Shown Once)": {
+      "t": "Root API Key (показывается один раз)",
+      "h": "ab38bae7"
+    },
+    "Root Path / Decoy Response (decoy_mode)": {
+      "t": "Корневой путь / ответ-приманка (decoy_mode)",
+      "h": "bad76439"
+    },
+    "Root Proxy (/ directly to first runtime)": {
+      "t": "Корневой прокси (/ напрямую к первому рантайму)",
+      "h": "ae676d1e"
+    },
+    "Rotate & Reveal Once": {
+      "t": "Сменить и показать один раз",
+      "h": "d8af6702"
+    },
+    "Rotate & Reveal Root API Key (Once)": {
+      "t": "Перевыпустить и показать Root API Key (один раз)",
+      "h": "e11cf918"
+    },
+    "Rotate Sub Token": {
+      "t": "Сменить токен подписки",
+      "h": "37671841"
+    },
+    "Route rule not found": {
+      "t": "Правило маршрутизации не найдено",
+      "h": "d4538ed1"
+    },
+    "Routing & Egress ACL": {
+      "t": "Маршрутизация и исходящие ACL",
+      "h": "a0b5bd2e"
+    },
+    "Rule Name": {
+      "t": "Имя правила",
+      "h": "3026a1e2"
+    },
+    "Rule deleted": {
+      "t": "Правило удалено",
+      "h": "2baf129e"
+    },
+    "Run": {
+      "t": "Запустить",
+      "h": "8d57e66a"
+    },
+    "Run Aggregate & Preview first.": {
+      "t": "Сначала выполните «Агрегировать и предпросмотр».",
+      "h": "dbf3b461"
+    },
+    "Run Cloudflare international speedtest? Free endpoints have bandwidth ceilings and consume ~90MB+ of VPS data.": {
+      "t": "Запустить международный тест скорости Cloudflare? Бесплатные эндпоинты имеют ограничения пропускной способности и расходуют ~90 МБ+ трафика VPS.",
+      "h": "cbd1b8bc"
+    },
+    "Run Global Probe": {
+      "t": "Запустить глобальную проверку",
+      "h": "2c6cb9ef"
+    },
+    "Run Ookla international speedtest? This consumes significant VPS data.": {
+      "t": "Запустить международный тест скорости Ookla? Это расходует значительный объём трафика VPS.",
+      "h": "ba6113af"
+    },
+    "Run Overview (~12-25s)": {
+      "t": "Запустить обзор (~12–25 с)",
+      "h": "a465f05c"
+    },
+    "Run Safe Auto-Fix": {
+      "t": "Запустить безопасное автоисправление",
+      "h": "2e23c288"
+    },
+    "Run Selected Checks": {
+      "t": "Запустить выбранные проверки",
+      "h": "e3a0f53c"
+    },
+    "Run at least one command first, or use Copy AI Kickoff Prompt.": {
+      "t": "Сначала выполните хотя бы одну команду или используйте «Копировать стартовый AI-промпт».",
+      "h": "0232a54d"
+    },
+    "Running": {
+      "t": "Запущено",
+      "h": "452925ec"
+    },
+    "Running containerized build...": {
+      "t": "Выполняется сборка в контейнере...",
+      "h": "e00071e9"
+    },
+    "Running diagnostic...": {
+      "t": "Выполняется диагностика...",
+      "h": "884cab97"
+    },
+    "Runs 3 safe checks sequentially:": {
+      "t": "Последовательно выполняет 3 безопасные проверки:",
+      "h": "3bf1d756"
+    },
+    "Runtimes": {
+      "t": "Рантаймы",
+      "h": "8ee606a8"
+    },
+    "SNI / Cert Domain": {
+      "t": "SNI / домен сертификата",
+      "h": "69814168"
+    },
+    "SNI Rule": {
+      "t": "Правило SNI",
+      "h": "d4dd6f63"
+    },
+    "SSH CLI Language (cli_language)": {
+      "t": "Язык SSH CLI (cli_language)",
+      "h": "fe6b42d9"
+    },
+    "SSH Rescue: um-ui -> [30] -> [5] or umbramux sys setting theme reset": {
+      "t": "Восстановление по SSH: um-ui -\u003e [30] -\u003e [5] или umbramux sys setting theme reset",
+      "h": "f528171c"
+    },
+    "Safe UI mode (?safe_ui=1): GPU effects & custom theme bypassed.": {
+      "t": "Безопасный режим UI (?safe_ui=1): эффекты GPU и пользовательская тема отключены.",
+      "h": "94ddf2bc"
+    },
+    "Salamander Obfs Password (optional)": {
+      "t": "Пароль обфускации Salamander (необязательно)",
+      "h": "5a93f08d"
+    },
+    "Salamander Password (blank = auto)": {
+      "t": "Пароль Salamander (пусто = авто)",
+      "h": "c940e6bd"
+    },
+    "Sandbox Name (blank = auto)": {
+      "t": "Имя песочницы (пусто = авто)",
+      "h": "7bf5c866"
+    },
+    "Save": {
+      "t": "Сохранить",
+      "h": "4d2d5d68"
+    },
+    "Save & Update Config": {
+      "t": "Сохранить и обновить конфигурацию",
+      "h": "09a062b7"
+    },
+    "Save & Verify Connection": {
+      "t": "Сохранить и проверить связь",
+      "h": "506f01d1"
+    },
+    "Save (Auto Snapshot)": {
+      "t": "Сохранить (автоснимок)",
+      "h": "8b718a7c"
+    },
+    "Save .env": {
+      "t": "Сохранить .env",
+      "h": "246035e5"
+    },
+    "Save Appearance": {
+      "t": "Сохранить оформление",
+      "h": "6c44235a"
+    },
+    "Save Binding": {
+      "t": "Сохранить привязку",
+      "h": "a8a930a9"
+    },
+    "Save Changes": {
+      "t": "Сохранить изменения",
+      "h": "174a0119"
+    },
+    "Save Edition & Mirror": {
+      "t": "Сохранить редакцию и зеркало",
+      "h": "300df1db"
+    },
+    "Save Expert Settings": {
+      "t": "Сохранить экспертные настройки",
+      "h": "7cfcf335"
+    },
+    "Save File": {
+      "t": "Сохранить файл",
+      "h": "662c310e"
+    },
+    "Save Panel Config (restart umbramux-portd / umbramux-core if listener changes)": {
+      "t": "Сохранить конфигурацию панели (перезапустите umbramux-portd / umbramux-core при изменении слушателя)",
+      "h": "820c498d"
+    },
+    "Save Policy": {
+      "t": "Сохранить политику",
+      "h": "12ed5962"
+    },
+    "Save Port Policy": {
+      "t": "Сохранить политику порта",
+      "h": "ab935033"
+    },
+    "Save Stealth & Anti-Leak Policy": {
+      "t": "Сохранить политику скрытности и защиты от утечек",
+      "h": "2b399665"
+    },
+    "Save these 8 one-time recovery codes now. They are shown only once (each code works once).": {
+      "t": "Сохраните эти 8 одноразовых кодов восстановления прямо сейчас. Они показываются только один раз (каждый код работает один раз).",
+      "h": "af2ee2fe"
+    },
+    "Saved .env variables": {
+      "t": "Переменные .env сохранены",
+      "h": "2e7047bc"
+    },
+    "Saved Presets:": {
+      "t": "Сохранённые пресеты:",
+      "h": "8700fc4e"
+    },
+    "Saved and created pre-edit snapshot": {
+      "t": "Сохранено и создан снимок перед правкой",
+      "h": "a7646745"
+    },
+    "Saved edition and image registry mirror settings": {
+      "t": "Настройки редакции и зеркала реестра сохранены",
+      "h": "da3e2e95"
+    },
+    "Saved independent Proxy / App edition and image mirror settings": {
+      "t": "Сохранены независимые настройки изданий Proxy / App и зеркала образов",
+      "h": "4eabdf5e"
+    },
+    "Scan Compose Security": {
+      "t": "Проверить безопасность Compose",
+      "h": "214a9b4a"
+    },
+    "Scan Result:": {
+      "t": "Результат сканирования:",
+      "h": "ee8271e1"
+    },
+    "Scope": {
+      "t": "Область",
+      "h": "63e6658b"
+    },
+    "Scoped Tokens": {
+      "t": "Ограниченные токены",
+      "h": "33f3af5d"
+    },
+    "Scoped or Root API Token": {
+      "t": "Ограниченный или корневой API-токен",
+      "h": "bd3d643f"
+    },
+    "Scoped token revoked": {
+      "t": "Ограниченный токен отозван",
+      "h": "fd8c8b6a"
+    },
+    "Scoring methodology inspired by RPRX & the XTLS community.": {
+      "t": "Методология оценки вдохновлена RPRX и сообществом XTLS.",
+      "h": "ed30f3b5"
+    },
+    "Search": {
+      "t": "Поиск",
+      "h": "c646a2c9"
+    },
+    "Search apps by name or keyword...": {
+      "t": "Поиск приложений по имени или ключевому слову...",
+      "h": "86fdd893"
+    },
+    "Search name, email, ext ID, tag...": {
+      "t": "Поиск по имени, email, ext ID, тегу...",
+      "h": "d457bc4e"
+    },
+    "Secondary & Legacy": {
+      "t": "Вторичные и устаревшие",
+      "h": "6c9de806"
+    },
+    "Section": {
+      "t": "Раздел",
+      "h": "2d877b6c"
+    },
+    "Security & Live Audit": {
+      "t": "Безопасность и живой аудит",
+      "h": "af822de6"
+    },
+    "Security Audit & BBR": {
+      "t": "Аудит безопасности и BBR",
+      "h": "367bc8f4"
+    },
+    "Security Mode": {
+      "t": "Режим безопасности",
+      "h": "4da2adde"
+    },
+    "Security Note:": {
+      "t": "Примечание по безопасности:",
+      "h": "d70ed199"
+    },
+    "Security, TLS & Camouflage": {
+      "t": "Безопасность, TLS и маскировка",
+      "h": "ef8dd94e"
+    },
+    "Select 3rd-Party Essentials": {
+      "t": "Выбрать основные сторонние",
+      "h": "8015c1b8"
+    },
+    "Select Download Sources to Activate Third-Party Store": {
+      "t": "Выберите источники загрузки для активации стороннего магазина",
+      "h": "acb95152"
+    },
+    "Select Missing Standard": {
+      "t": "Выбрать недостающие стандартные",
+      "h": "8136f53e"
+    },
+    "Select Overwrite Actions": {
+      "t": "Выбрать действия перезаписи",
+      "h": "0d0e1577"
+    },
+    "Select Primary Proxy Kernel": {
+      "t": "Выберите основное прокси-ядро",
+      "h": "5b05cf14"
+    },
+    "Select Protocol & Endpoint": {
+      "t": "Выберите протокол и точку входа",
+      "h": "8a28a8ea"
+    },
+    "Select a PNG, JPEG, or WebP image first": {
+      "t": "Сначала выберите изображение PNG, JPEG или WebP",
+      "h": "2b0c1a67"
+    },
+    "Select a local certificate first.": {
+      "t": "Сначала выберите локальный сертификат.",
+      "h": "bc8ea4d2"
+    },
+    "Select a module and enter a custom Docker image ref or HTTPS URL": {
+      "t": "Выберите модуль и введите ссылку на пользовательский образ Docker или HTTPS URL",
+      "h": "4123ac68"
+    },
+    "Select at least one module to pull": {
+      "t": "Выберите хотя бы один модуль для загрузки",
+      "h": "93d2059d"
+    },
+    "Select at least one overwrite option, or go back to change port/SNI": {
+      "t": "Выберите хотя бы один параметр перезаписи или вернитесь, чтобы изменить порт/SNI",
+      "h": "24cc7e70"
+    },
+    "Select at least one puzzle piece above": {
+      "t": "Выберите хотя бы один элемент выше",
+      "h": "c2e9dbca"
+    },
+    "Select your preferred sign-in language and monochrome theme.": {
+      "t": "Выберите предпочитаемый язык входа и монохромную тему.",
+      "h": "90b81bcb"
+    },
+    "Selected fallback mode requires a target address or instance ID": {
+      "t": "Выбранный резервный режим требует целевой адрес или ID экземпляра",
+      "h": "fbd41b56"
+    },
+    "Self-Signed": {
+      "t": "Самоподписанный",
+      "h": "3184853a"
+    },
+    "Send": {
+      "t": "Отправить",
+      "h": "f28e14cf"
+    },
+    "Server": {
+      "t": "Сервер",
+      "h": "6d7302f2"
+    },
+    "Server Domain or IP (blank = auto)": {
+      "t": "Домен сервера или IP (пусто = авто)",
+      "h": "ff3d995f"
+    },
+    "Server Domain or Public IP (blank = auto)": {
+      "t": "Домен сервера или публичный IP (пусто = авто)",
+      "h": "809214c0"
+    },
+    "Server removed": {
+      "t": "Сервер удалён",
+      "h": "e17f9e82"
+    },
+    "Server-Side Return-to-CN & Private Traffic Blocking": {
+      "t": "Серверная блокировка возвратного трафика в CN и приватного трафика",
+      "h": "8111e373"
+    },
+    "Session Expired or Unauthorized": {
+      "t": "Сеанс истек или нет доступа",
+      "h": "ed02f4c7"
+    },
+    "Shadowrocket": {
+      "t": "Shadowrocket",
+      "h": "cec7b2c9"
+    },
+    "Shared with VVT fallback & NaiveProxy file_server camouflage": {
+      "t": "Общий с резервным переходом VVT и маскировкой NaiveProxy file_server",
+      "h": "52d8ef2d"
+    },
+    "Shell Command (Bash-first; Enter executes)": {
+      "t": "Команда оболочки (приоритет Bash; Enter — выполнить)",
+      "h": "bcb1115f"
+    },
+    "Shell: Auto (bash/sh)": {
+      "t": "Оболочка: Авто (bash/sh)",
+      "h": "90d71e83"
+    },
+    "Shell: bash": {
+      "t": "Оболочка: bash",
+      "h": "c7623545"
+    },
+    "Shell: sh": {
+      "t": "Оболочка: sh",
+      "h": "650b3838"
+    },
+    "Short note about this external source": {
+      "t": "Краткое примечание об этом внешнем источнике",
+      "h": "a25e853a"
+    },
+    "Show": {
+      "t": "Показать",
+      "h": "29742e5c"
+    },
+    "Show Advanced Settings": {
+      "t": "Показать расширенные настройки",
+      "h": "029171df"
+    },
+    "Show Raw JSON": {
+      "t": "Показать сырой JSON",
+      "h": "b339a178"
+    },
+    "Shows only active, listening, or policy-configured ports. Click any port card to enter Layer 2's left-to-right connected mind-map.": {
+      "t": "Показывает только активные, прослушиваемые или настроенные политикой порты. Нажмите на любую карточку порта, чтобы перейти к связанной карте на уровне 2.",
+      "h": "5bd9407f"
+    },
+    "Sign In": {
+      "t": "Войти",
+      "h": "749b9803"
+    },
+    "Sign Out": {
+      "t": "Выйти",
+      "h": "28c4a4d0"
+    },
+    "Signatures": {
+      "t": "Подписи",
+      "h": "30f3a55a"
+    },
+    "Silent drop (drop)": {
+      "t": "Тихий сброс (drop)",
+      "h": "02d7cafb"
+    },
+    "Sing-box JSON": {
+      "t": "Sing-box JSON",
+      "h": "847c7b0c"
+    },
+    "Single-Thread Down": {
+      "t": "Однопоточная загрузка",
+      "h": "353e5488"
+    },
+    "Single-Thread Up": {
+      "t": "Однопоточная выгрузка",
+      "h": "03040621"
+    },
+    "Size": {
+      "t": "Размер",
+      "h": "a6478e7c"
+    },
+    "Snapshot ID": {
+      "t": "ID снимка",
+      "h": "d6224efa"
+    },
+    "Snapshot created": {
+      "t": "Снимок создан",
+      "h": "9ef49de1"
+    },
+    "Snapshot note (e.g. pre-edit backup)": {
+      "t": "Примечание к снимку (напр., резервная копия перед правкой)",
+      "h": "6710e472"
+    },
+    "Snapshots & Rollback": {
+      "t": "Снимки и откат",
+      "h": "bfb8d93c"
+    },
+    "Solid": {
+      "t": "Сплошной",
+      "h": "56fbec94"
+    },
+    "Source ID": {
+      "t": "ID источника",
+      "h": "e492eb35"
+    },
+    "Source ID and HTTPS URL are required": {
+      "t": "Требуются ID источника и HTTPS URL",
+      "h": "7c546d43"
+    },
+    "Source Kernel": {
+      "t": "Исходное ядро",
+      "h": "a3d651bd"
+    },
+    "Stack Name (blank = auto)": {
+      "t": "Имя стека (пусто = авто)",
+      "h": "d456c881"
+    },
+    "Stage 1/1: Initializing probe request...": {
+      "t": "Этап 1/1: Инициализация запроса проверки...",
+      "h": "78ecd758"
+    },
+    "Standalone (standalone)": {
+      "t": "Автономный (standalone)",
+      "h": "c02c127c"
+    },
+    "Standalone Window": {
+      "t": "Отдельное окно",
+      "h": "9a43330e"
+    },
+    "Standard": {
+      "t": "Стандартный",
+      "h": "0016ab68"
+    },
+    "Standard 404 Response (404)": {
+      "t": "Стандартный ответ 404 (404)",
+      "h": "a516fc6c"
+    },
+    "Standard Edition": {
+      "t": "Стандартная редакция",
+      "h": "de7885fa"
+    },
+    "Standard Edition (Lean Baseline, all modules ≤ 240MB)": {
+      "t": "Стандартная редакция (компактная база, все модули ≤ 240 МБ)",
+      "h": "8d0f3776"
+    },
+    "Standard Only": {
+      "t": "Только стандартные",
+      "h": "a08e38ea"
+    },
+    "Start": {
+      "t": "Запустить",
+      "h": "0ae8097f"
+    },
+    "Start Compose stack immediately on umbramux-net": {
+      "t": "Запустить стек Compose сразу в umbramux-net",
+      "h": "88fe24f1"
+    },
+    "Start Port": {
+      "t": "Начальный порт",
+      "h": "6f538c9e"
+    },
+    "Start Stack": {
+      "t": "Запустить стек",
+      "h": "47083b07"
+    },
+    "Start container immediately after deployment": {
+      "t": "Запустить контейнер сразу после развёртывания",
+      "h": "fd02757f"
+    },
+    "State": {
+      "t": "Состояние",
+      "h": "1deca496"
+    },
+    "Static Camouflage Site Templates (/srv/webroot)": {
+      "t": "Шаблоны статической маскировки (/srv/webroot)",
+      "h": "f8806cdb"
+    },
+    "Static English Decoy Page (html)": {
+      "t": "Статическая страница-приманка на английском (html)",
+      "h": "4d41b816"
+    },
+    "Static Security Audit:": {
+      "t": "Статический аудит безопасности:",
+      "h": "74c4aece"
+    },
+    "Status": {
+      "t": "Статус",
+      "h": "005ef20f"
+    },
+    "Stealth Paths, Anti-Leak Controls & Isolated Credentials": {
+      "t": "Скрытые пути, защита от утечек и изолированные ключи",
+      "h": "952eb609"
+    },
+    "Stealth path and anti-leak policy updated": {
+      "t": "Скрытые пути и политика защиты от утечек обновлены",
+      "h": "647e7ebb"
+    },
+    "Step 1: Verify Current Administrator Password": {
+      "t": "Шаг 1: подтвердите текущий пароль администратора",
+      "h": "63da650c"
+    },
+    "Step 2: Scan the QR code with your authenticator app (or enter the Base32 secret manually), then enter the 6-digit code below.": {
+      "t": "Шаг 2: отсканируйте QR-код приложением-аутентификатором (или введите секрет Base32 вручную), затем введите 6-значный код ниже.",
+      "h": "2f1cc740"
+    },
+    "Stop": {
+      "t": "Остановить",
+      "h": "4b7f7705"
+    },
+    "Stop Stack": {
+      "t": "Остановить стек",
+      "h": "3fa2d531"
+    },
+    "Strict Mode Override:": {
+      "t": "Переопределение строгого режима:",
+      "h": "0d07804d"
+    },
+    "Strict Scan Blocked": {
+      "t": "Заблокировано строгим сканером",
+      "h": "cf424e19"
+    },
+    "Strict Security Scan Mode": {
+      "t": "Строгий режим проверки безопасности",
+      "h": "2162de9e"
+    },
+    "Strict Validate": {
+      "t": "Строгая проверка",
+      "h": "7f6b46fa"
+    },
+    "Strict scan mode requires explicit critical-risk override confirmation": {
+      "t": "Строгий режим сканирования требует явного подтверждения обхода критического риска",
+      "h": "343abc82"
+    },
+    "Strict security scan mode enabled": {
+      "t": "Строгий режим сканирования безопасности включён",
+      "h": "0bc806d7"
+    },
+    "Strict security scan mode set to advisory": {
+      "t": "Строгий режим сканирования безопасности переведён в рекомендательный",
+      "h": "c3a3732a"
+    },
+    "Strictly isolated from the Root API Key; rotating it does not affect panel login or API access.": {
+      "t": "Строго изолирован от корневого API-ключа; его смена не влияет на вход в панель или доступ к API.",
+      "h": "23350c53"
+    },
+    "Subscription Token (sub_token)": {
+      "t": "Токен подписки (sub_token)",
+      "h": "b1a06cea"
+    },
+    "Subscription token rotated": {
+      "t": "Токен подписки обновлён",
+      "h": "bae3c934"
+    },
+    "Summary": {
+      "t": "Сводка",
+      "h": "414eb5b3"
+    },
+    "Summary of 3 safe diagnostic checks; full JSON payload is available below.": {
+      "t": "Сводка 3 безопасных диагностических проверок; полный JSON доступен ниже.",
+      "h": "0495f49c"
+    },
+    "Suspicious Hits": {
+      "t": "Подозрительные запросы",
+      "h": "bc21f68c"
+    },
+    "Suspicious Source IP": {
+      "t": "Подозрительный IP-источник",
+      "h": "1ebbd1a8"
+    },
+    "Switch": {
+      "t": "Переключить",
+      "h": "d9f3d991"
+    },
+    "Switch App & Runtime Edition back to Standard? Existing running containers are not deleted.": {
+      "t": "Вернуть редакцию App \u0026 Runtime Edition к Standard? Существующие запущенные контейнеры не будут удалены.",
+      "h": "4ce43d62"
+    },
+    "Switch Back to Proxy Standard": {
+      "t": "Вернуться к Proxy Standard",
+      "h": "5046a5a2"
+    },
+    "Switch Now": {
+      "t": "Переключить сейчас",
+      "h": "82cfc64d"
+    },
+    "Switch VPS": {
+      "t": "Переключить VPS",
+      "h": "0ddb689a"
+    },
+    "Switch Web UI immediately to default en-US if a language is unreadable.": {
+      "t": "Немедленно переключить Web UI на en-US по умолчанию, если язык нечитаем.",
+      "h": "2b08e8d6"
+    },
+    "Switch to Full Custom Mode": {
+      "t": "Переключиться в полный пользовательский режим",
+      "h": "de2db0bd"
+    },
+    "Switch to Local VPS": {
+      "t": "Перейти на локальный VPS",
+      "h": "a841aa8a"
+    },
+    "Switched App & Runtime Edition to Standard": {
+      "t": "Редакция App \u0026 Runtime Edition переключена на Standard",
+      "h": "759a6f4d"
+    },
+    "Switched Web UI to English (en-US)": {
+      "t": "Web UI переключен на английский (en-US)",
+      "h": "457b86d8"
+    },
+    "Switched to Proxy Standard Edition": {
+      "t": "Выполнено переключение на редакцию Proxy Standard",
+      "h": "7eb58ea0"
+    },
+    "Syncing external store sources...": {
+      "t": "Синхронизация внешних источников магазина...",
+      "h": "197b5f8c"
+    },
+    "System": {
+      "t": "Системный",
+      "h": "8f3184bc"
+    },
+    "System Config Doctor": {
+      "t": "Диагностика конфигурации системы",
+      "h": "9f84c4c9"
+    },
+    "System Default (Follow OS)": {
+      "t": "Системный по умолчанию (как в ОС)",
+      "h": "366f5c55"
+    },
+    "System en-US reference template written to custom.json": {
+      "t": "Эталонный шаблон en-US записан в custom.json",
+      "h": "e18a7ae8"
+    },
+    "TCP BBR + fq tuning applied": {
+      "t": "Тюнинг TCP BBR + fq применён",
+      "h": "d313dc04"
+    },
+    "TCP BBR Congestion Control": {
+      "t": "Контроль перегрузки TCP BBR",
+      "h": "1a1f775c"
+    },
+    "TCPing 443 (Port Reachability)": {
+      "t": "TCPing 443 (доступность порта)",
+      "h": "b6449fc8"
+    },
+    "TLS & Fallback": {
+      "t": "TLS и резервный переход",
+      "h": "e5de31ee"
+    },
+    "TLS / Security": {
+      "t": "TLS / безопасность",
+      "h": "adec5f67"
+    },
+    "TLS Cert": {
+      "t": "Сертификат TLS",
+      "h": "ca6da418"
+    },
+    "TLS Cert Domain (blank = match SNI)": {
+      "t": "Домен сертификата TLS (пусто = как SNI)",
+      "h": "3c5fe7c3"
+    },
+    "TLS Cert Domain (blank = same as domain above)": {
+      "t": "Домен сертификата TLS (пусто = как домен выше)",
+      "h": "91f13d1f"
+    },
+    "TLS Certificate Domain (from certs/)": {
+      "t": "Домен сертификата TLS (из certs/)",
+      "h": "3b293110"
+    },
+    "TLS Domain / SNI Hostname": {
+      "t": "Домен TLS / имя хоста SNI",
+      "h": "6ab15678"
+    },
+    "TLS SNI Domain": {
+      "t": "Домен TLS SNI",
+      "h": "07ce6446"
+    },
+    "TLS SNI Hostname": {
+      "t": "Имя хоста TLS SNI",
+      "h": "b3f27ac7"
+    },
+    "TLS certificate actions available via Tab 04.": {
+      "t": "Действия с сертификатами TLS доступны во вкладке 04.",
+      "h": "ab52f0ec"
+    },
+    "Tag": {
+      "t": "Тег",
+      "h": "f8835433"
+    },
+    "Tags": {
+      "t": "Теги",
+      "h": "76bda0c0"
+    },
+    "Tags (comma-separated)": {
+      "t": "Теги (через запятую)",
+      "h": "69a6be10"
+    },
+    "Target Address (e.g. my-app:8080 or https://example.org)": {
+      "t": "Целевой адрес (напр., my-app:8080 или https://example.org)",
+      "h": "d20de6c1"
+    },
+    "Target Address (e.g. my-app:8080)": {
+      "t": "Целевой адрес (напр., my-app:8080)",
+      "h": "4f254307"
+    },
+    "Target Address (e.g. vvr-xray-xx or my-app:8080)": {
+      "t": "Целевой адрес (напр., vvr-xray-xx или my-app:8080)",
+      "h": "cc6f691c"
+    },
+    "Target Address:": {
+      "t": "Целевой адрес:",
+      "h": "1c648c56"
+    },
+    "Target Host / Group": {
+      "t": "Целевой хост / группа",
+      "h": "82429e30"
+    },
+    "Target Kernel": {
+      "t": "Целевое ядро",
+      "h": "373c7b2d"
+    },
+    "Target Module": {
+      "t": "Целевой модуль",
+      "h": "6770cef0"
+    },
+    "Target Port": {
+      "t": "Целевой порт",
+      "h": "3b661243"
+    },
+    "Target Selector": {
+      "t": "Селектор целей",
+      "h": "ba04b7ad"
+    },
+    "Target Selector (all, tag:name, or comma IDs)": {
+      "t": "Селектор целей (all, tag:name или ID через запятую)",
+      "h": "c88d31ec"
+    },
+    "Target Type": {
+      "t": "Тип цели",
+      "h": "9667a3b0"
+    },
+    "Template / Inactive": {
+      "t": "Шаблон / неактивен",
+      "h": "574973c3"
+    },
+    "Test multi-domain / wildcard cert resolution (e.g. api.v2.example.com)": {
+      "t": "Проверка разрешения мультидоменного / wildcard-сертификата (напр., api.v2.example.com)",
+      "h": "145b8a52"
+    },
+    "Text Contrast": {
+      "t": "Контрастность текста",
+      "h": "085ee658"
+    },
+    "Theme": {
+      "t": "Тема",
+      "h": "4eaf7c92"
+    },
+    "Third-Party App Store Security & Liability Notice": {
+      "t": "Уведомление о безопасности и ответственности сторонних магазинов",
+      "h": "3ca5931c"
+    },
+    "Third-Party App Store Sources & Safety Policy": {
+      "t": "Источники сторонних магазинов и политика безопасности",
+      "h": "97d7fc31"
+    },
+    "Third-Party Store": {
+      "t": "Сторонний магазин",
+      "h": "c7a987ba"
+    },
+    "Third-party disclaimer accepted": {
+      "t": "Отказ от ответственности сторонних источников принят",
+      "h": "2a677c2b"
+    },
+    "This port serves the Umbramux control deck and API directly. To change port mode, 443 sync, or stealth paths, go to Tab 06 Settings.": {
+      "t": "Этот порт напрямую обслуживает панель управления и API Umbramux. Чтобы изменить режим порта, синхронизацию 443 или скрытые пути, перейдите во вкладку 06 «Настройки».",
+      "h": "5dfb2beb"
+    },
+    "Title": {
+      "t": "Заголовок",
+      "h": "24d471a9"
+    },
+    "Token Label": {
+      "t": "Метка токена",
+      "h": "9954537c"
+    },
+    "Too many attempts or setup expired; generate a fresh QR code": {
+      "t": "Слишком много попыток или срок настройки истек; сгенерируйте новый QR-код",
+      "h": "4206a604"
+    },
+    "Total Cached Images": {
+      "t": "Всего кэшированных образов",
+      "h": "7f2ab48d"
+    },
+    "Traffic Behavior": {
+      "t": "Поведение трафика",
+      "h": "ba2e1e44"
+    },
+    "Transactional Apply": {
+      "t": "Транзакционное применение",
+      "h": "7ec79a52"
+    },
+    "Transport & Network": {
+      "t": "Транспорт и сеть",
+      "h": "dac4f0f6"
+    },
+    "Transport / Fingerprint": {
+      "t": "Транспорт / отпечаток",
+      "h": "ec789a6f"
+    },
+    "Transport Network": {
+      "t": "Транспортная сеть",
+      "h": "4dc24bb4"
+    },
+    "Trigger status and remediation advice for each check": {
+      "t": "Статус срабатывания и рекомендации по исправлению для каждой проверки",
+      "h": "76f12caf"
+    },
+    "Two-Factor Auth 2FA (TOTP)": {
+      "t": "Двухфакторная аутентификация 2FA (TOTP)",
+      "h": "b77e159c"
+    },
+    "Two-Factor Authentication (2FA)": {
+      "t": "Двухфакторная аутентификация (2FA)",
+      "h": "9fea67c7"
+    },
+    "Type command or click a Pre-fill preset above, then press Enter...": {
+      "t": "Введите команду или нажмите на предустановку выше, затем нажмите Enter...",
+      "h": "5466d0a1"
+    },
+    "UDP (Hysteria 2)": {
+      "t": "UDP (Hysteria 2)",
+      "h": "442cd04e"
+    },
+    "UDP Hop End Port": {
+      "t": "Конечный порт UDP-хоппинга",
+      "h": "e8fb6b0d"
+    },
+    "UDP Hop Start Port": {
+      "t": "Начальный порт UDP-хоппинга",
+      "h": "5829ce0a"
+    },
+    "UDP Port Hopping (Kernel NAT)": {
+      "t": "Прыжки портов UDP (NAT ядра)",
+      "h": "253a9085"
+    },
+    "UNLOCKED": {
+      "t": "РАЗБЛОКИРОВАНО",
+      "h": "83f3021c"
+    },
+    "Umbramux Control Console": {
+      "t": "Консоль управления Umbramux",
+      "h": "e7158fa4"
+    },
+    "Umbramux Manifest (umbramux-v1)": {
+      "t": "Манифест Umbramux (umbramux-v1)",
+      "h": "30a0ca0d"
+    },
+    "Umbramux Version": {
+      "t": "Версия Umbramux",
+      "h": "34353e2c"
+    },
+    "Unbound": {
+      "t": "Не привязан",
+      "h": "fc0b173a"
+    },
+    "Unified Cache": {
+      "t": "Единый кэш",
+      "h": "823d73eb"
+    },
+    "Unified hub for built-in starter templates, guarded third-party app stores, custom stack composer with kernel supplement, and download mirror settings.": {
+      "t": "Единый центр для встроенных стартовых шаблонов, защищённых сторонних магазинов приложений, конструктора пользовательских стеков с дополнениями ядер и настроек зеркал загрузки.",
+      "h": "4f1a23ec"
+    },
+    "Uninstall": {
+      "t": "Удалить",
+      "h": "83e71839"
+    },
+    "Unique Suspect IPs": {
+      "t": "Уникальные подозрительные IP",
+      "h": "aecf4859"
+    },
+    "Unix socket fallback (unix_socket)": {
+      "t": "Резерв через Unix-сокет (unix_socket)",
+      "h": "76a33eeb"
+    },
+    "Unlock": {
+      "t": "Разблокировать",
+      "h": "9c799975"
+    },
+    "Unlock & Delete": {
+      "t": "Разблокировать и удалить",
+      "h": "03217306"
+    },
+    "Unlock / Lock Higher Privilege Commands (Server SSH / 9-Section Menu)": {
+      "t": "Разблокировать / заблокировать команды с повышенными привилегиями (SSH сервера / меню из 9 разделов)",
+      "h": "47efa3ea"
+    },
+    "Unlock App & Runtime Full Edition (independent from Tab 02 Proxy Edition)? Images remain lazy-pulled on demand.": {
+      "t": "Разблокировать полную редакцию App \u0026 Runtime Full Edition (независимо от Proxy Edition во вкладке 02)? Образы по-прежнему будут загружаться по требованию.",
+      "h": "0016501b"
+    },
+    "Unlock Full": {
+      "t": "Разблокировать Full",
+      "h": "1d7e4c4a"
+    },
+    "Unlock Proxy Full Edition": {
+      "t": "Разблокировать Proxy Full Edition",
+      "h": "5457e5e0"
+    },
+    "Unlock Tier 2 (Docker Exec):": {
+      "t": "Разблокировать уровень 2 (Docker Exec):",
+      "h": "d6450001"
+    },
+    "Unlock Tier 3 (Host Root):": {
+      "t": "Разблокировать уровень 3 (Host Root):",
+      "h": "98f48587"
+    },
+    "Unlocked App & Runtime Full Edition": {
+      "t": "Редакция App \u0026 Runtime Full Edition разблокирована",
+      "h": "0c2a16f4"
+    },
+    "Unmatched Fallback (mux / raw)": {
+      "t": "Откат для несовпавших (mux / raw)",
+      "h": "22c595f0"
+    },
+    "Unmatched Traffic": {
+      "t": "Несовпавший трафик",
+      "h": "71bfe96b"
+    },
+    "Unreachable": {
+      "t": "Недоступен",
+      "h": "69a3b391"
+    },
+    "Update Password": {
+      "t": "Обновить пароль",
+      "h": "ad705ecd"
+    },
+    "Update Remote Token": {
+      "t": "Обновить удалённый токен",
+      "h": "bb987ffb"
+    },
+    "Updated route rule and synced outer router": {
+      "t": "Правило маршрута обновлено и синхронизировано с внешним маршрутизатором",
+      "h": "2f9539e6"
+    },
+    "Upgrade App & Runtime to Full": {
+      "t": "Обновить App \u0026 Runtime до Full",
+      "h": "18ba6b90"
+    },
+    "Upgrade Edition to Full": {
+      "t": "Обновить редакцию до Full",
+      "h": "0da2ba13"
+    },
+    "Upgraded stack builder & on-demand kernel supplement": {
+      "t": "Улучшенный конструктор стеков и дополнения ядер по запросу",
+      "h": "b7acd73f"
+    },
+    "Upgraded to Full Enhanced Edition": {
+      "t": "Обновлено до полной расширенной редакции",
+      "h": "88c81e8d"
+    },
+    "Upload Custom Cert": {
+      "t": "Загрузить сертификат",
+      "h": "ce2af07b"
+    },
+    "Upload Custom Domain or IP Certificate": {
+      "t": "Загрузить доменный или IP-сертификат",
+      "h": "6c2289d8"
+    },
+    "Upload Wallpaper": {
+      "t": "Загрузить обои",
+      "h": "dc5020e2"
+    },
+    "Use 5 Quick Templates": {
+      "t": "Использовать 5 быстрых шаблонов",
+      "h": "b4a6c613"
+    },
+    "Use your web login password (not the 48-char Root API Key or subscription token)": {
+      "t": "Используйте пароль для веб-входа (не 48-символьный Root API-ключ и не токен подписки)",
+      "h": "e827da41"
+    },
+    "Used exclusively for Multi-VPS and CLI automation. Stored hashed on disk (never paste into the Web login password field).": {
+      "t": "Используется исключительно для мульти-VPS и автоматизации через CLI. Хранится на диске в виде хэша (никогда не вставляйте в поле пароля входа в Web).",
+      "h": "c38a5b5e"
+    },
+    "Used when no rule above matches": {
+      "t": "Используется, если ни одно правило выше не совпало",
+      "h": "33e60cdb"
+    },
+    "Uses non-Anycast targets (avoids 223.5.5.5 edge illusion)": {
+      "t": "Использует не-Anycast цели (избегает иллюзии узла 223.5.5.5)",
+      "h": "43590941"
+    },
+    "V2RayN / Base64": {
+      "t": "V2RayN / Base64",
+      "h": "78e54845"
+    },
+    "VLESS Encryption (none or PQC string)": {
+      "t": "Шифрование VLESS (none или строка PQC)",
+      "h": "f311d938"
+    },
+    "VPS Diagnostics [80]": {
+      "t": "Диагностика VPS [80]",
+      "h": "373626d0"
+    },
+    "Validate": {
+      "t": "Проверить",
+      "h": "7a98446b"
+    },
+    "Validate & Apply": {
+      "t": "Проверить и применить",
+      "h": "f8ae6d81"
+    },
+    "Validate & Reload": {
+      "t": "Проверить и перезагрузить",
+      "h": "02a9eae6"
+    },
+    "Validate & Save": {
+      "t": "Проверить и сохранить",
+      "h": "2e01b4ba"
+    },
+    "Value": {
+      "t": "Значение",
+      "h": "d147f96a"
+    },
+    "Verify & Enable 2FA": {
+      "t": "Подтвердить и включить 2FA",
+      "h": "b0b2ecd2"
+    },
+    "Version / Build": {
+      "t": "Версия / сборка",
+      "h": "449d2d92"
+    },
+    "Vertical Policy": {
+      "t": "Вертикальная политика",
+      "h": "7cd1f8fb"
+    },
+    "View 443 Mind-Map": {
+      "t": "Открыть карту порта 443",
+      "h": "0181c22c"
+    },
+    "View Schema": {
+      "t": "Показать схему",
+      "h": "2a6139c3"
+    },
+    "View in Tab 04": {
+      "t": "Открыть во вкладке 04",
+      "h": "0bec8fb8"
+    },
+    "WS/gRPC": {
+      "t": "WS/gRPC",
+      "h": "44578ca4"
+    },
+    "Wallpaper removed": {
+      "t": "Обои удалены",
+      "h": "35455e69"
+    },
+    "Wallpaper uploaded successfully": {
+      "t": "Обои успешно загружены",
+      "h": "bee93dbc"
+    },
+    "Warm": {
+      "t": "Теплый",
+      "h": "04a11b58"
+    },
+    "Web & Runtime": {
+      "t": "Веб и среды",
+      "h": "d6bf7eb3"
+    },
+    "Web Ingress (Single Select)": {
+      "t": "Входной веб-маршрут (одиночный выбор)",
+      "h": "2fa553a1"
+    },
+    "Web Login Password": {
+      "t": "Пароль для веб-входа",
+      "h": "708f46b9"
+    },
+    "Web Stacks & Docker Containers": {
+      "t": "Веб-стеки и контейнеры Docker",
+      "h": "98e83170"
+    },
+    "Web UI": {
+      "t": "Web UI",
+      "h": "ea037271"
+    },
+    "Web UI Entry Path": {
+      "t": "Путь входа в Web UI",
+      "h": "0e53eef0"
+    },
+    "Web UI Language (ui_language)": {
+      "t": "Язык Web UI (ui_language)",
+      "h": "2021d5cd"
+    },
+    "Web stacks (Tab 03) and external/sandbox Docker apps (Tab 05) stay strictly separated": {
+      "t": "Веб-стеки (вкладка 03) и внешние/изолированные приложения Docker (вкладка 05) строго разделены",
+      "h": "9d2ff40e"
+    },
+    "Web2 & DB": {
+      "t": "Web2 и БД",
+      "h": "be067f63"
+    },
+    "WebSocket Path / gRPC ServiceName": {
+      "t": "Путь WebSocket / gRPC ServiceName",
+      "h": "36096866"
+    },
+    "WebStack": {
+      "t": "WebStack",
+      "h": "b21e746b"
+    },
+    "What This Console Does": {
+      "t": "Возможности этой консоли",
+      "h": "b1255585"
+    },
+    "Working Directory (optional)": {
+      "t": "Рабочий каталог (необязательно)",
+      "h": "cb0eac86"
+    },
+    "XHTTP Mode": {
+      "t": "Режим XHTTP",
+      "h": "dc4fdaf2"
+    },
+    "XHTTP Path / gRPC ServiceName": {
+      "t": "Путь XHTTP / gRPC ServiceName",
+      "h": "3ddf41d9"
+    },
+    "XTLS Flow Control": {
+      "t": "Управление потоком XTLS",
+      "h": "03255351"
+    },
+    "You must confirm the HIGH/CRITICAL risk acknowledgement checkbox": {
+      "t": "Необходимо отметить флажок подтверждения риска HIGH/CRITICAL",
+      "h": "22c5d88e"
+    },
+    "Your browser default language differs from the current panel language. Switch now?": {
+      "t": "Язык вашего браузера по умолчанию отличается от текущего языка панели. Переключить сейчас?",
+      "h": "768b9c2f"
+    },
+    "Zero-Dep File Path Map (umbramux rescue)": {
+      "t": "Карта путей без зависимостей (umbramux rescue)",
+      "h": "d83a5d9d"
+    },
+    "chrome (recommended)": {
+      "t": "chrome (рекомендуется)",
+      "h": "4f28bcc5"
+    },
+    "dns (DNS API challenge - required for wildcards)": {
+      "t": "dns (проверка DNS API — обязательна для wildcard)",
+      "h": "97ae2945"
+    },
+    "drop — Silent drop": {
+      "t": "drop — тихий сброс",
+      "h": "0284e740"
+    },
+    "host containers": {
+      "t": "контейнеры хоста",
+      "h": "f5a78129"
+    },
+    "hybrid — GUI rules + custom snippets": {
+      "t": "hybrid — правила GUI + свои фрагменты",
+      "h": "8817caf3"
+    },
+    "managed — Compiled from ordered GUI rules": {
+      "t": "managed — компиляция из упорядоченных правил GUI",
+      "h": "643b3c9c"
+    },
+    "mid-nginx.conf Preview": {
+      "t": "Предпросмотр mid-nginx.conf",
+      "h": "c4d6d830"
+    },
+    "online probe needed": {
+      "t": "требуется онлайн-проверка",
+      "h": "1b34ac55"
+    },
+    "raw_override — Full manual nginx.conf": {
+      "t": "raw_override — полностью ручной nginx.conf",
+      "h": "c616c80b"
+    },
+    "standalone (temporary port 80 listener)": {
+      "t": "standalone (временное прослушивание порта 80)",
+      "h": "3ee5bc4b"
+    },
+    "uTLS Fingerprint": {
+      "t": "Отпечаток uTLS",
+      "h": "0551499d"
+    },
+    "umbramux-features Execution Error": {
+      "t": "Ошибка выполнения umbramux-features",
+      "h": "87bb20bc"
+    },
+    "webroot (port 80 static directory)": {
+      "t": "webroot (статический каталог на порту 80)",
+      "h": "9b5265be"
+    },
+    "← Active Ports": {
+      "t": "← Активные порты",
+      "h": "b0fe2b5b"
+    },
+    "← Back to 5 Templates": {
+      "t": "← Назад к 5 шаблонам",
+      "h": "81a33fe3"
+    },
+    "↑ Higher Priority": {
+      "t": "↑ Выше приоритет",
+      "h": "6733d20d"
+    },
+    "▾ Hide More & Legacy Kernels": {
+      "t": "▾ Скрыть дополнительные и устаревшие ядра",
+      "h": "b35aea47"
+    }
+  },
+  "prefixes": [
+    [
+      "Port Topology (",
+      "Топология портов ("
+    ],
+    [
+      "TLS Cert Manager (",
+      "Менеджер сертификатов TLS ("
+    ],
+    [
+      "Mid-Nginx Sites (",
+      "Сайты mid-nginx ("
+    ],
+    [
+      "NAT Hopping (",
+      "NAT-прыжки ("
+    ],
+    [
+      "Active Probes (",
+      "Активные зонды ("
+    ],
+    [
+      "Expert (",
+      "Эксперт ("
+    ],
+    [
+      "Identities & Quota (",
+      "Клиенты и квоты ("
+    ],
+    [
+      "03 Web & Runtime (",
+      "03 Веб и среды ("
+    ],
+    [
+      "03 App & Runtime (",
+      "03 Приложения и среды ("
+    ],
+    [
+      "05 Docker & Sandbox (",
+      "05 Docker и песочница ("
+    ],
+    [
+      "Deployed Proxy Kernels (",
+      "Развёрнутые прокси-ядра ("
+    ],
+    [
+      "Exported Nodes & Multi-Client Subscriptions (",
+      "Экспортированные узлы и мультиклиентские подписки ("
+    ],
+    [
+      "Deployed App & Web Stacks (",
+      "Развёрнутые приложения и веб-стеки ("
+    ],
+    [
+      "Standalone Web & Runtime Containers (",
+      "Отдельные веб-контейнеры и среды ("
+    ],
+    [
+      "Built-In Minimal Official Templates (",
+      "Встроенные минимальные официальные шаблоны ("
+    ],
+    [
+      "Deployed Template Apps (",
+      "Развёрнутые шаблонные приложения ("
+    ],
+    [
+      "Deployed Third-Party Apps (",
+      "Развёрнутые сторонние приложения ("
+    ],
+    [
+      "External Community Store Catalog (",
+      "Каталог внешнего магазина сообщества ("
+    ],
+    [
+      "Auto-Detected Environment Variables (",
+      "Автообнаруженные переменные окружения ("
+    ],
+    [
+      "Active Third-Party Download Sources (",
+      "Активные сторонние источники загрузки ("
+    ],
+    [
+      "Single-Module Standalone Catalog (",
+      "Каталог автономных одиночных модулей ("
+    ],
+    [
+      "Standard Baseline (",
+      "Стандартная база ("
+    ],
+    [
+      "Full Extensions (",
+      "Полные расширения ("
+    ],
+    [
+      "Pull Selected (",
+      "Скачать выбранное ("
+    ],
+    [
+      "All Host Docker Containers (",
+      "Все контейнеры Docker на хосте ("
+    ],
+    [
+      "Local Docker Images (",
+      "Локальные образы Docker ("
+    ],
+    [
+      "External Imports, App Store & Blank Linux Sandboxes (",
+      "Внешний импорт, магазин приложений и чистые песочницы Linux ("
+    ],
+    [
+      "External Imports & Blank Linux Sandboxes (",
+      "Внешний импорт и чистые песочницы Linux ("
+    ],
+    [
+      "All (",
+      "Все ("
+    ],
+    [
+      "Clear (",
+      "Очистить ("
+    ],
+    [
+      "Loading (",
+      "Загрузка ("
+    ],
+    [
+      "Syntax Check: ",
+      "Проверка синтаксиса: "
+    ],
+    [
+      "Deploy Template: ",
+      "Развернуть шаблон: "
+    ],
+    [
+      "Template Deployed: ",
+      "Шаблон развёрнут: "
+    ],
+    [
+      "Deploy Third-Party App: ",
+      "Развернуть стороннее приложение: "
+    ],
+    [
+      "Third-Party App Deployed: ",
+      "Стороннее приложение развёрнуто: "
+    ],
+    [
+      "Stack Preview: ",
+      "Предпросмотр стека: "
+    ],
+    [
+      "Stack Built: ",
+      "Стек собран: "
+    ],
+    [
+      "Build Complete: ",
+      "Сборка завершена: "
+    ],
+    [
+      "Create Instance: ",
+      "Создать экземпляр: "
+    ],
+    [
+      "Runtime Build Result: ",
+      "Результат сборки среды: "
+    ],
+    [
+      "Node Export: ",
+      "Экспорт узла: "
+    ],
+    [
+      "Unable to reach target server (",
+      "Не удаётся подключиться к целевому серверу ("
+    ],
+    [
+      "Quick Add Hop Range to ",
+      "Быстро добавить диапазон прыжков для "
+    ],
+    [
+      "Deployed template: ",
+      "Шаблон развёрнут: "
+    ],
+    [
+      "Deployed third-party app: ",
+      "Стороннее приложение развёрнуто: "
+    ],
+    [
+      "Template deploy failed: ",
+      "Сбой развёртывания шаблона: "
+    ],
+    [
+      "Third-party deploy failed: ",
+      "Сбой развёртывания стороннего приложения: "
+    ],
+    [
+      "Scan failed: ",
+      "Сбой сканирования: "
+    ],
+    [
+      "Build failed: ",
+      "Сбой сборки: "
+    ],
+    [
+      "Deploy failed: ",
+      "Сбой развёртывания: "
+    ],
+    [
+      "Delete failed: ",
+      "Сбой удаления: "
+    ],
+    [
+      "Save failed: ",
+      "Сбой сохранения: "
+    ],
+    [
+      "Create failed: ",
+      "Сбой создания: "
+    ],
+    [
+      "Restart failed: ",
+      "Сбой перезапуска: "
+    ],
+    [
+      "Pull failed: ",
+      "Сбой загрузки образа: "
+    ],
+    [
+      "Supplement pull failed: ",
+      "Сбой доустановки модуля: "
+    ],
+    [
+      "Remote fetch failed: ",
+      "Сбой удалённой загрузки: "
+    ],
+    [
+      "Fetch & scan failed: ",
+      "Сбой загрузки и сканирования: "
+    ],
+    [
+      "Catalog sync failed: ",
+      "Сбой синхронизации каталога: "
+    ],
+    [
+      "Update source failed: ",
+      "Сбой обновления источника: "
+    ],
+    [
+      "Removed instance: ",
+      "Экземпляр удалён: "
+    ],
+    [
+      "Removed web stack: ",
+      "Веб-стек удалён: "
+    ],
+    [
+      "Removed store source: ",
+      "Источник магазина удалён: "
+    ],
+    [
+      "Added custom store source: ",
+      "Добавлен источник магазина: "
+    ],
+    [
+      "Switched active server to: ",
+      "Активный сервер переключён на: "
+    ],
+    [
+      "Applied stack preset: ",
+      "Применён пресет стека: "
+    ],
+    [
+      "Created and started instance: ",
+      "Экземпляр создан и запущен: "
+    ],
+    [
+      "Created instance: ",
+      "Экземпляр создан: "
+    ],
+    [
+      "Image pulled: ",
+      "Образ загружен: "
+    ],
+    [
+      "Image removed: ",
+      "Образ удалён: "
+    ],
+    [
+      "Services (",
+      "Службы ("
+    ],
+    [
+      "Images (",
+      "Образы ("
+    ],
+    [
+      "Detected ENV Vars (",
+      "Обнаруженные ENV ("
+    ],
+    [
+      "Enabled source: ",
+      "Источник включён: "
+    ],
+    [
+      "Disabled source: ",
+      "Источник отключён: "
+    ],
+    [
+      "Show Advanced Settings (",
+      "Показать расширенные настройки ("
+    ],
+    [
+      "Select Proxy Kernel (",
+      "Выбрать ядро прокси ("
+    ],
+    [
+      "Select Protocol & Endpoint (",
+      "Выбрать протокол и конечную точку ("
+    ],
+    [
+      "Proxy Full & Legacy (",
+      "Прокси (полный и устаревшие) ("
+    ],
+    [
+      "Proxy Cache ",
+      "Кэш прокси "
+    ],
+    [
+      "App Cache ",
+      "Кэш приложений "
+    ],
+    [
+      "App Standard (",
+      "Стандартные приложения ("
+    ],
+    [
+      "App Full Extensions (",
+      "Полные расширения приложений ("
+    ],
+    [
+      "Live Config Preview: ",
+      "Предпросмотр конфигурации: "
+    ],
+    [
+      "Exposure risk scorer error: ",
+      "Ошибка оценки риска раскрытия: "
+    ],
+    [
+      "Active Instances & Nodes (",
+      "Активные экземпляры и узлы ("
+    ],
+    [
+      "Active Proxy Instances (",
+      "Активные экземпляры прокси ("
+    ],
+    [
+      "Kernel Manager (",
+      "Менеджер ядер ("
+    ],
+    [
+      "More & Legacy Kernels (",
+      "Другие и устаревшие ядра ("
+    ],
+    [
+      "▸ Show More & Legacy Kernels (",
+      "▸ Показать другие и устаревшие ядра ("
+    ],
+    [
+      "Active Proxy TLS & Fallback Bindings (",
+      "Активные привязки TLS и Fallback для прокси ("
+    ],
+    [
+      "Proxy Kernels (",
+      "Ядра прокси ("
+    ],
+    [
+      "App & Runtime (",
+      "Приложения и среда выполнения ("
+    ],
+    [
+      "Cached Only (",
+      "Только кэшированные ("
+    ],
+    [
+      "Unified Docker Cache & Kernel Overview (",
+      "Единый обзор кэша Docker и ядер ("
+    ],
+    [
+      "Uninstalling module ",
+      "Удаление модуля "
+    ],
+    [
+      "Removed cached image for ",
+      "Удалён кэшированный образ для "
+    ],
+    [
+      "One-Step Proxy TLS & Fallback Bindings (",
+      "Привязки TLS и Fallback для прокси в один шаг ("
+    ],
+    [
+      "Shared Camouflage Webroot Files (",
+      "Общие файлы маскировки webroot ("
+    ],
+    [
+      "Bind TLS & Fallback: ",
+      "Привязать TLS и Fallback: "
+    ],
+    [
+      "Users & Identities (",
+      "Пользователи и профили ("
+    ],
+    [
+      "Edit Identity: ",
+      "Редактировать профиль: "
+    ],
+    [
+      "ACME issuance failed: ",
+      "Ошибка выпуска ACME: "
+    ],
+    [
+      "AI bundle export failed: ",
+      "Ошибка экспорта пакета ИИ: "
+    ],
+    [
+      "Action failed: ",
+      "Ошибка действия: "
+    ],
+    [
+      "Adapter not found for kernel: ",
+      "Адаптер для ядра не найден: "
+    ],
+    [
+      "Add failed: ",
+      "Ошибка добавления: "
+    ],
+    [
+      "Add rule failed: ",
+      "Ошибка добавления правила: "
+    ],
+    [
+      "Applied custom language: ",
+      "Применён пользовательский язык: "
+    ],
+    [
+      "Applied static camouflage template: ",
+      "Применён статический шаблон маскировки: "
+    ],
+    [
+      "Apply failed: ",
+      "Ошибка применения: "
+    ],
+    [
+      "Auto-fix failed: ",
+      "Ошибка автоисправления: "
+    ],
+    [
+      "Batch action failed: ",
+      "Ошибка пакетного действия: "
+    ],
+    [
+      "Cannot enable identity: ",
+      "Не удалось включить профиль: "
+    ],
+    [
+      "Cert distribution failed: ",
+      "Ошибка распространения сертификата: "
+    ],
+    [
+      "Check failed: ",
+      "Ошибка проверки: "
+    ],
+    [
+      "Config update failed: ",
+      "Ошибка обновления конфигурации: "
+    ],
+    [
+      "Container action failed: ",
+      "Ошибка действия с контейнером: "
+    ],
+    [
+      "Convert failed: ",
+      "Ошибка преобразования: "
+    ],
+    [
+      "Create sandbox failed: ",
+      "Ошибка создания песочницы: "
+    ],
+    [
+      "Diff failed: ",
+      "Ошибка сравнения (diff): "
+    ],
+    [
+      "Disable failed: ",
+      "Ошибка отключения: "
+    ],
+    [
+      "Download failed: ",
+      "Ошибка загрузки: "
+    ],
+    [
+      "Editing Managed Instance: ",
+      "Редактирование управляемого экземпляра: "
+    ],
+    [
+      "Enable BBR failed: ",
+      "Ошибка включения BBR: "
+    ],
+    [
+      "Execution failed: ",
+      "Ошибка выполнения: "
+    ],
+    [
+      "Export failed: ",
+      "Ошибка экспорта: "
+    ],
+    [
+      "External probe failed: ",
+      "Ошибка внешней проверки: "
+    ],
+    [
+      "Failed to add hopping rule: ",
+      "Не удалось добавить правило смены портов: "
+    ],
+    [
+      "Failed to add source: ",
+      "Не удалось добавить источник: "
+    ],
+    [
+      "Failed to apply custom language: ",
+      "Не удалось применить пользовательский язык: "
+    ],
+    [
+      "Failed to generate QR: ",
+      "Не удалось создать QR: "
+    ],
+    [
+      "Failed to generate share link: ",
+      "Не удалось создать ссылку для отправки: "
+    ],
+    [
+      "Failed to load AI Guide: ",
+      "Не удалось загрузить руководство по ИИ: "
+    ],
+    [
+      "Failed to load custom language library: ",
+      "Не удалось загрузить библиотеку пользовательских языков: "
+    ],
+    [
+      "Failed to load file content: ",
+      "Не удалось загрузить содержимое файла: "
+    ],
+    [
+      "Failed to load file: ",
+      "Не удалось загрузить файл: "
+    ],
+    [
+      "Failed to load identities: ",
+      "Не удалось загрузить профили: "
+    ],
+    [
+      "Failed to load instance config: ",
+      "Не удалось загрузить конфигурацию экземпляра: "
+    ],
+    [
+      "Failed to load proxy kernel catalog: ",
+      "Не удалось загрузить каталог ядер прокси: "
+    ],
+    [
+      "Failed to load quick templates: ",
+      "Не удалось загрузить быстрые шаблоны: "
+    ],
+    [
+      "Failed to load sandbox catalog: ",
+      "Не удалось загрузить каталог песочниц: "
+    ],
+    [
+      "Failed to load scoped tokens: ",
+      "Не удалось загрузить ограниченные токены: "
+    ],
+    [
+      "Failed to load snapshots: ",
+      "Не удалось загрузить снимки: "
+    ],
+    [
+      "Failed to load unified cache overview: ",
+      "Не удалось загрузить единый обзор кэша: "
+    ],
+    [
+      "Failed to open Escape Hatch: ",
+      "Не удалось открыть Escape Hatch: "
+    ],
+    [
+      "Failed to prepare Compose deploy wizard: ",
+      "Не удалось подготовить мастер развёртывания Compose: "
+    ],
+    [
+      "Failed to remove source: ",
+      "Не удалось удалить источник: "
+    ],
+    [
+      "Failed to update disclaimer state: ",
+      "Не удалось обновить статус уведомления: "
+    ],
+    [
+      "Failed to update strict scan mode: ",
+      "Не удалось обновить режим строгой проверки: "
+    ],
+    [
+      "Fleet apply halted: ",
+      "Применение к флоту остановлено: "
+    ],
+    [
+      "Hardening applied: ",
+      "Усиление защиты применено: "
+    ],
+    [
+      "Hardening failed: ",
+      "Ошибка усиления защиты: "
+    ],
+    [
+      "Import failed: ",
+      "Ошибка импорта: "
+    ],
+    [
+      "Imported Compose stack: ",
+      "Импортирован стек Compose: "
+    ],
+    [
+      "Imported and started Compose stack: ",
+      "Импортирован и запущен стек Compose: "
+    ],
+    [
+      "Imported and started external app: ",
+      "Импортировано и запущено внешнее приложение: "
+    ],
+    [
+      "Imported external app: ",
+      "Импортировано внешнее приложение: "
+    ],
+    [
+      "Invalid JSON payload: ",
+      "Некорректные данные JSON: "
+    ],
+    [
+      "Invalid JSON: ",
+      "Некорректный JSON: "
+    ],
+    [
+      "Kickoff prompt failed: ",
+      "Ошибка стартового запроса: "
+    ],
+    [
+      "Mode switch failed: ",
+      "Ошибка переключения режима: "
+    ],
+    [
+      "Overview diagnostic failed: ",
+      "Ошибка обзорной диагностики: "
+    ],
+    [
+      "Password update failed: ",
+      "Ошибка обновления пароля: "
+    ],
+    [
+      "Ping failed: ",
+      "Ошибка пинга: "
+    ],
+    [
+      "Policy update failed: ",
+      "Ошибка обновления политики: "
+    ],
+    [
+      "Poll failed: ",
+      "Ошибка опроса: "
+    ],
+    [
+      "Preview failed: ",
+      "Ошибка предпросмотра: "
+    ],
+    [
+      "Probe failed: ",
+      "Ошибка проверки: "
+    ],
+    [
+      "Promote failed: ",
+      "Ошибка повышения: "
+    ],
+    [
+      "Proxy edition update failed: ",
+      "Ошибка обновления редакции прокси: "
+    ],
+    [
+      "Prune failed: ",
+      "Ошибка очистки: "
+    ],
+    [
+      "Query failed: ",
+      "Ошибка запроса: "
+    ],
+    [
+      "Regeneration failed: ",
+      "Ошибка повторной генерации: "
+    ],
+    [
+      "Remove custom source failed: ",
+      "Ошибка удаления пользовательского источника: "
+    ],
+    [
+      "Remove failed: ",
+      "Ошибка удаления: "
+    ],
+    [
+      "Removed container: ",
+      "Удалён контейнер: "
+    ],
+    [
+      "Renewal failed: ",
+      "Ошибка продления: "
+    ],
+    [
+      "Reorder failed: ",
+      "Ошибка изменения порядка: "
+    ],
+    [
+      "Reset failed: ",
+      "Ошибка сброса: "
+    ],
+    [
+      "Resolve failed: ",
+      "Ошибка разрешения: "
+    ],
+    [
+      "Restore failed: ",
+      "Ошибка восстановления: "
+    ],
+    [
+      "Revoke failed: ",
+      "Ошибка отзыва: "
+    ],
+    [
+      "Rollback failed: ",
+      "Ошибка отката: "
+    ],
+    [
+      "Rotation failed: ",
+      "Ошибка ротации: "
+    ],
+    [
+      "SQLite import failed: ",
+      "Ошибка импорта SQLite: "
+    ],
+    [
+      "Save custom source failed: ",
+      "Ошибка сохранения пользовательского источника: "
+    ],
+    [
+      "Save theme failed: ",
+      "Ошибка сохранения темы: "
+    ],
+    [
+      "Schema load failed: ",
+      "Ошибка загрузки схемы: "
+    ],
+    [
+      "Snapshot failed: ",
+      "Ошибка создания снимка: "
+    ],
+    [
+      "Spec export failed: ",
+      "Ошибка экспорта спецификации: "
+    ],
+    [
+      "Speedtest failed: ",
+      "Ошибка теста скорости: "
+    ],
+    [
+      "Subscription aggregation failed: ",
+      "Ошибка объединения подписок: "
+    ],
+    [
+      "Switch failed: ",
+      "Ошибка переключения: "
+    ],
+    [
+      "TLS bind failed: ",
+      "Ошибка привязки TLS: "
+    ],
+    [
+      "Template not found: ",
+      "Шаблон не найден: "
+    ],
+    [
+      "Template reset failed: ",
+      "Ошибка сброса шаблона: "
+    ],
+    [
+      "Token creation failed: ",
+      "Ошибка создания токена: "
+    ],
+    [
+      "Trace failed: ",
+      "Ошибка трассировки: "
+    ],
+    [
+      "Uninstall failed: ",
+      "Ошибка удаления: "
+    ],
+    [
+      "Unlock check failed: ",
+      "Ошибка проверки разблокировки: "
+    ],
+    [
+      "Unlock failed: ",
+      "Ошибка разблокировки: "
+    ],
+    [
+      "Update failed: ",
+      "Ошибка обновления: "
+    ],
+    [
+      "Update rule failed: ",
+      "Ошибка обновления правила: "
+    ],
+    [
+      "Upgrade failed: ",
+      "Ошибка обновления версии: "
+    ],
+    [
+      "Username update failed: ",
+      "Ошибка обновления имени пользователя: "
+    ],
+    [
+      "Username updated to: ",
+      "Имя пользователя обновлено на: "
+    ],
+    [
+      "Validation failed: ",
+      "Ошибка проверки данных: "
+    ],
+    [
+      "Verification failed: ",
+      "Ошибка верификации: "
+    ],
+    [
+      "Wallpaper upload failed: ",
+      "Ошибка загрузки обоев: "
+    ]
+  ],
+  "regex": [
+    [
+      "^CPU Usage \\((\\d+) cores\\)$",
+      "Загрузка ЦП ($1 ядер)"
+    ],
+    [
+      "^Memory \\((.+)\\)$",
+      "Память ($1)"
+    ],
+    [
+      "^Disk \\((.+)\\)$",
+      "Диск ($1)"
+    ],
+    [
+      "^Active Ports \\((.+)\\)$",
+      "Активные порты ($1)"
+    ],
+    [
+      "^All Ports \\((.+)\\)$",
+      "Все порты ($1)"
+    ],
+    [
+      "^Port (\\d+)\\/(TCP|UDP) Mind-Map$",
+      "Карта связей порта $1/$2"
+    ],
+    [
+      "^(\\d+) policies$",
+      "Политик: $1"
+    ],
+    [
+      "^(\\d+) active$",
+      "Активно: $1"
+    ],
+    [
+      "^(\\d+) on$",
+      "Вкл.: $1"
+    ],
+    [
+      "^(\\d+) External Source\\(s\\)$",
+      "Внешних источников: $1"
+    ],
+    [
+      "^Cache (\\d+)\\/(\\d+)$",
+      "Кэш $1/$2"
+    ],
+    [
+      "^(\\d+)\\/(\\d+) running$",
+      "Запущено $1/$2"
+    ],
+    [
+      "^Pulling module (.+)\\.\\.\\.$",
+      "Загрузка модуля $1..."
+    ],
+    [
+      "^Pulling (\\d+) selected module\\(s\\)\\.\\.\\.$",
+      "Загрузка выбранных модулей ($1)..."
+    ],
+    [
+      "^Fetching & scanning (.+)\\.\\.\\.$",
+      "Загрузка и сканирование $1..."
+    ],
+    [
+      "^Saved custom source for (.+)$",
+      "Сохранён пользовательский источник для $1"
+    ],
+    [
+      "^Removed custom source for (.+)$",
+      "Удалён пользовательский источник для $1"
+    ],
+    [
+      "^(\\d+) / (\\d+) pts · Low Risk \\(Green\\)$",
+      "$1 / $2 балл. · Низкий риск (зелёный)"
+    ],
+    [
+      "^(\\d+) / (\\d+) pts · Moderate Risk \\(Yellow - Caution During Sensitive Periods\\)$",
+      "$1 / $2 балл. · Умеренный риск (жёлтый — осторожность в чувствительные периоды)"
+    ],
+    [
+      "^(\\d+) / (\\d+) pts · High Risk \\(Orange - Hardening Recommended\\)$",
+      "$1 / $2 балл. · Высокий риск (оранжевый — рекомендуется усиление защиты)"
+    ],
+    [
+      "^(\\d+) / (\\d+) pts · Critical Risk \\(Red - Immediate Hardening Required\\)$",
+      "$1 / $2 балл. · Критический риск (красный — требуется немедленное усиление защиты)"
+    ],
+    [
+      "^0 pts ✓$",
+      "0 балл. ✓"
+    ],
+    [
+      "^\\+(\\d+) pts$",
+      "+$1 балл."
+    ],
+    [
+      "^(\\d+) proxies · (\\d+) nodes · (\\d+) identities$",
+      "$1 прокси · $2 узлов · $3 профилей"
+    ],
+    [
+      "^\\s*/ 100 probe score$",
+      " / 100 баллов проверки"
+    ],
+    [
+      "^\\s*host containers$",
+      " контейнеров на хосте"
+    ],
+    [
+      "^Docker ONLINE$",
+      "Docker В СЕТИ"
+    ],
+    [
+      "^Docker OFFLINE$",
+      "Docker НЕ В СЕТИ"
+    ]
+  ]
+}

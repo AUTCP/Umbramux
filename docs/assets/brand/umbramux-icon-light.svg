@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <defs>
+    <linearGradient id="umx-light-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#ececef"/>
+    </linearGradient>
+    <mask id="umx-light-mask">
+      <rect width="256" height="256" fill="#ffffff"/>
+      <g transform="translate(82 44) scale(1.30)">
+        <polygon points="4,47 96,8 78,80 58,70 43,84 39,59" fill="#000000" stroke="#000000" stroke-width="15" stroke-linejoin="round"/>
+      </g>
+    </mask>
+  </defs>
+  <rect x="8" y="8" width="240" height="240" rx="54" fill="url(#umx-light-bg)" stroke="#18181b" stroke-width="3.5"/>
+  <path d="M 54 66 H 96 V 140 A 32 32 0 0 0 160 140 V 66 H 202 V 140 A 74 74 0 0 1 54 140 Z" fill="#111216" mask="url(#umx-light-mask)"/>
+  <g transform="translate(82 44) scale(1.30)">
+    <polygon points="4,47 96,8 39,59" fill="#09090b"/>
+    <polygon points="49,64 96,8 78,80" fill="#27272a"/>
+    <polygon points="39,59 96,8 49,64 43,84" fill="#71717a"/>
+    <polygon points="43,84 49,64 58,70" fill="#52525b"/>
+  </g>
+</svg>

@@ -1,0 +1,6483 @@
+{
+  "meta": {
+    "code": "tr-TR",
+    "name": "Türkçe (Türkiye)",
+    "dir": "ltr",
+    "fallback": "en-US",
+    "pack_version": "0.9.6"
+  },
+  "scope_versions": {
+    "cli_1x": 1,
+    "cli_2x": 1,
+    "cli_3x": 1,
+    "cli_4x": 1,
+    "cli_5x": 1,
+    "cli_6x": 1,
+    "cli_7x": 1,
+    "cli_8x": 1,
+    "cli_9x": 1,
+    "cli_core": 1,
+    "console": 1,
+    "tab_apps": 1,
+    "tab_docker": 1,
+    "tab_overview": 1,
+    "tab_ports": 1,
+    "tab_proxy": 1,
+    "tab_settings": 1,
+    "ui_chrome": 1
+  },
+  "cli": {
+    "invalid_choice": {
+      "t": "Geçersiz seçim. Listelenen iki basamaklı bir kod veya uzman tuşu (c / p / e) girin.",
+      "h": "0a775ccb"
+    },
+    "m_00": {
+      "t": "00. Konsoldan Çık (00 / 0 / q girin)",
+      "h": "4701eaf6"
+    },
+    "m_10": {
+      "t": "10. Sistem Durum Özeti ve Ana Makine Eski Yol Taraması",
+      "h": "54f0b565"
+    },
+    "m_11": {
+      "t": "11. Yapılandırma Sağlık Doktoru ve Sürüm Uyumsuzluğu Onarımı",
+      "h": "b6510641"
+    },
+    "m_12": {
+      "t": "12. Kurulum Sihirbazını Yeniden Çalıştır (Sürüm / Panel / Başlatma)",
+      "h": "05b9939e"
+    },
+    "m_13": {
+      "t": "13. Arayüz Dilini Değiştir (en-US / zh-TW / Özel Paket)",
+      "h": "9c07acf7"
+    },
+    "m_20": {
+      "t": "20. Çekirdek Modüllerini Gözat ve Kur (Standard / Full İsteğe Bağlı)",
+      "h": "e73b7cd8"
+    },
+    "m_21": {
+      "t": "21. Çekirdek Sürümleri (Canlı Sorgu / Güncel veya Eski Etiket Sabitle)",
+      "h": "0afb9923"
+    },
+    "m_22": {
+      "t": "22. Çekirdek Örneklerini Yönet, Başlat/Durdur veya Kaldır",
+      "h": "d422b86b"
+    },
+    "m_23": {
+      "t": "23. Docker Yöneticisi v2 (Linux Korumalı Alan / sshd'siz Kabuk / Özel Uygulamalar)",
+      "h": "c88ab43d"
+    },
+    "m_30": {
+      "t": "30. Panel Ayarları ve HTTPS Katmanı (Yüksek Port/443/Yerel/CLI)",
+      "h": "66e2004b"
+    },
+    "m_31": {
+      "t": "31. Kimlik Bilgileri, 2FA (TOTP), Root API Key ve Giriş Kilidi Açma",
+      "h": "fe00c6e0"
+    },
+    "m_32": {
+      "t": "32. Sertifika Merkezi (Çevrimiçi ACME / Yükleme ve IP Sert. / Kendinden İmzalı / Yenileme)",
+      "h": "826c7f79"
+    },
+    "m_40": {
+      "t": "40. Dış Port Matrisi (TCP/UDP Modları, Çakışmalar ve Canlı Durum)",
+      "h": "99338064"
+    },
+    "m_41": {
+      "t": "41. Port Ekle/Sil veya 3 Modu Ayarla (direct / mux / raw)",
+      "h": "067e9a4a"
+    },
+    "m_42": {
+      "t": "42. Kurallar, Öncelik, mid-nginx Siteleri, Uzman Yapılandırma ve Uygula",
+      "h": "7b738dfc"
+    },
+    "m_43": {
+      "t": "43. Etkin Tarama Değerlendirme Aracı (443/80 Tarama Yoğunluğu ve IP'ler)",
+      "h": "6d719a7d"
+    },
+    "m_44": {
+      "t": "44. Statik Kamuflaj Şablonları ve Webroot Yöneticisi",
+      "h": "817f0c5f"
+    },
+    "m_45": {
+      "t": "45. Çekirdek NAT Port Atlama (UDP Aralığı örn. 20000-50000 -\u003e 443)",
+      "h": "e6205787"
+    },
+    "m_50": {
+      "t": "50. Proxy Oluşturucu ve 7 Tek Protokollü Şablon (VVR/VVT/H2/H2-Hop/WG/Naive/AnyTLS)",
+      "h": "72ed01fd"
+    },
+    "m_51": {
+      "t": "51. Kurulmuş Düğümleri ve Örnekleri Temizle veya Kaldır",
+      "h": "c703079d"
+    },
+    "m_52": {
+      "t": "52. Paylaşım Bağlantıları, Terminal QR Code ve Abonelikleri Dışa Aktar",
+      "h": "da00fd10"
+    },
+    "m_53": {
+      "t": "53. Eski Sistemden Geçiş (3x-ui SQLite İçe Aktar / Çekirdekler Arası Dönüştür)",
+      "h": "a3afe982"
+    },
+    "m_60": {
+      "t": "60. Acil Çıkış Kapısı (Kilitle/Aç / .env / Anlık Görüntüler / Geri Al)",
+      "h": "5685a74c"
+    },
+    "m_61": {
+      "t": "61. Dil Çalışma Zamanı Derlemesi ve Cron Görev Zamanlayıcı",
+      "h": "a4f19b10"
+    },
+    "m_70": {
+      "t": "70. Canlı Konteyner Günlükleri ve Sistem Telemetri Ayrıntıları",
+      "h": "4d53dc46"
+    },
+    "m_71": {
+      "t": "71. Taşınabilir Arşiv Yedekleme ve Geri Yükleme (.tar.gz)",
+      "h": "210145d5"
+    },
+    "m_80": {
+      "t": "80. VPS Tanılama Merkezi (IP Kalitesi/Erişim/Küresel Ping/Hız Testi [Yardımcı])",
+      "h": "8706a0cf"
+    },
+    "m_81": {
+      "t": "81. 6 Boyutlu Maruz Kalma Risk Skoru Değerlendirmesi",
+      "h": "7120c659"
+    },
+    "m_82": {
+      "t": "82. Maruz Kalma Riski Sıkılaştırma Araç Kutusu ve REALITY SNI Yoklaması",
+      "h": "f1ffdbae"
+    },
+    "m_83": {
+      "t": "83. Çekirdek Ağ İnce Ayarı ve TCP BBR Durumu / Etkinleştirme",
+      "h": "2125b8f7"
+    },
+    "m_90": {
+      "t": "90. Tümünü veya Tek Bir Docker Konteynerini Hızlı Yeniden Başlat",
+      "h": "352c1ed1"
+    },
+    "m_91": {
+      "t": "91. Umbramux Çekirdek Servislerini Yeniden Başlat (systemctl restart umbramux-portd umbramux-core)",
+      "h": "6efe4f1b"
+    },
+    "m_c": {
+      "t": "c.  CLI Hızlı Başvuru (10 Alanda Sadeleştirilmiş 'umbramux' Komutları)",
+      "h": "989128a9"
+    },
+    "m_e": {
+      "t": "e.  Uzman Ham Mod (nano/vi ile Dosya Düzenle / Yerel docker compose)",
+      "h": "3913c838"
+    },
+    "m_p": {
+      "t": "p.  Disk Dosya Yolu Haritası ve Manuel Kurtarma Kılavuzu (umbramux rescue)",
+      "h": "084dbf0f"
+    },
+    "press_enter": {
+      "t": "Ana menüye dönmek için Enter'a basın...",
+      "h": "b1ea3fb6"
+    },
+    "press_enter_stay": {
+      "t": "Bu menüde kalmak için Enter'a basın...",
+      "h": "e6288346"
+    },
+    "prompt_choice": {
+      "t": "Seçenek girin [10-91 / c,p,e / 00]: ",
+      "h": "64fb340c"
+    },
+    "sec_1x": {
+      "t": "-- [1x] Sistem Özeti, Yapılandırma Doktoru ve Kurulum --------",
+      "h": "c896354d"
+    },
+    "sec_2x": {
+      "t": "-- [2x] Çekirdek Uygulama Mağazası ve Docker Yöneticisi v2 ---",
+      "h": "501e5866"
+    },
+    "sec_3x": {
+      "t": "-- [3x] Panel Erişim Modu, TLS Sertifikaları ve Kimlik -------",
+      "h": "b0b28e8a"
+    },
+    "sec_4x": {
+      "t": "-- [4x] Dış Port Yöneticisi v3 (direct/mux/raw/NAT/Probe) ----",
+      "h": "4e83bcab"
+    },
+    "sec_5x": {
+      "t": "-- [5x] Proxy Oluşturucu, Şablonlar, Dışa Aktarma ve Geçiş ---",
+      "h": "ca68d9c0"
+    },
+    "sec_6x": {
+      "t": "-- [6x] Acil Çıkış Kapısı ve Çalışma Zamanı Alanları ---------",
+      "h": "1081adc7"
+    },
+    "sec_7x": {
+      "t": "-- [7x] Konteyner Günlükleri, Telemetri ve Yedekleme ---------",
+      "h": "ffcc91f3"
+    },
+    "sec_8x": {
+      "t": "-- [8x] VPS Tanılama, GFW Risk Skoru ve BBR İnce Ayarı -------",
+      "h": "7eca7bb9"
+    },
+    "sec_9x": {
+      "t": "-- [9x] Hızlı Yeniden Başlatma ve Servis Güç Kontrolü --------",
+      "h": "2e288ab9"
+    },
+    "sec_exp": {
+      "t": "-- [Uzman ve Düşük Düzey Tuşlar (2 Basamaklı Slot Dışı)] -----",
+      "h": "69dd9c3c"
+    }
+  },
+  "ui": {
+    "brand.sub": {
+      "t": "Modüler Proxy, Port ve Konteyner Kontrol Paneli",
+      "h": "4ef42373"
+    },
+    "login.2fa_back": {
+      "t": "← Giriş bilgilerine dön",
+      "h": "a83e3119"
+    },
+    "login.2fa_desc": {
+      "t": "Kimlik doğrulayıcı uygulamanızdaki 6 haneli kodu veya tek kullanımlık kurtarma kodunu girin.",
+      "h": "7fad9b04"
+    },
+    "login.2fa_hint": {
+      "t": "30 sn TOTP veya kurtarma kodu",
+      "h": "c13a6b79"
+    },
+    "login.2fa_label": {
+      "t": "6 Haneli Kod / Kurtarma Kodu",
+      "h": "7948e663"
+    },
+    "login.2fa_title": {
+      "t": "İki Faktörlü Kimlik Doğrulama (2FA)",
+      "h": "9fea67c7"
+    },
+    "login.hide": {
+      "t": "Gizle",
+      "h": "e10c7bcd"
+    },
+    "login.password": {
+      "t": "Web Giriş Parolası",
+      "h": "708f46b9"
+    },
+    "login.password_hint": {
+      "t": "Web giriş parolanızı kullanın (48 karakterli Root API Key veya abonelik belirteci değil)",
+      "h": "e827da41"
+    },
+    "login.password_ph": {
+      "t": "Panel parolasını girin",
+      "h": "10d895c0"
+    },
+    "login.show": {
+      "t": "Göster",
+      "h": "29742e5c"
+    },
+    "login.submit": {
+      "t": "Giriş Yap",
+      "h": "749b9803"
+    },
+    "login.switch_theme": {
+      "t": "Tema Değiştir",
+      "h": "f07a303c"
+    },
+    "login.theme_note": {
+      "t": "Tek renkli tema sistemi izler",
+      "h": "b1498da8"
+    },
+    "login.username": {
+      "t": "Yönetici Kullanıcı Adı",
+      "h": "336c868a"
+    },
+    "login.username_ph": {
+      "t": "örn. admin_xxxxxx",
+      "h": "2509f085"
+    },
+    "login.verify_submit": {
+      "t": "Doğrula ve Giriş Yap",
+      "h": "495f65fe"
+    },
+    "nav.docker": {
+      "t": "Docker ve Korumalı Alan",
+      "h": "6d8c4bd8"
+    },
+    "nav.overview": {
+      "t": "Genel Bakış",
+      "h": "6a494fba"
+    },
+    "nav.ports": {
+      "t": "Portlar ve TLS",
+      "h": "07e84ce8"
+    },
+    "nav.proxy": {
+      "t": "Proxy Yöneticisi",
+      "h": "665cd290"
+    },
+    "nav.settings": {
+      "t": "Ayarlar ve Tanılama",
+      "h": "ca3d51c6"
+    },
+    "nav.sites": {
+      "t": "Uygulama ve Çalışma Merkezi",
+      "h": "c106e353"
+    },
+    "page.docker": {
+      "t": "Docker ve Korumalı Alan",
+      "h": "6d8c4bd8"
+    },
+    "page.overview": {
+      "t": "Genel Bakış",
+      "h": "6a494fba"
+    },
+    "page.ports": {
+      "t": "Port ve TLS Yöneticisi",
+      "h": "0279e7a7"
+    },
+    "page.proxy": {
+      "t": "Proxy Yöneticisi",
+      "h": "665cd290"
+    },
+    "page.settings": {
+      "t": "Ayarlar ve Tanılama",
+      "h": "ca3d51c6"
+    },
+    "page.sites": {
+      "t": "Uygulama ve Çalışma Merkezi",
+      "h": "c106e353"
+    },
+    "sidebar.announcements": {
+      "t": "Duyurular",
+      "h": "3f2266eb"
+    },
+    "sidebar.arch": {
+      "t": "Mimari",
+      "h": "590c76e2"
+    },
+    "sidebar.dev_status": {
+      "t": "Geliştirme Durumu",
+      "h": "ca1dbbbe"
+    },
+    "sidebar.locale": {
+      "t": "Türkçe",
+      "h": "1b9ae0bb"
+    },
+    "sidebar.vps": {
+      "t": "Etkin VPS",
+      "h": "f4a40f60"
+    },
+    "theme.dark": {
+      "t": "Tema: Koyu",
+      "h": "2a152734"
+    },
+    "theme.light": {
+      "t": "Tema: Açık",
+      "h": "13459cfc"
+    },
+    "theme.system": {
+      "t": "Tema: Sistem",
+      "h": "6ce1a8a9"
+    },
+    "toast.copied": {
+      "t": "Panoya kopyalandı",
+      "h": "bd385078"
+    },
+    "toast.lang_switched": {
+      "t": "Arayüz dili güncellendi",
+      "h": "ee449b69"
+    },
+    "toast.locale_reloaded": {
+      "t": "Özel dil durumu yeniden yüklendi",
+      "h": "1af77b0e"
+    },
+    "topbar.manage_vps": {
+      "t": "VPS Yönet",
+      "h": "8db032f5"
+    },
+    "topbar.refresh": {
+      "t": "Yenile",
+      "h": "0815aad4"
+    },
+    "topbar.sign_out": {
+      "t": "Çıkış Yap",
+      "h": "28c4a4d0"
+    }
+  },
+  "phrases": {
+    "+ 443 Site (mid-nginx)": {
+      "t": "+ 443 Sitesi (mid-nginx)",
+      "h": "7d0611fc"
+    },
+    "+ Add 443 Domain Site": {
+      "t": "+ 443 Alan Adı Sitesi Ekle",
+      "h": "7deaf35b"
+    },
+    "+ Add First SNI / Domain Rule": {
+      "t": "+ İlk SNI / Alan Adı Kuralını Ekle",
+      "h": "e0feb8c0"
+    },
+    "+ Add Port": {
+      "t": "+ Port Ekle",
+      "h": "89cf7a60"
+    },
+    "+ Add Route Rule": {
+      "t": "+ Yönlendirme Kuralı Ekle",
+      "h": "a124ef5a"
+    },
+    "+ Blank Linux Sandbox": {
+      "t": "+ Boş Linux Korumalı Alanı",
+      "h": "7b800029"
+    },
+    "+ Build Proxy": {
+      "t": "+ Proxy Oluştur",
+      "h": "4fda88ce"
+    },
+    "+ Build Proxy (Core Studio)": {
+      "t": "+ Proxy Oluştur (Core Studio)",
+      "h": "14104488"
+    },
+    "+ Build Proxy (PassWall Mode)": {
+      "t": "+ Proxy Oluştur (PassWall Modu)",
+      "h": "29dee9dd"
+    },
+    "+ Create / Edit File": {
+      "t": "+ Dosya Oluştur / Düzenle",
+      "h": "3a542109"
+    },
+    "+ Full Custom Mode": {
+      "t": "+ Tam Özel Mod",
+      "h": "117f60f1"
+    },
+    "+ Import Image": {
+      "t": "+ İmaj İçe Aktar",
+      "h": "1b59c52e"
+    },
+    "+ Issue ACME Cert": {
+      "t": "+ ACME Sertifikası Al",
+      "h": "9087dd45"
+    },
+    "+ Launch Core Studio": {
+      "t": "+ Core Studio'yu Başlat",
+      "h": "48380ed6"
+    },
+    "+ Open Proxy Configurator": {
+      "t": "+ Proxy Yapılandırıcıyı Aç",
+      "h": "8159e3e3"
+    },
+    "+ Paste docker-compose.yml": {
+      "t": "+ docker-compose.yml Yapıştır",
+      "h": "84a95dbe"
+    },
+    "+ Upload Custom / IP Cert": {
+      "t": "+ Özel / IP Sertifikası Yükle",
+      "h": "6689772a"
+    },
+    "/ 100 probe score": {
+      "t": "/ 100 sonda puanı",
+      "h": "f46490dd"
+    },
+    "0 (use 443 reverse proxy)": {
+      "t": "0 (443 ters proxy kullan)",
+      "h": "73cf7ccc"
+    },
+    "0. No External TLS (localhost / CLI only)": {
+      "t": "0. Dış TLS Yok (yalnızca localhost / CLI)",
+      "h": "0f2b081b"
+    },
+    "02 Proxy Manager (Core Studio & Dedicated Proxy Kernels)": {
+      "t": "02 Proxy Yöneticisi (Core Studio ve Özel Proxy Çekirdekleri)",
+      "h": "0e226215"
+    },
+    "02 Proxy Manager (Dedicated Proxy Kernels & Full Config Generation)": {
+      "t": "02 Proxy Yöneticisi (Özel Proxy Çekirdekleri ve Tam Yapılandırma)",
+      "h": "3a7891d9"
+    },
+    "03 App & Runtime Center": {
+      "t": "03 Uygulama ve Çalışma Merkezi",
+      "h": "9b259dd2"
+    },
+    "04 Mid-Nginx L7 Routes →": {
+      "t": "04 Mid-Nginx L7 Rotaları →",
+      "h": "3e790da5"
+    },
+    "05 Docker & Sandbox": {
+      "t": "05 Docker ve Korumalı Alan",
+      "h": "1f2a237b"
+    },
+    "1. Choose Base Linux Distribution (OS & Package Manager)": {
+      "t": "1. Temel Linux Dağıtımını Seçin (İşletim Sistemi ve Paket Yöneticisi)",
+      "h": "33637476"
+    },
+    "1. Domain ACME Certificate": {
+      "t": "1. Alan Adı ACME Sertifikası",
+      "h": "44f26473"
+    },
+    "1. IP Quality & Risk": {
+      "t": "1. IP Kalitesi ve Risk",
+      "h": "6799092b"
+    },
+    "1. IP Quality (Native/Broadcast + BGP + Risk)": {
+      "t": "1. IP Kalitesi (Yerel/Yayın + BGP + Risk)",
+      "h": "9cce2ece"
+    },
+    "1. Import 3x-ui / x-ui SQLite Database": {
+      "t": "1. 3x-ui / x-ui SQLite Veritabanı İçe Aktar",
+      "h": "3dff18ea"
+    },
+    "1. Missing-Pack Fallback: If an external pack is missing or corrupted, Umbramux falls back automatically without blank screens or crashes.": {
+      "t": "1. Eksik Paket Yedeği: Harici bir paket eksik veya bozuksa Umbramux, boş ekran veya çökme olmadan otomatik olarak yedek dile döner.",
+      "h": "bb3dc569"
+    },
+    "1. Template Apps": {
+      "t": "1. Şablon Uygulamalar",
+      "h": "a03d7414"
+    },
+    "2. 5-Level Guard: Isolated across File -> Surface (CLI/UI) -> 18 Module Scopes -> Per-Key/Regex -> FNV-1a src_hash Drift Check; an updated module falls back only within itself.": {
+      "t": "2. 5 Seviyeli Koruma: Dosya -\u003e Yüzey (CLI/UI) -\u003e 18 Modül Kapsamı -\u003e Anahtar/Regex -\u003e FNV-1a src_hash Sapma Kontrolü katmanlarında yalıtılır; güncellenen bir modül yalnızca kendi içinde yedek dile döner.",
+      "h": "605d72e9"
+    },
+    "2. Cross-Kernel JSON Converter": {
+      "t": "2. Çekirdekler Arası JSON Dönüştürücü",
+      "h": "146fca81"
+    },
+    "2. Global 8-Region External Probe (APAC + US/EU)": {
+      "t": "2. Küresel 8 Bölgeli Dış Yoklama (APAC + ABD/AB)",
+      "h": "130a558e"
+    },
+    "2. Global 8-Region Probe (TW/HK/JP/SG/KR/US/DE/GB)": {
+      "t": "2. Küresel 8 Bölge Sondası (TW/HK/JP/SG/KR/US/DE/GB)",
+      "h": "c7f94394"
+    },
+    "2. Select Pre-Installed Components (auto-filled below; freely editable)": {
+      "t": "2. Ön Yüklü Bileşenleri Seçin (aşağıya otomatik dolar; düzenlenebilir)",
+      "h": "c1fc3ecb"
+    },
+    "2. Self-Signed ECDSA (not for VVT)": {
+      "t": "2. Kendinden İmzalı ECDSA (VVT için uygun değil)",
+      "h": "bf28efdd"
+    },
+    "2. Third-Party Apps": {
+      "t": "2. Üçüncü Taraf Uygulamalar",
+      "h": "50ca7963"
+    },
+    "24h Connections": {
+      "t": "24s Bağlantılar",
+      "h": "6f027750"
+    },
+    "2FA disabled": {
+      "t": "2FA devre dışı bırakıldı",
+      "h": "f5caf430"
+    },
+    "2FA enabled successfully": {
+      "t": "2FA başarıyla etkinleştirildi",
+      "h": "d75d52c2"
+    },
+    "3-Carrier Active Ping (Risky)": {
+      "t": "3 Operatör Aktif Ping (Riskli)",
+      "h": "ca731fb4"
+    },
+    "3-Carrier Return Trace (Traceroute/ASN)": {
+      "t": "3 Operatör Dönüş İzleme (Traceroute/ASN)",
+      "h": "29e82af0"
+    },
+    "3. 10-Service Streaming & AI Unlocks": {
+      "t": "3. 10 Yayın ve Yapay Zeka Servisi Erişim Kontrolü",
+      "h": "8d0b9b8c"
+    },
+    "3. CA-Issued IP Certificate": {
+      "t": "3. CA Onaylı IP Sertifikası",
+      "h": "421eb440"
+    },
+    "3. Chinese Fallback Chain: zh-TW falls back to built-in latest zh-CN first before en-US (and ms-MY -> id-ID -> en-US).": {
+      "t": "3. Çince Yedek Zinciri: zh-TW, en-US öncesinde önce yerleşik en güncel zh-CN diline düşer (ve ms-MY -\u003e id-ID -\u003e en-US).",
+      "h": "ac20aa98"
+    },
+    "3. Custom Composer & Supplement": {
+      "t": "3. Özel Yığın ve Bileşen Tamamlama",
+      "h": "fd4301dc"
+    },
+    "3. Streaming & AI Service Unlock Check (Local Direct)": {
+      "t": "3. Akış ve Yapay Zeka Servis Erişim Kontrolü (Yerel Doğrudan)",
+      "h": "dbfd77e0"
+    },
+    "3x-ui / v2 Migration": {
+      "t": "3x-ui / v2 Geçişi",
+      "h": "58f50556"
+    },
+    "3x-ui / v2ray Legacy Migration": {
+      "t": "3x-ui / v2ray Eski Sürüm Göçü",
+      "h": "d5f6da65"
+    },
+    "4. Dual-Track System: Track 1 (Built-in · Latest) embeds en-US, zh-CN & zh-TW synced every release; Track 2 (Plugin · compatible) bundles external plugins frozen between major syncs and guarded automatically.": {
+      "t": "4. Çift Kanallı Sistem: Kanal 1 (Yerleşik · Güncel), her sürümle senkronize edilen en-US, zh-CN ve zh-TW dillerini içerir; Kanal 2 (Eklenti · uyumlu), ana senkronizasyonlar arasında dondurulan ve otomatik korunan harici eklentileri paketler.",
+      "h": "869c7731"
+    },
+    "4. International Speedtest (High Traffic Usage)": {
+      "t": "4. Uluslararası Hız Testi (Yüksek Trafik Tüketir)",
+      "h": "6e61f085"
+    },
+    "4. Runtime & Sources": {
+      "t": "4. Çalışma Zamanı ve Kaynaklar",
+      "h": "a5ecb74b"
+    },
+    "443 HTTPS Subdomain": {
+      "t": "443 HTTPS Alt Alan Adı",
+      "h": "be0fa411"
+    },
+    "443 Ready": {
+      "t": "443 Hazır",
+      "h": "4b0cb715"
+    },
+    "5 Minimal Single-Protocol Templates": {
+      "t": "5 Minimal Tek Protokollü Şablon",
+      "h": "2e26a2c7"
+    },
+    "5-Level Locale Guard": {
+      "t": "5 Katmanlı Yerelleştirme Koruması",
+      "h": "cd5a91ce"
+    },
+    "5. High-Risk: China 3-Carrier Unicast Probes": {
+      "t": "5. Yüksek Risk: Çin 3 Operatör Tek Nokta Yoklamaları",
+      "h": "4a2f8b11"
+    },
+    "6 Probe Signature Counters": {
+      "t": "6 Tarama İmzası Sayacı",
+      "h": "da4433d6"
+    },
+    "6-Digit Code or Recovery Code": {
+      "t": "6 Haneli Kod veya Kurtarma Kodu",
+      "h": "d2662743"
+    },
+    "6-Digit TOTP Code": {
+      "t": "6 Haneli TOTP Kodu",
+      "h": "90916733"
+    },
+    "6-Dimension Exposure Risk Breakdown (Lower Is Safer)": {
+      "t": "6 Boyutlu Maruz Kalma Riski Dağılımı (Düşük Olan Daha Güvenlidir)",
+      "h": "2c42866c"
+    },
+    "A diagnostic test is already running": {
+      "t": "Bir tanılama testi zaten çalışıyor",
+      "h": "e59482e4"
+    },
+    "A diagnostic test is currently running; please wait": {
+      "t": "Şu anda bir tanılama testi çalışıyor; lütfen bekleyin",
+      "h": "3126d6c8"
+    },
+    "ACME certificate issued": {
+      "t": "ACME sertifikası oluşturuldu",
+      "h": "4c135c45"
+    },
+    "AI Control Manual (AI_GUIDE.md)": {
+      "t": "AI Kontrol Kılavuzu (AI_GUIDE.md)",
+      "h": "0fcfe4c3"
+    },
+    "AI Copy-Paste Relay Loop (Works with Any Web AI)": {
+      "t": "AI Kopyala-Yapıştır Aktarım Döngüsü (Her Web AI ile Çalışır)",
+      "h": "0c7e35c4"
+    },
+    "AI Guide": {
+      "t": "AI Kılavuzu",
+      "h": "6347bff3"
+    },
+    "ALPN Hint (optional, e.g. h2,http/1.1)": {
+      "t": "ALPN İpucu (isteğe bağlı, ör. h2,http/1.1)",
+      "h": "c202e3e1"
+    },
+    "Accept Disclaimer & Unlock Store Sources": {
+      "t": "Sorumluluk Reddini Kabul Et ve Kaynakları Aç",
+      "h": "7541cd2d"
+    },
+    "Action": {
+      "t": "İşlem",
+      "h": "0a77a91f"
+    },
+    "Action Needed": {
+      "t": "İşlem Gerekli",
+      "h": "fdee146c"
+    },
+    "Actions": {
+      "t": "İşlemler",
+      "h": "e65fb504"
+    },
+    "Active": {
+      "t": "Etkin",
+      "h": "1f89134f"
+    },
+    "Active Probe Intensity": {
+      "t": "Etkin Tarama Yoğunluğu",
+      "h": "9725e388"
+    },
+    "Active VPS": {
+      "t": "Aktif VPS",
+      "h": "f4a40f60"
+    },
+    "Add & Apply": {
+      "t": "Ekle ve Uygula",
+      "h": "a5120662"
+    },
+    "Add / Update": {
+      "t": "Ekle / Güncelle",
+      "h": "73307c2a"
+    },
+    "Add Custom Store Source": {
+      "t": "Özel Mağaza Kaynağı Ekle",
+      "h": "ed9e9c87"
+    },
+    "Add Custom Store URL (Sub-tab 4)": {
+      "t": "Özel Mağaza URL'si Ekle (Alt sekme 4)",
+      "h": "bdd52300"
+    },
+    "Add Custom Third-Party Store Source (HTTPS Only)": {
+      "t": "Özel Üçüncü Taraf Mağaza Kaynağı Ekle (Yalnızca HTTPS)",
+      "h": "0687b951"
+    },
+    "Add Hopping Rule": {
+      "t": "Atlama Kuralı Ekle",
+      "h": "9b7c18db"
+    },
+    "Add Kernel NAT Port-Hopping Rule": {
+      "t": "Çekirdek NAT Port Atlama Kuralı Ekle",
+      "h": "6a037d63"
+    },
+    "Add Mid-Nginx Multi-Domain HTTPS Site": {
+      "t": "mid-nginx Çoklu Alan Adı HTTPS Sitesi Ekle",
+      "h": "9e42d497"
+    },
+    "Add Remote Umbramux Server": {
+      "t": "Uzak Umbramux Sunucusu Ekle",
+      "h": "d9a509ba"
+    },
+    "Add Rule": {
+      "t": "Kural Ekle",
+      "h": "5c14c342"
+    },
+    "Additional Domains / Wildcard SANs (comma-separated, optional)": {
+      "t": "Ek Alan Adları / Joker (Wildcard) SAN'lar (virgülle ayrılmış, isteğe bağlı)",
+      "h": "43fa4da1"
+    },
+    "Additional Domains / Wildcard or IP SANs (comma-separated, optional)": {
+      "t": "Ek Alan Adları / Joker Karakter veya IP SAN'lar (virgülle ayrılmış, isteğe bağlı)",
+      "h": "4a3adefb"
+    },
+    "Address & Port": {
+      "t": "Adres ve Port",
+      "h": "cb55c7a0"
+    },
+    "Admin & Network Utils": {
+      "t": "Yönetim ve Ağ Araçları",
+      "h": "4b335445"
+    },
+    "Administrator Credentials": {
+      "t": "Yönetici Kimlik Bilgileri",
+      "h": "ae1eb578"
+    },
+    "Administrator Password": {
+      "t": "Yönetici Parolası",
+      "h": "b81a5083"
+    },
+    "Administrator Username": {
+      "t": "Yönetici Kullanıcı Adı",
+      "h": "336c868a"
+    },
+    "Aether — Essay No. 1887": {
+      "t": "Aether — Essay No. 1887",
+      "h": "ad280e4a"
+    },
+    "Aggregate nodes from local + remote VPS hosts into one unified client subscription file.": {
+      "t": "Yerel + uzak VPS ana bilgisayarlarındaki düğümleri tek bir birleşik istemci abonelik dosyasında toplayın.",
+      "h": "a78d7deb"
+    },
+    "All Pieces": {
+      "t": "Tüm Parçalar",
+      "h": "f5cad067"
+    },
+    "All TLS/REALITY nodes run on port 443 with valid SNI configuration": {
+      "t": "Tüm TLS/REALITY düğümleri geçerli SNI yapılandırmasıyla 443 portunda çalışır",
+      "h": "1b6f28fd"
+    },
+    "All configs, certificates, and container links are healthy.": {
+      "t": "Tüm yapılandırmalar, sertifikalar ve konteyner bağlantıları sağlıklı.",
+      "h": "e6c8bf71"
+    },
+    "All scopes healthy": {
+      "t": "Tüm kapsamlar sağlıklı",
+      "h": "84708bf4"
+    },
+    "Allow Source CIDRs (comma-separated)": {
+      "t": "İzin Verilen Kaynak CIDR'leri (virgülle ayrılmış)",
+      "h": "9ec3b878"
+    },
+    "Allow self-signed certificate for lab testing (not recommended for public 443)": {
+      "t": "Laboratuvar testi için kendinden imzalı sertifikaya izin ver (genel 443 için önerilmez)",
+      "h": "345f9b1a"
+    },
+    "Allowed Host Whitelist (comma-separated, blank = any)": {
+      "t": "İzin Verilen Ana Makine Beyaz Listesi (virgülle ayrılmış, boş = tümü)",
+      "h": "8ab2968d"
+    },
+    "Also switch edition to Full": {
+      "t": "Sürümü de Tam olarak değiştir",
+      "h": "8df537fe"
+    },
+    "Also unlock App & Runtime Full": {
+      "t": "App \u0026 Runtime Full kilidini de aç",
+      "h": "f7e50a94"
+    },
+    "Announcements": {
+      "t": "Duyurular",
+      "h": "3f2266eb"
+    },
+    "Any": {
+      "t": "Tümü",
+      "h": "8eb61aed"
+    },
+    "AnyTLS Password (blank = auto)": {
+      "t": "AnyTLS Parolası (boş = otomatik)",
+      "h": "32204032"
+    },
+    "App & Runtime": {
+      "t": "Uygulama ve Çalışma",
+      "h": "dd5230ca"
+    },
+    "App & Runtime Edition & Cache": {
+      "t": "Uygulama ve Çalışma Zamanı Sürümü ve Önbellek",
+      "h": "f1dc3580"
+    },
+    "App & Runtime Edition (Tab 03)": {
+      "t": "Uygulama ve Çalışma Zamanı Sürümü (Sekme 03)",
+      "h": "ac6a7013"
+    },
+    "App & Runtime Full": {
+      "t": "Uygulama ve Çalışma Zamanı Full",
+      "h": "2ac68227"
+    },
+    "App & Runtime Full (C++/Rust/PHP, MariaDB/Postgres/MySQL, HAProxy/Apache)": {
+      "t": "Uygulama ve Çalışma Zamanı Full (C++/Rust/PHP, MariaDB/Postgres/MySQL, HAProxy/Apache)",
+      "h": "73c0e5dc"
+    },
+    "App & Runtime Full (Compilers & Full DBs)": {
+      "t": "Uygulama ve Çalışma Zamanı Full (Derleyiciler ve Tam Veritabanları)",
+      "h": "cb1ab784"
+    },
+    "App & Runtime Standard": {
+      "t": "Uygulama ve Çalışma Zamanı Standard",
+      "h": "66ffa50f"
+    },
+    "App Full Active (Switch to Std)": {
+      "t": "App Full Aktif (Std'ye Geç)",
+      "h": "d6447f86"
+    },
+    "App Standard (Nginx/Caddy, Python/Node/Go/Bash, Redis)": {
+      "t": "App Standard (Nginx/Caddy, Python/Node/Go/Bash, Redis)",
+      "h": "266bc84e"
+    },
+    "App Store · 3rd-Party": {
+      "t": "Mağaza · Üçüncü Taraf",
+      "h": "c6095fa2"
+    },
+    "App Store · Built-in": {
+      "t": "Mağaza · Yerleşik",
+      "h": "7de6da2c"
+    },
+    "Appearance Studio": {
+      "t": "Görünüm Stüdyosu",
+      "h": "f80a840b"
+    },
+    "Appearance reset to System Default": {
+      "t": "Görünüm Sistem Varsayılanına sıfırlandı",
+      "h": "32ffdb53"
+    },
+    "Appearance settings saved": {
+      "t": "Görünüm ayarları kaydedildi",
+      "h": "5eae3bcb"
+    },
+    "Apply": {
+      "t": "Uygula",
+      "h": "ca77bbdb"
+    },
+    "Apply & Hot Reload": {
+      "t": "Uygula ve Canlı Yenile",
+      "h": "3495152f"
+    },
+    "Apply Across Fleet": {
+      "t": "Filo Genelinde Uygula",
+      "h": "81b24afc"
+    },
+    "Apply Kernel NAT": {
+      "t": "Çekirdek NAT Uygula",
+      "h": "7fa58ce3"
+    },
+    "Apply Languages": {
+      "t": "Dilleri Uygula",
+      "h": "e830512c"
+    },
+    "Apply as Camouflage Index": {
+      "t": "Kamuflaj Ana Sayfası Olarak Uygula",
+      "h": "6403a3db"
+    },
+    "Apply this core/v1 spec? (An automatic rollback snapshot is created first.)": {
+      "t": "Bu core/v1 belirtimi uygulansın mı? (Önce otomatik bir geri alma anlık görüntüsü oluşturulur.)",
+      "h": "950b46ef"
+    },
+    "Apply to Linux Kernel": {
+      "t": "Linux Çekirdeğine Uygula",
+      "h": "0b28795b"
+    },
+    "Architecture": {
+      "t": "Mimari",
+      "h": "590c76e2"
+    },
+    "Authentication & Identity": {
+      "t": "Kimlik Doğrulama ve Kimlik",
+      "h": "660f89b3"
+    },
+    "Auto Contrast": {
+      "t": "Otomatik Kontrast",
+      "h": "9f7fa7c0"
+    },
+    "Auto-Generated WireGuard Peers": {
+      "t": "Otomatik Oluşturulan WireGuard Eşleri",
+      "h": "20c08779"
+    },
+    "Auto-bind HTTPS subdomain via Tab 04 Port 443 (mid-nginx)": {
+      "t": "Sekme 04 Port 443 (mid-nginx) üzerinden HTTPS alt alan adını otomatik bağla",
+      "h": "4bfe2b92"
+    },
+    "Auto-detect host IP": {
+      "t": "Ana makine IP'sini otomatik algıla",
+      "h": "a66d6b55"
+    },
+    "Auto-detect host IP if blank": {
+      "t": "Boşsa ana makine IP'sini otomatik algıla",
+      "h": "027f34b2"
+    },
+    "Auto-filled if blank": {
+      "t": "Boşsa otomatik doldurulur",
+      "h": "ab047f3a"
+    },
+    "Auto-generated if blank": {
+      "t": "Boşsa otomatik oluşturulur",
+      "h": "d08b4afb"
+    },
+    "Auto-match SNI certificate if blank": {
+      "t": "Boşsa SNI sertifikasını otomatik eşleştir",
+      "h": "67870caa"
+    },
+    "Auto-match TLS Cert Manager": {
+      "t": "TLS Sertifika Yöneticisi ile otomatik eşleştir",
+      "h": "1653ff30"
+    },
+    "Average Loss": {
+      "t": "Ortalama Kayıp",
+      "h": "5952dd47"
+    },
+    "Average RTT": {
+      "t": "Ortalama RTT",
+      "h": "848ba3de"
+    },
+    "BGP Route & ASN": {
+      "t": "BGP Rotası ve ASN",
+      "h": "9e4a8bd3"
+    },
+    "Back": {
+      "t": "Geri",
+      "h": "c2954bc2"
+    },
+    "Back to Language Settings": {
+      "t": "Dil Ayarlarına Dön",
+      "h": "9bd66178"
+    },
+    "Back to Parameters": {
+      "t": "Parametrelere Dön",
+      "h": "1080fbb5"
+    },
+    "Back to Workshop": {
+      "t": "Atölyeye Dön",
+      "h": "106cf110"
+    },
+    "Backbone Classification": {
+      "t": "Omurga Sınıflandırması",
+      "h": "7e428d9c"
+    },
+    "Backend Target": {
+      "t": "Arka Uç Hedefi",
+      "h": "ff7b4a60"
+    },
+    "Base OS / Image": {
+      "t": "Temel İşletim Sistemi / İmaj",
+      "h": "24ab7b66"
+    },
+    "Bind 443 Domain": {
+      "t": "443 Alan Adı Bağla",
+      "h": "70b7f6dd"
+    },
+    "Bind 443 HTTPS": {
+      "t": "443 HTTPS Bağla",
+      "h": "658e0246"
+    },
+    "Bind 443 HTTPS Domain (optional)": {
+      "t": "443 HTTPS Alan Adını Bağla (isteğe bağlı)",
+      "h": "e5535a75"
+    },
+    "Bind TLS & Fallback": {
+      "t": "TLS ve Yedek Bağla",
+      "h": "f176e365"
+    },
+    "Bind to 443": {
+      "t": "443'e Bağla",
+      "h": "18d32e9a"
+    },
+    "Blank = local VPS public IP": {
+      "t": "Boş = yerel VPS genel IP'si",
+      "h": "d3358d38"
+    },
+    "Blank = local host IP": {
+      "t": "Boş = yerel ana bilgisayar IP'si",
+      "h": "68ac2fc2"
+    },
+    "Blank uses image default ENTRYPOINT/CMD": {
+      "t": "Boş bırakılırsa imajın varsayılan ENTRYPOINT/CMD değeri kullanılır",
+      "h": "eef3694c"
+    },
+    "Block CN & private egress (anti-return ACL)": {
+      "t": "CN ve özel çıkışı engelle (geri dönüş karşıtı ACL)",
+      "h": "e4f68b55"
+    },
+    "Blocked (In Use)": {
+      "t": "Engellendi (Kullanımda)",
+      "h": "74117b9e"
+    },
+    "Blocked by Strict Scan Mode": {
+      "t": "Katı Tarama Modu Tarafından Engellendi",
+      "h": "808063d1"
+    },
+    "Both": {
+      "t": "İkisi de",
+      "h": "516318c2"
+    },
+    "Bound Targets": {
+      "t": "Bağlı Hedefler",
+      "h": "7a1be555"
+    },
+    "Browser Language Detected": {
+      "t": "Tarayıcı Dili Algılandı",
+      "h": "4f85ebcf"
+    },
+    "Build": {
+      "t": "Oluştur",
+      "h": "95967543"
+    },
+    "Build Docker Stack": {
+      "t": "Docker Yığını Oluştur",
+      "h": "4a167e3d"
+    },
+    "Build in Core Studio": {
+      "t": "Core Studio'da Oluştur",
+      "h": "a4b1a739"
+    },
+    "Build via PassWall": {
+      "t": "PassWall ile Oluştur",
+      "h": "1b0badcc"
+    },
+    "Building full AI Kickoff Prompt...": {
+      "t": "Tam AI Başlangıç İstemi oluşturuluyor...",
+      "h": "8124639f"
+    },
+    "Built-in Static Camouflage Site Templates (/srv/webroot)": {
+      "t": "Yerleşik Statik Kamuflaj Sitesi Şablonları (/srv/webroot)",
+      "h": "471d3fc9"
+    },
+    "Built-in artistic demo page. For high-stealth deployments, use a custom static site instead.": {
+      "t": "Yerleşik sanatsal demo sayfası. Yüksek gizlilikli dağıtımlar için bunun yerine özel bir statik site kullanın.",
+      "h": "68ebbccb"
+    },
+    "C/C++ Build Toolchain": {
+      "t": "C/C++ Derleme Araç Zinciri",
+      "h": "74683865"
+    },
+    "CPU / Mem / NetIO": {
+      "t": "CPU / Bellek / Ağ G/Ç",
+      "h": "c20b8afb"
+    },
+    "Cached": {
+      "t": "Önbellekte",
+      "h": "2c905533"
+    },
+    "Cached Only": {
+      "t": "Yalnızca Önbellekte",
+      "h": "87a206a3"
+    },
+    "Camouflage / TLS SNI Domain": {
+      "t": "Kamuflaj / TLS SNI Alan Adı",
+      "h": "8605cf3b"
+    },
+    "Camouflage Site Mode": {
+      "t": "Kamuflaj Sitesi Modu",
+      "h": "bd53403b"
+    },
+    "Camouflage Upstream URL": {
+      "t": "Kamuflaj Üst Akış URL'si",
+      "h": "9d7291cb"
+    },
+    "Cancel": {
+      "t": "İptal",
+      "h": "35afca3b"
+    },
+    "Cancel Edit": {
+      "t": "Düzenlemeyi İptal Et",
+      "h": "a04d0ad5"
+    },
+    "Carrier (Unicast Target)": {
+      "t": "Operatör (Unicast Hedefi)",
+      "h": "179ee9cc"
+    },
+    "CasaOS Compatible (casaos-v1)": {
+      "t": "CasaOS Uyumlu (casaos-v1)",
+      "h": "c5d0f1d0"
+    },
+    "CasaOS x-casaos": {
+      "t": "CasaOS x-casaos",
+      "h": "07177b90"
+    },
+    "CasaOS x-casaos Detected": {
+      "t": "CasaOS x-casaos Algılandı",
+      "h": "a25dfa9e"
+    },
+    "Catalog Format": {
+      "t": "Katalog Biçimi",
+      "h": "394774cb"
+    },
+    "Certificate Chain PEM (fullchain.pem)": {
+      "t": "Sertifika Zinciri PEM (fullchain.pem)",
+      "h": "67fc8ab2"
+    },
+    "Certificate imported into shared store": {
+      "t": "Sertifika paylaşılan depoya aktarıldı",
+      "h": "fc06c4e6"
+    },
+    "Challenge Mode": {
+      "t": "Doğrulama Modu",
+      "h": "a1396981"
+    },
+    "Challenge Mode (IP certs require standalone or webroot on port 80)": {
+      "t": "Doğrulama Modu (IP sertifikaları 80 portunda standalone veya webroot gerektirir)",
+      "h": "ba7f7efd"
+    },
+    "Change Administrator Username": {
+      "t": "Yönetici Kullanıcı Adını Değiştir",
+      "h": "63ee7d94"
+    },
+    "Change Username": {
+      "t": "Kullanıcı Adını Değiştir",
+      "h": "8f31d94f"
+    },
+    "Check": {
+      "t": "Kontrol Et",
+      "h": "592c8de7"
+    },
+    "Check (Cached)": {
+      "t": "Kontrol Et (Önbellekte)",
+      "h": "e1deaadc"
+    },
+    "Check Conflicts & Build": {
+      "t": "Çakışmaları Kontrol Et ve Oluştur",
+      "h": "74d01d72"
+    },
+    "Check Conflicts & Deploy": {
+      "t": "Çakışmaları Kontrol Et ve Dağıt",
+      "h": "888213c9"
+    },
+    "Check Renewals": {
+      "t": "Yenilemeleri Kontrol Et",
+      "h": "14308150"
+    },
+    "Check the acknowledgement box before accepting the third-party disclaimer": {
+      "t": "Üçüncü taraf sorumluluk reddini kabul etmeden önce onay kutusunu işaretleyin",
+      "h": "41043302"
+    },
+    "Child (Managed Node)": {
+      "t": "Alt (Yönetilen Düğüm)",
+      "h": "03dcfe4d"
+    },
+    "Cipher Method": {
+      "t": "Şifreleme Yöntemi",
+      "h": "1fcb90b3"
+    },
+    "Clash / Mihomo YAML": {
+      "t": "Clash / Mihomo YAML",
+      "h": "27750165"
+    },
+    "Clear": {
+      "t": "Temizle",
+      "h": "04a57fc2"
+    },
+    "Clear 429 Lock": {
+      "t": "429 Kilidini Temizle",
+      "h": "f258970a"
+    },
+    "Cleared all Web UI 429 login lockout counters": {
+      "t": "Tüm Web UI 429 giriş kilit sayaçları temizlendi",
+      "h": "36764016"
+    },
+    "Click Load Local core/v1 or paste a core/v1 JSON spec...": {
+      "t": "Yerel core/v1 Yükle'ye tıklayın veya bir core/v1 JSON belirtimi yapıştırın...",
+      "h": "ffddc83e"
+    },
+    "Click Show to reveal": {
+      "t": "Göstermek için Göster'e tıklayın",
+      "h": "4de9c692"
+    },
+    "Click any port card to open its connected mind-map": {
+      "t": "Bağlı haritasını açmak için herhangi bir port kartına tıklayın",
+      "h": "7d2006f7"
+    },
+    "Click to edit fallback action or switch to silent drop": {
+      "t": "Yedek (fallback) eylemi düzenlemek veya sessiz düşürmeye geçmek için tıklayın",
+      "h": "b94ba696"
+    },
+    "Click to switch direct / mux / raw mode": {
+      "t": "Doğrudan / mux / ham moda geçmek için tıklayın",
+      "h": "643415e4"
+    },
+    "Click to toggle IP visibility": {
+      "t": "IP görünürlüğünü değiştirmek için tıklayın",
+      "h": "b9a2a767"
+    },
+    "Client Config JSON (NaiveProxy / Portable):": {
+      "t": "İstemci Yapılandırma JSON (NaiveProxy / Taşınabilir):",
+      "h": "9866e574"
+    },
+    "Client Fingerprint & Transport Hygiene": {
+      "t": "İstemci Parmak İzi ve Aktarım Hijyeni",
+      "h": "c96cae42"
+    },
+    "Client Format": {
+      "t": "İstemci Formatı",
+      "h": "e3f4d1f9"
+    },
+    "Client Link Scheme": {
+      "t": "İstemci Bağlantı Şeması",
+      "h": "35fb57dd"
+    },
+    "Client fingerprint and transport parameters are compliant": {
+      "t": "İstemci parmak izi ve aktarım parametreleri uyumlu",
+      "h": "2e9dda8d"
+    },
+    "Close": {
+      "t": "Kapat",
+      "h": "cd86acc3"
+    },
+    "Close Window": {
+      "t": "Pencereyi Kapat",
+      "h": "c8b458e9"
+    },
+    "Cloudflare Single/Multi Speedtest": {
+      "t": "Cloudflare Tekli/Çoklu Hız Testi",
+      "h": "12ca42ff"
+    },
+    "Color Temperature": {
+      "t": "Renk Sıcaklığı",
+      "h": "fdea6762"
+    },
+    "Combine ingress, language runtimes, and private databases with live cache awareness and one-click 443 HTTPS wiring.": {
+      "t": "Canlı önbellek farkındalığı ve tek tıkla 443 HTTPS bağlantısıyla giriş (ingress), dil çalışma zamanları ve özel veritabanlarını birleştirin.",
+      "h": "fdb1842d"
+    },
+    "Command (Up/Down for history, Enter to run)": {
+      "t": "Komut (geçmiş için Yukarı/Aşağı, çalıştırmak için Enter)",
+      "h": "36d0c954"
+    },
+    "Command executed cleanly": {
+      "t": "Komut başarıyla çalıştırıldı",
+      "h": "3226e949"
+    },
+    "Compiled nginx.conf Preview": {
+      "t": "Derlenmiş nginx.conf Önizlemesi",
+      "h": "9c608b1e"
+    },
+    "Component ID": {
+      "t": "Bileşen Kimliği",
+      "h": "73baba5d"
+    },
+    "Component Name": {
+      "t": "Bileşen Adı",
+      "h": "b9e52e43"
+    },
+    "Compose Static Security & Permission Scanner": {
+      "t": "Compose Statik Güvenlik ve İzin Tarayıcı",
+      "h": "0a0b7a8e"
+    },
+    "Compose security scan completed": {
+      "t": "Compose güvenlik taraması tamamlandı",
+      "h": "de4d3b91"
+    },
+    "Composite Risk Score": {
+      "t": "Bileşik Risk Puanı",
+      "h": "64520c4d"
+    },
+    "Configure & Build": {
+      "t": "Yapılandır ve Oluştur",
+      "h": "a6e72925"
+    },
+    "Configure & Deploy": {
+      "t": "Yapılandır ve Dağıt",
+      "h": "da7ab884"
+    },
+    "Configure 443/TCP Mux": {
+      "t": "443/TCP Mux Yapılandır",
+      "h": "a086cd38"
+    },
+    "Configure NaiveProxy": {
+      "t": "NaiveProxy'yi Yapılandır",
+      "h": "c54a4e3e"
+    },
+    "Confirm & Build Stack": {
+      "t": "Onayla ve Yığını Oluştur",
+      "h": "27809b6d"
+    },
+    "Confirm Change": {
+      "t": "Değişikliği Onayla",
+      "h": "6c729335"
+    },
+    "Confirm Disable": {
+      "t": "Devre Dışı Bırakmayı Onayla",
+      "h": "22b92ccb"
+    },
+    "Confirm Overwrite & Deploy": {
+      "t": "Üzerine Yazmayı Onayla ve Dağıt",
+      "h": "1629373b"
+    },
+    "Confirm Rotation": {
+      "t": "Yenilemeyi Onayla",
+      "h": "5696b7d7"
+    },
+    "Conflict Confirmation & Dual Overwrite": {
+      "t": "Çakışma Onayı ve Çift Üzerine Yazma",
+      "h": "c8bf5d15"
+    },
+    "Congestion Control": {
+      "t": "Tıkanıklık Kontrolü",
+      "h": "f4c4de53"
+    },
+    "Connecting to log stream...": {
+      "t": "Günlük akışına bağlanılıyor...",
+      "h": "92b94c80"
+    },
+    "Connecting...": {
+      "t": "Bağlanılıyor...",
+      "h": "c4d22f83"
+    },
+    "Console": {
+      "t": "Konsol",
+      "h": "5edb76ca"
+    },
+    "Console Window": {
+      "t": "Konsol Penceresi",
+      "h": "55574202"
+    },
+    "Console Window ↗": {
+      "t": "Konsol Penceresi ↗",
+      "h": "e77eda6b"
+    },
+    "Console ↗": {
+      "t": "Konsol ↗",
+      "h": "1582d033"
+    },
+    "Consolidated Multi-VPS Node Subscription": {
+      "t": "Birleştirilmiş Çoklu VPS Düğüm Aboneliği",
+      "h": "5acc6470"
+    },
+    "Contact Email (optional)": {
+      "t": "İletişim E-postası (isteğe bağlı)",
+      "h": "cc11ce56"
+    },
+    "Container": {
+      "t": "Konteyner",
+      "h": "b23d4718"
+    },
+    "Container Console": {
+      "t": "Konteyner Konsolu",
+      "h": "f2e32511"
+    },
+    "Control Console": {
+      "t": "Kontrol Konsolu",
+      "h": "aebb6863"
+    },
+    "Control Console (Ctrl+K)": {
+      "t": "Kontrol Konsolu (Ctrl+K)",
+      "h": "0cab0c1b"
+    },
+    "Control Standard vs. Full catalog visibility and optional Docker Hub mirror prefix applied automatically during pulls and compose generation.": {
+      "t": "Standart ve Tam katalog görünürlüğünü ve imaj çekme ile compose oluşturma sırasında otomatik uygulanan isteğe bağlı Docker Hub yansı (mirror) önekini yönetin.",
+      "h": "520ccb9f"
+    },
+    "Controller Master (master)": {
+      "t": "Denetleyici Ana Düğüm (master)",
+      "h": "f9cec57a"
+    },
+    "Convert": {
+      "t": "Dönüştür",
+      "h": "92e29218"
+    },
+    "Cool": {
+      "t": "Soğuk",
+      "h": "706a76dc"
+    },
+    "Copy": {
+      "t": "Kopyala",
+      "h": "658f3664"
+    },
+    "Copy All 8 Recovery Codes": {
+      "t": "8 Kurtarma Kodunun Tümünü Kopyala",
+      "h": "7180dd94"
+    },
+    "Copy CLI": {
+      "t": "CLI Kopyala",
+      "h": "8531923e"
+    },
+    "Copy Cmd": {
+      "t": "Komutu Kopyala",
+      "h": "bc7f5c1c"
+    },
+    "Copy Docker": {
+      "t": "Docker Kopyala",
+      "h": "05468508"
+    },
+    "Copy JSON": {
+      "t": "JSON Kopyala",
+      "h": "e595bc8e"
+    },
+    "Copy Manual": {
+      "t": "Kılavuzu Kopyala",
+      "h": "6cb9259a"
+    },
+    "Copy Output": {
+      "t": "Çıktıyı Kopyala",
+      "h": "aa881981"
+    },
+    "Copy Raw JSON": {
+      "t": "Ham JSON Kopyala",
+      "h": "b4914620"
+    },
+    "Copy Root API Key": {
+      "t": "Root API Key Kopyala",
+      "h": "5a84ec03"
+    },
+    "Copy Secret": {
+      "t": "Gizli Anahtarı Kopyala",
+      "h": "effb6090"
+    },
+    "Copy Share URI": {
+      "t": "Paylaşım URI'sini Kopyala",
+      "h": "3fccdcfd"
+    },
+    "Copy Token Now (Shown Once):": {
+      "t": "Belirteci Şimdi Kopyala (Bir Kez Gösterilir):",
+      "h": "fb2f2c70"
+    },
+    "Copy and store this Root API Key now. It will never be displayed again after closing this window.": {
+      "t": "Bu Kök API Anahtarını şimdi kopyalayıp saklayın. Bu pencere kapatıldıktan sonra bir daha gösterilmeyecektir.",
+      "h": "46f07e21"
+    },
+    "Copy for AI (Last 2 Turns)": {
+      "t": "AI için Kopyala (Son 2 Tur)",
+      "h": "14abd7e8"
+    },
+    "Copy otpauth URI": {
+      "t": "otpauth URI'sini Kopyala",
+      "h": "68339c95"
+    },
+    "Core CLI & HTTPS": {
+      "t": "Çekirdek CLI ve HTTPS",
+      "h": "9117c823"
+    },
+    "Core Spec Snapshots (core/v1)": {
+      "t": "Çekirdek Belirtim Anlık Görüntüleri (core/v1)",
+      "h": "e1a7682c"
+    },
+    "Core Studio": {
+      "t": "Core Studio",
+      "h": "5676b808"
+    },
+    "Core Studio (Multi-Core Proxy Configurator)": {
+      "t": "Core Studio (Çok Çekirdekli Proxy Yapılandırıcı)",
+      "h": "a892bc77"
+    },
+    "Core Studio multi-core proxy builder + 5 single-protocol quick templates": {
+      "t": "Core Studio çok çekirdekli proxy oluşturucu + 5 tek protokollü hızlı şablon",
+      "h": "24daf811"
+    },
+    "Core Studio — Multi-Core Proxy Builder": {
+      "t": "Core Studio — Çok Çekirdekli Proxy Oluşturucu",
+      "h": "5f1d805e"
+    },
+    "Create": {
+      "t": "Oluştur",
+      "h": "990de47d"
+    },
+    "Create & Sync Kernel Config": {
+      "t": "Oluştur ve Çekirdek Ayarını Eşitle",
+      "h": "5491d093"
+    },
+    "Create Advanced Slot": {
+      "t": "Gelişmiş Yuva Oluştur",
+      "h": "6bb8f1c7"
+    },
+    "Create Blank Linux Sandbox (Zero-sshd Script Container)": {
+      "t": "Boş Linux Korumalı Alanı Oluştur (sshd'siz Betik Konteyneri)",
+      "h": "905267fa"
+    },
+    "Create Blank Sandbox": {
+      "t": "Boş Korumalı Alan Oluştur",
+      "h": "9d302ad0"
+    },
+    "Create Client Identity": {
+      "t": "İstemci Kimliği Oluştur",
+      "h": "4b1806fa"
+    },
+    "Create External App": {
+      "t": "Harici Uygulama Oluştur",
+      "h": "ec1968c7"
+    },
+    "Create Slot": {
+      "t": "Yuva Oluştur",
+      "h": "3530ebdb"
+    },
+    "Create Snapshot": {
+      "t": "Anlık Görüntü Oluştur",
+      "h": "d76cad1f"
+    },
+    "Create Standalone": {
+      "t": "Tekil Oluştur",
+      "h": "b61069c8"
+    },
+    "Created": {
+      "t": "Oluşturuldu",
+      "h": "09de135b"
+    },
+    "Critical Risk (Red - Immediate Hardening Required)": {
+      "t": "Kritik Risk (Kırmızı - Acil Sıkılaştırma Gerekli)",
+      "h": "a3d24f02"
+    },
+    "Curated official-image templates & deployed app cards": {
+      "t": "Seçkin resmi imaj şablonları ve dağıtılmış uygulama kartları",
+      "h": "aa8443c7"
+    },
+    "Curated zero-bloat official upstream images with automatic umbramux-net isolation, mirror support, and one-click Tab 04 443 HTTPS subdomain or high-port publishing.": {
+      "t": "Otomatik umbramux-net yalıtımı, yansı (mirror) desteği ve tek tıkla Sekme 04 443 HTTPS alt alan adı veya yüksek port yayınlama özellikli, gereksiz yükten arındırılmış resmi upstream imajlar.",
+      "h": "864ee895"
+    },
+    "Current 6-Digit Code or Recovery Code": {
+      "t": "Mevcut 6 Haneli Kod veya Kurtarma Kodu",
+      "h": "1cd43a3e"
+    },
+    "Current Administrator Password": {
+      "t": "Mevcut Yönetici Parolası",
+      "h": "1c77fa04"
+    },
+    "Current Edition & Docker Cache": {
+      "t": "Mevcut Sürüm ve Docker Önbelleği",
+      "h": "7936d270"
+    },
+    "Current password": {
+      "t": "Mevcut parola",
+      "h": "8eedf1f3"
+    },
+    "Currently self-signed. For public websites or VVT nodes, upgrade to an ACME CA certificate.": {
+      "t": "Şu anda kendinden imzalı. Herkese açık web siteleri veya VVT düğümleri için bir ACME CA sertifikasına yükseltin.",
+      "h": "a01a1de1"
+    },
+    "Custom": {
+      "t": "Özel",
+      "h": "9525b78e"
+    },
+    "Custom Command (optional, space-separated)": {
+      "t": "Özel Komut (isteğe bağlı, boşlukla ayrılmış)",
+      "h": "a4430e80"
+    },
+    "Custom Docker Image Ref or HTTPS URL": {
+      "t": "Özel Docker İmaj Referansı veya HTTPS URL'si",
+      "h": "b1e38003"
+    },
+    "Custom Image Ref / URL": {
+      "t": "Özel İmaj Referansı / URL",
+      "h": "4277c7ba"
+    },
+    "Custom Language Library [20]": {
+      "t": "Özel Dil Kitaplığı [20]",
+      "h": "32d11dfb"
+    },
+    "Custom Language Library [Level 2]": {
+      "t": "Özel Dil Kitaplığı [Seviye 2]",
+      "h": "2e217b55"
+    },
+    "Custom Mode B: Background Wallpaper (Mutually Exclusive w/ Gradient)": {
+      "t": "Özel Mod B: Arka Plan Duvar Kağıdı (Gradyan ile Karşılıklı Dışlayıcı)",
+      "h": "9af0a035"
+    },
+    "Custom Password / PSK (blank = auto)": {
+      "t": "Özel Parola / PSK (boş = otomatik)",
+      "h": "c576879b"
+    },
+    "Custom Stack Composer (Upgraded Puzzle Selector)": {
+      "t": "Özel Yığın Oluşturucu (Gelişmiş Modül Seçici)",
+      "h": "f61a2214"
+    },
+    "Custom UUID (blank = auto)": {
+      "t": "Özel UUID (boş = otomatik)",
+      "h": "a460b378"
+    },
+    "Custom UUID / Password (blank = auto)": {
+      "t": "Özel UUID / Parola (boş = otomatik)",
+      "h": "e609d9c4"
+    },
+    "Customize in Mode B": {
+      "t": "Mod B'de Özelleştir",
+      "h": "c9fd9a3c"
+    },
+    "DNS API Env Vars (KEY=VALUE per line, dns mode only)": {
+      "t": "DNS API Ortam Değişkenleri (satır başına ANAHTAR=DEĞER, yalnızca dns modu)",
+      "h": "0b3a4afe"
+    },
+    "DNS Provider Code (dns mode only, e.g. dns_cf)": {
+      "t": "DNS Sağlayıcı Kodu (yalnızca dns modu, ör. dns_cf)",
+      "h": "3e298714"
+    },
+    "DRIFT": {
+      "t": "SAPMA",
+      "h": "03893944"
+    },
+    "Dark": {
+      "t": "Koyu",
+      "h": "45570065"
+    },
+    "Dark (Monochrome)": {
+      "t": "Koyu (Tek Renkli)",
+      "h": "4caa9aab"
+    },
+    "Dark Base": {
+      "t": "Koyu Taban",
+      "h": "2e9141c2"
+    },
+    "Dark Text": {
+      "t": "Koyu Metin",
+      "h": "74df6dc8"
+    },
+    "Database CLI Clients": {
+      "t": "Veritabanı CLI İstemcileri",
+      "h": "6b25bd4a"
+    },
+    "Databases & Addons (Internal Only)": {
+      "t": "Veritabanları ve Eklentiler (Yalnızca Dahili)",
+      "h": "c4b554ba"
+    },
+    "Days Left": {
+      "t": "Kalan Gün",
+      "h": "718d8b4b"
+    },
+    "Declarative Core Spec (core/v1)": {
+      "t": "Bildirimsel Çekirdek Belirtimi (core/v1)",
+      "h": "e4d1c7e5"
+    },
+    "Default Fallback Rule": {
+      "t": "Varsayılan Geri Dönüş Kuralı",
+      "h": "5fc80d46"
+    },
+    "Default Server IP (optional)": {
+      "t": "Varsayılan Sunucu IP'si (isteğe bağlı)",
+      "h": "7cc9ccdd"
+    },
+    "Default backend passthrough (default_backend)": {
+      "t": "Varsayılan arka uç geçişi (default_backend)",
+      "h": "ed695859"
+    },
+    "Delete": {
+      "t": "Sil",
+      "h": "5797ea6a"
+    },
+    "Delete Port": {
+      "t": "Portu Sil",
+      "h": "6da35019"
+    },
+    "Delete Stack": {
+      "t": "Yığını Sil",
+      "h": "362db04e"
+    },
+    "Delete this Mid-Nginx site and release its 443 domain lock?": {
+      "t": "Bu Mid-Nginx sitesi silinsin ve 443 alan adı kilidi serbest bırakılsın mı?",
+      "h": "989b44f9"
+    },
+    "Delete this identity and remove it from the proxy kernel?": {
+      "t": "Bu kimlik silinsin ve proxy çekirdeğinden kaldırılsın mı?",
+      "h": "e7136f4d"
+    },
+    "Delete this node record?": {
+      "t": "Bu düğüm kaydı silinsin mi?",
+      "h": "5fede700"
+    },
+    "Delete this remote server registration?": {
+      "t": "Bu uzak sunucu kaydı silinsin mi?",
+      "h": "ebae75d9"
+    },
+    "Demo Only": {
+      "t": "Yalnızca Demo",
+      "h": "d5a6e604"
+    },
+    "Deny Source CIDRs (comma-separated)": {
+      "t": "Reddedilen Kaynak CIDR'leri (virgülle ayrılmış)",
+      "h": "eee0677f"
+    },
+    "Deploy Scanned Compose →": {
+      "t": "Taranan Compose'u Dağıt →",
+      "h": "6a045960"
+    },
+    "Deploy Template": {
+      "t": "Şablonu Dağıt",
+      "h": "d780a11c"
+    },
+    "Deploy Third-Party App": {
+      "t": "Üçüncü Taraf Uygulamayı Dağıt",
+      "h": "061fa579"
+    },
+    "Deployment complete": {
+      "t": "Dağıtım tamamlandı",
+      "h": "e3265111"
+    },
+    "Description (optional)": {
+      "t": "Açıklama (isteğe bağlı)",
+      "h": "31e71764"
+    },
+    "Detail": {
+      "t": "Detay",
+      "h": "344473b4"
+    },
+    "Detailed Tests (Individual Probes)": {
+      "t": "Ayrıntılı Testler (Tekil Sondalar)",
+      "h": "4b6d7251"
+    },
+    "Detected ASNs / Key Hops": {
+      "t": "Algılanan ASN'ler / Ana Atlamalar",
+      "h": "61ba6d34"
+    },
+    "Dev Status": {
+      "t": "Geliştirme Durumu",
+      "h": "ca1dbbbe"
+    },
+    "Diagnostics Component Error": {
+      "t": "Tanılama Bileşeni Hatası",
+      "h": "85f749d6"
+    },
+    "Dimension": {
+      "t": "Boyut",
+      "h": "4254dc83"
+    },
+    "Direct Compose URL (compose-url)": {
+      "t": "Doğrudan Compose URL'si (compose-url)",
+      "h": "f175c6ca"
+    },
+    "Direct Host TCP Port (0 = internal only)": {
+      "t": "Doğrudan Ana Makine TCP Portu (0 = yalnızca dahili)",
+      "h": "6aaa9645"
+    },
+    "Direct Mainland CN SSH Exposure": {
+      "t": "Doğrudan Anakara CN SSH Maruziyeti",
+      "h": "5de44bc0"
+    },
+    "Direct Remote Compose URL (HTTPS / GitHub)": {
+      "t": "Doğrudan Uzak Compose URL'si (HTTPS / GitHub)",
+      "h": "d6af887f"
+    },
+    "Direct TCP": {
+      "t": "Doğrudan TCP",
+      "h": "1ec2cacb"
+    },
+    "Direct Target Instance (Mode 1 only)": {
+      "t": "Doğrudan Hedef Örnek (Yalnızca Mod 1)",
+      "h": "8b9f9acd"
+    },
+    "Directory": {
+      "t": "Dizin",
+      "h": "94226a28"
+    },
+    "Disable": {
+      "t": "Devre Dışı Bırak",
+      "h": "fe508d03"
+    },
+    "Disable 2FA": {
+      "t": "2FA'yı Devre Dışı Bırak",
+      "h": "77fea9fc"
+    },
+    "Disable QUIC Path MTU Discovery": {
+      "t": "QUIC Yol MTU Keşfini Devre Dışı Bırak",
+      "h": "ad923794"
+    },
+    "Disable automatically (disable)": {
+      "t": "Otomatik olarak devre dışı bırak (disable)",
+      "h": "4be08d4d"
+    },
+    "Disabled": {
+      "t": "Devre Dışı",
+      "h": "bfce9925"
+    },
+    "Disclaimer Accepted": {
+      "t": "Sorumluluk Reddi Kabul Edildi",
+      "h": "61368bc7"
+    },
+    "Disclaimer Not Accepted": {
+      "t": "Sorumluluk Reddi Kabul Edilmedi",
+      "h": "35f16284"
+    },
+    "Disclaimer revoked and all external sources disabled": {
+      "t": "Onay geri çekildi ve tüm harici kaynaklar devre dışı bırakıldı",
+      "h": "23dd0aad"
+    },
+    "Disclosure Level": {
+      "t": "Açıklama Düzeyi",
+      "h": "4bef5e1e"
+    },
+    "Disclosure to Peer": {
+      "t": "Eş Düğüme Açıklama",
+      "h": "d79215a3"
+    },
+    "Disk Usage (system df)": {
+      "t": "Disk Kullanımı (system df)",
+      "h": "6fb4d703"
+    },
+    "Display Name": {
+      "t": "Görünen Ad",
+      "h": "ce42c7ac"
+    },
+    "Distribute Shared / Wildcard TLS Certificate": {
+      "t": "Paylaşılan / Joker Karakter TLS Sertifikası Dağıt",
+      "h": "785d7f1a"
+    },
+    "Docker & Sandbox": {
+      "t": "Docker ve Korumalı Alan",
+      "h": "6d8c4bd8"
+    },
+    "Docker Disk Usage (system df)": {
+      "t": "Docker Disk Kullanımı (system df)",
+      "h": "4ffda789"
+    },
+    "Docker Image (image:tag)": {
+      "t": "Docker İmajı (image:tag)",
+      "h": "9542a5ea"
+    },
+    "Docker Image Registry Mirror (blank = direct upstream)": {
+      "t": "Docker İmaj Kayıt Defteri Aynası (boş = doğrudan)",
+      "h": "8450ee8c"
+    },
+    "Domain (443 SNI Lock)": {
+      "t": "Alan Adı (443 SNI Kilidi)",
+      "h": "ba7544b0"
+    },
+    "Domain / Edition": {
+      "t": "Alan Adı / Sürüm",
+      "h": "2d340dde"
+    },
+    "Domain / SAN / Wildcard": {
+      "t": "Alan Adı / SAN / Joker Karakter",
+      "h": "fbda50e7"
+    },
+    "Domain or Public IP": {
+      "t": "Alan Adı veya Genel IP",
+      "h": "27870dc4"
+    },
+    "Don't Ask Again": {
+      "t": "Bir Daha Sorma",
+      "h": "01086f44"
+    },
+    "Done": {
+      "t": "Tamamlandı",
+      "h": "8dd31791"
+    },
+    "Download External Pack": {
+      "t": "Harici Paketi İndir",
+      "h": "ab5adc59"
+    },
+    "Download File": {
+      "t": "Dosyayı İndir",
+      "h": "42becb35"
+    },
+    "Download Full .tar.gz Backup": {
+      "t": "Tam .tar.gz Yedeğini İndir",
+      "h": "f8596a7c"
+    },
+    "Download en-US Reference Template": {
+      "t": "en-US Referans Şablonunu İndir",
+      "h": "433d6d04"
+    },
+    "Downloading external language pack...": {
+      "t": "Harici dil paketi indiriliyor...",
+      "h": "c7422e09"
+    },
+    "Dry-run complete (no changes written)": {
+      "t": "Deneme çalıştırması tamamlandı (değişiklik yazılmadı)",
+      "h": "1f0e9fbb"
+    },
+    "Edit": {
+      "t": "Düzenle",
+      "h": "c2c76cb1"
+    },
+    "Edit /srv/webroot File": {
+      "t": "/srv/webroot Dosyasını Düzenle",
+      "h": "d045b5aa"
+    },
+    "Edit Camouflage Webroot File": {
+      "t": "Kamuflaj Webroot Dosyasını Düzenle",
+      "h": "e3d2347d"
+    },
+    "Edit Config": {
+      "t": "Yapılandırmayı Düzenle",
+      "h": "bf5eff61"
+    },
+    "Edit Rule": {
+      "t": "Kuralı Düzenle",
+      "h": "794b5bdd"
+    },
+    "Edit Target": {
+      "t": "Hedefi Düzenle",
+      "h": "64ca2166"
+    },
+    "Edition Specification & Docker Image Mirror": {
+      "t": "Sürüm Belirtimi ve Docker İmaj Aynası",
+      "h": "ba339ea2"
+    },
+    "Edition tier, image mirror, custom core URLs & store URLs": {
+      "t": "Sürüm düzeyi, imaj yansısı, özel çekirdek URL'leri ve mağaza URL'leri",
+      "h": "29a0488a"
+    },
+    "Edition updated with no images requested.": {
+      "t": "Sürüm, hiçbir imaj istenmeden güncellendi.",
+      "h": "188d478d"
+    },
+    "Egress filter injected; restart affected proxy containers to apply": {
+      "t": "Çıkış filtresi eklendi; uygulamak için etkilenen proxy konteynerlerini yeniden başlatın",
+      "h": "26ca21b7"
+    },
+    "Elapsed 0s": {
+      "t": "Geçen süre 0sn",
+      "h": "22bbd570"
+    },
+    "Empty": {
+      "t": "Boş",
+      "h": "d1571f8e"
+    },
+    "Empty result (0 items).": {
+      "t": "Boş sonuç (0 öğe).",
+      "h": "d764f316"
+    },
+    "Enable": {
+      "t": "Etkinleştir",
+      "h": "8614a9ee"
+    },
+    "Enable 0-RTT QUIC Handshake": {
+      "t": "0-RTT QUIC El Sıkışmasını Etkinleştir",
+      "h": "4f0462cc"
+    },
+    "Enable 2FA": {
+      "t": "2FA'yı Etkinleştir",
+      "h": "fe751131"
+    },
+    "Enable HTTP/3 (UDP alongside direct TCP)": {
+      "t": "HTTP/3'ü Etkinleştir (doğrudan TCP yanında UDP)",
+      "h": "93a2e85c"
+    },
+    "Enable Padding in Client URI": {
+      "t": "İstemci URI'sinde Dolguyu (Padding) Etkinleştir",
+      "h": "ffa3807f"
+    },
+    "Enable Self-Signed HTTPS (-50)": {
+      "t": "Kendinden İmzalı HTTPS'yi Etkinleştir (-50)",
+      "h": "14afee63"
+    },
+    "Enable Source": {
+      "t": "Kaynağı Etkinleştir",
+      "h": "4d191857"
+    },
+    "Enable TCP Fast Open (sockopt)": {
+      "t": "TCP Fast Open'ı Etkinleştir (sockopt)",
+      "h": "a66f939b"
+    },
+    "Enable Traffic Sniffing": {
+      "t": "Trafik Koklamayı (Sniffing) Etkinleştir",
+      "h": "e0b3efe9"
+    },
+    "Enable Traffic Sniffing (HTTP/TLS/QUIC)": {
+      "t": "Trafik Koklamayı Etkinleştir (HTTP/TLS/QUIC)",
+      "h": "7e2d6f29"
+    },
+    "Enabled": {
+      "t": "Etkin",
+      "h": "9c86e43e"
+    },
+    "End Port": {
+      "t": "Bitiş Portu",
+      "h": "2b6365b9"
+    },
+    "Enter 6-Digit Code from App": {
+      "t": "Uygulamadan 6 Haneli Kodu Girin",
+      "h": "c44fe51f"
+    },
+    "Enter a 443 HTTPS subdomain or uncheck 443 auto-bind": {
+      "t": "Bir 443 HTTPS alt alan adı girin veya 443 otomatik bağlamayı kaldırın",
+      "h": "64b7c870"
+    },
+    "Enter a command first.": {
+      "t": "Önce bir komut girin.",
+      "h": "800f46fd"
+    },
+    "Enter an HTTPS docker-compose.yml URL first": {
+      "t": "Önce bir HTTPS docker-compose.yml URL'si girin",
+      "h": "76f32c11"
+    },
+    "Enter current administrator password": {
+      "t": "Mevcut yönetici parolasını girin",
+      "h": "e0b899c6"
+    },
+    "Enter current password": {
+      "t": "Mevcut parolayı girin",
+      "h": "677b9851"
+    },
+    "Enter current password and a new password of at least 6 characters": {
+      "t": "Mevcut parolayı ve en az 6 karakterli yeni bir parolayı girin",
+      "h": "ff0d37d9"
+    },
+    "Enter current password and a new username of at least 3 characters": {
+      "t": "Mevcut parolayı ve en az 3 karakterli yeni bir kullanıcı adını girin",
+      "h": "ac4dc007"
+    },
+    "Enter current web login password": {
+      "t": "Mevcut web oturum açma parolasını girin",
+      "h": "6e37be00"
+    },
+    "Enter panel password": {
+      "t": "Panel parolasını girin",
+      "h": "10d895c0"
+    },
+    "Enter password and current 6-digit code": {
+      "t": "Parolayı ve mevcut 6 haneli kodu girin",
+      "h": "9134d0a9"
+    },
+    "Enter password and verification code": {
+      "t": "Parolayı ve doğrulama kodunu girin",
+      "h": "9ff40343"
+    },
+    "Enter the 6-digit code": {
+      "t": "6 haneli kodu girin",
+      "h": "fdf4a3a5"
+    },
+    "Enter the 6-digit code from your authenticator app or a one-time recovery code.": {
+      "t": "Kimlik doğrulayıcı uygulamanızdaki 6 haneli kodu veya tek kullanımlık kurtarma kodunu girin.",
+      "h": "7fad9b04"
+    },
+    "Entry Port": {
+      "t": "Giriş Portu",
+      "h": "36bf121a"
+    },
+    "Environment Variables": {
+      "t": "Ortam Değişkenleri",
+      "h": "41f1822b"
+    },
+    "Environment Variables (KEY=VALUE per line)": {
+      "t": "Ortam Değişkenleri (satır başına ANAHTAR=DEĞER)",
+      "h": "e4a44f5c"
+    },
+    "Environment Variables (KEY=VALUE per line, optional)": {
+      "t": "Ortam Değişkenleri (satır başına ANAHTAR=DEĞER, isteğe bağlı)",
+      "h": "ec5c2d04"
+    },
+    "Error": {
+      "t": "Hata",
+      "h": "f38d9cf1"
+    },
+    "Escape Hatch": {
+      "t": "Acil Çıkış Kapısı",
+      "h": "d01ebd10"
+    },
+    "Execute": {
+      "t": "Çalıştır",
+      "h": "26c0a538"
+    },
+    "Executing": {
+      "t": "Çalıştırılıyor",
+      "h": "b08f21d3"
+    },
+    "Expert Nginx Snippet (Mode 3 raw only)": {
+      "t": "Uzman Nginx Kod Parçacığı (yalnızca Mod 3 raw)",
+      "h": "93c32309"
+    },
+    "Expert gateway settings saved": {
+      "t": "Uzman ağ geçidi ayarları kaydedildi",
+      "h": "c1a21a37"
+    },
+    "Expires": {
+      "t": "Bitiş Tarihi",
+      "h": "c7aa0523"
+    },
+    "Expiry Date (blank keeps/clear)": {
+      "t": "Son Kullanma Tarihi (boş = koru/temizle)",
+      "h": "13bca6eb"
+    },
+    "Expiry Date (optional)": {
+      "t": "Son Kullanma Tarihi (isteğe bağlı)",
+      "h": "53c1aabd"
+    },
+    "Explanation & Remediation": {
+      "t": "Açıklama ve Çözüm",
+      "h": "9ccfc33f"
+    },
+    "Export": {
+      "t": "Dışa Aktar",
+      "h": "e86349d3"
+    },
+    "Export Current": {
+      "t": "Mevcut Olanı Dışa Aktar",
+      "h": "39a61706"
+    },
+    "Exported core/v1 spec": {
+      "t": "core/v1 belirtimi dışa aktarıldı",
+      "h": "6712ba3e"
+    },
+    "Exposure Risk Score (Offline Baseline)": {
+      "t": "Açığa Çıkma Risk Puanı (Çevrimdışı Temel)",
+      "h": "d0306426"
+    },
+    "Extended Cores (Proxy Full Edition)": {
+      "t": "Genişletilmiş Çekirdekler (Proxy Full Sürümü)",
+      "h": "42d7cf8e"
+    },
+    "External Port": {
+      "t": "Harici Port",
+      "h": "942f45d9"
+    },
+    "External Port (blank = default)": {
+      "t": "Harici Port (boş = varsayılan)",
+      "h": "4cd599ca"
+    },
+    "External Sync ID": {
+      "t": "Harici Eşitleme Kimliği",
+      "h": "824ffeaa"
+    },
+    "External Sync ID (optional)": {
+      "t": "Harici Eşitleme Kimliği (isteğe bağlı)",
+      "h": "14bc59b9"
+    },
+    "External app entry not found": {
+      "t": "Harici uygulama kaydı bulunamadı",
+      "h": "52e6a178"
+    },
+    "External language pack downloaded": {
+      "t": "Harici dil paketi indirildi",
+      "h": "7f56a57a"
+    },
+    "External panel disabled (headless_cli mode); zero web attack surface": {
+      "t": "Harici panel devre dışı (headless_cli modu); sıfır web saldırı yüzeyi",
+      "h": "8c9c1546"
+    },
+    "External site fallback (external_site)": {
+      "t": "Harici site yedeği (external_site)",
+      "h": "f91bba77"
+    },
+    "External store catalog updated": {
+      "t": "Harici mağaza kataloğu güncellendi",
+      "h": "1aef3a9f"
+    },
+    "External store sources, disclaimer gate & Compose scanner": {
+      "t": "Harici mağaza kaynakları, sorumluluk reddi kapısı ve Compose tarayıcısı",
+      "h": "2e83bc01"
+    },
+    "Extract Commands": {
+      "t": "Komutları Çıkar",
+      "h": "d6b2af68"
+    },
+    "Fallback": {
+      "t": "Yedek (Fallback)",
+      "h": "5e8479db"
+    },
+    "Fallback Destination": {
+      "t": "Geri Dönüş Hedefi",
+      "h": "20fed0db"
+    },
+    "Fallback Target": {
+      "t": "Yedek Hedef",
+      "h": "c6355d54"
+    },
+    "Fallback Target (for non-proxy probes)": {
+      "t": "Yedek Hedef (proxy dışı yoklamalar için)",
+      "h": "90381a8f"
+    },
+    "Fallback Target (instance ID / host:port / sock)": {
+      "t": "Yedek Hedef (örnek kimliği / host:port / sock)",
+      "h": "640882f0"
+    },
+    "Fastest Region": {
+      "t": "En Hızlı Bölge",
+      "h": "11c95633"
+    },
+    "Fetch, Scan & Deploy": {
+      "t": "Getir, Tara ve Dağıt",
+      "h": "e6234e6f"
+    },
+    "Fetching remote Compose via SSRF-safe client...": {
+      "t": "SSRF güvenli istemci üzerinden uzak Compose getiriliyor...",
+      "h": "6d4524f6"
+    },
+    "Field": {
+      "t": "Alan",
+      "h": "0fb83d07"
+    },
+    "File Content": {
+      "t": "Dosya İçeriği",
+      "h": "09d716be"
+    },
+    "File path is required": {
+      "t": "Dosya yolu gerekli",
+      "h": "13a34197"
+    },
+    "File server / blog": {
+      "t": "Dosya sunucusu / blog",
+      "h": "cafee6e9"
+    },
+    "Files": {
+      "t": "Dosyalar",
+      "h": "e71d1b30"
+    },
+    "Files / Logs": {
+      "t": "Dosyalar / Günlükler",
+      "h": "bd810e4c"
+    },
+    "Fill": {
+      "t": "Doldur",
+      "h": "32184168"
+    },
+    "First-Boot Init Script /workspace/init.sh (optional, runs once)": {
+      "t": "İlk Açılış Başlatma Betiği /workspace/init.sh (isteğe bağlı, bir kez çalışır)",
+      "h": "d4712e37"
+    },
+    "Flag alert only (alert)": {
+      "t": "Yalnızca uyarı işaretle (alert)",
+      "h": "ef5c7f20"
+    },
+    "Fleet Batch core/v1 Provisioning (Auto-Rollback on Partial Failure)": {
+      "t": "Filo Toplu core/v1 Sağlama (Kısmi Hatada Otomatik Geri Alma)",
+      "h": "4ff98d72"
+    },
+    "Fleet Dry-Run": {
+      "t": "Filo Prova Çalıştırması",
+      "h": "b4d0f26e"
+    },
+    "Fleet Subscriptions": {
+      "t": "Filo Abonelikleri",
+      "h": "a2452c4d"
+    },
+    "Force (-f)": {
+      "t": "Zorla (-f)",
+      "h": "71f8c032"
+    },
+    "Force Refresh": {
+      "t": "Zorla Yenile",
+      "h": "d6e98cf7"
+    },
+    "Force Remove": {
+      "t": "Zorla Kaldır",
+      "h": "05210e3c"
+    },
+    "Full": {
+      "t": "Tam",
+      "h": "7fa5ff5c"
+    },
+    "Full Custom Mode": {
+      "t": "Tam Özel Mod",
+      "h": "b00d8cea"
+    },
+    "Full Edition Active": {
+      "t": "Tam Sürüm Etkin",
+      "h": "26a61304"
+    },
+    "Full Enhanced Edition": {
+      "t": "Tam Gelişmiş Sürüm",
+      "h": "f17040a0"
+    },
+    "Full Enhanced Edition (C++/Rust/PHP, MariaDB/PostgreSQL/MySQL & Legacy)": {
+      "t": "Tam Gelişmiş Sürüm (C++/Rust/PHP, MariaDB/PostgreSQL/MySQL ve Eski Modüller)",
+      "h": "16e2033b"
+    },
+    "Full Interactive PTY via SSH (zero sshd; ideal for apt / nano / interactive scripts)": {
+      "t": "SSH Üzerinden Tam Etkileşimli PTY (sshd yok; apt / nano / betikler için ideal)",
+      "h": "bdeb5ed6"
+    },
+    "Full Kernel Edition": {
+      "t": "Tam Çekirdek Sürümü",
+      "h": "5f5ac843"
+    },
+    "Full raw nginx.conf (raw_override mode; validated with nginx -t on apply)": {
+      "t": "Tam ham nginx.conf (raw_override modu; uygulandığında nginx -t ile doğrulanır)",
+      "h": "08f081ba"
+    },
+    "Generate / Reset Server Template": {
+      "t": "Sunucu Şablonu Oluştur / Sıfırla",
+      "h": "5b3d580b"
+    },
+    "Generate QR Code & Secret": {
+      "t": "QR Code ve Gizli Anahtar Oluştur",
+      "h": "11085bc0"
+    },
+    "Generated Ingress Config": {
+      "t": "Oluşturulan Giriş (Ingress) Yapılandırması",
+      "h": "a4467735"
+    },
+    "Generated Reverse-Proxy Routes": {
+      "t": "Oluşturulan Ters Proxy Rotaları",
+      "h": "334b0fc1"
+    },
+    "Git & Diagnostics": {
+      "t": "Git ve Tanılama",
+      "h": "4fee0805"
+    },
+    "GitHub Repository": {
+      "t": "GitHub Deposu",
+      "h": "dd0fcee6"
+    },
+    "Global Config Mode": {
+      "t": "Genel Yapılandırma Modu",
+      "h": "4a766c6f"
+    },
+    "Global Proxy Identities (Scale-Ready Repository)": {
+      "t": "Küresel Proxy Kimlikleri (Ölçeklenebilir Depo)",
+      "h": "186b7f47"
+    },
+    "Global restart completed": {
+      "t": "Genel yeniden başlatma tamamlandı",
+      "h": "f3c31c20"
+    },
+    "Go to Proxy Configurator": {
+      "t": "Proxy Yapılandırıcıya Git",
+      "h": "c0d90359"
+    },
+    "Gradient": {
+      "t": "Gradyan",
+      "h": "993c73c5"
+    },
+    "Guarded": {
+      "t": "Korumalı",
+      "h": "230c6f0f"
+    },
+    "HTTP Path Prefix": {
+      "t": "HTTP Yol Öneki",
+      "h": "60f8a144"
+    },
+    "HTTP Path Prefix (optional)": {
+      "t": "HTTP Yol Öneki (isteğe bağlı)",
+      "h": "76bb193b"
+    },
+    "HTTPS Catalog URL": {
+      "t": "HTTPS Katalog URL'si",
+      "h": "c536a330"
+    },
+    "Headless CLI (Web UI disabled)": {
+      "t": "Başsız CLI (Web UI devre dışı)",
+      "h": "16c34783"
+    },
+    "Hidden Easter Egg (7-Tap Version Trigger)": {
+      "t": "Gizli Sürpriz (7 Dokunuşlu Sürüm Tetikleyicisi)",
+      "h": "08f536a4"
+    },
+    "Hide": {
+      "t": "Gizle",
+      "h": "e10c7bcd"
+    },
+    "Hide Advanced Settings": {
+      "t": "Gelişmiş Ayarları Gizle",
+      "h": "422c2616"
+    },
+    "Hide Client IP (hide_ip)": {
+      "t": "İstemci IP'sini Gizle (hide_ip)",
+      "h": "a3fbc4b6"
+    },
+    "Hide Preview": {
+      "t": "Önizlemeyi Gizle",
+      "h": "254746e1"
+    },
+    "Hide Proxy Via Header (hide_via)": {
+      "t": "Proxy Via Başlığını Gizle (hide_via)",
+      "h": "8f772dac"
+    },
+    "Hierarchy Role": {
+      "t": "Hiyerarşi Rolü",
+      "h": "99020da8"
+    },
+    "High GPU": {
+      "t": "Yüksek GPU",
+      "h": "4e96b87f"
+    },
+    "High Risk (Orange - Hardening Recommended)": {
+      "t": "Yüksek Risk (Turuncu - Güçlendirme Önerilir)",
+      "h": "7ec4acbb"
+    },
+    "High-Scrutiny Datacenter ASN Reputation": {
+      "t": "Yüksek Denetimli Veri Merkezi ASN İtibarı",
+      "h": "128f5c2f"
+    },
+    "History": {
+      "t": "Geçmiş",
+      "h": "7d96597f"
+    },
+    "Hits": {
+      "t": "İsabet",
+      "h": "cae549bb"
+    },
+    "Hop End Port": {
+      "t": "Atlama Bitiş Portu",
+      "h": "42aa3d60"
+    },
+    "Hop Range": {
+      "t": "Atlama Aralığı",
+      "h": "a825842d"
+    },
+    "Hop Start Port": {
+      "t": "Atlama Başlangıç Portu",
+      "h": "56de5a47"
+    },
+    "Hopping rule added": {
+      "t": "Atlama kuralı eklendi",
+      "h": "c1b67c98"
+    },
+    "Hopping rule deleted": {
+      "t": "Atlama kuralı silindi",
+      "h": "7569b273"
+    },
+    "Hops / RTT": {
+      "t": "Atlama / RTT",
+      "h": "594a70ea"
+    },
+    "Host .db Path": {
+      "t": "Ana Makine .db Yolu",
+      "h": "e70d6b5e"
+    },
+    "How to Run the AI Text-Relay Loop (No API Key Required)": {
+      "t": "Yapay Zeka Metin Aktarım Döngüsü Nasıl Çalıştırılır (API Anahtarı Gerekmez)",
+      "h": "e03fbc35"
+    },
+    "Human View": {
+      "t": "İnsan Görünümü",
+      "h": "9396cb4f"
+    },
+    "Hybrid (/ static + /api/<lang>/ proxy)": {
+      "t": "Hibrit (/ statik + /api/\u003clang\u003e/ proxy)",
+      "h": "e03c9435"
+    },
+    "Hysteria 2 Password (blank = auto)": {
+      "t": "Hysteria 2 Parolası (boş = otomatik)",
+      "h": "e7a22362"
+    },
+    "I understand that third-party app store templates are unreviewed external code and accept full responsibility.": {
+      "t": "Üçüncü taraf uygulama mağazası şablonlarının incelenmemiş harici kod olduğunu anlıyor ve tüm sorumluluğu kabul ediyorum.",
+      "h": "8091d8ee"
+    },
+    "ICMP Ping (RTT + Loss)": {
+      "t": "ICMP Ping (RTT + Kayıp)",
+      "h": "a174c305"
+    },
+    "ISP / Hosting Type": {
+      "t": "ISP / Barındırma Türü",
+      "h": "ab2892fc"
+    },
+    "Identity / Credential": {
+      "t": "Kimlik / Kimlik Bilgisi",
+      "h": "45e8f59b"
+    },
+    "Identity created and synced": {
+      "t": "Kimlik oluşturuldu ve eşitlendi",
+      "h": "4126cba8"
+    },
+    "Identity deleted": {
+      "t": "Kimlik silindi",
+      "h": "9bb09cb6"
+    },
+    "Identity updated": {
+      "t": "Kimlik güncellendi",
+      "h": "ca8817ec"
+    },
+    "Idle": {
+      "t": "Boşta",
+      "h": "45aa17b3"
+    },
+    "Ignore Client Bandwidth (force BBR)": {
+      "t": "İstemci Bant Genişliğini Yoksay (BBR zorla)",
+      "h": "53e7c613"
+    },
+    "Ignore Client Bandwidth (use BBR)": {
+      "t": "İstemci Bant Genişliğini Yoksay (BBR kullan)",
+      "h": "b44f3857"
+    },
+    "Image & Size": {
+      "t": "Görüntü ve Boyut",
+      "h": "7066bbb9"
+    },
+    "Image exceeds 5 MB limit": {
+      "t": "Görüntü 5 MB sınırını aşıyor",
+      "h": "ea2be974"
+    },
+    "Import Compose Stack": {
+      "t": "Compose Yığını İçe Aktar",
+      "h": "c49ced98"
+    },
+    "Import External Docker Image": {
+      "t": "Harici Docker İmajı İçe Aktar",
+      "h": "3deb9e68"
+    },
+    "Independent Subscription Path (sub_path)": {
+      "t": "Bağımsız Abonelik Yolu (sub_path)",
+      "h": "d1a03b6c"
+    },
+    "Infrastructure / IP Reputation": {
+      "t": "Altyapı / IP İtibarı",
+      "h": "2a93b187"
+    },
+    "Ingress": {
+      "t": "Giriş (Ingress)",
+      "h": "70240878"
+    },
+    "Ingress Interface (optional)": {
+      "t": "Giriş Arayüzü (isteğe bağlı)",
+      "h": "225e0bc6"
+    },
+    "Ingress Route Strategy": {
+      "t": "Giriş Rota Stratejisi",
+      "h": "4909d472"
+    },
+    "Initial Packages (pre-filled from components above; add or remove freely)": {
+      "t": "İlk Paketler (yukarıdaki bileşenlerden önceden doldurulmuştur; serbestçe ekleyin veya kaldırın)",
+      "h": "306e3ab2"
+    },
+    "Inject Egress Block (-40)": {
+      "t": "Çıkış Engeli Ekle (-40)",
+      "h": "199ce56c"
+    },
+    "Injected Database Connection Variables": {
+      "t": "Eklenen Veritabanı Bağlantı Değişkenleri",
+      "h": "864141cb"
+    },
+    "Inline Exec": {
+      "t": "Satır İçi Çalıştırma",
+      "h": "d70a8735"
+    },
+    "Inspect & Deploy": {
+      "t": "İncele ve Dağıt",
+      "h": "6855b160"
+    },
+    "Inspect Map": {
+      "t": "Haritayı İncele",
+      "h": "bfbc4b41"
+    },
+    "Inspect local Docker image cache vs. Standard/Full catalog. Supplement individual missing kernels or databases on demand without switching to Full or reinstalling.": {
+      "t": "Yerel Docker imaj önbelleğini Standart/Tam katalogla karşılaştırın. Tam sürüme geçmeden veya yeniden kurmadan eksik tekil çekirdekleri veya veritabanlarını isteğe bağlı olarak tamamlayın.",
+      "h": "6ee00bb6"
+    },
+    "Install": {
+      "t": "Kur",
+      "h": "b50cbd40"
+    },
+    "Instance": {
+      "t": "Örnek",
+      "h": "055831b2"
+    },
+    "Instance ID": {
+      "t": "Örnek Kimliği",
+      "h": "b222e42b"
+    },
+    "Instance name already exists; enable Docker overwrite or rename the instance": {
+      "t": "Örnek adı zaten mevcut; Docker üzerine yazmayı etkinleştirin veya örneği yeniden adlandırın",
+      "h": "6219753d"
+    },
+    "Instances": {
+      "t": "Örnekler",
+      "h": "2ad652d3"
+    },
+    "Interactive Easter Egg (Not an active interface language)": {
+      "t": "Etkileşimli Sürpriz Yumurta (Etkin arayüz dili değildir)",
+      "h": "7917d802"
+    },
+    "Interactive Keys:": {
+      "t": "Etkileşimli Tuşlar:",
+      "h": "0e5f4d11"
+    },
+    "Interactive Topology": {
+      "t": "Etkileşimli Topoloji",
+      "h": "50370ba0"
+    },
+    "Interface": {
+      "t": "Arayüz",
+      "h": "7d000dd0"
+    },
+    "Interface MTU (0 = auto)": {
+      "t": "Arayüz MTU (0 = otomatik)",
+      "h": "67eae0c1"
+    },
+    "Interface Theme (Appearance)": {
+      "t": "Arayüz Teması (Görünüm)",
+      "h": "b5caeb62"
+    },
+    "Internal Container Port (umbramux-net)": {
+      "t": "Dahili Konteyner Portu (umbramux-net)",
+      "h": "8177ebf0"
+    },
+    "Internal HTTP fallback (internal_http)": {
+      "t": "Dahili HTTP yedeği (internal_http)",
+      "h": "271120f7"
+    },
+    "Internal Port": {
+      "t": "Dahili Port",
+      "h": "7361aa1b"
+    },
+    "Internal Service Port (for Tab 04 443 binding, default 8080)": {
+      "t": "Dahili Servis Portu (Sekme 04 443 bağlaması için, varsayılan 8080)",
+      "h": "c0901cf0"
+    },
+    "Internal VPN Subnet": {
+      "t": "Dahili VPN Alt Ağı",
+      "h": "8760edcd"
+    },
+    "Internal Web UI Port": {
+      "t": "Dahili Web UI Portu",
+      "h": "e4821ab7"
+    },
+    "Invalid JSON": {
+      "t": "Geçersiz JSON",
+      "h": "152abda2"
+    },
+    "Invariant: one domain on a given port maps to exactly one backend": {
+      "t": "Değişmez kural: belirli bir porttaki bir alan adı yalnızca tek bir arka uca eşlenir",
+      "h": "99915d3b"
+    },
+    "Issue ACME": {
+      "t": "ACME Düzenle",
+      "h": "a2e97ee6"
+    },
+    "Issue ACME Cert": {
+      "t": "ACME Sertifikası Al",
+      "h": "1929119c"
+    },
+    "Issue Certificate": {
+      "t": "Sertifika Oluştur",
+      "h": "b33fa177"
+    },
+    "Issue Let's Encrypt / ZeroSSL ACME Certificate": {
+      "t": "Let's Encrypt / ZeroSSL ACME Sertifikası Oluştur",
+      "h": "6378e5b4"
+    },
+    "Issue Scoped Token": {
+      "t": "Kapsamlı Belirteç Oluştur",
+      "h": "019726f5"
+    },
+    "Issuing ACME certificate...": {
+      "t": "ACME sertifikası oluşturuluyor...",
+      "h": "9a4ae402"
+    },
+    "JSON Envelope": {
+      "t": "JSON Zarfı",
+      "h": "e95efe91"
+    },
+    "Keep Current": {
+      "t": "Mevcut Olanı Koru",
+      "h": "8a9fbc9d"
+    },
+    "Kernel": {
+      "t": "Çekirdek",
+      "h": "0ff98bf8"
+    },
+    "Kernel & Component Supplement Assistant": {
+      "t": "Çekirdek ve Bileşen Tamamlama Yardımcısı",
+      "h": "cd364444"
+    },
+    "Kernel & Module Uninstall Result": {
+      "t": "Çekirdek ve Modül Kaldırma Sonucu",
+      "h": "01fe2361"
+    },
+    "Kernel & Runtime Edition": {
+      "t": "Çekirdek ve Çalışma Zamanı Sürümü",
+      "h": "50bc03c0"
+    },
+    "Kernel Edition (Lazy-Pull)": {
+      "t": "Çekirdek Sürümü (İsteğe Bağlı Çekme)",
+      "h": "a114a00b"
+    },
+    "Kernel Manager": {
+      "t": "Çekirdek Yöneticisi",
+      "h": "b3869317"
+    },
+    "Kernel Manager (Install / Uninstall)": {
+      "t": "Çekirdek Yöneticisi (Kur / Kaldır)",
+      "h": "ddffd7a8"
+    },
+    "Kernel NAT Hop": {
+      "t": "Çekirdek NAT Atlaması",
+      "h": "19619528"
+    },
+    "Kernel State": {
+      "t": "Çekirdek Durumu",
+      "h": "cd3d1a2d"
+    },
+    "Kernel Supplement Pull Result": {
+      "t": "Çekirdek Tamamlama Çekme Sonucu",
+      "h": "9ebfbda7"
+    },
+    "Key": {
+      "t": "Anahtar",
+      "h": "cd1ac90c"
+    },
+    "L4 SNI Pass": {
+      "t": "L4 SNI Geçişi",
+      "h": "b132faca"
+    },
+    "Language": {
+      "t": "Dil",
+      "h": "9a73db9b"
+    },
+    "Language & Appearance": {
+      "t": "Dil ve Görünüm",
+      "h": "47d4c995"
+    },
+    "Language & Theme": {
+      "t": "Dil ve Tema",
+      "h": "264fbd50"
+    },
+    "Language Pack (A–Z)": {
+      "t": "Dil Paketi (A–Z)",
+      "h": "648b7be3"
+    },
+    "Language Runtimes (Multi Select)": {
+      "t": "Dil Çalışma Zamanları (Çoklu Seçim)",
+      "h": "ab832cbe"
+    },
+    "Last Seen": {
+      "t": "Son Görülme",
+      "h": "bb68a138"
+    },
+    "Launch Core Studio": {
+      "t": "Core Studio'yu Başlat",
+      "h": "1db9ce15"
+    },
+    "Launch Core Studio Modal": {
+      "t": "Core Studio Penceresini Başlat",
+      "h": "afe821e8"
+    },
+    "Launch PassWall Builder": {
+      "t": "PassWall Oluşturucuyu Başlat",
+      "h": "a4942320"
+    },
+    "Layer": {
+      "t": "Katman",
+      "h": "afdc1b96"
+    },
+    "Least-Privilege Scoped Tokens (AI & Automation)": {
+      "t": "En Az Ayrıcalıklı Kapsamlı Belirteçler (Yapay Zeka ve Otomasyon)",
+      "h": "14f87f30"
+    },
+    "Legacy Protocol Converter & 3x-ui / v2 Migration": {
+      "t": "Eski Protokol Dönüştürücü ve 3x-ui / v2 Geçişi",
+      "h": "4ac7d3ef"
+    },
+    "Level-2 Submenu": {
+      "t": "2. Seviye Alt Menü",
+      "h": "e2a38817"
+    },
+    "Light": {
+      "t": "Açık",
+      "h": "8ad2f8cf"
+    },
+    "Light (Monochrome)": {
+      "t": "Açık (Tek Renkli)",
+      "h": "c83abd09"
+    },
+    "Light Base": {
+      "t": "Açık Taban",
+      "h": "81e692f0"
+    },
+    "Light Text": {
+      "t": "Açık Metin",
+      "h": "62450886"
+    },
+    "Listening": {
+      "t": "Dinleniyor",
+      "h": "1dd4ab8a"
+    },
+    "Live Interactive PTY": {
+      "t": "Canlı Etkileşimli PTY",
+      "h": "4427783c"
+    },
+    "Live Logs": {
+      "t": "Canlı Günlükler",
+      "h": "aae601fe"
+    },
+    "Live Logs (SSE)": {
+      "t": "Canlı Günlükler (SSE)",
+      "h": "fe5be86e"
+    },
+    "Live Wiring:": {
+      "t": "Canlı Bağlantı:",
+      "h": "bccd1733"
+    },
+    "Load High-Risk Sample": {
+      "t": "Yüksek Riskli Örneği Yükle",
+      "h": "59c0fced"
+    },
+    "Load Local core/v1": {
+      "t": "Yerel core/v1 Yükle",
+      "h": "0566ff6f"
+    },
+    "Load Safe Sample": {
+      "t": "Güvenli Örneği Yükle",
+      "h": "936ef3b8"
+    },
+    "Load or paste a core/v1 JSON spec first.": {
+      "t": "Önce bir core/v1 JSON belirtimi yükleyin veya yapıştırın.",
+      "h": "075a047a"
+    },
+    "Loading Control Console...": {
+      "t": "Kontrol Konsolu yükleniyor...",
+      "h": "4ae2391f"
+    },
+    "Loading...": {
+      "t": "Yükleniyor...",
+      "h": "17b11033"
+    },
+    "Local Certificate": {
+      "t": "Yerel Sertifika",
+      "h": "2998c85f"
+    },
+    "Local panel fallback (panel_backend)": {
+      "t": "Yerel panel yedeği (panel_backend)",
+      "h": "9995f2f0"
+    },
+    "Locale Engine & Dual-Track Guide": {
+      "t": "Yerel Ayar Motoru ve Çift Yollu Kılavuz",
+      "h": "be9d599f"
+    },
+    "Localhost Only (127.0.0.1)": {
+      "t": "Yalnızca Localhost (127.0.0.1)",
+      "h": "01dd81d4"
+    },
+    "Location & Origin": {
+      "t": "Konum ve Köken",
+      "h": "4996493e"
+    },
+    "Lock Domain & Apply": {
+      "t": "Alan Adını Kilitle ve Uygula",
+      "h": "a26c7d7c"
+    },
+    "Lock Panel to Localhost (-50)": {
+      "t": "Paneli Localhost'a Kilitle (-50)",
+      "h": "6d3c5291"
+    },
+    "Locked": {
+      "t": "Kilitli",
+      "h": "406a5eb3"
+    },
+    "Locked Domain / SNI": {
+      "t": "Kilitli Alan Adı / SNI",
+      "h": "e11b1dd4"
+    },
+    "Logs": {
+      "t": "Günlükler",
+      "h": "51a96da6"
+    },
+    "Low GPU": {
+      "t": "Düşük GPU",
+      "h": "a9991703"
+    },
+    "Low Risk (Green)": {
+      "t": "Düşük Risk (Yeşil)",
+      "h": "8d9e259a"
+    },
+    "Manage Hopping": {
+      "t": "Atlamayı Yönet",
+      "h": "d082b21d"
+    },
+    "Manage Kernel Images →": {
+      "t": "Çekirdek Görüntülerini Yönet →",
+      "h": "14691b89"
+    },
+    "Manage Mid-Nginx": {
+      "t": "mid-nginx'i Yönet",
+      "h": "c52ec281"
+    },
+    "Manage Proxies": {
+      "t": "Proxy'leri Yönet",
+      "h": "996d23e6"
+    },
+    "Manage Store Sources": {
+      "t": "Mağaza Kaynaklarını Yönet",
+      "h": "d715fed5"
+    },
+    "Manage port-hopping rules": {
+      "t": "Port atlama kurallarını yönet",
+      "h": "ac7c1124"
+    },
+    "Managed Agent (agent)": {
+      "t": "Yönetilen Ajan (agent)",
+      "h": "775f541f"
+    },
+    "Manual Secret (Base32)": {
+      "t": "Manuel Gizli Anahtar (Base32)",
+      "h": "8e67ca28"
+    },
+    "Masquerade HTTP Status Code": {
+      "t": "Maskeleme HTTP Durum Kodu",
+      "h": "c29d085a"
+    },
+    "Masquerade Mode": {
+      "t": "Maskeleme Modu",
+      "h": "2d8e68ba"
+    },
+    "Masquerade Upstream URL": {
+      "t": "Maskeleme Üst Akış URL",
+      "h": "5b6550f9"
+    },
+    "Master Endpoint (optional for agents)": {
+      "t": "Ana Uç Nokta (ajanlar için isteğe bağlı)",
+      "h": "07de475e"
+    },
+    "Match Domain / SNI (*.single / **.multi)": {
+      "t": "Eşleşen Alan Adı / SNI (*.single / **.multi)",
+      "h": "ec9b30f0"
+    },
+    "Max Download Bandwidth (Mbps, 0 = auto)": {
+      "t": "Maks. İndirme Bant Genişliği (Mbps, 0 = otomatik)",
+      "h": "a422722d"
+    },
+    "Max Upload Bandwidth (Mbps, 0 = auto)": {
+      "t": "Maks. Yükleme Bant Genişliği (Mbps, 0 = otomatik)",
+      "h": "079649b2"
+    },
+    "Mid-Nginx Upstream:": {
+      "t": "mid-nginx Upstream:",
+      "h": "7f1d49d9"
+    },
+    "Mid-Nginx camouflage site (mid_nginx)": {
+      "t": "mid-nginx kamuflaj sitesi (mid_nginx)",
+      "h": "61f0c86f"
+    },
+    "Mid-Nginx site created and bound to 443 SNI lock": {
+      "t": "mid-nginx sitesi oluşturuldu ve 443 SNI kilidine bağlandı",
+      "h": "e0164745"
+    },
+    "Mid-Nginx site removed": {
+      "t": "mid-nginx sitesi kaldırıldı",
+      "h": "d7956ffb"
+    },
+    "Mind-Map": {
+      "t": "Bağlantı Haritası",
+      "h": "c82e16b2"
+    },
+    "Mind-Map →": {
+      "t": "Bağlantı Haritası →",
+      "h": "96751b74"
+    },
+    "Minimal Built-In Template Slots (5 Official Upstream Images)": {
+      "t": "Minimal Yerleşik Şablon Yuvaları (5 Resmi Upstream İmajı)",
+      "h": "f2b8dd05"
+    },
+    "Minimum TLS Version": {
+      "t": "Minimum TLS Sürümü",
+      "h": "5b5091f2"
+    },
+    "Mirror applies to Docker Hub images; ghcr.io and lscr.io remain direct unless overridden per module below.": {
+      "t": "Yansı (mirror) Docker Hub imajlarına uygulanır; ghcr.io ve lscr.io aşağıda modül bazında geçersiz kılınmadıkça doğrudan bağlanır.",
+      "h": "48e108d7"
+    },
+    "Missing Only": {
+      "t": "Yalnızca Eksikler",
+      "h": "02289bd7"
+    },
+    "Mode & Fallback": {
+      "t": "Mod ve Geri Dönüş",
+      "h": "385ed6b6"
+    },
+    "Mode 1: direct — Single container binds host port directly": {
+      "t": "Mod 1: direct — Tek konteyner ana makine portunu doğrudan bağlar",
+      "h": "4d6d278c"
+    },
+    "Mode 2: mux — 1-to-1 domain SNI/Host router + independent fallback": {
+      "t": "Mod 2: mux — 1'e 1 alan adı SNI/Host yönlendirici + bağımsız geri dönüş",
+      "h": "99b8d9d4"
+    },
+    "Mode 3: Expert Nginx Config Override": {
+      "t": "Mod 3: Uzman Nginx Yapılandırma Geçersiz Kılma",
+      "h": "84f58ebf"
+    },
+    "Mode 3: raw — Custom expert Nginx snippet": {
+      "t": "Mod 3: raw — Özel uzman Nginx kod parçası",
+      "h": "05d8ed1b"
+    },
+    "Mode A: Preset Mode (6)": {
+      "t": "Mod A: Ön Ayar Modu (6)",
+      "h": "ec723d72"
+    },
+    "Mode B: Full Custom Mode": {
+      "t": "Mod B: Tam Özel Mod",
+      "h": "6f4aa449"
+    },
+    "Moderate Risk (Yellow - Caution During Sensitive Periods)": {
+      "t": "Orta Risk (Sarı - Hassas Dönemlerde Dikkatli Olun)",
+      "h": "ed00de87"
+    },
+    "Module": {
+      "t": "Modül",
+      "h": "c4fc60bd"
+    },
+    "Module ID": {
+      "t": "Modül Kimliği",
+      "h": "cf3c732a"
+    },
+    "Monochrome Theme": {
+      "t": "Tek Renkli Tema",
+      "h": "3cd3f455"
+    },
+    "Monochrome theme follows system": {
+      "t": "Tek renkli tema sistemi takip eder",
+      "h": "b1498da8"
+    },
+    "Monthly Quota (GB)": {
+      "t": "Aylık Kota (GB)",
+      "h": "879ecaaa"
+    },
+    "Monthly Quota (GB, 0 = unlimited)": {
+      "t": "Aylık Kota (GB, 0 = sınırsız)",
+      "h": "36de9804"
+    },
+    "Monthly Reset Day (1-28)": {
+      "t": "Aylık Sıfırlama Günü (1-28)",
+      "h": "d3b919d6"
+    },
+    "Monthly Usage / Quota": {
+      "t": "Aylık Kullanım / Kota",
+      "h": "4a8b72d0"
+    },
+    "Monthly usage reset and archived": {
+      "t": "Aylık kullanım sıfırlandı ve arşivlendi",
+      "h": "e45b949f"
+    },
+    "Multi-Thread Down (4x)": {
+      "t": "Çoklu İş Parçacığı İndirme (4x)",
+      "h": "8f3df1ee"
+    },
+    "Multi-VPS Server Manager": {
+      "t": "Çoklu VPS Sunucu Yöneticisi",
+      "h": "c5182c30"
+    },
+    "Multi-VPS Vertical Control & Fleet Topology": {
+      "t": "Çoklu VPS Dikey Kontrol ve Filo Topolojisi",
+      "h": "bc54fa1a"
+    },
+    "NAT Hop": {
+      "t": "NAT Atlaması",
+      "h": "39532393"
+    },
+    "Name": {
+      "t": "Ad",
+      "h": "0fe07306"
+    },
+    "Never triggers high-risk CN probes or heavy bandwidth speedtests automatically.": {
+      "t": "Yüksek riskli CN yoklamalarını veya ağır bant genişliği hız testlerini asla otomatik olarak tetiklemez.",
+      "h": "68255814"
+    },
+    "New Username (3-32 chars: letters, digits, . _ -)": {
+      "t": "Yeni Kullanıcı Adı (3–32 karakter: harf, rakam, . _ -)",
+      "h": "d9bd8e1f"
+    },
+    "New password (min 6 chars)": {
+      "t": "Yeni parola (en az 6 karakter)",
+      "h": "f93ba4c8"
+    },
+    "No Docker containers found on host": {
+      "t": "Ana makinede Docker konteyneri bulunamadı",
+      "h": "e4bdccdf"
+    },
+    "No Routing Branches": {
+      "t": "Yönlendirme Dalı Yok",
+      "h": "72a6c6c4"
+    },
+    "No TLS certificates registered yet": {
+      "t": "Henüz kayıtlı TLS sertifikası yok",
+      "h": "7c458ba5"
+    },
+    "No active ports with bound services yet. Click \"+ Add Port\" or reveal idle default ports (443 / 80).": {
+      "t": "Henüz hizmet bağlı etkin port yok. \"+ Port Ekle\" seçeneğine tıklayın veya boşta duran varsayılan portları (443 / 80) gösterin.",
+      "h": "223bedbb"
+    },
+    "No active proxy core instances yet (new blueprints block CN return traffic by default)": {
+      "t": "Henüz etkin proxy çekirdek örneği yok (yeni şablonlar CN dönüş trafiğini varsayılan olarak engeller)",
+      "h": "7d4c31c1"
+    },
+    "No active proxy instances deployed yet": {
+      "t": "Henüz dağıtılmış etkin proxy örneği yok",
+      "h": "e1d994d4"
+    },
+    "No auto HTTP reverse-proxy routes (static or worker-only stack)": {
+      "t": "Otomatik HTTP ters proxy rotası yok (statik veya yalnızca worker yığını)",
+      "h": "7594f119"
+    },
+    "No bound domains or containers yet": {
+      "t": "Henüz bağlı alan adı veya konteyner yok",
+      "h": "15cc5e92"
+    },
+    "No cert needed": {
+      "t": "Sertifika gerekmez",
+      "h": "8c5be09d"
+    },
+    "No command output yet.": {
+      "t": "Henüz komut çıktısı yok.",
+      "h": "6a30b218"
+    },
+    "No custom module overrides configured (using upstream defaults or global mirror)": {
+      "t": "Özel modül geçersiz kılması yapılandırılmadı (üst akış varsayılanları veya küresel yansı kullanılıyor)",
+      "h": "09fec7cd"
+    },
+    "No domain locks active": {
+      "t": "Etkin alan adı kilidi yok",
+      "h": "f07779a4"
+    },
+    "No elevated host privileges or sensitive mounts detected.": {
+      "t": "Yükseltilmiş ana makine ayrıcalığı veya hassas bağlama (mount) algılanmadı.",
+      "h": "447ddcff"
+    },
+    "No elevated permission or host-exposure findings detected.": {
+      "t": "Yükseltilmiş izin veya ana makine maruziyeti bulgusu algılanmadı.",
+      "h": "28a0f2ca"
+    },
+    "No entries found.": {
+      "t": "Kayıt bulunamadı.",
+      "h": "f29ef988"
+    },
+    "No exportable node records yet": {
+      "t": "Henüz dışa aktarılabilir düğüm kaydı yok",
+      "h": "afe64884"
+    },
+    "No external store sources are enabled yet. Toggle an optional preset source below or add your own custom HTTPS catalog URL in Sub-tab 4.": {
+      "t": "Henüz etkin bir harici mağaza kaynağı yok. Aşağıdan isteğe bağlı bir ön ayarlı kaynağı açın veya Alt sekme 4'te kendi özel HTTPS katalog URL'nizi ekleyin.",
+      "h": "21ebae5f"
+    },
+    "No files in /srv/webroot yet. Apply a template above or create index.html.": {
+      "t": "/srv/webroot içinde henüz dosya yok. Yukarıdaki bir şablonu uygulayın veya index.html oluşturun.",
+      "h": "dd4f11b1"
+    },
+    "No high-risk probe sources in the last 24h": {
+      "t": "Son 24 saatte yüksek riskli yoklama kaynağı yok",
+      "h": "36c33090"
+    },
+    "No hopping rules targeting this port yet.": {
+      "t": "Bu portu hedefleyen atlama kuralı henüz yok.",
+      "h": "fb149cee"
+    },
+    "No local certificates": {
+      "t": "Yerel sertifika yok",
+      "h": "7bb784f7"
+    },
+    "No local images found": {
+      "t": "Yerel görüntü bulunamadı",
+      "h": "6d773f01"
+    },
+    "No matching applications found in enabled sources. Try Refresh Catalog, broaden your search, or paste a direct Compose URL below.": {
+      "t": "Etkin kaynaklarda eşleşen uygulama bulunamadı. Kataloğu Yenile'yi deneyin, aramanızı genişletin veya aşağıya doğrudan bir Compose URL'si yapıştırın.",
+      "h": "5f595daf"
+    },
+    "No matching cached modules": {
+      "t": "Eşleşen önbellekli modül yok",
+      "h": "d6910adc"
+    },
+    "No matching client identities. Create one below or adjust search/status filters.": {
+      "t": "Eşleşen istemci kimliği yok. Aşağıdan bir tane oluşturun veya arama/durum filtrelerini ayarlayın.",
+      "h": "5e0bf069"
+    },
+    "No modules selected.": {
+      "t": "Modül seçilmedi.",
+      "h": "2ab5427a"
+    },
+    "No port-hopping rules configured": {
+      "t": "Port atlama kuralı yapılandırılmadı",
+      "h": "4bc5b908"
+    },
+    "No probe data returned": {
+      "t": "Yoklama verisi dönmedi",
+      "h": "385b3dbf"
+    },
+    "No proxy kernels available": {
+      "t": "Kullanılabilir proxy çekirdeği yok",
+      "h": "ef390247"
+    },
+    "No proxy nodes configured yet": {
+      "t": "Henüz proxy düğümü yapılandırılmadı",
+      "h": "de6dca3f"
+    },
+    "No public SSH source IPs detected (local or non-SSH environment)": {
+      "t": "Genel SSH kaynak IP'si algılanmadı (yerel veya SSH dışı ortam)",
+      "h": "fc86f106"
+    },
+    "No scoped tokens created yet.": {
+      "t": "Henüz kapsamlı belirteç oluşturulmadı.",
+      "h": "e56b8f24"
+    },
+    "No snapshots yet": {
+      "t": "Henüz anlık görüntü yok",
+      "h": "47bb8b61"
+    },
+    "No spec snapshots yet": {
+      "t": "Henüz özellik anlık görüntüsü yok",
+      "h": "0a6a7a12"
+    },
+    "No structural changes detected.": {
+      "t": "Yapısal değişiklik tespit edilmedi.",
+      "h": "2a08a088"
+    },
+    "No user custom locale files detected yet.": {
+      "t": "Henüz özel kullanıcı dil dosyası algılanmadı.",
+      "h": "2611b6f7"
+    },
+    "Node / Instance Name (blank = auto)": {
+      "t": "Düğüm / Örnek Adı (boş = otomatik)",
+      "h": "68b226dd"
+    },
+    "Node Name (blank = auto)": {
+      "t": "Düğüm Adı (boş = otomatik)",
+      "h": "9158a1bb"
+    },
+    "Node Region Tag (optional)": {
+      "t": "Düğüm Bölge Etiketi (isteğe bağlı)",
+      "h": "376e7876"
+    },
+    "Node Role (node_role)": {
+      "t": "Düğüm Rolü (node_role)",
+      "h": "9312541f"
+    },
+    "Node Tag": {
+      "t": "Düğüm Etiketi",
+      "h": "c81c731d"
+    },
+    "Node removed": {
+      "t": "Düğüm kaldırıldı",
+      "h": "380c828d"
+    },
+    "None": {
+      "t": "Yok",
+      "h": "304ff7fb"
+    },
+    "Not Installed": {
+      "t": "Kurulu Değil",
+      "h": "f2eeef0c"
+    },
+    "Note": {
+      "t": "Not",
+      "h": "1440c15d"
+    },
+    "One-Click VPS Health Overview (Pass / Fail Summary)": {
+      "t": "Tek Tıkla VPS Sağlık Özeti (Başarılı / Başarısız Özeti)",
+      "h": "c6bf6a57"
+    },
+    "One-Shot Bash": {
+      "t": "Tek Seferlik Bash",
+      "h": "a1e67ee0"
+    },
+    "Ookla Speedtest": {
+      "t": "Ookla Hız Testi",
+      "h": "78265024"
+    },
+    "Open 5 Quick Templates": {
+      "t": "5 Hızlı Şablonu Aç",
+      "h": "0156dd36"
+    },
+    "Open Core Studio": {
+      "t": "Core Studio'yu Aç",
+      "h": "b73c2b86"
+    },
+    "Open Custom Composer": {
+      "t": "Özel Yığın Oluşturucuyu Aç",
+      "h": "2f0d7c92"
+    },
+    "Open Custom PassWall Builder": {
+      "t": "Özel PassWall Oluşturucuyu Aç",
+      "h": "b36f312a"
+    },
+    "Open Mid-Nginx Manager": {
+      "t": "mid-nginx Yöneticisini Aç",
+      "h": "4e5fd68d"
+    },
+    "Open Migration Tools": {
+      "t": "Taşıma Araçlarını Aç",
+      "h": "3f74ddf6"
+    },
+    "Open More & Legacy Kernels (8)": {
+      "t": "Daha Fazla ve Eski Çekirdekleri Aç (8)",
+      "h": "bf6f96b2"
+    },
+    "Open Pop-out Console Window ↗": {
+      "t": "Ayrı Konsol Penceresini Aç ↗",
+      "h": "bf0c17ff"
+    },
+    "Open Port Topology": {
+      "t": "Port Topolojisini Aç",
+      "h": "31d7da11"
+    },
+    "Open Source Settings": {
+      "t": "Kaynak Ayarlarını Aç",
+      "h": "e94c752f"
+    },
+    "Open TLS Manager": {
+      "t": "TLS Yöneticisini Aç",
+      "h": "f7584a1f"
+    },
+    "Open Tab 06 Settings": {
+      "t": "Sekme 06 Ayarlarını Aç",
+      "h": "9d611009"
+    },
+    "Open Web UI ↗": {
+      "t": "Web UI'yi Aç ↗",
+      "h": "ba882d2a"
+    },
+    "Open in Tab 03": {
+      "t": "Sekme 03'te Aç",
+      "h": "0c05ef64"
+    },
+    "Operational Exposure": {
+      "t": "Operasyonel Maruziyet",
+      "h": "94e11f3c"
+    },
+    "Option 1: Overwrite & remove conflicting Docker container/instance": {
+      "t": "Seçenek 1: Çakışan Docker konteynerini/örneğini üzerine yaz ve kaldır",
+      "h": "a58c48a5"
+    },
+    "Optional Component umbramux-features Not Installed": {
+      "t": "İsteğe Bağlı umbramux-features Bileşeni Kurulu Değil",
+      "h": "a42031aa"
+    },
+    "Optional core/v1 JSON Payload (for config check / diff / apply)": {
+      "t": "İsteğe bağlı core/v1 JSON verisi (yapılandırma kontrolü / fark / uygulama için)",
+      "h": "59c279af"
+    },
+    "Optional remote node_id": {
+      "t": "İsteğe bağlı uzak node_id",
+      "h": "d7765559"
+    },
+    "Optional: Apply Camouflage Site Template to /srv/webroot": {
+      "t": "İsteğe bağlı: Kamuflaj site şablonunu /srv/webroot dizinine uygula",
+      "h": "fb8a72ec"
+    },
+    "Or deploy a proxy in Tab 02 to auto-wire": {
+      "t": "Veya otomatik bağlamak için Sekme 02'de bir proxy dağıtın",
+      "h": "c007c1dc"
+    },
+    "Ordered route rule added": {
+      "t": "Sıralı yönlendirme kuralı eklendi",
+      "h": "e37bb83d"
+    },
+    "Outer Port Manager v3 (Host Go)": {
+      "t": "Dış Port Yöneticisi v3 (Ana Makine Go)",
+      "h": "3c521398"
+    },
+    "Over-Quota Policy": {
+      "t": "Kota Aşımı Politikası",
+      "h": "9ea4995c"
+    },
+    "Overview": {
+      "t": "Genel Bakış",
+      "h": "6a494fba"
+    },
+    "Overview (One-Click Check)": {
+      "t": "Genel Bakış (Tek Tıkla Kontrol)",
+      "h": "42db0252"
+    },
+    "Overview diagnostic complete": {
+      "t": "Genel bakış tanılaması tamamlandı",
+      "h": "8a95bfa0"
+    },
+    "Owner": {
+      "t": "Sahip",
+      "h": "9b22be74"
+    },
+    "Package Status": {
+      "t": "Paket Durumu",
+      "h": "bc05ff83"
+    },
+    "Padding Profile": {
+      "t": "Dolgu Profili",
+      "h": "ece36dbf"
+    },
+    "Panel": {
+      "t": "Panel",
+      "h": "a17337e5"
+    },
+    "Panel & Cert Center": {
+      "t": "Panel ve Sertifika Merkezi",
+      "h": "b53a02fc"
+    },
+    "Panel Entry Path (panel_path)": {
+      "t": "Panel Giriş Yolu (panel_path)",
+      "h": "a7babe3b"
+    },
+    "Panel Exposure Mode, Edition & Locale": {
+      "t": "Panel Erişim Modu, Sürüm ve Dil",
+      "h": "d690d42f"
+    },
+    "Panel HTTPS Domain (required for 443 sync or ACME)": {
+      "t": "Panel HTTPS Alan Adı (443 eşitlemesi veya ACME için gerekli)",
+      "h": "18e00622"
+    },
+    "Panel Mode": {
+      "t": "Panel Modu",
+      "h": "ace1cc78"
+    },
+    "Panel TLS Certificate Tier": {
+      "t": "Panel TLS Sertifika Katmanı",
+      "h": "4cf00e95"
+    },
+    "Panel bound strictly to 127.0.0.1 (access via SSH tunnel or encrypted proxy)": {
+      "t": "Panel yalnızca 127.0.0.1 adresine bağlı (SSH tüneli veya şifreli proxy üzerinden erişim)",
+      "h": "2c2ca04f"
+    },
+    "Panel bound strictly to loopback address": {
+      "t": "Panel yalnızca loopback adresine bağlı",
+      "h": "5af4b03f"
+    },
+    "Panel hardening applied; restart umbramux-portd / umbramux-core to apply new listener": {
+      "t": "Panel güçlendirmesi uygulandı; yeni dinleyiciyi etkinleştirmek için umbramux-portd / umbramux-core servisini yeniden başlatın",
+      "h": "9ef0230e"
+    },
+    "Panel running in port_443_sync mode (loopback listener behind port 443 HTTPS)": {
+      "t": "Panel port_443_sync modunda çalışıyor (443 HTTPS portu arkasında loopback dinleyicisi)",
+      "h": "c500c10c"
+    },
+    "Parse & Import Nodes": {
+      "t": "Düğümleri Ayrıştır ve İçe Aktar",
+      "h": "ca0a9962"
+    },
+    "Pass": {
+      "t": "Başarılı",
+      "h": "e25b9d38"
+    },
+    "PassWall-Style Primary Proxy Builder": {
+      "t": "PassWall Tarzı Birincil Proxy Oluşturucu",
+      "h": "d1f096a1"
+    },
+    "PassWall-style primary proxy builder + 5 single-protocol quick templates": {
+      "t": "PassWall tarzı birincil proxy oluşturucu + 5 tek protokollü hızlı şablon",
+      "h": "2ddf2bd0"
+    },
+    "Password updated; other sessions signed out": {
+      "t": "Parola güncellendi; diğer oturumlar kapatıldı",
+      "h": "035b8a91"
+    },
+    "Paste Full docker-compose.yml": {
+      "t": "Tam docker-compose.yml Yapıştır",
+      "h": "0742a7d2"
+    },
+    "Paste Source JSON": {
+      "t": "Kaynak JSON Yapıştır",
+      "h": "f768a8e5"
+    },
+    "Paste Third-Party docker-compose.yml": {
+      "t": "Üçüncü Taraf docker-compose.yml Yapıştır",
+      "h": "aa811441"
+    },
+    "Paste a docker-compose.yml first": {
+      "t": "Önce bir docker-compose.yml yapıştırın",
+      "h": "e3c5b876"
+    },
+    "Paste and scan a Compose YAML first": {
+      "t": "Önce bir Compose YAML yapıştırın ve tarayın",
+      "h": "8b6cb4d2"
+    },
+    "Path": {
+      "t": "Yol",
+      "h": "eb66e456"
+    },
+    "Peer (Sibling Node)": {
+      "t": "Eş (Kardeş Düğüm)",
+      "h": "75780fca"
+    },
+    "Peer AllowedIPs (Full or Split Tunnel)": {
+      "t": "Eş AllowedIPs (Tam veya Bölünmüş Tünel)",
+      "h": "cf2d44c4"
+    },
+    "Peer Caller ID (for reverse policy)": {
+      "t": "Eş Arayan Kimliği (ters politika için)",
+      "h": "c8d23b27"
+    },
+    "Peer DNS Servers": {
+      "t": "Eş DNS Sunucuları",
+      "h": "c98f1eaa"
+    },
+    "Peer policy updated": {
+      "t": "Eş politikası güncellendi",
+      "h": "55494066"
+    },
+    "Penalty": {
+      "t": "Ceza Puanı",
+      "h": "63768e36"
+    },
+    "Per-Module Custom Image / Download URLs (CustomCoreURLs)": {
+      "t": "Modül Bazlı Özel İmaj / İndirme URL'leri (CustomCoreURLs)",
+      "h": "2a8fae59"
+    },
+    "Performance, QUIC & Sniffing": {
+      "t": "Performans, QUIC ve Trafik Algılama",
+      "h": "f6f848bb"
+    },
+    "Permission Scope": {
+      "t": "İzin Kapsamı",
+      "h": "eb8bfc62"
+    },
+    "Persistent Keepalive (seconds)": {
+      "t": "Kalıcı Bağlantı Tutma (saniye)",
+      "h": "6cb9d092"
+    },
+    "Pick Internal Container": {
+      "t": "Dahili Konteyner Seç",
+      "h": "8dab66e6"
+    },
+    "Pick umbramux-net Container": {
+      "t": "umbramux-net Konteyneri Seç",
+      "h": "b71bb558"
+    },
+    "Ping": {
+      "t": "Ping",
+      "h": "7fb7f0a9"
+    },
+    "Pinned Image Tag": {
+      "t": "Sabitlenmiş İmaj Etiketi",
+      "h": "18ae8a96"
+    },
+    "Pinned Tag": {
+      "t": "Sabitlenmiş Etiket",
+      "h": "12d2851b"
+    },
+    "Plaintext HTTP Admin Panel Exposure": {
+      "t": "Şifresiz HTTP Yönetici Paneli Maruziyeti",
+      "h": "9d6129ce"
+    },
+    "Please enter administrator password": {
+      "t": "Lütfen yönetici şifresini girin",
+      "h": "4d4cfac1"
+    },
+    "Please enter server name, remote URL, and API token.": {
+      "t": "Lütfen sunucu adını, uzak URL'yi ve API belirtecini girin.",
+      "h": "a6b642d6"
+    },
+    "Please sign in from the main Umbramux panel first, then click Refresh.": {
+      "t": "Lütfen önce ana Umbramux panelinden giriş yapın, ardından Yenile'ye tıklayın.",
+      "h": "30096de2"
+    },
+    "Policy": {
+      "t": "Politika",
+      "h": "bc1c379f"
+    },
+    "Poll Usage Now": {
+      "t": "Kullanımı Şimdi Sorgula",
+      "h": "f4de636f"
+    },
+    "Pop-up blocked by browser; keeping inline Control Console open.": {
+      "t": "Açılır pencere tarayıcı tarafından engellendi; satır içi Kontrol Konsolu açık tutuluyor.",
+      "h": "287b504e"
+    },
+    "Port": {
+      "t": "Port",
+      "h": "e2c53cc6"
+    },
+    "Port 443 & SNI Camouflage Quality": {
+      "t": "Port 443 ve SNI Kamuflaj Kalitesi",
+      "h": "b6dd3852"
+    },
+    "Port 443 Sync (panel.sock)": {
+      "t": "Port 443 Eşitleme (panel.sock)",
+      "h": "161d016d"
+    },
+    "Port Mode": {
+      "t": "Port Modu",
+      "h": "12bb08d9"
+    },
+    "Port Sync": {
+      "t": "Port Eşitleme",
+      "h": "c3231249"
+    },
+    "Port policy deleted": {
+      "t": "Port politikası silindi",
+      "h": "f4149469"
+    },
+    "Port-hopping rule added": {
+      "t": "Port atlama kuralı eklendi",
+      "h": "6e542f84"
+    },
+    "Port/SNI/hopping conflict exists; enable Port rule overwrite or change port/SNI": {
+      "t": "Port/SNI/atlama çakışması mevcut; port kuralı üzerine yazmayı etkinleştirin veya port/SNI değiştirin",
+      "h": "3a1a0bfe"
+    },
+    "Ports": {
+      "t": "Portlar",
+      "h": "b17e90ef"
+    },
+    "Pre-Pull": {
+      "t": "Ön Çekme (Pre-Pull)",
+      "h": "2be5a5a2"
+    },
+    "Pre-flight audit for any third-party docker-compose.yml (checks privileged mode, docker.sock, /opt/umbramux & host mounts, host networking, capabilities, and 80/443 port conflicts).": {
+      "t": "Herhangi bir üçüncü taraf docker-compose.yml için ön denetim (ayrıcalıklı mod, docker.sock, /opt/umbramux ve ana makine bağlamaları, host ağı, yetenekler ve 80/443 port çakışmalarını kontrol eder).",
+      "h": "9b974f2b"
+    },
+    "Pre-login display settings": {
+      "t": "Giriş öncesi ekran ayarları",
+      "h": "aa95e9f5"
+    },
+    "Prefer a dedicated full-screen interactive terminal (live PTY, no accidental close)?": {
+      "t": "Özel tam ekran etkileşimli bir terminali (canlı PTY, yanlışlıkla kapanma yok) tercih eder misiniz?",
+      "h": "ff0f64cb"
+    },
+    "Preset": {
+      "t": "Ön Ayar",
+      "h": "c91eb13e"
+    },
+    "Preset Mode (6)": {
+      "t": "Hazır Ayar Modu (6)",
+      "h": "beb4e0d4"
+    },
+    "Preset community sources are disabled by default. Accepting the disclaimer is required before enabling any external catalog.": {
+      "t": "Ön ayarlı topluluk kaynakları varsayılan olarak devre dışıdır. Herhangi bir harici kataloğu etkinleştirmeden önce sorumluluk reddi beyanını kabul etmek gerekir.",
+      "h": "483cc9ff"
+    },
+    "Preview": {
+      "t": "Önizleme",
+      "h": "fdda4cf7"
+    },
+    "Preview Config": {
+      "t": "Yapılandırmayı Önizle",
+      "h": "3c675a57"
+    },
+    "Preview Diff": {
+      "t": "Farkı Önizle",
+      "h": "dd40c9ea"
+    },
+    "Preview Proxy & Compose": {
+      "t": "Proxy ve Compose Önizle",
+      "h": "314fa821"
+    },
+    "Preview Share URI:": {
+      "t": "Paylaşım URI Önizlemesi:",
+      "h": "701c4568"
+    },
+    "Preview mid-nginx.conf": {
+      "t": "mid-nginx.conf Önizle",
+      "h": "94d3ba8c"
+    },
+    "Previous command is still running...": {
+      "t": "Önceki komut hâlâ çalışıyor...",
+      "h": "5f5a0850"
+    },
+    "Primary Domain (e.g. example.com)": {
+      "t": "Birincil Alan Adı (örn. example.com)",
+      "h": "b1b5d6cf"
+    },
+    "Primary Domain or Public IP (e.g. example.com or 203.0.113.10)": {
+      "t": "Birincil Alan Adı veya Genel IP (örn. example.com veya 203.0.113.10)",
+      "h": "58570bd4"
+    },
+    "Primary Internal Port": {
+      "t": "Birincil Dahili Port",
+      "h": "ed867959"
+    },
+    "Primary Kernels": {
+      "t": "Birincil Çekirdekler",
+      "h": "5f18ced3"
+    },
+    "Primary Kernels (5 Modern Standard Cores)": {
+      "t": "Birincil Çekirdekler (5 Modern Standart Çekirdek)",
+      "h": "6de8c00d"
+    },
+    "Primary Kernels (5)": {
+      "t": "Birincil Çekirdekler (5)",
+      "h": "0d88b181"
+    },
+    "Priority (lower matches first)": {
+      "t": "Öncelik (düşük olan önce eşleşir)",
+      "h": "8b5e310c"
+    },
+    "Private Key PEM (privkey.pem)": {
+      "t": "Özel Anahtar PEM (privkey.pem)",
+      "h": "494d6a7a"
+    },
+    "Probe Resistance Secret Host": {
+      "t": "Tarama Direnci Gizli Ana Bilgisayarı",
+      "h": "037fda64"
+    },
+    "Probe SNI": {
+      "t": "Sondaj (Probe) SNI",
+      "h": "25d32ac9"
+    },
+    "Project Name": {
+      "t": "Proje Adı",
+      "h": "8beae901"
+    },
+    "Promote to SNI Mux": {
+      "t": "SNI Mux'a Yükselt",
+      "h": "f2618ffe"
+    },
+    "Proto": {
+      "t": "Proto",
+      "h": "45ba8e51"
+    },
+    "Protocol": {
+      "t": "Protokol",
+      "h": "4a57ebd5"
+    },
+    "Protocol / Security": {
+      "t": "Protokol / Güvenlik",
+      "h": "bbd8e936"
+    },
+    "Protocol Camouflage": {
+      "t": "Protokol Kamuflajı",
+      "h": "221adc43"
+    },
+    "Protocol Parameters (Secrets Auto-Generated If Blank)": {
+      "t": "Protokol Parametreleri (Boşsa Gizli Anahtarlar Otomatik Üretilir)",
+      "h": "2de25e97"
+    },
+    "Provider": {
+      "t": "Sağlayıcı",
+      "h": "35a888dc"
+    },
+    "Proxy & Identity Quotas": {
+      "t": "Proxy ve Kimlik Kotaları",
+      "h": "af6a183e"
+    },
+    "Proxy Configurator": {
+      "t": "Proxy Yapılandırıcısı",
+      "h": "db980fb4"
+    },
+    "Proxy Configurator (Core Studio & Templates)": {
+      "t": "Proxy Yapılandırıcısı (Core Studio ve Şablonlar)",
+      "h": "2201668d"
+    },
+    "Proxy Edition & Cache": {
+      "t": "Proxy Sürümü ve Önbellek",
+      "h": "8b5e2c79"
+    },
+    "Proxy Full": {
+      "t": "Proxy Tam",
+      "h": "593a7a48"
+    },
+    "Proxy Full (Adds Standalone TUIC, SS-Rust, Mihomo, OpenVPN & Legacy)": {
+      "t": "Proxy Tam (Bağımsız TUIC, SS-Rust, Mihomo, OpenVPN ve Eski çekirdekleri ekler)",
+      "h": "68d88236"
+    },
+    "Proxy Full (Includes Standalone & Legacy)": {
+      "t": "Proxy Tam (Bağımsız ve Eski çekirdekleri içerir)",
+      "h": "3bfffae4"
+    },
+    "Proxy Full Active (Switch to Std)": {
+      "t": "Proxy Tam Etkin (Standart'a Geç)",
+      "h": "bed281bd"
+    },
+    "Proxy Full Edition": {
+      "t": "Proxy Tam Sürüm",
+      "h": "50d83d9a"
+    },
+    "Proxy Full Edition Active": {
+      "t": "Proxy Tam Sürüm Etkin",
+      "h": "f5f8d8a8"
+    },
+    "Proxy Full Edition unlocked": {
+      "t": "Proxy Tam Sürüm kilidi açıldı",
+      "h": "6090533b"
+    },
+    "Proxy Full Kernels Pack (Locked in Proxy Standard)": {
+      "t": "Proxy Tam Çekirdek Paketi (Proxy Standart'ta kilitli)",
+      "h": "97c6d2a4"
+    },
+    "Proxy Full Unlocked": {
+      "t": "Proxy Tam Kilidi Açıldı",
+      "h": "245c05c5"
+    },
+    "Proxy Kernel Catalog (5 Standard Primary Cores & Independent Proxy Full Pack)": {
+      "t": "Proxy Çekirdek Kataloğu (5 Standart Birincil Çekirdek ve Bağımsız Proxy Tam Paketi)",
+      "h": "cbe7caa6"
+    },
+    "Proxy Kernel Catalog (Primary Kernels Use PassWall Builder; Secondary/Legacy Keep Manual Slots)": {
+      "t": "Proxy Çekirdek Kataloğu (Birincil Çekirdekler PassWall Oluşturucuyu Kullanır; İkincil/Eski Çekirdekler Manuel Yuvaları Korur)",
+      "h": "ce17755a"
+    },
+    "Proxy Kernels Edition (Tab 02)": {
+      "t": "Proxy Çekirdek Sürümü (Sekme 02)",
+      "h": "782c78e7"
+    },
+    "Proxy Manager": {
+      "t": "Proxy Yöneticisi",
+      "h": "665cd290"
+    },
+    "Proxy Password (blank = auto)": {
+      "t": "Proxy Şifresi (boş = otomatik)",
+      "h": "4113e683"
+    },
+    "Proxy Standard": {
+      "t": "Proxy Standart",
+      "h": "f2cce924"
+    },
+    "Proxy Standard (5 Modern Primary Cores Only)": {
+      "t": "Proxy Standart (Yalnızca 5 Modern Birincil Çekirdek)",
+      "h": "c740b761"
+    },
+    "Proxy Standard (5 Modern Primary)": {
+      "t": "Proxy Standart (5 Modern Birincil)",
+      "h": "25edfcff"
+    },
+    "Proxy Standard (5 Primary)": {
+      "t": "Proxy Standart (5 Birincil)",
+      "h": "bec9f204"
+    },
+    "Proxy TLS & Built-in Camouflage": {
+      "t": "Proxy TLS ve Yerleşik Kamuflaj",
+      "h": "77546d0c"
+    },
+    "Proxy TLS & Camouflage": {
+      "t": "Proxy TLS ve Kamuflaj",
+      "h": "ebb33e50"
+    },
+    "Proxy TLS Certificates (Shared certs/ Store)": {
+      "t": "Proxy TLS Sertifikaları (Paylaşılan certs/ Deposu)",
+      "h": "e703b8d3"
+    },
+    "Proxy TLS module loading...": {
+      "t": "Proxy TLS modülü yükleniyor...",
+      "h": "04faa4f4"
+    },
+    "Proxy Username (blank = auto)": {
+      "t": "Proxy Kullanıcı Adı (boş = otomatik)",
+      "h": "eaa56410"
+    },
+    "Prune Result": {
+      "t": "Temizleme Sonucu",
+      "h": "796dda94"
+    },
+    "Prune Unused": {
+      "t": "Kullanılmayanları Temizle",
+      "h": "bbb8a52b"
+    },
+    "Prune all unused dangling Docker images?": {
+      "t": "Kullanılmayan tüm askıdaki Docker imajları temizlensin mi?",
+      "h": "c5ab0d65"
+    },
+    "Prune complete": {
+      "t": "Temizlik tamamlandı",
+      "h": "58880e52"
+    },
+    "Public ASN unavailable (offline mode or lookup timed out; unscored)": {
+      "t": "Genel ASN kullanılamıyor (çevrimdışı mod veya sorgu zaman aşımına uğradı; puanlanmadı)",
+      "h": "e6203331"
+    },
+    "Public IP & Live Throughput": {
+      "t": "Genel IP ve Canlı Veri Akışı",
+      "h": "10830bdf"
+    },
+    "Pull Image": {
+      "t": "İmaj Çek",
+      "h": "26cc8f6f"
+    },
+    "Pull Now": {
+      "t": "Şimdi Çek",
+      "h": "f03cd07a"
+    },
+    "Pulling image...": {
+      "t": "İmaj çekiliyor...",
+      "h": "52c32bc7"
+    },
+    "QR / URI": {
+      "t": "QR / URI",
+      "h": "575dc451"
+    },
+    "QUIC Max Idle Timeout": {
+      "t": "QUIC Maksimum Boşta Kalma Süresi",
+      "h": "d47062a6"
+    },
+    "Quick Actions & 3-Block Status": {
+      "t": "Hızlı İşlemler ve 3 Blok Durumu",
+      "h": "8b48004a"
+    },
+    "Quick English (en-US)": {
+      "t": "Hızlı İngilizce (en-US)",
+      "h": "c85e40cd"
+    },
+    "Quick English Channel": {
+      "t": "Hızlı İngilizce Kanalı",
+      "h": "6e42ff07"
+    },
+    "Quick Lock to Standard:": {
+      "t": "Standart'a Hızlı Kilitle:",
+      "h": "f34279ed"
+    },
+    "Quick Pick Instance for Fallback": {
+      "t": "Yedek (Fallback) için Hızlı Örnek Seç",
+      "h": "61b80ff7"
+    },
+    "Quick Proxy Templates (5 Single-Protocol)": {
+      "t": "Hızlı Proxy Şablonları (5 Tek Protokollü)",
+      "h": "41c325cc"
+    },
+    "Quick Single-Protocol Templates (5)": {
+      "t": "Hızlı Tek Protokollü Şablonlar (5)",
+      "h": "aea7de16"
+    },
+    "Quick Templates (5)": {
+      "t": "Hızlı Şablonlar (5)",
+      "h": "7e4f746d"
+    },
+    "Quota Alert": {
+      "t": "Kota Uyarısı",
+      "h": "ec074855"
+    },
+    "REALITY Camouflage SNI": {
+      "t": "REALITY Kamuflaj SNI",
+      "h": "645dfa1d"
+    },
+    "REALITY Handshake Target (host:port)": {
+      "t": "REALITY El Sıkışma Hedefi (host:port)",
+      "h": "2f3470a9"
+    },
+    "REALITY L4 Raw Passthrough (No X.509 Cert Required)": {
+      "t": "REALITY L4 Ham Geçiş (X.509 Sertifikası Gerekmez)",
+      "h": "3a67895a"
+    },
+    "REALITY Parameters (No X.509 Cert Required)": {
+      "t": "REALITY Parametreleri (X.509 Sertifikası Gerekmez)",
+      "h": "d8641f5a"
+    },
+    "REALITY SNI Target Inspector (TLS 1.3 + H2)": {
+      "t": "REALITY SNI Hedef Denetleyici (TLS 1.3 + H2)",
+      "h": "725e1d66"
+    },
+    "REALITY Short IDs (hex, comma-separated)": {
+      "t": "REALITY Kısa Kimlikleri (hex, virgülle ayrılmış)",
+      "h": "a7af0464"
+    },
+    "REALITY SpiderX Path": {
+      "t": "REALITY SpiderX Yolu",
+      "h": "dfa4e3e3"
+    },
+    "RPRX 6-Dimension Exposure Breakdown (Lower Is Safer)": {
+      "t": "RPRX 6 Boyutlu Maruziyet Dökümü (Düşük Değer Daha Güvenli)",
+      "h": "179abeb5"
+    },
+    "RPRX Exposure Score (Offline Baseline)": {
+      "t": "RPRX Maruziyet Skoru (Çevrimdışı Temel)",
+      "h": "0e939201"
+    },
+    "RPRX Security & BBR": {
+      "t": "RPRX Güvenlik ve BBR",
+      "h": "61ad72cd"
+    },
+    "Random High Port (HTTPS enforced)": {
+      "t": "Rastgele Yüksek Port (HTTPS zorunlu)",
+      "h": "36b20cd3"
+    },
+    "Raw URIs": {
+      "t": "Ham URI'ler",
+      "h": "e1a8bc98"
+    },
+    "Reachable Probes": {
+      "t": "Ulaşılabilir Sondajlar",
+      "h": "8603f5ab"
+    },
+    "Read Error": {
+      "t": "Okuma Hatası",
+      "h": "a23593af"
+    },
+    "Real-time container stdout/stderr stream (closes automatically when modal closes)": {
+      "t": "Gerçek zamanlı konteyner stdout/stderr akışı (pencere kapandığında otomatik olarak kapanır)",
+      "h": "3b154903"
+    },
+    "Rebind 2FA": {
+      "t": "2FA'yı Yeniden Bağla",
+      "h": "df8e2938"
+    },
+    "Rebinding 2FA requires your current 6-digit code or a recovery code": {
+      "t": "2FA yeniden bağlama için mevcut 6 haneli kodunuz veya bir kurtarma kodu gerekir",
+      "h": "8395588f"
+    },
+    "Recommendations": {
+      "t": "Öneriler",
+      "h": "7e9ff507"
+    },
+    "Reconnect": {
+      "t": "Yeniden Bağlan",
+      "h": "cf289b06"
+    },
+    "Reconnect Stream": {
+      "t": "Akışı Yeniden Bağla",
+      "h": "70d1e12a"
+    },
+    "Redacted AI Bundle": {
+      "t": "Sansürlenmiş Yapay Zeka Paketi",
+      "h": "5d809c57"
+    },
+    "Redacted AI Diagnostic Bundle": {
+      "t": "Sansürlenmiş Yapay Zeka Tanılama Paketi",
+      "h": "8d650b2c"
+    },
+    "Redaction Mode": {
+      "t": "Sansürleme Modu",
+      "h": "9264c5f1"
+    },
+    "Reference docker-compose.yml": {
+      "t": "Referans docker-compose.yml",
+      "h": "4871de1b"
+    },
+    "Refresh": {
+      "t": "Yenile",
+      "h": "0815aad4"
+    },
+    "Refresh Catalog": {
+      "t": "Kataloğu Yenile",
+      "h": "7760ff83"
+    },
+    "Refresh Graph": {
+      "t": "Grafiği Yenile",
+      "h": "53f5c950"
+    },
+    "Refresh Tier": {
+      "t": "Katmanı Yenile",
+      "h": "dae33cc0"
+    },
+    "Regenerate 8 Recovery Codes": {
+      "t": "8 Kurtarma Kodunu Yeniden Oluştur",
+      "h": "1162947c"
+    },
+    "Regenerate Codes": {
+      "t": "Kodları Yeniden Oluştur",
+      "h": "5ae3f27d"
+    },
+    "Regenerated 8 recovery codes": {
+      "t": "8 kurtarma kodu yeniden oluşturuldu",
+      "h": "87a1645a"
+    },
+    "Region Note (optional)": {
+      "t": "Bölge Notu (isteğe bağlı)",
+      "h": "d3e29822"
+    },
+    "Regional Latency Chart (sorted fastest to slowest):": {
+      "t": "Bölgesel Gecikme Grafiği (en hızlıdan en yavaşa sıralı):",
+      "h": "0c639d6e"
+    },
+    "Reject Unknown SNI Handshakes": {
+      "t": "Bilinmeyen SNI El Sıkışmalarını Reddet",
+      "h": "46db0cea"
+    },
+    "Relative File Path": {
+      "t": "Göreli Dosya Yolu",
+      "h": "a65c9c4c"
+    },
+    "Reload": {
+      "t": "Yeniden Yükle",
+      "h": "1a43a2ac"
+    },
+    "Reload Custom Locale": {
+      "t": "Özel Dili Yeniden Yükle",
+      "h": "9833ffcf"
+    },
+    "Reload container immediately after saving": {
+      "t": "Kaydettikten sonra konteyneri hemen yeniden yükle",
+      "h": "5fcd95fb"
+    },
+    "Remote API URL": {
+      "t": "Uzak API URL'si",
+      "h": "48802eaa"
+    },
+    "Remote Panel URL (include port, omit /p-xxx)": {
+      "t": "Uzak Panel URL'si (portu dahil edin, /p-xxx hariç)",
+      "h": "6c5d3ad7"
+    },
+    "Remote Panel URL (omit /p-xxx)": {
+      "t": "Uzak Panel URL'si (/p-xxx hariç)",
+      "h": "6905fe58"
+    },
+    "Remote Root API Key (blank keeps existing on edit)": {
+      "t": "Uzak Kök API Anahtarı (düzenlemede boş bırakılırsa mevcut korunur)",
+      "h": "63cda2eb"
+    },
+    "Remove": {
+      "t": "Kaldır",
+      "h": "21a5901d"
+    },
+    "Remove Wallpaper": {
+      "t": "Duvar Kağıdını Kaldır",
+      "h": "de626eef"
+    },
+    "Remove this certificate record from the cert store?": {
+      "t": "Bu sertifika kaydı sertifika deposundan kaldırılsın mı?",
+      "h": "00711700"
+    },
+    "Removed": {
+      "t": "Kaldırıldı",
+      "h": "70a26e7b"
+    },
+    "Repo ↗": {
+      "t": "Depo ↗",
+      "h": "f15703a4"
+    },
+    "Repository": {
+      "t": "Depo",
+      "h": "e763c8b5"
+    },
+    "Required Before Enabling Sources": {
+      "t": "Kaynakları Etkinleştirmeden Önce Gerekli",
+      "h": "a5057be3"
+    },
+    "Required:": {
+      "t": "Gerekli:",
+      "h": "6504f60e"
+    },
+    "Rescan Folder": {
+      "t": "Klasörü Yeniden Tara",
+      "h": "a9415b2f"
+    },
+    "Rescue, Doctor & Spec": {
+      "t": "Kurtarma, Doktor ve Belirtim",
+      "h": "c7452750"
+    },
+    "Reset": {
+      "t": "Sıfırla",
+      "h": "0ac8a560"
+    },
+    "Reset Cycle": {
+      "t": "Döngüyü Sıfırla",
+      "h": "f1f4f3fe"
+    },
+    "Reset Day (1-28)": {
+      "t": "Sıfırlama Günü (1-28)",
+      "h": "6735c83d"
+    },
+    "Reset Default": {
+      "t": "Varsayılana Sıfırla",
+      "h": "782fae1d"
+    },
+    "Reset config files to module defaults (an automatic snapshot is taken first)?": {
+      "t": "Yapılandırma dosyaları modül varsayılanlarına sıfırlansın mı (önce otomatik anlık görüntü alınır)?",
+      "h": "baf1e115"
+    },
+    "Reset this identity's monthly counters (previous totals will be archived)?": {
+      "t": "Bu kimliğin aylık sayaçları sıfırlansın mı (önceki toplamlar arşivlenecektir)?",
+      "h": "a15e403f"
+    },
+    "Reset to Default (en-US) & Standard Menu": {
+      "t": "Varsayılana (en-US) ve Standart Menüye Sıfırla",
+      "h": "07716c9b"
+    },
+    "Reset to System": {
+      "t": "Sisteme Sıfırla",
+      "h": "f465b312"
+    },
+    "Reset to default config": {
+      "t": "Varsayılan yapılandırmaya sıfırla",
+      "h": "8c57deb2"
+    },
+    "Reset to default language: English (en-US)": {
+      "t": "Varsayılan dile sıfırlandı: English (en-US)",
+      "h": "21cbc19d"
+    },
+    "Resolve Cert": {
+      "t": "Sertifikayı Çözümle",
+      "h": "d7faf5d7"
+    },
+    "Restart": {
+      "t": "Yeniden Başlat",
+      "h": "2f44ed8c"
+    },
+    "Restart All": {
+      "t": "Tümünü Yeniden Başlat",
+      "h": "8c6dba3f"
+    },
+    "Restart all enabled container instances on the active VPS?": {
+      "t": "Etkin VPS üzerindeki tüm etkin konteyner örnekleri yeniden başlatılsın mı?",
+      "h": "94e97003"
+    },
+    "Restore Managed": {
+      "t": "Yönetileni Geri Yükle",
+      "h": "cf6008b0"
+    },
+    "Retry": {
+      "t": "Yeniden Dene",
+      "h": "8036af59"
+    },
+    "Reuse Cert Center Host (blank = auto / self-signed)": {
+      "t": "Sertifika Merkezi Ana Makinesini Yeniden Kullan (boş = otomatik / kendinden imzalı)",
+      "h": "d273e9f5"
+    },
+    "Reverse Control Scope": {
+      "t": "Ters Kontrol Kapsamı",
+      "h": "98782054"
+    },
+    "Review Disclaimer": {
+      "t": "Sorumluluk Reddini İncele",
+      "h": "21321424"
+    },
+    "Revoke": {
+      "t": "İptal Et",
+      "h": "2219c453"
+    },
+    "Revoke & Disable All": {
+      "t": "İptal Et ve Tümünü Kapat",
+      "h": "efb1264e"
+    },
+    "Revoke third-party disclaimer and automatically disable all external app store sources?": {
+      "t": "Üçüncü taraf sorumluluk reddi iptal edilsin ve tüm harici uygulama mağazası kaynakları otomatik olarak devre dışı bırakılsın mı?",
+      "h": "05803d25"
+    },
+    "Revoke this scoped token immediately?": {
+      "t": "Bu kapsamlı belirteç hemen iptal edilsin mi?",
+      "h": "0003a801"
+    },
+    "Revoked": {
+      "t": "İptal Edildi",
+      "h": "e58fe295"
+    },
+    "Rewrite Host Header on Proxy Masquerade": {
+      "t": "Proxy Kamuflajında Host Başlığını Yeniden Yaz",
+      "h": "577a4c79"
+    },
+    "Role": {
+      "t": "Rol",
+      "h": "902b7e39"
+    },
+    "Rollback": {
+      "t": "Geri Al",
+      "h": "769c309d"
+    },
+    "Rolled back to snapshot": {
+      "t": "Anlık görüntüye geri dönüldü",
+      "h": "7a25cb79"
+    },
+    "Root API Key (Shown Once)": {
+      "t": "Root API Key (Yalnızca Bir Kez Gösterilir)",
+      "h": "ab38bae7"
+    },
+    "Root Path / Decoy Response (decoy_mode)": {
+      "t": "Kök Yol / Tuzak Yanıt (decoy_mode)",
+      "h": "bad76439"
+    },
+    "Root Proxy (/ directly to first runtime)": {
+      "t": "Kök Proxy (/ doğrudan ilk çalışma zamanına)",
+      "h": "ae676d1e"
+    },
+    "Rotate & Reveal Once": {
+      "t": "Döndür ve Bir Kez Göster",
+      "h": "d8af6702"
+    },
+    "Rotate & Reveal Root API Key (Once)": {
+      "t": "Root API Key'i Yenile ve Göster (Bir Kez)",
+      "h": "e11cf918"
+    },
+    "Rotate Sub Token": {
+      "t": "Abonelik Belirtecini Yenile",
+      "h": "37671841"
+    },
+    "Route rule not found": {
+      "t": "Yönlendirme kuralı bulunamadı",
+      "h": "d4538ed1"
+    },
+    "Routing & Egress ACL": {
+      "t": "Yönlendirme ve Çıkış ACL",
+      "h": "a0b5bd2e"
+    },
+    "Rule Name": {
+      "t": "Kural Adı",
+      "h": "3026a1e2"
+    },
+    "Rule deleted": {
+      "t": "Kural silindi",
+      "h": "2baf129e"
+    },
+    "Run": {
+      "t": "Çalıştır",
+      "h": "8d57e66a"
+    },
+    "Run Aggregate & Preview first.": {
+      "t": "Önce Birleştir ve Önizle'yi çalıştırın.",
+      "h": "dbf3b461"
+    },
+    "Run Cloudflare international speedtest? Free endpoints have bandwidth ceilings and consume ~90MB+ of VPS data.": {
+      "t": "Cloudflare uluslararası hız testi çalıştırılsın mı? Ücretsiz uç noktalar bant genişliği sınırlarına sahiptir ve ~90MB+ VPS verisi tüketir.",
+      "h": "cbd1b8bc"
+    },
+    "Run Global Probe": {
+      "t": "Küresel Sondajı Çalıştır",
+      "h": "2c6cb9ef"
+    },
+    "Run Ookla international speedtest? This consumes significant VPS data.": {
+      "t": "Ookla uluslararası hız testi çalıştırılsın mı? Bu işlem önemli miktarda VPS verisi tüketir.",
+      "h": "ba6113af"
+    },
+    "Run Overview (~12-25s)": {
+      "t": "Genel Bakışı Çalıştır (~12-25 sn)",
+      "h": "a465f05c"
+    },
+    "Run Safe Auto-Fix": {
+      "t": "Güvenli Otomatik Onarımı Çalıştır",
+      "h": "2e23c288"
+    },
+    "Run Selected Checks": {
+      "t": "Seçili Kontrolleri Çalıştır",
+      "h": "e3a0f53c"
+    },
+    "Run at least one command first, or use Copy AI Kickoff Prompt.": {
+      "t": "Önce en az bir komut çalıştırın veya Yapay Zeka Başlangıç İstemini Kopyala seçeneğini kullanın.",
+      "h": "0232a54d"
+    },
+    "Running": {
+      "t": "Çalışıyor",
+      "h": "452925ec"
+    },
+    "Running containerized build...": {
+      "t": "Konteynerleştirilmiş derleme çalışıyor...",
+      "h": "e00071e9"
+    },
+    "Running diagnostic...": {
+      "t": "Tanılama çalışıyor...",
+      "h": "884cab97"
+    },
+    "Runs 3 safe checks sequentially:": {
+      "t": "3 güvenli kontrolü sırayla çalıştırır:",
+      "h": "3bf1d756"
+    },
+    "Runtimes": {
+      "t": "Çalışma Zamanları",
+      "h": "8ee606a8"
+    },
+    "SNI / Cert Domain": {
+      "t": "SNI / Sertifika Alan Adı",
+      "h": "69814168"
+    },
+    "SNI Rule": {
+      "t": "SNI Kuralı",
+      "h": "d4dd6f63"
+    },
+    "SSH CLI Language (cli_language)": {
+      "t": "SSH CLI Dili (cli_language)",
+      "h": "fe6b42d9"
+    },
+    "SSH Rescue: um-ui -> [30] -> [5] or umbramux sys setting theme reset": {
+      "t": "SSH Kurtarma: um-ui -\u003e [30] -\u003e [5] veya umbramux sys setting theme reset",
+      "h": "f528171c"
+    },
+    "Safe UI mode (?safe_ui=1): GPU effects & custom theme bypassed.": {
+      "t": "Güvenli UI modu (?safe_ui=1): GPU efektleri ve özel tema atlandı.",
+      "h": "94ddf2bc"
+    },
+    "Salamander Obfs Password (optional)": {
+      "t": "Salamander Gizleme Parolası (isteğe bağlı)",
+      "h": "5a93f08d"
+    },
+    "Salamander Password (blank = auto)": {
+      "t": "Salamander Parolası (boş = otomatik)",
+      "h": "c940e6bd"
+    },
+    "Sandbox Name (blank = auto)": {
+      "t": "Korumalı Alan Adı (boş = otomatik)",
+      "h": "7bf5c866"
+    },
+    "Save": {
+      "t": "Kaydet",
+      "h": "4d2d5d68"
+    },
+    "Save & Update Config": {
+      "t": "Kaydet ve Yapılandırmayı Güncelle",
+      "h": "09a062b7"
+    },
+    "Save & Verify Connection": {
+      "t": "Kaydet ve Bağlantıyı Doğrula",
+      "h": "506f01d1"
+    },
+    "Save (Auto Snapshot)": {
+      "t": "Kaydet (Otomatik Anlık Görüntü)",
+      "h": "8b718a7c"
+    },
+    "Save .env": {
+      "t": ".env Kaydet",
+      "h": "246035e5"
+    },
+    "Save Appearance": {
+      "t": "Görünümü Kaydet",
+      "h": "6c44235a"
+    },
+    "Save Binding": {
+      "t": "Bağlantıyı Kaydet",
+      "h": "a8a930a9"
+    },
+    "Save Changes": {
+      "t": "Değişiklikleri Kaydet",
+      "h": "174a0119"
+    },
+    "Save Edition & Mirror": {
+      "t": "Sürüm ve Aynayı Kaydet",
+      "h": "300df1db"
+    },
+    "Save Expert Settings": {
+      "t": "Uzman Ayarlarını Kaydet",
+      "h": "7cfcf335"
+    },
+    "Save File": {
+      "t": "Dosyayı Kaydet",
+      "h": "662c310e"
+    },
+    "Save Panel Config (restart umbramux-portd / umbramux-core if listener changes)": {
+      "t": "Panel Yapılandırmasını Kaydet (dinleyici değişirse umbramux-portd / umbramux-core yeniden başlatılır)",
+      "h": "820c498d"
+    },
+    "Save Policy": {
+      "t": "Politikayı Kaydet",
+      "h": "12ed5962"
+    },
+    "Save Port Policy": {
+      "t": "Port Politikasını Kaydet",
+      "h": "ab935033"
+    },
+    "Save Stealth & Anti-Leak Policy": {
+      "t": "Gizlilik ve Sızıntı Önleme Politikasını Kaydet",
+      "h": "2b399665"
+    },
+    "Save these 8 one-time recovery codes now. They are shown only once (each code works once).": {
+      "t": "Bu 8 tek kullanımlık kurtarma kodunu şimdi kaydedin. Yalnızca bir kez gösterilirler (her kod bir kez çalışır).",
+      "h": "af2ee2fe"
+    },
+    "Saved .env variables": {
+      "t": ".env değişkenleri kaydedildi",
+      "h": "2e7047bc"
+    },
+    "Saved Presets:": {
+      "t": "Kayıtlı Hazır Ayarlar:",
+      "h": "8700fc4e"
+    },
+    "Saved and created pre-edit snapshot": {
+      "t": "Kaydedildi ve düzenleme öncesi anlık görüntü oluşturuldu",
+      "h": "a7646745"
+    },
+    "Saved edition and image registry mirror settings": {
+      "t": "Sürüm ve imaj aynası ayarları kaydedildi",
+      "h": "da3e2e95"
+    },
+    "Saved independent Proxy / App edition and image mirror settings": {
+      "t": "Bağımsız Proxy / Uygulama sürümü ve imaj yansısı ayarları kaydedildi",
+      "h": "4eabdf5e"
+    },
+    "Scan Compose Security": {
+      "t": "Compose Güvenliğini Tara",
+      "h": "214a9b4a"
+    },
+    "Scan Result:": {
+      "t": "Tarama Sonucu:",
+      "h": "ee8271e1"
+    },
+    "Scope": {
+      "t": "Kapsam",
+      "h": "63e6658b"
+    },
+    "Scoped Tokens": {
+      "t": "Kapsamlı Belirteçler",
+      "h": "33f3af5d"
+    },
+    "Scoped or Root API Token": {
+      "t": "Kapsamlı veya Kök API Belirteci",
+      "h": "bd3d643f"
+    },
+    "Scoped token revoked": {
+      "t": "Kapsamlı belirteç iptal edildi",
+      "h": "fd8c8b6a"
+    },
+    "Scoring methodology inspired by RPRX & the XTLS community.": {
+      "t": "Puanlama metodolojisi RPRX ve XTLS topluluğundan esinlenmiştir.",
+      "h": "ed30f3b5"
+    },
+    "Search": {
+      "t": "Ara",
+      "h": "c646a2c9"
+    },
+    "Search apps by name or keyword...": {
+      "t": "Uygulamaları ad veya anahtar kelimeyle ara...",
+      "h": "86fdd893"
+    },
+    "Search name, email, ext ID, tag...": {
+      "t": "Ad, e-posta, harici kimlik, etiket ara...",
+      "h": "d457bc4e"
+    },
+    "Secondary & Legacy": {
+      "t": "İkincil ve Eski",
+      "h": "6c9de806"
+    },
+    "Section": {
+      "t": "Bölüm",
+      "h": "2d877b6c"
+    },
+    "Security & Live Audit": {
+      "t": "Güvenlik ve Canlı Denetim",
+      "h": "af822de6"
+    },
+    "Security Audit & BBR": {
+      "t": "Güvenlik Denetimi ve BBR",
+      "h": "367bc8f4"
+    },
+    "Security Mode": {
+      "t": "Güvenlik Modu",
+      "h": "4da2adde"
+    },
+    "Security Note:": {
+      "t": "Güvenlik Notu:",
+      "h": "d70ed199"
+    },
+    "Security, TLS & Camouflage": {
+      "t": "Güvenlik, TLS ve Kamuflaj",
+      "h": "ef8dd94e"
+    },
+    "Select 3rd-Party Essentials": {
+      "t": "3. Taraf Temel Bileşenleri Seç",
+      "h": "8015c1b8"
+    },
+    "Select Download Sources to Activate Third-Party Store": {
+      "t": "Üçüncü Taraf Mağazayı Etkinleştirmek İçin İndirme Kaynaklarını Seçin",
+      "h": "acb95152"
+    },
+    "Select Missing Standard": {
+      "t": "Eksik Standard Bileşenleri Seç",
+      "h": "8136f53e"
+    },
+    "Select Overwrite Actions": {
+      "t": "Üzerine Yazma Eylemlerini Seç",
+      "h": "0d0e1577"
+    },
+    "Select Primary Proxy Kernel": {
+      "t": "Birincil Proxy Çekirdeğini Seçin",
+      "h": "5b05cf14"
+    },
+    "Select Protocol & Endpoint": {
+      "t": "Protokol ve Uç Noktayı Seçin",
+      "h": "8a28a8ea"
+    },
+    "Select a PNG, JPEG, or WebP image first": {
+      "t": "Önce bir PNG, JPEG veya WebP görseli seçin",
+      "h": "2b0c1a67"
+    },
+    "Select a local certificate first.": {
+      "t": "Önce yerel bir sertifika seçin.",
+      "h": "bc8ea4d2"
+    },
+    "Select a module and enter a custom Docker image ref or HTTPS URL": {
+      "t": "Bir modül seçin ve özel bir Docker imaj referansı veya HTTPS URL'si girin",
+      "h": "4123ac68"
+    },
+    "Select at least one module to pull": {
+      "t": "Çekmek için en az bir modül seçin",
+      "h": "93d2059d"
+    },
+    "Select at least one overwrite option, or go back to change port/SNI": {
+      "t": "En az bir üzerine yazma seçeneği belirleyin veya port/SNI değiştirmek için geri dönün",
+      "h": "24cc7e70"
+    },
+    "Select at least one puzzle piece above": {
+      "t": "Yukarıdan en az bir yapboz parçası seçin",
+      "h": "c2e9dbca"
+    },
+    "Select your preferred sign-in language and monochrome theme.": {
+      "t": "Tercih ettiğiniz oturum açma dilini ve tek renkli temayı seçin.",
+      "h": "90b81bcb"
+    },
+    "Selected fallback mode requires a target address or instance ID": {
+      "t": "Seçilen yedekleme modu bir hedef adres veya örnek kimliği gerektirir",
+      "h": "fbd41b56"
+    },
+    "Self-Signed": {
+      "t": "Kendinden İmzalı",
+      "h": "3184853a"
+    },
+    "Send": {
+      "t": "Gönder",
+      "h": "f28e14cf"
+    },
+    "Server": {
+      "t": "Sunucu",
+      "h": "6d7302f2"
+    },
+    "Server Domain or IP (blank = auto)": {
+      "t": "Sunucu Alan Adı veya IP (boş = otomatik)",
+      "h": "ff3d995f"
+    },
+    "Server Domain or Public IP (blank = auto)": {
+      "t": "Sunucu Alan Adı veya Genel IP (boş = otomatik)",
+      "h": "809214c0"
+    },
+    "Server removed": {
+      "t": "Sunucu kaldırıldı",
+      "h": "e17f9e82"
+    },
+    "Server-Side Return-to-CN & Private Traffic Blocking": {
+      "t": "Sunucu Tarafı CN'ye Dönüş ve Özel Trafik Engelleme",
+      "h": "8111e373"
+    },
+    "Session Expired or Unauthorized": {
+      "t": "Oturum Süresi Doldu veya Yetkisiz",
+      "h": "ed02f4c7"
+    },
+    "Shadowrocket": {
+      "t": "Shadowrocket",
+      "h": "cec7b2c9"
+    },
+    "Shared with VVT fallback & NaiveProxy file_server camouflage": {
+      "t": "VVT yedekleme ve NaiveProxy file_server kamuflajı ile paylaşılıyor",
+      "h": "52d8ef2d"
+    },
+    "Shell Command (Bash-first; Enter executes)": {
+      "t": "Kabuk Komutu (Önce Bash; Enter çalıştırır)",
+      "h": "bcb1115f"
+    },
+    "Shell: Auto (bash/sh)": {
+      "t": "Kabuk: Otomatik (bash/sh)",
+      "h": "90d71e83"
+    },
+    "Shell: bash": {
+      "t": "Kabuk: bash",
+      "h": "c7623545"
+    },
+    "Shell: sh": {
+      "t": "Kabuk: sh",
+      "h": "650b3838"
+    },
+    "Short note about this external source": {
+      "t": "Bu harici kaynak hakkında kısa not",
+      "h": "a25e853a"
+    },
+    "Show": {
+      "t": "Göster",
+      "h": "29742e5c"
+    },
+    "Show Advanced Settings": {
+      "t": "Gelişmiş Ayarları Göster",
+      "h": "029171df"
+    },
+    "Show Raw JSON": {
+      "t": "Ham JSON Göster",
+      "h": "b339a178"
+    },
+    "Shows only active, listening, or policy-configured ports. Click any port card to enter Layer 2's left-to-right connected mind-map.": {
+      "t": "Yalnızca etkin, dinleyen veya politika ile yapılandırılmış portları gösterir. Katman 2'nin soldan sağa bağlı zihin haritasına girmek için herhangi bir port kartına tıklayın.",
+      "h": "5bd9407f"
+    },
+    "Sign In": {
+      "t": "Giriş Yap",
+      "h": "749b9803"
+    },
+    "Sign Out": {
+      "t": "Çıkış Yap",
+      "h": "28c4a4d0"
+    },
+    "Signatures": {
+      "t": "İmzalar",
+      "h": "30f3a55a"
+    },
+    "Silent drop (drop)": {
+      "t": "Sessizce düşür (drop)",
+      "h": "02d7cafb"
+    },
+    "Sing-box JSON": {
+      "t": "Sing-box JSON",
+      "h": "847c7b0c"
+    },
+    "Single-Thread Down": {
+      "t": "Tek İş Parçacığı İndirme",
+      "h": "353e5488"
+    },
+    "Single-Thread Up": {
+      "t": "Tek İş Parçacığı Yükleme",
+      "h": "03040621"
+    },
+    "Size": {
+      "t": "Boyut",
+      "h": "a6478e7c"
+    },
+    "Snapshot ID": {
+      "t": "Anlık Görüntü Kimliği",
+      "h": "d6224efa"
+    },
+    "Snapshot created": {
+      "t": "Anlık görüntü oluşturuldu",
+      "h": "9ef49de1"
+    },
+    "Snapshot note (e.g. pre-edit backup)": {
+      "t": "Anlık görüntü notu (örn. düzenleme öncesi yedek)",
+      "h": "6710e472"
+    },
+    "Snapshots & Rollback": {
+      "t": "Anlık Görüntüler ve Geri Alma",
+      "h": "bfb8d93c"
+    },
+    "Solid": {
+      "t": "Düz Renk",
+      "h": "56fbec94"
+    },
+    "Source ID": {
+      "t": "Kaynak Kimliği",
+      "h": "e492eb35"
+    },
+    "Source ID and HTTPS URL are required": {
+      "t": "Kaynak Kimliği ve HTTPS URL'si gereklidir",
+      "h": "7c546d43"
+    },
+    "Source Kernel": {
+      "t": "Kaynak Çekirdek",
+      "h": "a3d651bd"
+    },
+    "Stack Name (blank = auto)": {
+      "t": "Yığın Adı (boş = otomatik)",
+      "h": "d456c881"
+    },
+    "Stage 1/1: Initializing probe request...": {
+      "t": "Aşama 1/1: Yoklama isteği başlatılıyor...",
+      "h": "78ecd758"
+    },
+    "Standalone (standalone)": {
+      "t": "Tek Başına (standalone)",
+      "h": "c02c127c"
+    },
+    "Standalone Window": {
+      "t": "Bağımsız Pencere",
+      "h": "9a43330e"
+    },
+    "Standard": {
+      "t": "Standart",
+      "h": "0016ab68"
+    },
+    "Standard 404 Response (404)": {
+      "t": "Standart 404 Yanıtı (404)",
+      "h": "a516fc6c"
+    },
+    "Standard Edition": {
+      "t": "Standart Sürüm",
+      "h": "de7885fa"
+    },
+    "Standard Edition (Lean Baseline, all modules ≤ 240MB)": {
+      "t": "Standart Sürüm (Yalın Temel, tüm modüller ≤ 240 MB)",
+      "h": "8d0f3776"
+    },
+    "Standard Only": {
+      "t": "Yalnızca Standard",
+      "h": "a08e38ea"
+    },
+    "Start": {
+      "t": "Başlat",
+      "h": "0ae8097f"
+    },
+    "Start Compose stack immediately on umbramux-net": {
+      "t": "Compose yığınını umbramux-net üzerinde hemen başlat",
+      "h": "88fe24f1"
+    },
+    "Start Port": {
+      "t": "Başlangıç Portu",
+      "h": "6f538c9e"
+    },
+    "Start Stack": {
+      "t": "Yığını Başlat",
+      "h": "47083b07"
+    },
+    "Start container immediately after deployment": {
+      "t": "Dağıtımdan hemen sonra konteyneri başlat",
+      "h": "fd02757f"
+    },
+    "State": {
+      "t": "Durum",
+      "h": "1deca496"
+    },
+    "Static Camouflage Site Templates (/srv/webroot)": {
+      "t": "Statik Kamuflaj Site Şablonları (/srv/webroot)",
+      "h": "f8806cdb"
+    },
+    "Static English Decoy Page (html)": {
+      "t": "Statik İngilizce Tuzak Sayfa (html)",
+      "h": "4d41b816"
+    },
+    "Static Security Audit:": {
+      "t": "Statik Güvenlik Denetimi:",
+      "h": "74c4aece"
+    },
+    "Status": {
+      "t": "Durum",
+      "h": "005ef20f"
+    },
+    "Stealth Paths, Anti-Leak Controls & Isolated Credentials": {
+      "t": "Gizli Yollar, Sızıntı Önleme ve Yalıtılmış Kimlikler",
+      "h": "952eb609"
+    },
+    "Stealth path and anti-leak policy updated": {
+      "t": "Gizli yol ve sızıntı önleme politikası güncellendi",
+      "h": "647e7ebb"
+    },
+    "Step 1: Verify Current Administrator Password": {
+      "t": "Adım 1: Mevcut Yönetici Parolasını Doğrula",
+      "h": "63da650c"
+    },
+    "Step 2: Scan the QR code with your authenticator app (or enter the Base32 secret manually), then enter the 6-digit code below.": {
+      "t": "Adım 2: Kimlik doğrulama uygulamanızla QR kodunu tarayın (veya Base32 gizli anahtarını manuel olarak girin), ardından aşağıdaki 6 haneli kodu girin.",
+      "h": "2f1cc740"
+    },
+    "Stop": {
+      "t": "Durdur",
+      "h": "4b7f7705"
+    },
+    "Stop Stack": {
+      "t": "Yığını Durdur",
+      "h": "3fa2d531"
+    },
+    "Strict Mode Override:": {
+      "t": "Katı Mod Geçersiz Kılma:",
+      "h": "0d07804d"
+    },
+    "Strict Scan Blocked": {
+      "t": "Katı Tarama Engelledi",
+      "h": "cf424e19"
+    },
+    "Strict Security Scan Mode": {
+      "t": "Katı Güvenlik Tarama Modu",
+      "h": "2162de9e"
+    },
+    "Strict Validate": {
+      "t": "Katı Doğrulama",
+      "h": "7f6b46fa"
+    },
+    "Strict scan mode requires explicit critical-risk override confirmation": {
+      "t": "Katı tarama modu, kritik risk geçersiz kılma onayının açıkça verilmesini gerektirir",
+      "h": "343abc82"
+    },
+    "Strict security scan mode enabled": {
+      "t": "Katı güvenlik tarama modu etkinleştirildi",
+      "h": "0bc806d7"
+    },
+    "Strict security scan mode set to advisory": {
+      "t": "Katı güvenlik tarama modu danışma moduna ayarlandı",
+      "h": "c3a3732a"
+    },
+    "Strictly isolated from the Root API Key; rotating it does not affect panel login or API access.": {
+      "t": "Kök API Anahtarından tamamen yalıtılmıştır; döndürülmesi panel girişini veya API erişimini etkilemez.",
+      "h": "23350c53"
+    },
+    "Subscription Token (sub_token)": {
+      "t": "Abonelik Belirteci (sub_token)",
+      "h": "b1a06cea"
+    },
+    "Subscription token rotated": {
+      "t": "Abonelik belirteci yenilendi",
+      "h": "bae3c934"
+    },
+    "Summary": {
+      "t": "Özet",
+      "h": "414eb5b3"
+    },
+    "Summary of 3 safe diagnostic checks; full JSON payload is available below.": {
+      "t": "3 güvenli tanılama kontrolünün özeti; tam JSON verisi aşağıda mevcuttur.",
+      "h": "0495f49c"
+    },
+    "Suspicious Hits": {
+      "t": "Şüpheli İsabetler",
+      "h": "bc21f68c"
+    },
+    "Suspicious Source IP": {
+      "t": "Şüpheli Kaynak IP",
+      "h": "1ebbd1a8"
+    },
+    "Switch": {
+      "t": "Değiştir",
+      "h": "d9f3d991"
+    },
+    "Switch App & Runtime Edition back to Standard? Existing running containers are not deleted.": {
+      "t": "Uygulama ve Çalışma Zamanı sürümü Standart sürüme döndürülsün mü? Mevcut çalışan konteynerler silinmez.",
+      "h": "4ce43d62"
+    },
+    "Switch Back to Proxy Standard": {
+      "t": "Proxy Standart Sürümüne Dön",
+      "h": "5046a5a2"
+    },
+    "Switch Now": {
+      "t": "Şimdi Geç",
+      "h": "82cfc64d"
+    },
+    "Switch VPS": {
+      "t": "VPS Değiştir",
+      "h": "0ddb689a"
+    },
+    "Switch Web UI immediately to default en-US if a language is unreadable.": {
+      "t": "Bir dil okunamıyorsa Web arayüzünü hemen varsayılan en-US diline geçir.",
+      "h": "2b08e8d6"
+    },
+    "Switch to Full Custom Mode": {
+      "t": "Tam Özel Moda Geç",
+      "h": "de2db0bd"
+    },
+    "Switch to Local VPS": {
+      "t": "Yerel VPS'e Geç",
+      "h": "a841aa8a"
+    },
+    "Switched App & Runtime Edition to Standard": {
+      "t": "Uygulama ve Çalışma Zamanı sürümü Standart olarak değiştirildi",
+      "h": "759a6f4d"
+    },
+    "Switched Web UI to English (en-US)": {
+      "t": "Web arayüzü İngilizce (en-US) olarak değiştirildi",
+      "h": "457b86d8"
+    },
+    "Switched to Proxy Standard Edition": {
+      "t": "Proxy Standart Sürümüne geçildi",
+      "h": "7eb58ea0"
+    },
+    "Syncing external store sources...": {
+      "t": "Harici mağaza kaynakları eşitleniyor...",
+      "h": "197b5f8c"
+    },
+    "System": {
+      "t": "Sistem",
+      "h": "8f3184bc"
+    },
+    "System Config Doctor": {
+      "t": "Sistem Yapılandırma Doktoru",
+      "h": "9f84c4c9"
+    },
+    "System Default (Follow OS)": {
+      "t": "Sistem Varsayılanı (İşletim Sistemini İzle)",
+      "h": "366f5c55"
+    },
+    "System en-US reference template written to custom.json": {
+      "t": "Sistem en-US referans şablonu custom.json dosyasına yazıldı",
+      "h": "e18a7ae8"
+    },
+    "TCP BBR + fq tuning applied": {
+      "t": "TCP BBR + fq ince ayarı uygulandı",
+      "h": "d313dc04"
+    },
+    "TCP BBR Congestion Control": {
+      "t": "TCP BBR Tıkanıklık Kontrolü",
+      "h": "1a1f775c"
+    },
+    "TCPing 443 (Port Reachability)": {
+      "t": "TCPing 443 (Port Erişilebilirliği)",
+      "h": "b6449fc8"
+    },
+    "TLS & Fallback": {
+      "t": "TLS ve Yedekleme",
+      "h": "e5de31ee"
+    },
+    "TLS / Security": {
+      "t": "TLS / Güvenlik",
+      "h": "adec5f67"
+    },
+    "TLS Cert": {
+      "t": "TLS Sertifikası",
+      "h": "ca6da418"
+    },
+    "TLS Cert Domain (blank = match SNI)": {
+      "t": "TLS Sertifika Alan Adı (boş = SNI ile eşleş)",
+      "h": "3c5fe7c3"
+    },
+    "TLS Cert Domain (blank = same as domain above)": {
+      "t": "TLS Sertifika Alan Adı (boş = yukarıdaki alan adı ile aynı)",
+      "h": "91f13d1f"
+    },
+    "TLS Certificate Domain (from certs/)": {
+      "t": "TLS Sertifika Alan Adı (certs/ dizininden)",
+      "h": "3b293110"
+    },
+    "TLS Domain / SNI Hostname": {
+      "t": "TLS Alan Adı / SNI Ana Bilgisayar Adı",
+      "h": "6ab15678"
+    },
+    "TLS SNI Domain": {
+      "t": "TLS SNI Alan Adı",
+      "h": "07ce6446"
+    },
+    "TLS SNI Hostname": {
+      "t": "TLS SNI Ana Bilgisayar Adı",
+      "h": "b3f27ac7"
+    },
+    "TLS certificate actions available via Tab 04.": {
+      "t": "TLS sertifika işlemleri Sekme 04 üzerinden kullanılabilir.",
+      "h": "ab52f0ec"
+    },
+    "Tag": {
+      "t": "Etiket",
+      "h": "f8835433"
+    },
+    "Tags": {
+      "t": "Etiketler",
+      "h": "76bda0c0"
+    },
+    "Tags (comma-separated)": {
+      "t": "Etiketler (virgülle ayrılmış)",
+      "h": "69a6be10"
+    },
+    "Target Address (e.g. my-app:8080 or https://example.org)": {
+      "t": "Hedef Adres (ör. my-app:8080 veya https://example.org)",
+      "h": "d20de6c1"
+    },
+    "Target Address (e.g. my-app:8080)": {
+      "t": "Hedef Adres (ör. my-app:8080)",
+      "h": "4f254307"
+    },
+    "Target Address (e.g. vvr-xray-xx or my-app:8080)": {
+      "t": "Hedef Adres (ör. vvr-xray-xx veya my-app:8080)",
+      "h": "cc6f691c"
+    },
+    "Target Address:": {
+      "t": "Hedef Adres:",
+      "h": "1c648c56"
+    },
+    "Target Host / Group": {
+      "t": "Hedef Ana Bilgisayar / Grup",
+      "h": "82429e30"
+    },
+    "Target Kernel": {
+      "t": "Hedef Çekirdek",
+      "h": "373c7b2d"
+    },
+    "Target Module": {
+      "t": "Hedef Modül",
+      "h": "6770cef0"
+    },
+    "Target Port": {
+      "t": "Hedef Port",
+      "h": "3b661243"
+    },
+    "Target Selector": {
+      "t": "Hedef Seçici",
+      "h": "ba04b7ad"
+    },
+    "Target Selector (all, tag:name, or comma IDs)": {
+      "t": "Hedef Seçici (all, tag:name veya virgülle ayrılmış kimlikler)",
+      "h": "c88d31ec"
+    },
+    "Target Type": {
+      "t": "Hedef Türü",
+      "h": "9667a3b0"
+    },
+    "Template / Inactive": {
+      "t": "Şablon / Etkin Değil",
+      "h": "574973c3"
+    },
+    "Test multi-domain / wildcard cert resolution (e.g. api.v2.example.com)": {
+      "t": "Çoklu alan adı / joker karakter sertifika çözümlemesini test et (ör. api.v2.example.com)",
+      "h": "145b8a52"
+    },
+    "Text Contrast": {
+      "t": "Metin Kontrastı",
+      "h": "085ee658"
+    },
+    "Theme": {
+      "t": "Tema",
+      "h": "4eaf7c92"
+    },
+    "Third-Party App Store Security & Liability Notice": {
+      "t": "Üçüncü Taraf Uygulama Mağazası Güvenlik ve Sorumluluk Bildirimi",
+      "h": "3ca5931c"
+    },
+    "Third-Party App Store Sources & Safety Policy": {
+      "t": "Üçüncü Taraf Mağaza Kaynakları ve Güvenlik Politikası",
+      "h": "97d7fc31"
+    },
+    "Third-Party Store": {
+      "t": "Üçüncü Taraf Mağaza",
+      "h": "c7a987ba"
+    },
+    "Third-party disclaimer accepted": {
+      "t": "Üçüncü taraf sorumluluk reddi kabul edildi",
+      "h": "2a677c2b"
+    },
+    "This port serves the Umbramux control deck and API directly. To change port mode, 443 sync, or stealth paths, go to Tab 06 Settings.": {
+      "t": "Bu port doğrudan Umbramux kontrol paneline ve API'sine hizmet verir. Port modunu, 443 eşitlemesini veya gizli yolları değiştirmek için Sekme 06 Ayarlar bölümüne gidin.",
+      "h": "5dfb2beb"
+    },
+    "Title": {
+      "t": "Başlık",
+      "h": "24d471a9"
+    },
+    "Token Label": {
+      "t": "Belirteç Etiketi",
+      "h": "9954537c"
+    },
+    "Too many attempts or setup expired; generate a fresh QR code": {
+      "t": "Çok fazla deneme yapıldı veya kurulum süresi doldu; yeni bir QR kodu oluşturun",
+      "h": "4206a604"
+    },
+    "Total Cached Images": {
+      "t": "Toplam Önbelleğe Alınmış İmaj",
+      "h": "7f2ab48d"
+    },
+    "Traffic Behavior": {
+      "t": "Trafik Davranışı",
+      "h": "ba2e1e44"
+    },
+    "Transactional Apply": {
+      "t": "İşlemsel Uygula",
+      "h": "7ec79a52"
+    },
+    "Transport & Network": {
+      "t": "Aktarım ve Ağ",
+      "h": "dac4f0f6"
+    },
+    "Transport / Fingerprint": {
+      "t": "Aktarım / Parmak İzi",
+      "h": "ec789a6f"
+    },
+    "Transport Network": {
+      "t": "Aktarım Ağı",
+      "h": "4dc24bb4"
+    },
+    "Trigger status and remediation advice for each check": {
+      "t": "Her kontrol için tetikleme durumu ve çözüm önerileri",
+      "h": "76f12caf"
+    },
+    "Two-Factor Auth 2FA (TOTP)": {
+      "t": "İki Faktörlü Doğrulama 2FA (TOTP)",
+      "h": "b77e159c"
+    },
+    "Two-Factor Authentication (2FA)": {
+      "t": "İki Faktörlü Kimlik Doğrulama (2FA)",
+      "h": "9fea67c7"
+    },
+    "Type command or click a Pre-fill preset above, then press Enter...": {
+      "t": "Komut yazın veya yukarıdaki hazır ayarlardan birine tıklayın, ardından Enter tuşuna basın...",
+      "h": "5466d0a1"
+    },
+    "UDP (Hysteria 2)": {
+      "t": "UDP (Hysteria 2)",
+      "h": "442cd04e"
+    },
+    "UDP Hop End Port": {
+      "t": "UDP Atlama Bitiş Portu",
+      "h": "e8fb6b0d"
+    },
+    "UDP Hop Start Port": {
+      "t": "UDP Atlama Başlangıç Portu",
+      "h": "5829ce0a"
+    },
+    "UDP Port Hopping (Kernel NAT)": {
+      "t": "UDP Port Atlama (Çekirdek NAT)",
+      "h": "253a9085"
+    },
+    "UNLOCKED": {
+      "t": "KİLİDİ AÇIK",
+      "h": "83f3021c"
+    },
+    "Umbramux Control Console": {
+      "t": "Umbramux Kontrol Konsolu",
+      "h": "e7158fa4"
+    },
+    "Umbramux Manifest (umbramux-v1)": {
+      "t": "Umbramux Manifesti (umbramux-v1)",
+      "h": "30a0ca0d"
+    },
+    "Umbramux Version": {
+      "t": "Umbramux Sürümü",
+      "h": "34353e2c"
+    },
+    "Unbound": {
+      "t": "Bağlı Değil",
+      "h": "fc0b173a"
+    },
+    "Unified Cache": {
+      "t": "Birleşik Önbellek",
+      "h": "823d73eb"
+    },
+    "Unified hub for built-in starter templates, guarded third-party app stores, custom stack composer with kernel supplement, and download mirror settings.": {
+      "t": "Yerleşik başlangıç şablonları, korumalı üçüncü taraf uygulama mağazaları, çekirdek destekli özel yığın oluşturucu ve indirme yansısı ayarları için birleşik merkez.",
+      "h": "4f1a23ec"
+    },
+    "Uninstall": {
+      "t": "Kaldır",
+      "h": "83e71839"
+    },
+    "Unique Suspect IPs": {
+      "t": "Tekil Şüpheli IP'ler",
+      "h": "aecf4859"
+    },
+    "Unix socket fallback (unix_socket)": {
+      "t": "Unix soket yedeği (unix_socket)",
+      "h": "76a33eeb"
+    },
+    "Unlock": {
+      "t": "Kilidi Aç",
+      "h": "9c799975"
+    },
+    "Unlock & Delete": {
+      "t": "Kilidi Aç ve Sil",
+      "h": "03217306"
+    },
+    "Unlock / Lock Higher Privilege Commands (Server SSH / 9-Section Menu)": {
+      "t": "Yüksek Yetkili Komutların Kilidini Aç / Kilitle (Sunucu SSH / 9 Bölümlü Menü)",
+      "h": "47efa3ea"
+    },
+    "Unlock App & Runtime Full Edition (independent from Tab 02 Proxy Edition)? Images remain lazy-pulled on demand.": {
+      "t": "Uygulama ve Çalışma Zamanı Tam Sürümünün kilidi açılsın mı (Sekme 02 Proxy Sürümünden bağımsız)? İmajlar yalnızca gerektiğinde indirilir.",
+      "h": "0016501b"
+    },
+    "Unlock Full": {
+      "t": "Tam Sürüm Kilidini Aç",
+      "h": "1d7e4c4a"
+    },
+    "Unlock Proxy Full Edition": {
+      "t": "Proxy Tam Sürüm Kilidini Aç",
+      "h": "5457e5e0"
+    },
+    "Unlock Tier 2 (Docker Exec):": {
+      "t": "Seviye 2 Kilidini Aç (Docker Exec):",
+      "h": "d6450001"
+    },
+    "Unlock Tier 3 (Host Root):": {
+      "t": "Seviye 3 Kilidini Aç (Host Root):",
+      "h": "98f48587"
+    },
+    "Unlocked App & Runtime Full Edition": {
+      "t": "Uygulama ve Çalışma Zamanı Tam Sürüm kilidi açıldı",
+      "h": "0c2a16f4"
+    },
+    "Unmatched Fallback (mux / raw)": {
+      "t": "Eşleşmeyen Geri Dönüş (mux / raw)",
+      "h": "22c595f0"
+    },
+    "Unmatched Traffic": {
+      "t": "Eşleşmeyen Trafik",
+      "h": "71bfe96b"
+    },
+    "Unreachable": {
+      "t": "Erişilemiyor",
+      "h": "69a3b391"
+    },
+    "Update Password": {
+      "t": "Parolayı Güncelle",
+      "h": "ad705ecd"
+    },
+    "Update Remote Token": {
+      "t": "Uzak Belirteci Güncelle",
+      "h": "bb987ffb"
+    },
+    "Updated route rule and synced outer router": {
+      "t": "Yönlendirme kuralı güncellendi ve dış yönlendirici eşitlendi",
+      "h": "2f9539e6"
+    },
+    "Upgrade App & Runtime to Full": {
+      "t": "Uygulama ve Çalışma Zamanını Tam Sürüme Yükselt",
+      "h": "18ba6b90"
+    },
+    "Upgrade Edition to Full": {
+      "t": "Sürümü Tam Sürüme Yükselt",
+      "h": "0da2ba13"
+    },
+    "Upgraded stack builder & on-demand kernel supplement": {
+      "t": "Gelişmiş yığın oluşturucu ve isteğe bağlı çekirdek desteği",
+      "h": "b7acd73f"
+    },
+    "Upgraded to Full Enhanced Edition": {
+      "t": "Tam Gelişmiş Sürüme yükseltildi",
+      "h": "88c81e8d"
+    },
+    "Upload Custom Cert": {
+      "t": "Özel Sertifika Yükle",
+      "h": "ce2af07b"
+    },
+    "Upload Custom Domain or IP Certificate": {
+      "t": "Özel Alan Adı veya IP Sertifikası Yükle",
+      "h": "6c2289d8"
+    },
+    "Upload Wallpaper": {
+      "t": "Duvar Kağıdı Yükle",
+      "h": "dc5020e2"
+    },
+    "Use 5 Quick Templates": {
+      "t": "5 Hızlı Şablon Kullan",
+      "h": "b4a6c613"
+    },
+    "Use your web login password (not the 48-char Root API Key or subscription token)": {
+      "t": "Web giriş şifrenizi kullanın (48 karakterlik Root API Anahtarı veya abonelik belirteci değil)",
+      "h": "e827da41"
+    },
+    "Used exclusively for Multi-VPS and CLI automation. Stored hashed on disk (never paste into the Web login password field).": {
+      "t": "Yalnızca Çoklu-VPS ve CLI otomasyonu için kullanılır. Diskte karma (hash) olarak saklanır (asla Web giriş parolası alanına yapıştırmayın).",
+      "h": "c38a5b5e"
+    },
+    "Used when no rule above matches": {
+      "t": "Yukarıdaki hiçbir kural eşleşmediğinde kullanılır",
+      "h": "33e60cdb"
+    },
+    "Uses non-Anycast targets (avoids 223.5.5.5 edge illusion)": {
+      "t": "Anycast olmayan hedefler kullanır (223.5.5.5 uç noktası yanılgısını önler)",
+      "h": "43590941"
+    },
+    "V2RayN / Base64": {
+      "t": "V2RayN / Base64",
+      "h": "78e54845"
+    },
+    "VLESS Encryption (none or PQC string)": {
+      "t": "VLESS Şifrelemesi (none veya PQC dizesi)",
+      "h": "f311d938"
+    },
+    "VPS Diagnostics [80]": {
+      "t": "VPS Tanılama [80]",
+      "h": "373626d0"
+    },
+    "Validate": {
+      "t": "Doğrula",
+      "h": "7a98446b"
+    },
+    "Validate & Apply": {
+      "t": "Doğrula ve Uygula",
+      "h": "f8ae6d81"
+    },
+    "Validate & Reload": {
+      "t": "Doğrula ve Yeniden Yükle",
+      "h": "02a9eae6"
+    },
+    "Validate & Save": {
+      "t": "Doğrula ve Kaydet",
+      "h": "2e01b4ba"
+    },
+    "Value": {
+      "t": "Değer",
+      "h": "d147f96a"
+    },
+    "Verify & Enable 2FA": {
+      "t": "Doğrula ve 2FA'yı Etkinleştir",
+      "h": "b0b2ecd2"
+    },
+    "Version / Build": {
+      "t": "Sürüm / Derleme",
+      "h": "449d2d92"
+    },
+    "Vertical Policy": {
+      "t": "Dikey İlke",
+      "h": "7cd1f8fb"
+    },
+    "View 443 Mind-Map": {
+      "t": "443 Bağlantı Haritasını Gör",
+      "h": "0181c22c"
+    },
+    "View Schema": {
+      "t": "Şemayı Görüntüle",
+      "h": "2a6139c3"
+    },
+    "View in Tab 04": {
+      "t": "Sekme 04'te Görüntüle",
+      "h": "0bec8fb8"
+    },
+    "WS/gRPC": {
+      "t": "WS/gRPC",
+      "h": "44578ca4"
+    },
+    "Wallpaper removed": {
+      "t": "Duvar kağıdı kaldırıldı",
+      "h": "35455e69"
+    },
+    "Wallpaper uploaded successfully": {
+      "t": "Duvar kağıdı başarıyla yüklendi",
+      "h": "bee93dbc"
+    },
+    "Warm": {
+      "t": "Sıcak",
+      "h": "04a11b58"
+    },
+    "Web & Runtime": {
+      "t": "Web ve Çalışma Zamanı",
+      "h": "d6bf7eb3"
+    },
+    "Web Ingress (Single Select)": {
+      "t": "Web Girişi (Tekli Seçim)",
+      "h": "2fa553a1"
+    },
+    "Web Login Password": {
+      "t": "Web Giriş Şifresi",
+      "h": "708f46b9"
+    },
+    "Web Stacks & Docker Containers": {
+      "t": "Web Yığınları ve Docker Konteynerleri",
+      "h": "98e83170"
+    },
+    "Web UI": {
+      "t": "Web Arayüzü",
+      "h": "ea037271"
+    },
+    "Web UI Entry Path": {
+      "t": "Web UI Giriş Yolu",
+      "h": "0e53eef0"
+    },
+    "Web UI Language (ui_language)": {
+      "t": "Web UI Dili (ui_language)",
+      "h": "2021d5cd"
+    },
+    "Web stacks (Tab 03) and external/sandbox Docker apps (Tab 05) stay strictly separated": {
+      "t": "Web yığınları (Sekme 03) ve harici/sandbox Docker uygulamaları (Sekme 05) kesin olarak ayrı tutulur",
+      "h": "9d2ff40e"
+    },
+    "Web2 & DB": {
+      "t": "Web2 ve DB",
+      "h": "be067f63"
+    },
+    "WebSocket Path / gRPC ServiceName": {
+      "t": "WebSocket Yolu / gRPC ServiceName",
+      "h": "36096866"
+    },
+    "WebStack": {
+      "t": "WebStack",
+      "h": "b21e746b"
+    },
+    "What This Console Does": {
+      "t": "Bu Konsol Ne İşe Yarar",
+      "h": "b1255585"
+    },
+    "Working Directory (optional)": {
+      "t": "Çalışma Dizini (isteğe bağlı)",
+      "h": "cb0eac86"
+    },
+    "XHTTP Mode": {
+      "t": "XHTTP Modu",
+      "h": "dc4fdaf2"
+    },
+    "XHTTP Path / gRPC ServiceName": {
+      "t": "XHTTP Yolu / gRPC ServiceName",
+      "h": "3ddf41d9"
+    },
+    "XTLS Flow Control": {
+      "t": "XTLS Akış Kontrolü",
+      "h": "03255351"
+    },
+    "You must confirm the HIGH/CRITICAL risk acknowledgement checkbox": {
+      "t": "YÜKSEK/KRİTİK risk onay kutusunu işaretlemelisiniz",
+      "h": "22c5d88e"
+    },
+    "Your browser default language differs from the current panel language. Switch now?": {
+      "t": "Tarayıcınızın varsayılan dili mevcut panel dilinden farklı. Şimdi değiştirilsin mi?",
+      "h": "768b9c2f"
+    },
+    "Zero-Dep File Path Map (umbramux rescue)": {
+      "t": "Bağımlılıksız Dosya Yolu Haritası (umbramux rescue)",
+      "h": "d83a5d9d"
+    },
+    "chrome (recommended)": {
+      "t": "chrome (önerilen)",
+      "h": "4f28bcc5"
+    },
+    "dns (DNS API challenge - required for wildcards)": {
+      "t": "dns (DNS API doğrulaması — joker karakterler için gerekli)",
+      "h": "97ae2945"
+    },
+    "drop — Silent drop": {
+      "t": "drop — Sessizce düşür",
+      "h": "0284e740"
+    },
+    "host containers": {
+      "t": "ana makine konteynerleri",
+      "h": "f5a78129"
+    },
+    "hybrid — GUI rules + custom snippets": {
+      "t": "hybrid — Arayüz kuralları + özel parçacıklar",
+      "h": "8817caf3"
+    },
+    "managed — Compiled from ordered GUI rules": {
+      "t": "managed — Sıralı arayüz kurallarından derlenir",
+      "h": "643b3c9c"
+    },
+    "mid-nginx.conf Preview": {
+      "t": "mid-nginx.conf Önizlemesi",
+      "h": "c4d6d830"
+    },
+    "online probe needed": {
+      "t": "çevrimiçi sondaj gerekli",
+      "h": "1b34ac55"
+    },
+    "raw_override — Full manual nginx.conf": {
+      "t": "raw_override — Tamamen manuel nginx.conf",
+      "h": "c616c80b"
+    },
+    "standalone (temporary port 80 listener)": {
+      "t": "standalone (geçici port 80 dinleyicisi)",
+      "h": "3ee5bc4b"
+    },
+    "uTLS Fingerprint": {
+      "t": "uTLS Parmak İzi",
+      "h": "0551499d"
+    },
+    "umbramux-features Execution Error": {
+      "t": "umbramux-features Yürütme Hatası",
+      "h": "87bb20bc"
+    },
+    "webroot (port 80 static directory)": {
+      "t": "webroot (port 80 statik dizini)",
+      "h": "9b5265be"
+    },
+    "← Active Ports": {
+      "t": "← Etkin Portlar",
+      "h": "b0fe2b5b"
+    },
+    "← Back to 5 Templates": {
+      "t": "← 5 Şablona Dön",
+      "h": "81a33fe3"
+    },
+    "↑ Higher Priority": {
+      "t": "↑ Daha Yüksek Öncelik",
+      "h": "6733d20d"
+    },
+    "▾ Hide More & Legacy Kernels": {
+      "t": "▾ Daha Fazlasını ve Eski Çekirdekleri Gizle",
+      "h": "b35aea47"
+    }
+  },
+  "prefixes": [
+    [
+      "Port Topology (",
+      "Port Topolojisi ("
+    ],
+    [
+      "TLS Cert Manager (",
+      "TLS Sertifika Yöneticisi ("
+    ],
+    [
+      "Mid-Nginx Sites (",
+      "mid-nginx Siteleri ("
+    ],
+    [
+      "NAT Hopping (",
+      "NAT Atlama ("
+    ],
+    [
+      "Active Probes (",
+      "Etkin Yoklamalar ("
+    ],
+    [
+      "Expert (",
+      "Uzman ("
+    ],
+    [
+      "Identities & Quota (",
+      "Kimlikler ve Kota ("
+    ],
+    [
+      "03 Web & Runtime (",
+      "03 Web ve Çalışma ("
+    ],
+    [
+      "03 App & Runtime (",
+      "03 Uygulama ve Çalışma ("
+    ],
+    [
+      "05 Docker & Sandbox (",
+      "05 Docker ve Korumalı Alan ("
+    ],
+    [
+      "Deployed Proxy Kernels (",
+      "Dağıtılan Proxy Çekirdekleri ("
+    ],
+    [
+      "Exported Nodes & Multi-Client Subscriptions (",
+      "Dışa Aktarılan Düğümler ve Çoklu İstemci Abonelikleri ("
+    ],
+    [
+      "Deployed App & Web Stacks (",
+      "Dağıtılan Uygulama ve Web Yığınları ("
+    ],
+    [
+      "Standalone Web & Runtime Containers (",
+      "Tekil Web ve Çalışma Zamanı Konteynerleri ("
+    ],
+    [
+      "Built-In Minimal Official Templates (",
+      "Yerleşik Minimal Resmi Şablonlar ("
+    ],
+    [
+      "Deployed Template Apps (",
+      "Dağıtılan Şablon Uygulamalar ("
+    ],
+    [
+      "Deployed Third-Party Apps (",
+      "Dağıtılan Üçüncü Taraf Uygulamalar ("
+    ],
+    [
+      "External Community Store Catalog (",
+      "Harici Topluluk Mağazası Kataloğu ("
+    ],
+    [
+      "Auto-Detected Environment Variables (",
+      "Otomatik Algılanan Ortam Değişkenleri ("
+    ],
+    [
+      "Active Third-Party Download Sources (",
+      "Etkin Üçüncü Taraf İndirme Kaynakları ("
+    ],
+    [
+      "Single-Module Standalone Catalog (",
+      "Tek Modüllü Bağımsız Katalog ("
+    ],
+    [
+      "Standard Baseline (",
+      "Standart Temel ("
+    ],
+    [
+      "Full Extensions (",
+      "Tam Eklentiler ("
+    ],
+    [
+      "Pull Selected (",
+      "Seçilenleri Çek ("
+    ],
+    [
+      "All Host Docker Containers (",
+      "Tüm Ana Makine Docker Konteynerleri ("
+    ],
+    [
+      "Local Docker Images (",
+      "Yerel Docker İmajları ("
+    ],
+    [
+      "External Imports, App Store & Blank Linux Sandboxes (",
+      "Harici İçe Aktarmalar, Mağaza ve Boş Linux Korumalı Alanları ("
+    ],
+    [
+      "External Imports & Blank Linux Sandboxes (",
+      "Harici İçe Aktarmalar ve Boş Linux Korumalı Alanları ("
+    ],
+    [
+      "All (",
+      "Tümü ("
+    ],
+    [
+      "Clear (",
+      "Temizle ("
+    ],
+    [
+      "Loading (",
+      "Yükleniyor ("
+    ],
+    [
+      "Syntax Check: ",
+      "Sözdizimi Kontrolü: "
+    ],
+    [
+      "Deploy Template: ",
+      "Şablon Dağıt: "
+    ],
+    [
+      "Template Deployed: ",
+      "Şablon Dağıtıldı: "
+    ],
+    [
+      "Deploy Third-Party App: ",
+      "Üçüncü Taraf Uygulama Dağıt: "
+    ],
+    [
+      "Third-Party App Deployed: ",
+      "Üçüncü Taraf Uygulama Dağıtıldı: "
+    ],
+    [
+      "Stack Preview: ",
+      "Yığın Önizlemesi: "
+    ],
+    [
+      "Stack Built: ",
+      "Yığın Oluşturuldu: "
+    ],
+    [
+      "Build Complete: ",
+      "Oluşturma Tamamlandı: "
+    ],
+    [
+      "Create Instance: ",
+      "Örnek Oluştur: "
+    ],
+    [
+      "Runtime Build Result: ",
+      "Çalışma Zamanı Derleme Sonucu: "
+    ],
+    [
+      "Node Export: ",
+      "Düğüm Dışa Aktarma: "
+    ],
+    [
+      "Unable to reach target server (",
+      "Hedef sunucuya ulaşılamıyor ("
+    ],
+    [
+      "Quick Add Hop Range to ",
+      "Hızlı Atlama Aralığı Ekle: "
+    ],
+    [
+      "Deployed template: ",
+      "Şablon dağıtıldı: "
+    ],
+    [
+      "Deployed third-party app: ",
+      "Üçüncü taraf uygulama dağıtıldı: "
+    ],
+    [
+      "Template deploy failed: ",
+      "Şablon dağıtımı başarısız: "
+    ],
+    [
+      "Third-party deploy failed: ",
+      "Üçüncü taraf dağıtımı başarısız: "
+    ],
+    [
+      "Scan failed: ",
+      "Tarama başarısız: "
+    ],
+    [
+      "Build failed: ",
+      "Oluşturma başarısız: "
+    ],
+    [
+      "Deploy failed: ",
+      "Dağıtım başarısız: "
+    ],
+    [
+      "Delete failed: ",
+      "Silme başarısız: "
+    ],
+    [
+      "Save failed: ",
+      "Kaydetme başarısız: "
+    ],
+    [
+      "Create failed: ",
+      "Oluşturma başarısız: "
+    ],
+    [
+      "Restart failed: ",
+      "Yeniden başlatma başarısız: "
+    ],
+    [
+      "Pull failed: ",
+      "İmaj çekme başarısız: "
+    ],
+    [
+      "Supplement pull failed: ",
+      "Bileşen tamamlama başarısız: "
+    ],
+    [
+      "Remote fetch failed: ",
+      "Uzak indirme başarısız: "
+    ],
+    [
+      "Fetch & scan failed: ",
+      "Getirme ve tarama başarısız: "
+    ],
+    [
+      "Catalog sync failed: ",
+      "Katalog eşitleme başarısız: "
+    ],
+    [
+      "Update source failed: ",
+      "Kaynak güncelleme başarısız: "
+    ],
+    [
+      "Removed instance: ",
+      "Örnek kaldırıldı: "
+    ],
+    [
+      "Removed web stack: ",
+      "Web yığını kaldırıldı: "
+    ],
+    [
+      "Removed store source: ",
+      "Mağaza kaynağı kaldırıldı: "
+    ],
+    [
+      "Added custom store source: ",
+      "Özel mağaza kaynağı eklendi: "
+    ],
+    [
+      "Switched active server to: ",
+      "Etkin sunucu değiştirildi: "
+    ],
+    [
+      "Applied stack preset: ",
+      "Yığın ön ayarı uygulandı: "
+    ],
+    [
+      "Created and started instance: ",
+      "Örnek oluşturuldu ve başlatıldı: "
+    ],
+    [
+      "Created instance: ",
+      "Örnek oluşturuldu: "
+    ],
+    [
+      "Image pulled: ",
+      "İmaj çekildi: "
+    ],
+    [
+      "Image removed: ",
+      "İmaj kaldırıldı: "
+    ],
+    [
+      "Services (",
+      "Servisler ("
+    ],
+    [
+      "Images (",
+      "İmajlar ("
+    ],
+    [
+      "Detected ENV Vars (",
+      "Algılanan ENV Değişkenleri ("
+    ],
+    [
+      "Enabled source: ",
+      "Kaynak etkinleştirildi: "
+    ],
+    [
+      "Disabled source: ",
+      "Kaynak devre dışı bırakıldı: "
+    ],
+    [
+      "Show Advanced Settings (",
+      "Gelişmiş Ayarları Göster ("
+    ],
+    [
+      "Select Proxy Kernel (",
+      "Proxy Çekirdeği Seç ("
+    ],
+    [
+      "Select Protocol & Endpoint (",
+      "Protokol ve Uç Nokta Seç ("
+    ],
+    [
+      "Proxy Full & Legacy (",
+      "Proxy Tam ve Eski Sürümler ("
+    ],
+    [
+      "Proxy Cache ",
+      "Proxy Önbelleği "
+    ],
+    [
+      "App Cache ",
+      "Uygulama Önbelleği "
+    ],
+    [
+      "App Standard (",
+      "Uygulama Standart ("
+    ],
+    [
+      "App Full Extensions (",
+      "Uygulama Tam Uzantılar ("
+    ],
+    [
+      "Live Config Preview: ",
+      "Canlı Yapılandırma Önizlemesi: "
+    ],
+    [
+      "Exposure risk scorer error: ",
+      "Maruz kalma riski puanlayıcı hatası: "
+    ],
+    [
+      "Active Instances & Nodes (",
+      "Etkin Örnekler ve Düğümler ("
+    ],
+    [
+      "Active Proxy Instances (",
+      "Etkin Proxy Örnekleri ("
+    ],
+    [
+      "Kernel Manager (",
+      "Çekirdek Yöneticisi ("
+    ],
+    [
+      "More & Legacy Kernels (",
+      "Diğer ve Eski Çekirdekler ("
+    ],
+    [
+      "▸ Show More & Legacy Kernels (",
+      "▸ Diğer ve Eski Çekirdekleri Göster ("
+    ],
+    [
+      "Active Proxy TLS & Fallback Bindings (",
+      "Etkin Proxy TLS ve Yedek Bağlantıları ("
+    ],
+    [
+      "Proxy Kernels (",
+      "Proxy Çekirdekleri ("
+    ],
+    [
+      "App & Runtime (",
+      "Uygulama ve Çalışma Zamanı ("
+    ],
+    [
+      "Cached Only (",
+      "Yalnızca Önbellekte ("
+    ],
+    [
+      "Unified Docker Cache & Kernel Overview (",
+      "Birleşik Docker Önbelleği ve Çekirdek Genel Bakışı ("
+    ],
+    [
+      "Uninstalling module ",
+      "Modül kaldırılıyor "
+    ],
+    [
+      "Removed cached image for ",
+      "Önbellekteki görüntü kaldırıldı: "
+    ],
+    [
+      "One-Step Proxy TLS & Fallback Bindings (",
+      "Tek Adımlı Proxy TLS ve Yedek Bağlantıları ("
+    ],
+    [
+      "Shared Camouflage Webroot Files (",
+      "Paylaşılan Kamuflaj Webroot Dosyaları ("
+    ],
+    [
+      "Bind TLS & Fallback: ",
+      "TLS ve Yedek Bağla: "
+    ],
+    [
+      "Users & Identities (",
+      "Kullanıcılar ve Kimlikler ("
+    ],
+    [
+      "Edit Identity: ",
+      "Kimliği Düzenle: "
+    ],
+    [
+      "ACME issuance failed: ",
+      "ACME sertifika oluşturma başarısız oldu: "
+    ],
+    [
+      "AI bundle export failed: ",
+      "Yapay zeka paketi dışa aktarma başarısız oldu: "
+    ],
+    [
+      "Action failed: ",
+      "İşlem başarısız oldu: "
+    ],
+    [
+      "Adapter not found for kernel: ",
+      "Çekirdek için bağdaştırıcı bulunamadı: "
+    ],
+    [
+      "Add failed: ",
+      "Ekleme başarısız oldu: "
+    ],
+    [
+      "Add rule failed: ",
+      "Kural ekleme başarısız oldu: "
+    ],
+    [
+      "Applied custom language: ",
+      "Özel dil uygulandı: "
+    ],
+    [
+      "Applied static camouflage template: ",
+      "Statik kamuflaj şablonu uygulandı: "
+    ],
+    [
+      "Apply failed: ",
+      "Uygulama başarısız oldu: "
+    ],
+    [
+      "Auto-fix failed: ",
+      "Otomatik düzeltme başarısız oldu: "
+    ],
+    [
+      "Batch action failed: ",
+      "Toplu işlem başarısız oldu: "
+    ],
+    [
+      "Cannot enable identity: ",
+      "Kimlik etkinleştirilemiyor: "
+    ],
+    [
+      "Cert distribution failed: ",
+      "Sertifika dağıtımı başarısız oldu: "
+    ],
+    [
+      "Check failed: ",
+      "Denetim başarısız oldu: "
+    ],
+    [
+      "Config update failed: ",
+      "Yapılandırma güncellemesi başarısız oldu: "
+    ],
+    [
+      "Container action failed: ",
+      "Konteyner işlemi başarısız oldu: "
+    ],
+    [
+      "Convert failed: ",
+      "Dönüştürme başarısız oldu: "
+    ],
+    [
+      "Create sandbox failed: ",
+      "Korumalı alan oluşturma başarısız oldu: "
+    ],
+    [
+      "Diff failed: ",
+      "Fark karşılaştırması başarısız oldu: "
+    ],
+    [
+      "Disable failed: ",
+      "Devre dışı bırakma başarısız oldu: "
+    ],
+    [
+      "Download failed: ",
+      "İndirme başarısız oldu: "
+    ],
+    [
+      "Editing Managed Instance: ",
+      "Yönetilen Örnek Düzenleniyor: "
+    ],
+    [
+      "Enable BBR failed: ",
+      "BBR etkinleştirme başarısız oldu: "
+    ],
+    [
+      "Execution failed: ",
+      "Yürütme başarısız oldu: "
+    ],
+    [
+      "Export failed: ",
+      "Dışa aktarma başarısız oldu: "
+    ],
+    [
+      "External probe failed: ",
+      "Harici yoklama başarısız oldu: "
+    ],
+    [
+      "Failed to add hopping rule: ",
+      "Atlama kuralı eklenemedi: "
+    ],
+    [
+      "Failed to add source: ",
+      "Kaynak eklenemedi: "
+    ],
+    [
+      "Failed to apply custom language: ",
+      "Özel dil uygulanamadı: "
+    ],
+    [
+      "Failed to generate QR: ",
+      "QR oluşturulamadı: "
+    ],
+    [
+      "Failed to generate share link: ",
+      "Paylaşım bağlantısı oluşturulamadı: "
+    ],
+    [
+      "Failed to load AI Guide: ",
+      "Yapay Zeka Kılavuzu yüklenemedi: "
+    ],
+    [
+      "Failed to load custom language library: ",
+      "Özel dil kitaplığı yüklenemedi: "
+    ],
+    [
+      "Failed to load file content: ",
+      "Dosya içeriği yüklenemedi: "
+    ],
+    [
+      "Failed to load file: ",
+      "Dosya yüklenemedi: "
+    ],
+    [
+      "Failed to load identities: ",
+      "Kimlikler yüklenemedi: "
+    ],
+    [
+      "Failed to load instance config: ",
+      "Örnek yapılandırması yüklenemedi: "
+    ],
+    [
+      "Failed to load proxy kernel catalog: ",
+      "Proxy çekirdek kataloğu yüklenemedi: "
+    ],
+    [
+      "Failed to load quick templates: ",
+      "Hızlı şablonlar yüklenemedi: "
+    ],
+    [
+      "Failed to load sandbox catalog: ",
+      "Korumalı alan kataloğu yüklenemedi: "
+    ],
+    [
+      "Failed to load scoped tokens: ",
+      "Kapsamlı belirteçler yüklenemedi: "
+    ],
+    [
+      "Failed to load snapshots: ",
+      "Anlık görüntüler yüklenemedi: "
+    ],
+    [
+      "Failed to load unified cache overview: ",
+      "Birleşik önbellek genel bakışı yüklenemedi: "
+    ],
+    [
+      "Failed to open Escape Hatch: ",
+      "Escape Hatch açılamadı: "
+    ],
+    [
+      "Failed to prepare Compose deploy wizard: ",
+      "Compose dağıtım sihirbazı hazırlanamadı: "
+    ],
+    [
+      "Failed to remove source: ",
+      "Kaynak kaldırılamadı: "
+    ],
+    [
+      "Failed to update disclaimer state: ",
+      "Sorumluluk reddi durumu güncellenemedi: "
+    ],
+    [
+      "Failed to update strict scan mode: ",
+      "Katı tarama modu güncellenemedi: "
+    ],
+    [
+      "Fleet apply halted: ",
+      "Filo uygulaması durduruldu: "
+    ],
+    [
+      "Hardening applied: ",
+      "Sıkılaştırma uygulandı: "
+    ],
+    [
+      "Hardening failed: ",
+      "Sıkılaştırma başarısız oldu: "
+    ],
+    [
+      "Import failed: ",
+      "İçe aktarma başarısız oldu: "
+    ],
+    [
+      "Imported Compose stack: ",
+      "Compose yığını içe aktarıldı: "
+    ],
+    [
+      "Imported and started Compose stack: ",
+      "Compose yığını içe aktarıldı ve başlatıldı: "
+    ],
+    [
+      "Imported and started external app: ",
+      "Harici uygulama içe aktarıldı ve başlatıldı: "
+    ],
+    [
+      "Imported external app: ",
+      "Harici uygulama içe aktarıldı: "
+    ],
+    [
+      "Invalid JSON payload: ",
+      "Geçersiz JSON verisi: "
+    ],
+    [
+      "Invalid JSON: ",
+      "Geçersiz JSON: "
+    ],
+    [
+      "Kickoff prompt failed: ",
+      "Başlangıç istemi başarısız oldu: "
+    ],
+    [
+      "Mode switch failed: ",
+      "Mod değiştirme başarısız oldu: "
+    ],
+    [
+      "Overview diagnostic failed: ",
+      "Genel tanılama başarısız oldu: "
+    ],
+    [
+      "Password update failed: ",
+      "Şifre güncellemesi başarısız oldu: "
+    ],
+    [
+      "Ping failed: ",
+      "Ping başarısız oldu: "
+    ],
+    [
+      "Policy update failed: ",
+      "İlke güncellemesi başarısız oldu: "
+    ],
+    [
+      "Poll failed: ",
+      "Sorgulama başarısız oldu: "
+    ],
+    [
+      "Preview failed: ",
+      "Önizleme başarısız oldu: "
+    ],
+    [
+      "Probe failed: ",
+      "Yoklama başarısız oldu: "
+    ],
+    [
+      "Promote failed: ",
+      "Yükseltme başarısız oldu: "
+    ],
+    [
+      "Proxy edition update failed: ",
+      "Proxy sürüm güncellemesi başarısız oldu: "
+    ],
+    [
+      "Prune failed: ",
+      "Temizleme başarısız oldu: "
+    ],
+    [
+      "Query failed: ",
+      "Sorgu başarısız oldu: "
+    ],
+    [
+      "Regeneration failed: ",
+      "Yeniden oluşturma başarısız oldu: "
+    ],
+    [
+      "Remove custom source failed: ",
+      "Özel kaynak kaldırılamadı: "
+    ],
+    [
+      "Remove failed: ",
+      "Kaldırma başarısız oldu: "
+    ],
+    [
+      "Removed container: ",
+      "Konteyner kaldırıldı: "
+    ],
+    [
+      "Renewal failed: ",
+      "Yenileme başarısız oldu: "
+    ],
+    [
+      "Reorder failed: ",
+      "Yeniden sıralama başarısız oldu: "
+    ],
+    [
+      "Reset failed: ",
+      "Sıfırlama başarısız oldu: "
+    ],
+    [
+      "Resolve failed: ",
+      "Çözümleme başarısız oldu: "
+    ],
+    [
+      "Restore failed: ",
+      "Geri yükleme başarısız oldu: "
+    ],
+    [
+      "Revoke failed: ",
+      "İptal etme başarısız oldu: "
+    ],
+    [
+      "Rollback failed: ",
+      "Geri alma başarısız oldu: "
+    ],
+    [
+      "Rotation failed: ",
+      "Döndürme başarısız oldu: "
+    ],
+    [
+      "SQLite import failed: ",
+      "SQLite içe aktarma başarısız oldu: "
+    ],
+    [
+      "Save custom source failed: ",
+      "Özel kaynak kaydedilemedi: "
+    ],
+    [
+      "Save theme failed: ",
+      "Tema kaydedilemedi: "
+    ],
+    [
+      "Schema load failed: ",
+      "Şema yüklenemedi: "
+    ],
+    [
+      "Snapshot failed: ",
+      "Anlık görüntü başarısız oldu: "
+    ],
+    [
+      "Spec export failed: ",
+      "Teknik özellik dışa aktarma başarısız oldu: "
+    ],
+    [
+      "Speedtest failed: ",
+      "Hız testi başarısız oldu: "
+    ],
+    [
+      "Subscription aggregation failed: ",
+      "Abonelik birleştirme başarısız oldu: "
+    ],
+    [
+      "Switch failed: ",
+      "Geçiş başarısız oldu: "
+    ],
+    [
+      "TLS bind failed: ",
+      "TLS bağlama başarısız oldu: "
+    ],
+    [
+      "Template not found: ",
+      "Şablon bulunamadı: "
+    ],
+    [
+      "Template reset failed: ",
+      "Şablon sıfırlama başarısız oldu: "
+    ],
+    [
+      "Token creation failed: ",
+      "Belirteç oluşturma başarısız oldu: "
+    ],
+    [
+      "Trace failed: ",
+      "İzleme başarısız oldu: "
+    ],
+    [
+      "Uninstall failed: ",
+      "Kaldırma başarısız oldu: "
+    ],
+    [
+      "Unlock check failed: ",
+      "Kilit açma denetimi başarısız oldu: "
+    ],
+    [
+      "Unlock failed: ",
+      "Kilit açma başarısız oldu: "
+    ],
+    [
+      "Update failed: ",
+      "Güncelleme başarısız oldu: "
+    ],
+    [
+      "Update rule failed: ",
+      "Kural güncellemesi başarısız oldu: "
+    ],
+    [
+      "Upgrade failed: ",
+      "Yükseltme başarısız oldu: "
+    ],
+    [
+      "Username update failed: ",
+      "Kullanıcı adı güncellemesi başarısız oldu: "
+    ],
+    [
+      "Username updated to: ",
+      "Kullanıcı adı şununla güncellendi: "
+    ],
+    [
+      "Validation failed: ",
+      "Doğrulama başarısız oldu: "
+    ],
+    [
+      "Verification failed: ",
+      "Onaylama başarısız oldu: "
+    ],
+    [
+      "Wallpaper upload failed: ",
+      "Duvar kağıdı yüklemesi başarısız oldu: "
+    ]
+  ],
+  "regex": [
+    [
+      "^CPU Usage \\((\\d+) cores\\)$",
+      "CPU Kullanımı ($1 çekirdek)"
+    ],
+    [
+      "^Memory \\((.+)\\)$",
+      "Bellek ($1)"
+    ],
+    [
+      "^Disk \\((.+)\\)$",
+      "Disk ($1)"
+    ],
+    [
+      "^Active Ports \\((.+)\\)$",
+      "Etkin Portlar ($1)"
+    ],
+    [
+      "^All Ports \\((.+)\\)$",
+      "Tüm Portlar ($1)"
+    ],
+    [
+      "^Port (\\d+)\\/(TCP|UDP) Mind-Map$",
+      "Port $1/$2 Bağlantı Haritası"
+    ],
+    [
+      "^(\\d+) policies$",
+      "$1 politika"
+    ],
+    [
+      "^(\\d+) active$",
+      "$1 etkin"
+    ],
+    [
+      "^(\\d+) on$",
+      "$1 açık"
+    ],
+    [
+      "^(\\d+) External Source\\(s\\)$",
+      "$1 Harici Kaynak"
+    ],
+    [
+      "^Cache (\\d+)\\/(\\d+)$",
+      "Önbellek $1/$2"
+    ],
+    [
+      "^(\\d+)\\/(\\d+) running$",
+      "$1/$2 çalışıyor"
+    ],
+    [
+      "^Pulling module (.+)\\.\\.\\.$",
+      "$1 modülü çekiliyor..."
+    ],
+    [
+      "^Pulling (\\d+) selected module\\(s\\)\\.\\.\\.$",
+      "Seçilen $1 modül çekiliyor..."
+    ],
+    [
+      "^Fetching & scanning (.+)\\.\\.\\.$",
+      "$1 getiriliyor ve taranıyor..."
+    ],
+    [
+      "^Saved custom source for (.+)$",
+      "$1 için özel kaynak kaydedildi"
+    ],
+    [
+      "^Removed custom source for (.+)$",
+      "$1 için özel kaynak kaldırıldı"
+    ],
+    [
+      "^(\\d+) / (\\d+) pts · Low Risk \\(Green\\)$",
+      "$1 / $2 puan · Düşük Risk (Yeşil)"
+    ],
+    [
+      "^(\\d+) / (\\d+) pts · Moderate Risk \\(Yellow - Caution During Sensitive Periods\\)$",
+      "$1 / $2 puan · Orta Risk (Sarı - Hassas Dönemlerde Dikkat)"
+    ],
+    [
+      "^(\\d+) / (\\d+) pts · High Risk \\(Orange - Hardening Recommended\\)$",
+      "$1 / $2 puan · Yüksek Risk (Turuncu - Sıkılaştırma Önerilir)"
+    ],
+    [
+      "^(\\d+) / (\\d+) pts · Critical Risk \\(Red - Immediate Hardening Required\\)$",
+      "$1 / $2 puan · Kritik Risk (Kırmızı - Acil Sıkılaştırma Gerekli)"
+    ],
+    [
+      "^0 pts ✓$",
+      "0 puan ✓"
+    ],
+    [
+      "^\\+(\\d+) pts$",
+      "+$1 puan"
+    ],
+    [
+      "^(\\d+) proxies · (\\d+) nodes · (\\d+) identities$",
+      "$1 proxy · $2 düğüm · $3 kimlik"
+    ],
+    [
+      "^\\s*/ 100 probe score$",
+      " / 100 yoklama skoru"
+    ],
+    [
+      "^\\s*host containers$",
+      " ana makine konteyneri"
+    ],
+    [
+      "^Docker ONLINE$",
+      "Docker ÇEVRİMİÇİ"
+    ],
+    [
+      "^Docker OFFLINE$",
+      "Docker ÇEVRİMDIŞI"
+    ]
+  ]
+}

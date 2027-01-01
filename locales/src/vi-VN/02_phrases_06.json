@@ -1,0 +1,140 @@
+{
+  "phrases": {
+    "Web Login Password": {
+      "t": "Mật khẩu đăng nhập web",
+      "h": "708f46b9"
+    },
+    "Web Stacks & Docker Containers": {
+      "t": "Web Stack \u0026 Container Docker",
+      "h": "98e83170"
+    },
+    "Web UI": {
+      "t": "Web UI",
+      "h": "ea037271"
+    },
+    "Web UI Entry Path": {
+      "t": "Đường dẫn vào Web UI",
+      "h": "0e53eef0"
+    },
+    "Web UI Language (ui_language)": {
+      "t": "Ngôn ngữ Web UI (ui_language)",
+      "h": "2021d5cd"
+    },
+    "Web stacks (Tab 03) and external/sandbox Docker apps (Tab 05) stay strictly separated": {
+      "t": "Các web stack (Thẻ 03) và ứng dụng Docker bên ngoài/sandbox (Thẻ 05) luôn được tách biệt hoàn toàn",
+      "h": "9d2ff40e"
+    },
+    "Web2 & DB": {
+      "t": "Web2 \u0026 CSDL",
+      "h": "be067f63"
+    },
+    "WebSocket Path / gRPC ServiceName": {
+      "t": "Đường dẫn WebSocket / Tên dịch vụ gRPC",
+      "h": "36096866"
+    },
+    "WebStack": {
+      "t": "WebStack",
+      "h": "b21e746b"
+    },
+    "What This Console Does": {
+      "t": "Chức năng của bảng điều khiển này",
+      "h": "b1255585"
+    },
+    "Working Directory (optional)": {
+      "t": "Thư mục làm việc (tùy chọn)",
+      "h": "cb0eac86"
+    },
+    "XHTTP Mode": {
+      "t": "Chế độ XHTTP",
+      "h": "dc4fdaf2"
+    },
+    "XHTTP Path / gRPC ServiceName": {
+      "t": "Đường dẫn XHTTP / ServiceName gRPC",
+      "h": "3ddf41d9"
+    },
+    "XTLS Flow Control": {
+      "t": "Kiểm soát luồng XTLS",
+      "h": "03255351"
+    },
+    "You must confirm the HIGH/CRITICAL risk acknowledgement checkbox": {
+      "t": "Bạn phải tích xác nhận ô chấp nhận rủi ro CAO/NGHIÊM TRỌNG",
+      "h": "22c5d88e"
+    },
+    "Your browser default language differs from the current panel language. Switch now?": {
+      "t": "Ngôn ngữ mặc định của trình duyệt khác với ngôn ngữ bảng điều khiển hiện tại. Chuyển ngay?",
+      "h": "768b9c2f"
+    },
+    "Zero-Dep File Path Map (umbramux rescue)": {
+      "t": "Bản đồ đường dẫn không phụ thuộc (umbramux rescue)",
+      "h": "d83a5d9d"
+    },
+    "chrome (recommended)": {
+      "t": "chrome (khuyên dùng)",
+      "h": "4f28bcc5"
+    },
+    "dns (DNS API challenge - required for wildcards)": {
+      "t": "dns (xác thực DNS API - bắt buộc cho wildcard)",
+      "h": "97ae2945"
+    },
+    "drop — Silent drop": {
+      "t": "drop — Bỏ gói im lặng",
+      "h": "0284e740"
+    },
+    "host containers": {
+      "t": "container trên host",
+      "h": "f5a78129"
+    },
+    "hybrid — GUI rules + custom snippets": {
+      "t": "hybrid — Quy tắc giao diện + đoạn tùy chỉnh",
+      "h": "8817caf3"
+    },
+    "managed — Compiled from ordered GUI rules": {
+      "t": "managed — Biên dịch từ quy tắc giao diện theo thứ tự",
+      "h": "643b3c9c"
+    },
+    "mid-nginx.conf Preview": {
+      "t": "Xem trước mid-nginx.conf",
+      "h": "c4d6d830"
+    },
+    "online probe needed": {
+      "t": "cần dò kiểm trực tuyến",
+      "h": "1b34ac55"
+    },
+    "raw_override — Full manual nginx.conf": {
+      "t": "raw_override — Tự viết toàn bộ nginx.conf",
+      "h": "c616c80b"
+    },
+    "standalone (temporary port 80 listener)": {
+      "t": "standalone (mở tạm cổng 80 để xác thực)",
+      "h": "3ee5bc4b"
+    },
+    "uTLS Fingerprint": {
+      "t": "Dấu vân tay uTLS",
+      "h": "0551499d"
+    },
+    "umbramux-features Execution Error": {
+      "t": "Lỗi thực thi umbramux-features",
+      "h": "87bb20bc"
+    },
+    "webroot (port 80 static directory)": {
+      "t": "webroot (thư mục tĩnh trên cổng 80)",
+      "h": "9b5265be"
+    },
+    "← Active Ports": {
+      "t": "← Cổng đang hoạt động",
+      "h": "b0fe2b5b"
+    },
+    "← Back to 5 Templates": {
+      "t": "← Quay lại 5 mẫu",
+      "h": "81a33fe3"
+    },
+    "↑ Higher Priority": {
+      "t": "↑ Tăng ưu tiên",
+      "h": "6733d20d"
+    },
+    "▾ Hide More & Legacy Kernels": {
+      "t": "▾ Ẩn các nhân khác \u0026 nhân cũ",
+      "h": "b35aea47"
+    }
+  }
+}

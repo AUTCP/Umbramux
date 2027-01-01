@@ -1,0 +1,848 @@
+{
+  "prefixes": [
+    [
+      "Port Topology (",
+      "Topologie des ports ("
+    ],
+    [
+      "TLS Cert Manager (",
+      "Gestionnaire de certificats TLS ("
+    ],
+    [
+      "Mid-Nginx Sites (",
+      "Sites mid-nginx ("
+    ],
+    [
+      "NAT Hopping (",
+      "Saut NAT ("
+    ],
+    [
+      "Active Probes (",
+      "Sondes actives ("
+    ],
+    [
+      "Expert (",
+      "Expert ("
+    ],
+    [
+      "Identities & Quota (",
+      "Identités & Quota ("
+    ],
+    [
+      "03 Web & Runtime (",
+      "03 Web & Runtimes ("
+    ],
+    [
+      "03 App & Runtime (",
+      "03 Apps & Runtimes ("
+    ],
+    [
+      "05 Docker & Sandbox (",
+      "05 Docker & Sandbox ("
+    ],
+    [
+      "Deployed Proxy Kernels (",
+      "Noyaux proxy déployés ("
+    ],
+    [
+      "Exported Nodes & Multi-Client Subscriptions (",
+      "Nœuds exportés & abonnements multiclient ("
+    ],
+    [
+      "Deployed App & Web Stacks (",
+      "Apps & piles web déployées ("
+    ],
+    [
+      "Standalone Web & Runtime Containers (",
+      "Conteneurs web & runtime autonomes ("
+    ],
+    [
+      "Built-In Minimal Official Templates (",
+      "Modèles officiels minimaux intégrés ("
+    ],
+    [
+      "Deployed Template Apps (",
+      "Apps modèles déployées ("
+    ],
+    [
+      "Deployed Third-Party Apps (",
+      "Applications tierces déployées ("
+    ],
+    [
+      "External Community Store Catalog (",
+      "Catalogue externe de boutique communautaire ("
+    ],
+    [
+      "Auto-Detected Environment Variables (",
+      "Variables d'environnement détectées ("
+    ],
+    [
+      "Active Third-Party Download Sources (",
+      "Sources de téléchargement tierces actives ("
+    ],
+    [
+      "Single-Module Standalone Catalog (",
+      "Catalogue autonome de module unique ("
+    ],
+    [
+      "Standard Baseline (",
+      "Base Standard ("
+    ],
+    [
+      "Full Extensions (",
+      "Extensions Full ("
+    ],
+    [
+      "Pull Selected (",
+      "Télécharger la sélection ("
+    ],
+    [
+      "All Host Docker Containers (",
+      "Tous les conteneurs Docker de l'hôte ("
+    ],
+    [
+      "Local Docker Images (",
+      "Images Docker locales ("
+    ],
+    [
+      "External Imports, App Store & Blank Linux Sandboxes (",
+      "Imports externes, boutique & bacs à sable Linux vierges ("
+    ],
+    [
+      "External Imports & Blank Linux Sandboxes (",
+      "Imports externes & bacs à sable Linux vierges ("
+    ],
+    [
+      "All (",
+      "Tous ("
+    ],
+    [
+      "Clear (",
+      "Effacer ("
+    ],
+    [
+      "Loading (",
+      "Chargement ("
+    ],
+    [
+      "Syntax Check: ",
+      "Vérification syntaxique : "
+    ],
+    [
+      "Deploy Template: ",
+      "Déployer le modèle : "
+    ],
+    [
+      "Template Deployed: ",
+      "Modèle déployé : "
+    ],
+    [
+      "Deploy Third-Party App: ",
+      "Déployer l'application tierce : "
+    ],
+    [
+      "Third-Party App Deployed: ",
+      "Application tierce déployée : "
+    ],
+    [
+      "Stack Preview: ",
+      "Aperçu de la pile : "
+    ],
+    [
+      "Stack Built: ",
+      "Pile construite : "
+    ],
+    [
+      "Build Complete: ",
+      "Construction terminée : "
+    ],
+    [
+      "Create Instance: ",
+      "Créer une instance : "
+    ],
+    [
+      "Runtime Build Result: ",
+      "Résultat de compilation runtime : "
+    ],
+    [
+      "Node Export: ",
+      "Export de nœud : "
+    ],
+    [
+      "Unable to reach target server (",
+      "Impossible de joindre le serveur cible ("
+    ],
+    [
+      "Quick Add Hop Range to ",
+      "Ajouter rapidement une plage de saut vers "
+    ],
+    [
+      "Deployed template: ",
+      "Modèle déployé : "
+    ],
+    [
+      "Deployed third-party app: ",
+      "Application tierce déployée : "
+    ],
+    [
+      "Template deploy failed: ",
+      "Échec du déploiement du modèle : "
+    ],
+    [
+      "Third-party deploy failed: ",
+      "Échec du déploiement de l'application tierce : "
+    ],
+    [
+      "Scan failed: ",
+      "Échec de l'analyse : "
+    ],
+    [
+      "Build failed: ",
+      "Échec de la construction : "
+    ],
+    [
+      "Deploy failed: ",
+      "Échec du déploiement : "
+    ],
+    [
+      "Delete failed: ",
+      "Échec de la suppression : "
+    ],
+    [
+      "Save failed: ",
+      "Échec de l'enregistrement : "
+    ],
+    [
+      "Create failed: ",
+      "Échec de la création : "
+    ],
+    [
+      "Restart failed: ",
+      "Échec du redémarrage : "
+    ],
+    [
+      "Pull failed: ",
+      "Échec du téléchargement d'image : "
+    ],
+    [
+      "Supplement pull failed: ",
+      "Échec du téléchargement complémentaire : "
+    ],
+    [
+      "Remote fetch failed: ",
+      "Échec de récupération distante : "
+    ],
+    [
+      "Fetch & scan failed: ",
+      "Échec de récupération & analyse : "
+    ],
+    [
+      "Catalog sync failed: ",
+      "Échec de synchronisation du catalogue : "
+    ],
+    [
+      "Update source failed: ",
+      "Échec de mise à jour de la source : "
+    ],
+    [
+      "Removed instance: ",
+      "Instance supprimée : "
+    ],
+    [
+      "Removed web stack: ",
+      "Pile web supprimée : "
+    ],
+    [
+      "Removed store source: ",
+      "Source de boutique supprimée : "
+    ],
+    [
+      "Added custom store source: ",
+      "Source de boutique ajoutée : "
+    ],
+    [
+      "Switched active server to: ",
+      "Serveur actif basculé vers : "
+    ],
+    [
+      "Applied stack preset: ",
+      "Préréglage de pile appliqué : "
+    ],
+    [
+      "Created and started instance: ",
+      "Instance créée et démarrée : "
+    ],
+    [
+      "Created instance: ",
+      "Instance créée : "
+    ],
+    [
+      "Image pulled: ",
+      "Image téléchargée : "
+    ],
+    [
+      "Image removed: ",
+      "Image supprimée : "
+    ],
+    [
+      "Services (",
+      "Services ("
+    ],
+    [
+      "Images (",
+      "Images ("
+    ],
+    [
+      "Detected ENV Vars (",
+      "Variables ENV détectées ("
+    ],
+    [
+      "Enabled source: ",
+      "Source activée : "
+    ],
+    [
+      "Disabled source: ",
+      "Source désactivée : "
+    ],
+    [
+      "Show Advanced Settings (",
+      "Afficher les paramètres avancés ("
+    ],
+    [
+      "Select Proxy Kernel (",
+      "Sélectionner le noyau proxy ("
+    ],
+    [
+      "Select Protocol & Endpoint (",
+      "Sélectionner le protocole et le point de terminaison ("
+    ],
+    [
+      "Proxy Full & Legacy (",
+      "Proxy complet et hérité ("
+    ],
+    [
+      "Proxy Cache ",
+      "Cache proxy "
+    ],
+    [
+      "App Cache ",
+      "Cache d'application "
+    ],
+    [
+      "App Standard (",
+      "Application standard ("
+    ],
+    [
+      "App Full Extensions (",
+      "Extensions complètes de l'application ("
+    ],
+    [
+      "Live Config Preview: ",
+      "Aperçu de la config en direct : "
+    ],
+    [
+      "Exposure risk scorer error: ",
+      "Erreur du calculateur de risque d'exposition : "
+    ],
+    [
+      "Active Instances & Nodes (",
+      "Instances et nœuds actifs ("
+    ],
+    [
+      "Active Proxy Instances (",
+      "Instances proxy actives ("
+    ],
+    [
+      "Kernel Manager (",
+      "Gestionnaire de noyaux ("
+    ],
+    [
+      "More & Legacy Kernels (",
+      "Plus de noyaux et noyaux hérités ("
+    ],
+    [
+      "▸ Show More & Legacy Kernels (",
+      "▸ Afficher plus de noyaux et noyaux hérités ("
+    ],
+    [
+      "Active Proxy TLS & Fallback Bindings (",
+      "Liaisons TLS et de secours proxy actives ("
+    ],
+    [
+      "Proxy Kernels (",
+      "Noyaux proxy ("
+    ],
+    [
+      "App & Runtime (",
+      "Application et environnement d'exécution ("
+    ],
+    [
+      "Cached Only (",
+      "En cache uniquement ("
+    ],
+    [
+      "Unified Docker Cache & Kernel Overview (",
+      "Vue d'ensemble unifiée du cache Docker et des noyaux ("
+    ],
+    [
+      "Uninstalling module ",
+      "Désinstallation du module "
+    ],
+    [
+      "Removed cached image for ",
+      "Image en cache supprimée pour "
+    ],
+    [
+      "One-Step Proxy TLS & Fallback Bindings (",
+      "Liaisons TLS et de secours proxy en une étape ("
+    ],
+    [
+      "Shared Camouflage Webroot Files (",
+      "Fichiers webroot de camouflage partagés ("
+    ],
+    [
+      "Bind TLS & Fallback: ",
+      "Lier TLS et secours : "
+    ],
+    [
+      "Users & Identities (",
+      "Utilisateurs et identités ("
+    ],
+    [
+      "Edit Identity: ",
+      "Modifier l'identité : "
+    ],
+    [
+      "ACME issuance failed: ",
+      "Échec de l'émission ACME : "
+    ],
+    [
+      "AI bundle export failed: ",
+      "Échec de l'export du bundle IA : "
+    ],
+    [
+      "Action failed: ",
+      "Échec de l'action : "
+    ],
+    [
+      "Adapter not found for kernel: ",
+      "Adaptateur introuvable pour le noyau : "
+    ],
+    [
+      "Add failed: ",
+      "Échec de l'ajout : "
+    ],
+    [
+      "Add rule failed: ",
+      "Échec de l'ajout de la règle : "
+    ],
+    [
+      "Applied custom language: ",
+      "Langue personnalisée appliquée : "
+    ],
+    [
+      "Applied static camouflage template: ",
+      "Modèle de camouflage statique appliqué : "
+    ],
+    [
+      "Apply failed: ",
+      "Échec de l'application : "
+    ],
+    [
+      "Auto-fix failed: ",
+      "Échec de la correction automatique : "
+    ],
+    [
+      "Batch action failed: ",
+      "Échec de l'action par lot : "
+    ],
+    [
+      "Cannot enable identity: ",
+      "Impossible d'activer l'identité : "
+    ],
+    [
+      "Cert distribution failed: ",
+      "Échec de la distribution du certificat : "
+    ],
+    [
+      "Check failed: ",
+      "Échec de la vérification : "
+    ],
+    [
+      "Config update failed: ",
+      "Échec de la mise à jour de la config : "
+    ],
+    [
+      "Container action failed: ",
+      "Échec de l'action sur le conteneur : "
+    ],
+    [
+      "Convert failed: ",
+      "Échec de la conversion : "
+    ],
+    [
+      "Create sandbox failed: ",
+      "Échec de la création du sandbox : "
+    ],
+    [
+      "Diff failed: ",
+      "Échec de la comparaison (diff) : "
+    ],
+    [
+      "Disable failed: ",
+      "Échec de la désactivation : "
+    ],
+    [
+      "Download failed: ",
+      "Échec du téléchargement : "
+    ],
+    [
+      "Editing Managed Instance: ",
+      "Modification de l'instance gérée : "
+    ],
+    [
+      "Enable BBR failed: ",
+      "Échec de l'activation de BBR : "
+    ],
+    [
+      "Execution failed: ",
+      "Échec de l'exécution : "
+    ],
+    [
+      "Export failed: ",
+      "Échec de l'exportation : "
+    ],
+    [
+      "External probe failed: ",
+      "Échec de la sonde externe : "
+    ],
+    [
+      "Failed to add hopping rule: ",
+      "Échec de l'ajout de la règle de hopping : "
+    ],
+    [
+      "Failed to add source: ",
+      "Échec de l'ajout de la source : "
+    ],
+    [
+      "Failed to apply custom language: ",
+      "Échec de l'application de la langue personnalisée : "
+    ],
+    [
+      "Failed to generate QR: ",
+      "Échec de la génération du QR : "
+    ],
+    [
+      "Failed to generate share link: ",
+      "Échec de la génération du lien de partage : "
+    ],
+    [
+      "Failed to load AI Guide: ",
+      "Échec du chargement du guide IA : "
+    ],
+    [
+      "Failed to load custom language library: ",
+      "Échec du chargement de la bibliothèque de langues personnalisées : "
+    ],
+    [
+      "Failed to load file content: ",
+      "Échec du chargement du contenu du fichier : "
+    ],
+    [
+      "Failed to load file: ",
+      "Échec du chargement du fichier : "
+    ],
+    [
+      "Failed to load identities: ",
+      "Échec du chargement des identités : "
+    ],
+    [
+      "Failed to load instance config: ",
+      "Échec du chargement de la config d'instance : "
+    ],
+    [
+      "Failed to load proxy kernel catalog: ",
+      "Échec du chargement du catalogue des noyaux proxy : "
+    ],
+    [
+      "Failed to load quick templates: ",
+      "Échec du chargement des modèles rapides : "
+    ],
+    [
+      "Failed to load sandbox catalog: ",
+      "Échec du chargement du catalogue sandbox : "
+    ],
+    [
+      "Failed to load scoped tokens: ",
+      "Échec du chargement des jetons à portée limitée : "
+    ],
+    [
+      "Failed to load snapshots: ",
+      "Échec du chargement des instantanés : "
+    ],
+    [
+      "Failed to load unified cache overview: ",
+      "Échec du chargement de la vue d'ensemble unifiée du cache : "
+    ],
+    [
+      "Failed to open Escape Hatch: ",
+      "Échec de l'ouverture de l'Escape Hatch : "
+    ],
+    [
+      "Failed to prepare Compose deploy wizard: ",
+      "Échec de la préparation de l'assistant de déploiement Compose : "
+    ],
+    [
+      "Failed to remove source: ",
+      "Échec de la suppression de la source : "
+    ],
+    [
+      "Failed to update disclaimer state: ",
+      "Échec de la mise à jour de l'état de l'avertissement : "
+    ],
+    [
+      "Failed to update strict scan mode: ",
+      "Échec de la mise à jour du mode d'analyse stricte : "
+    ],
+    [
+      "Fleet apply halted: ",
+      "Application à la flotte interrompue : "
+    ],
+    [
+      "Hardening applied: ",
+      "Durcissement appliqué : "
+    ],
+    [
+      "Hardening failed: ",
+      "Échec du durcissement : "
+    ],
+    [
+      "Import failed: ",
+      "Échec de l'importation : "
+    ],
+    [
+      "Imported Compose stack: ",
+      "Pile Compose importée : "
+    ],
+    [
+      "Imported and started Compose stack: ",
+      "Pile Compose importée et démarrée : "
+    ],
+    [
+      "Imported and started external app: ",
+      "Application externe importée et démarrée : "
+    ],
+    [
+      "Imported external app: ",
+      "Application externe importée : "
+    ],
+    [
+      "Invalid JSON payload: ",
+      "Charge utile JSON invalide : "
+    ],
+    [
+      "Invalid JSON: ",
+      "JSON invalide : "
+    ],
+    [
+      "Kickoff prompt failed: ",
+      "Échec du prompt de lancement : "
+    ],
+    [
+      "Mode switch failed: ",
+      "Échec du changement de mode : "
+    ],
+    [
+      "Overview diagnostic failed: ",
+      "Échec du diagnostic d'aperçu : "
+    ],
+    [
+      "Password update failed: ",
+      "Échec de la mise à jour du mot de passe : "
+    ],
+    [
+      "Ping failed: ",
+      "Échec du ping : "
+    ],
+    [
+      "Policy update failed: ",
+      "Échec de la mise à jour de la politique : "
+    ],
+    [
+      "Poll failed: ",
+      "Échec de l'interrogation (poll) : "
+    ],
+    [
+      "Preview failed: ",
+      "Échec de l'aperçu : "
+    ],
+    [
+      "Probe failed: ",
+      "Échec de la sonde : "
+    ],
+    [
+      "Promote failed: ",
+      "Échec de la promotion : "
+    ],
+    [
+      "Proxy edition update failed: ",
+      "Échec de la mise à jour de l'édition proxy : "
+    ],
+    [
+      "Prune failed: ",
+      "Échec du nettoyage (prune) : "
+    ],
+    [
+      "Query failed: ",
+      "Échec de la requête : "
+    ],
+    [
+      "Regeneration failed: ",
+      "Échec de la régénération : "
+    ],
+    [
+      "Remove custom source failed: ",
+      "Échec de la suppression de la source personnalisée : "
+    ],
+    [
+      "Remove failed: ",
+      "Échec de la suppression : "
+    ],
+    [
+      "Removed container: ",
+      "Conteneur supprimé : "
+    ],
+    [
+      "Renewal failed: ",
+      "Échec du renouvellement : "
+    ],
+    [
+      "Reorder failed: ",
+      "Échec de la réorganisation : "
+    ],
+    [
+      "Reset failed: ",
+      "Échec de la réinitialisation : "
+    ],
+    [
+      "Resolve failed: ",
+      "Échec de la résolution : "
+    ],
+    [
+      "Restore failed: ",
+      "Échec de la restauration : "
+    ],
+    [
+      "Revoke failed: ",
+      "Échec de la révocation : "
+    ],
+    [
+      "Rollback failed: ",
+      "Échec de la restauration (rollback) : "
+    ],
+    [
+      "Rotation failed: ",
+      "Échec de la rotation : "
+    ],
+    [
+      "SQLite import failed: ",
+      "Échec de l'importation SQLite : "
+    ],
+    [
+      "Save custom source failed: ",
+      "Échec de l'enregistrement de la source personnalisée : "
+    ],
+    [
+      "Save theme failed: ",
+      "Échec de l'enregistrement du thème : "
+    ],
+    [
+      "Schema load failed: ",
+      "Échec du chargement du schéma : "
+    ],
+    [
+      "Snapshot failed: ",
+      "Échec de l'instantané : "
+    ],
+    [
+      "Spec export failed: ",
+      "Échec de l'exportation de la spécification : "
+    ],
+    [
+      "Speedtest failed: ",
+      "Échec du test de débit : "
+    ],
+    [
+      "Subscription aggregation failed: ",
+      "Échec de l'agrégation des abonnements : "
+    ],
+    [
+      "Switch failed: ",
+      "Échec du basculement : "
+    ],
+    [
+      "TLS bind failed: ",
+      "Échec de la liaison TLS : "
+    ],
+    [
+      "Template not found: ",
+      "Modèle introuvable : "
+    ],
+    [
+      "Template reset failed: ",
+      "Échec de la réinitialisation du modèle : "
+    ],
+    [
+      "Token creation failed: ",
+      "Échec de la création du jeton : "
+    ],
+    [
+      "Trace failed: ",
+      "Échec du traçage : "
+    ],
+    [
+      "Uninstall failed: ",
+      "Échec de la désinstallation : "
+    ],
+    [
+      "Unlock check failed: ",
+      "Échec de la vérification du déverrouillage : "
+    ],
+    [
+      "Unlock failed: ",
+      "Échec du déverrouillage : "
+    ],
+    [
+      "Update failed: ",
+      "Échec de la mise à jour : "
+    ],
+    [
+      "Update rule failed: ",
+      "Échec de la mise à jour de la règle : "
+    ],
+    [
+      "Upgrade failed: ",
+      "Échec de la mise à niveau : "
+    ],
+    [
+      "Username update failed: ",
+      "Échec de la mise à jour du nom d'utilisateur : "
+    ],
+    [
+      "Username updated to: ",
+      "Nom d'utilisateur mis à jour vers : "
+    ],
+    [
+      "Validation failed: ",
+      "Échec de la validation : "
+    ],
+    [
+      "Verification failed: ",
+      "Échec de la vérification : "
+    ],
+    [
+      "Wallpaper upload failed: ",
+      "Échec du téléversement du fond d'écran : "
+    ]
+  ]
+}

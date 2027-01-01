@@ -1,0 +1,1012 @@
+{
+  "phrases": {
+    "Save Panel Config (restart umbramux-portd / umbramux-core if listener changes)": {
+      "t": "שמור תכונת הלוח (הפעל מחדש umbramux-portd / umbramux-core אם השתנה השער)",
+      "h": "820c498d"
+    },
+    "Save Policy": {
+      "t": "שמור מדיניות",
+      "h": "12ed5962"
+    },
+    "Save Port Policy": {
+      "t": "שמור חוקת שער",
+      "h": "ab935033"
+    },
+    "Save Stealth & Anti-Leak Policy": {
+      "t": "שמור חוקת סתר ומניעת דליפה",
+      "h": "2b399665"
+    },
+    "Save these 8 one-time recovery codes now. They are shown only once (each code works once).": {
+      "t": "שמור עתה את שמונת אותות ההצלה החד-פעמיים האלה. הם נגלים פעם אחת בלבד (כל אות יפה לפעם אחת).",
+      "h": "af2ee2fe"
+    },
+    "Saved .env variables": {
+      "t": "משתני .env נשמרו",
+      "h": "2e7047bc"
+    },
+    "Saved Presets:": {
+      "t": "הגדרות מוגדרות מראש שמורות:",
+      "h": "8700fc4e"
+    },
+    "Saved and created pre-edit snapshot": {
+      "t": "נשמר ונוצרה מזכרת שלפני העריכה",
+      "h": "a7646745"
+    },
+    "Saved edition and image registry mirror settings": {
+      "t": "תכונות המהדורה ומראת אוצר הצלמים נשמרו",
+      "h": "da3e2e95"
+    },
+    "Saved independent Proxy / App edition and image mirror settings": {
+      "t": "נשמרו הגדרות עצמאיות של מהדורת שרת מתווך / יישומים ומראת תמונות",
+      "h": "4eabdf5e"
+    },
+    "Scan Compose Security": {
+      "t": "סרוק אבטחת Compose",
+      "h": "214a9b4a"
+    },
+    "Scan Result:": {
+      "t": "תוצאת הסריקה:",
+      "h": "ee8271e1"
+    },
+    "Scope": {
+      "t": "תחום",
+      "h": "63e6658b"
+    },
+    "Scoped Tokens": {
+      "t": "סימנים תוחמים",
+      "h": "33f3af5d"
+    },
+    "Scoped or Root API Token": {
+      "t": "סימן תוחם או סימן API שורש",
+      "h": "bd3d643f"
+    },
+    "Scoped token revoked": {
+      "t": "סימן תוחם בוטל",
+      "h": "fd8c8b6a"
+    },
+    "Scoring methodology inspired by RPRX & the XTLS community.": {
+      "t": "שיטת הניקוד בהשראת RPRX וקהילת XTLS.",
+      "h": "ed30f3b5"
+    },
+    "Search": {
+      "t": "חיפוש",
+      "h": "c646a2c9"
+    },
+    "Search apps by name or keyword...": {
+      "t": "חפש יישומים לפי שם או מילת מפתח...",
+      "h": "86fdd893"
+    },
+    "Search name, email, ext ID, tag...": {
+      "t": "חפש שם, דוא\"ל, מזהה חיצוני, תג...",
+      "h": "d457bc4e"
+    },
+    "Secondary & Legacy": {
+      "t": "משניים וקדומים",
+      "h": "6c9de806"
+    },
+    "Section": {
+      "t": "חלק",
+      "h": "2d877b6c"
+    },
+    "Security & Live Audit": {
+      "t": "משמר וביקורת חיה",
+      "h": "af822de6"
+    },
+    "Security Audit & BBR": {
+      "t": "מבחן משמר ו-BBR",
+      "h": "367bc8f4"
+    },
+    "Security Mode": {
+      "t": "ארח משמר",
+      "h": "4da2adde"
+    },
+    "Security Note:": {
+      "t": "הערת משמר:",
+      "h": "d70ed199"
+    },
+    "Security, TLS & Camouflage": {
+      "t": "משמר, TLS וסתר",
+      "h": "ef8dd94e"
+    },
+    "Select 3rd-Party Essentials": {
+      "t": "בחר עיקרי צד שלישי",
+      "h": "8015c1b8"
+    },
+    "Select Download Sources to Activate Third-Party Store": {
+      "t": "בחר מקורות הורדה להפעלת אוצר צד שלישי",
+      "h": "acb95152"
+    },
+    "Select Missing Standard": {
+      "t": "בחר תקניים חסרים",
+      "h": "8136f53e"
+    },
+    "Select Overwrite Actions": {
+      "t": "בחר מעשי דריסה",
+      "h": "0d0e1577"
+    },
+    "Select Primary Proxy Kernel": {
+      "t": "בחר גרעין שליח ראשי",
+      "h": "5b05cf14"
+    },
+    "Select Protocol & Endpoint": {
+      "t": "בחר פרוטוקול וקצה חיבור",
+      "h": "8a28a8ea"
+    },
+    "Select a PNG, JPEG, or WebP image first": {
+      "t": "בחר בראשונה צלם PNG, JPEG או WebP",
+      "h": "2b0c1a67"
+    },
+    "Select a local certificate first.": {
+      "t": "בחר בראשונה חותם מקומי.",
+      "h": "bc8ea4d2"
+    },
+    "Select a module and enter a custom Docker image ref or HTTPS URL": {
+      "t": "בחר יחידה והכנס מזהה צלם Docker מותאם או כתובת HTTPS",
+      "h": "4123ac68"
+    },
+    "Select at least one module to pull": {
+      "t": "בחר לפחות יחידה אחת למשיכה",
+      "h": "93d2059d"
+    },
+    "Select at least one overwrite option, or go back to change port/SNI": {
+      "t": "בחר לפחות דבר אחד למחיה, או שוב אחור להחליף פתח/SNI",
+      "h": "24cc7e70"
+    },
+    "Select at least one puzzle piece above": {
+      "t": "בחר לפחות חלק אחד מלמעלה",
+      "h": "c2e9dbca"
+    },
+    "Select your preferred sign-in language and monochrome theme.": {
+      "t": "בחר לשון בואך ומראה צבע אחד.",
+      "h": "90b81bcb"
+    },
+    "Selected fallback mode requires a target address or instance ID": {
+      "t": "ארח השיבה הנבחר יבקש כתובת יעד או ID מקרה",
+      "h": "fbd41b56"
+    },
+    "Self-Signed": {
+      "t": "חתום ביד",
+      "h": "3184853a"
+    },
+    "Send": {
+      "t": "שלח",
+      "h": "f28e14cf"
+    },
+    "Server": {
+      "t": "שרת",
+      "h": "6d7302f2"
+    },
+    "Server Domain or IP (blank = auto)": {
+      "t": "תחום שרת או IP (ריק = אוטומטי)",
+      "h": "ff3d995f"
+    },
+    "Server Domain or Public IP (blank = auto)": {
+      "t": "תחום שרת או IP גלוי (ריק = אוטומטי)",
+      "h": "809214c0"
+    },
+    "Server removed": {
+      "t": "השרת הוסר",
+      "h": "e17f9e82"
+    },
+    "Server-Side Return-to-CN & Private Traffic Blocking": {
+      "t": "מניעת שיבת תנועה אל CN ואל סתר מצד השרת",
+      "h": "8111e373"
+    },
+    "Session Expired or Unauthorized": {
+      "t": "זמן הישיבה כלה או אין רשות",
+      "h": "ed02f4c7"
+    },
+    "Shadowrocket": {
+      "t": "Shadowrocket",
+      "h": "cec7b2c9"
+    },
+    "Shared with VVT fallback & NaiveProxy file_server camouflage": {
+      "t": "משותף עם שיבת VVT ועם סתר file_server של NaiveProxy",
+      "h": "52d8ef2d"
+    },
+    "Shell Command (Bash-first; Enter executes)": {
+      "t": "פקודת מעטפת (קדימת Bash; לחץ Enter לביצוע)",
+      "h": "bcb1115f"
+    },
+    "Shell: Auto (bash/sh)": {
+      "t": "Shell: מעצמו (bash/sh)",
+      "h": "90d71e83"
+    },
+    "Shell: bash": {
+      "t": "Shell: bash",
+      "h": "c7623545"
+    },
+    "Shell: sh": {
+      "t": "Shell: sh",
+      "h": "650b3838"
+    },
+    "Short note about this external source": {
+      "t": "הערה קצרה על המקור החיצוני הזה",
+      "h": "a25e853a"
+    },
+    "Show": {
+      "t": "הראה",
+      "h": "29742e5c"
+    },
+    "Show Advanced Settings": {
+      "t": "הראה משפטים עמוקים",
+      "h": "029171df"
+    },
+    "Show Raw JSON": {
+      "t": "הצג JSON גולמי",
+      "h": "b339a178"
+    },
+    "Shows only active, listening, or policy-configured ports. Click any port card to enter Layer 2's left-to-right connected mind-map.": {
+      "t": "מציג רק שערים פעילים, מאזינים או בעלי חוקה. לחץ על כל לוח שער להיכנס אל מפת הקשרים בנדבך 2.",
+      "h": "5bd9407f"
+    },
+    "Sign In": {
+      "t": "בוא",
+      "h": "749b9803"
+    },
+    "Sign Out": {
+      "t": "צא",
+      "h": "28c4a4d0"
+    },
+    "Signatures": {
+      "t": "אותות",
+      "h": "30f3a55a"
+    },
+    "Silent drop (drop)": {
+      "t": "השמטה שקטה (drop)",
+      "h": "02d7cafb"
+    },
+    "Sing-box JSON": {
+      "t": "Sing-box JSON",
+      "h": "847c7b0c"
+    },
+    "Single-Thread Down": {
+      "t": "הורדה חד-נתיבית",
+      "h": "353e5488"
+    },
+    "Single-Thread Up": {
+      "t": "העלאה חד-נתיבית",
+      "h": "03040621"
+    },
+    "Size": {
+      "t": "מידה",
+      "h": "a6478e7c"
+    },
+    "Snapshot ID": {
+      "t": "מזהה מזכרת",
+      "h": "d6224efa"
+    },
+    "Snapshot created": {
+      "t": "מזכרת מצב נוצרה",
+      "h": "9ef49de1"
+    },
+    "Snapshot note (e.g. pre-edit backup)": {
+      "t": "הערת מזכרת (כגון גניזה לפני עריכה)",
+      "h": "6710e472"
+    },
+    "Snapshots & Rollback": {
+      "t": "מזכרות והשבה",
+      "h": "bfb8d93c"
+    },
+    "Solid": {
+      "t": "חלק",
+      "h": "56fbec94"
+    },
+    "Source ID": {
+      "t": "מזהה מקור",
+      "h": "e492eb35"
+    },
+    "Source ID and HTTPS URL are required": {
+      "t": "מזהה מקור וכתובת HTTPS הם חובה",
+      "h": "7c546d43"
+    },
+    "Source Kernel": {
+      "t": "גרעין מקור",
+      "h": "a3d651bd"
+    },
+    "Stack Name (blank = auto)": {
+      "t": "שם מערכה (ריק = אוטומטי)",
+      "h": "d456c881"
+    },
+    "Stage 1/1: Initializing probe request...": {
+      "t": "שלב 1/1: מכין דרישת בוחן...",
+      "h": "78ecd758"
+    },
+    "Standalone (standalone)": {
+      "t": "עצמאי (standalone)",
+      "h": "c02c127c"
+    },
+    "Standalone Window": {
+      "t": "חלון לעצמו",
+      "h": "9a43330e"
+    },
+    "Standard": {
+      "t": "משפט",
+      "h": "0016ab68"
+    },
+    "Standard 404 Response (404)": {
+      "t": "מענה 404 תקני (404)",
+      "h": "a516fc6c"
+    },
+    "Standard Edition": {
+      "t": "מהדורה תקנית",
+      "h": "de7885fa"
+    },
+    "Standard Edition (Lean Baseline, all modules ≤ 240MB)": {
+      "t": "מהדורה תקנית (בסיס קל, כל היחידות ≤ 240MB)",
+      "h": "8d0f3776"
+    },
+    "Standard Only": {
+      "t": "תקני בלבד",
+      "h": "a08e38ea"
+    },
+    "Start": {
+      "t": "הפעל",
+      "h": "0ae8097f"
+    },
+    "Start Compose stack immediately on umbramux-net": {
+      "t": "הפעל מערכת Compose מיד על umbramux-net",
+      "h": "88fe24f1"
+    },
+    "Start Port": {
+      "t": "שער פתיחה",
+      "h": "6f538c9e"
+    },
+    "Start Stack": {
+      "t": "הפעל מערכה",
+      "h": "47083b07"
+    },
+    "Start container immediately after deployment": {
+      "t": "הפעל את הכלי מיד לאחר ההפקדה",
+      "h": "fd02757f"
+    },
+    "State": {
+      "t": "מצב",
+      "h": "1deca496"
+    },
+    "Static Camouflage Site Templates (/srv/webroot)": {
+      "t": "תבניות אתרי הסוואה קבועים (/srv/webroot)",
+      "h": "f8806cdb"
+    },
+    "Static English Decoy Page (html)": {
+      "t": "דף הסחה קבוע באנגלית (html)",
+      "h": "4d41b816"
+    },
+    "Static Security Audit:": {
+      "t": "ביקורת אבטחה סטטית:",
+      "h": "74c4aece"
+    },
+    "Status": {
+      "t": "מצב",
+      "h": "005ef20f"
+    },
+    "Stealth Paths, Anti-Leak Controls & Isolated Credentials": {
+      "t": "נתיבי סתר, משמר מניעת דליפה וכתבי אמנה מופרדים",
+      "h": "952eb609"
+    },
+    "Stealth path and anti-leak policy updated": {
+      "t": "נתיב הסתר וחוקת מניעת הדליפה נתחדשו",
+      "h": "647e7ebb"
+    },
+    "Step 1: Verify Current Administrator Password": {
+      "t": "שלב 1: אמת את סוד הכניסה הנוכחי של הפקיד",
+      "h": "63da650c"
+    },
+    "Step 2: Scan the QR code with your authenticator app (or enter the Base32 secret manually), then enter the 6-digit code below.": {
+      "t": "שלב 2: סרוק את QR Code באפליקציית האימות (או הכנס את סוד Base32 ידנית), ואחר הכנס את הקוד בן 6 הספרות למטה.",
+      "h": "2f1cc740"
+    },
+    "Stop": {
+      "t": "השבת",
+      "h": "4b7f7705"
+    },
+    "Stop Stack": {
+      "t": "השבת מערכה",
+      "h": "3fa2d531"
+    },
+    "Strict Mode Override:": {
+      "t": "עקיפת מצב מחמיר:",
+      "h": "0d07804d"
+    },
+    "Strict Scan Blocked": {
+      "t": "נחסם בסריקה מחמירה",
+      "h": "cf424e19"
+    },
+    "Strict Security Scan Mode": {
+      "t": "מצב סריקת אבטחה מחמירה",
+      "h": "2162de9e"
+    },
+    "Strict Validate": {
+      "t": "בחינה מחמירה",
+      "h": "7f6b46fa"
+    },
+    "Strict scan mode requires explicit critical-risk override confirmation": {
+      "t": "מצב סריקה מחמיר דורש אישור מפורש לעקיפת סיכון מכריע",
+      "h": "343abc82"
+    },
+    "Strict security scan mode enabled": {
+      "t": "מצב סריקת אבטחה מחמירה הופעל",
+      "h": "0bc806d7"
+    },
+    "Strict security scan mode set to advisory": {
+      "t": "מצב סריקת אבטחה מחמירה נקבע להתרעה בלבד",
+      "h": "c3a3732a"
+    },
+    "Strictly isolated from the Root API Key; rotating it does not affect panel login or API access.": {
+      "t": "מופרד בחומרה מן Root API Key; סיבובו אינו פוגע בכניסה אל הלוח או בגישת API.",
+      "h": "23350c53"
+    },
+    "Subscription Token (sub_token)": {
+      "t": "אות מנוי (sub_token)",
+      "h": "b1a06cea"
+    },
+    "Subscription token rotated": {
+      "t": "אות המנוי סובב",
+      "h": "bae3c934"
+    },
+    "Summary": {
+      "t": "סכום",
+      "h": "414eb5b3"
+    },
+    "Summary of 3 safe diagnostic checks; full JSON payload is available below.": {
+      "t": "תקציר שלוש בחינות בטוחות; מטען JSON המלא מצוי למטה.",
+      "h": "0495f49c"
+    },
+    "Suspicious Hits": {
+      "t": "פגיעות חשודות",
+      "h": "bc21f68c"
+    },
+    "Suspicious Source IP": {
+      "t": "כתובת IP מקור חשודה",
+      "h": "1ebbd1a8"
+    },
+    "Switch": {
+      "t": "החלף",
+      "h": "d9f3d991"
+    },
+    "Switch App & Runtime Edition back to Standard? Existing running containers are not deleted.": {
+      "t": "להשיב מהדורת App \u0026 Runtime אל Standard? כלים חיים לא ימחו.",
+      "h": "4ce43d62"
+    },
+    "Switch Back to Proxy Standard": {
+      "t": "שוב אל Proxy Standard",
+      "h": "5046a5a2"
+    },
+    "Switch Now": {
+      "t": "המר כעת",
+      "h": "82cfc64d"
+    },
+    "Switch VPS": {
+      "t": "החלף VPS",
+      "h": "0ddb689a"
+    },
+    "Switch Web UI immediately to default en-US if a language is unreadable.": {
+      "t": "המר מיד את פני הרשת אל en-US אם לשון לא תקרא.",
+      "h": "2b08e8d6"
+    },
+    "Switch to Full Custom Mode": {
+      "t": "עבר אל ארח המותאם כלו",
+      "h": "de2db0bd"
+    },
+    "Switch to Local VPS": {
+      "t": "שוב אל VPS המקומי",
+      "h": "a841aa8a"
+    },
+    "Switched App & Runtime Edition to Standard": {
+      "t": "מהדורת App \u0026 Runtime הושבה אל Standard",
+      "h": "759a6f4d"
+    },
+    "Switched Web UI to English (en-US)": {
+      "t": "פני הרשת הומרו אל אנגלית (en-US)",
+      "h": "457b86d8"
+    },
+    "Switched to Proxy Standard Edition": {
+      "t": "הושב אל מהדורת Proxy Standard",
+      "h": "7eb58ea0"
+    },
+    "Syncing external store sources...": {
+      "t": "מסנכרן מקורות אוצר חיצוניים...",
+      "h": "197b5f8c"
+    },
+    "System": {
+      "t": "מערכת",
+      "h": "8f3184bc"
+    },
+    "System Config Doctor": {
+      "t": "רופא תקינות התכונות (Config Doctor)",
+      "h": "9f84c4c9"
+    },
+    "System Default (Follow OS)": {
+      "t": "משפט המערכת (אחרי OS)",
+      "h": "366f5c55"
+    },
+    "System en-US reference template written to custom.json": {
+      "t": "תבנית הייחוס en-US נכתבה אל custom.json",
+      "h": "e18a7ae8"
+    },
+    "TCP BBR + fq tuning applied": {
+      "t": "כוונון TCP BBR + fq קוים",
+      "h": "d313dc04"
+    },
+    "TCP BBR Congestion Control": {
+      "t": "בקרת עומס TCP BBR",
+      "h": "1a1f775c"
+    },
+    "TCPing 443 (Port Reachability)": {
+      "t": "TCPing 443 (נגישות השער)",
+      "h": "b6449fc8"
+    },
+    "TLS & Fallback": {
+      "t": "TLS ושיבה",
+      "h": "e5de31ee"
+    },
+    "TLS / Security": {
+      "t": "TLS / משמר",
+      "h": "adec5f67"
+    },
+    "TLS Cert": {
+      "t": "תעודת TLS",
+      "h": "ca6da418"
+    },
+    "TLS Cert Domain (blank = match SNI)": {
+      "t": "תחום תעודת TLS (ריק = תואם SNI)",
+      "h": "3c5fe7c3"
+    },
+    "TLS Cert Domain (blank = same as domain above)": {
+      "t": "תחום תעודת TLS (ריק = כתחום שלמעלה)",
+      "h": "91f13d1f"
+    },
+    "TLS Certificate Domain (from certs/)": {
+      "t": "נחלת חותם TLS (מן certs/)",
+      "h": "3b293110"
+    },
+    "TLS Domain / SNI Hostname": {
+      "t": "נחלת TLS / שם מכון SNI",
+      "h": "6ab15678"
+    },
+    "TLS SNI Domain": {
+      "t": "נחלת SNI TLS",
+      "h": "07ce6446"
+    },
+    "TLS SNI Hostname": {
+      "t": "שם מכון SNI TLS",
+      "h": "b3f27ac7"
+    },
+    "TLS certificate actions available via Tab 04.": {
+      "t": "מעשי חותמי TLS נמצאים בלוח 04.",
+      "h": "ab52f0ec"
+    },
+    "Tag": {
+      "t": "תג",
+      "h": "f8835433"
+    },
+    "Tags": {
+      "t": "תוים",
+      "h": "76bda0c0"
+    },
+    "Tags (comma-separated)": {
+      "t": "תוים (מופרדים בפסיק)",
+      "h": "69a6be10"
+    },
+    "Target Address (e.g. my-app:8080 or https://example.org)": {
+      "t": "כתובת יעד (כגון my-app:8080 או https://example.org)",
+      "h": "d20de6c1"
+    },
+    "Target Address (e.g. my-app:8080)": {
+      "t": "כתובת יעד (כגון my-app:8080)",
+      "h": "4f254307"
+    },
+    "Target Address (e.g. vvr-xray-xx or my-app:8080)": {
+      "t": "כתובת יעד (כגון vvr-xray-xx או my-app:8080)",
+      "h": "cc6f691c"
+    },
+    "Target Address:": {
+      "t": "כתובת יעד:",
+      "h": "1c648c56"
+    },
+    "Target Host / Group": {
+      "t": "מכון יעד / חבורה",
+      "h": "82429e30"
+    },
+    "Target Kernel": {
+      "t": "גרעין יעד",
+      "h": "373c7b2d"
+    },
+    "Target Module": {
+      "t": "יחידת יעד",
+      "h": "6770cef0"
+    },
+    "Target Port": {
+      "t": "שער יעד",
+      "h": "3b661243"
+    },
+    "Target Selector": {
+      "t": "בוחר יעד",
+      "h": "ba04b7ad"
+    },
+    "Target Selector (all, tag:name, or comma IDs)": {
+      "t": "בוחר יעד (all, tag:name או ID בפסיקים)",
+      "h": "c88d31ec"
+    },
+    "Target Type": {
+      "t": "סוג יעד",
+      "h": "9667a3b0"
+    },
+    "Template / Inactive": {
+      "t": "תבנית / דומם",
+      "h": "574973c3"
+    },
+    "Test multi-domain / wildcard cert resolution (e.g. api.v2.example.com)": {
+      "t": "בחן פשר חותמי נחלות רבות / כוכבית (כגון api.v2.example.com)",
+      "h": "145b8a52"
+    },
+    "Text Contrast": {
+      "t": "ניגוד הכתב",
+      "h": "085ee658"
+    },
+    "Theme": {
+      "t": "מראה",
+      "h": "4eaf7c92"
+    },
+    "Third-Party App Store Security & Liability Notice": {
+      "t": "הודעת משמר ואחריות לאוצר יישומים צד שלישי",
+      "h": "3ca5931c"
+    },
+    "Third-Party App Store Sources & Safety Policy": {
+      "t": "מקורות אוצר יישומים צד שלישי וחוקת בטיחות",
+      "h": "97d7fc31"
+    },
+    "Third-Party Store": {
+      "t": "אוצר צד שלישי",
+      "h": "c7a987ba"
+    },
+    "Third-party disclaimer accepted": {
+      "t": "כתב הוויתור לצד שלישי נתקבל",
+      "h": "2a677c2b"
+    },
+    "This port serves the Umbramux control deck and API directly. To change port mode, 443 sync, or stealth paths, go to Tab 06 Settings.": {
+      "t": "שער זה משרת ישירות את לוח המשמרת Umbramux ואת API. לשנות מצב שער, סנכרון 443 או נתיבי סתר, עבור אל לשונית 06 חקות.",
+      "h": "5dfb2beb"
+    },
+    "Title": {
+      "t": "כותרת",
+      "h": "24d471a9"
+    },
+    "Token Label": {
+      "t": "שם הסימן",
+      "h": "9954537c"
+    },
+    "Too many attempts or setup expired; generate a fresh QR code": {
+      "t": "רבו נסיונות או תם זמן הכון; עשה אות QR חדש",
+      "h": "4206a604"
+    },
+    "Total Cached Images": {
+      "t": "כל הצלמים במטמון",
+      "h": "7f2ab48d"
+    },
+    "Traffic Behavior": {
+      "t": "דרך התנועה",
+      "h": "ba2e1e44"
+    },
+    "Transactional Apply": {
+      "t": "קיום בעסקה אחת",
+      "h": "7ec79a52"
+    },
+    "Transport & Network": {
+      "t": "הובלה ורשת",
+      "h": "dac4f0f6"
+    },
+    "Transport / Fingerprint": {
+      "t": "הובלה / טביעה",
+      "h": "ec789a6f"
+    },
+    "Transport Network": {
+      "t": "רשת תובלה",
+      "h": "4dc24bb4"
+    },
+    "Trigger status and remediation advice for each check": {
+      "t": "מצב ההתרעה ועצת התרופה לכל בחינה",
+      "h": "76f12caf"
+    },
+    "Two-Factor Auth 2FA (TOTP)": {
+      "t": "אימות כפול 2FA (TOTP)",
+      "h": "b77e159c"
+    },
+    "Two-Factor Authentication (2FA)": {
+      "t": "נאמנות בשני עדים (2FA)",
+      "h": "9fea67c7"
+    },
+    "Type command or click a Pre-fill preset above, then press Enter...": {
+      "t": "כתוב צו או לחץ על משפט מוכן למעלה, ואחר לחץ Enter...",
+      "h": "5466d0a1"
+    },
+    "UDP (Hysteria 2)": {
+      "t": "UDP (Hysteria 2)",
+      "h": "442cd04e"
+    },
+    "UDP Hop End Port": {
+      "t": "שער סיום דילוג UDP",
+      "h": "e8fb6b0d"
+    },
+    "UDP Hop Start Port": {
+      "t": "שער תחילת דילוג UDP",
+      "h": "5829ce0a"
+    },
+    "UDP Port Hopping (Kernel NAT)": {
+      "t": "דילוג שערי UDP (NAT בגרעין)",
+      "h": "253a9085"
+    },
+    "UNLOCKED": {
+      "t": "פתוח",
+      "h": "83f3021c"
+    },
+    "Umbramux Control Console": {
+      "t": "לשכת ממשל Umbramux",
+      "h": "e7158fa4"
+    },
+    "Umbramux Manifest (umbramux-v1)": {
+      "t": "מגילת Umbramux (umbramux-v1)",
+      "h": "30a0ca0d"
+    },
+    "Umbramux Version": {
+      "t": "מהדורת Umbramux",
+      "h": "34353e2c"
+    },
+    "Unbound": {
+      "t": "בלתי קשור",
+      "h": "fc0b173a"
+    },
+    "Unified Cache": {
+      "t": "מטמון מאוחד",
+      "h": "823d73eb"
+    },
+    "Unified hub for built-in starter templates, guarded third-party app stores, custom stack composer with kernel supplement, and download mirror settings.": {
+      "t": "בית מאוחד לתבניות פתיחה מובנות, אוצרות צד שלישי שמורים, מרכיב מערכות מותאם עם משלים גרעין וחקות מראת הורדה.",
+      "h": "4f1a23ec"
+    },
+    "Uninstall": {
+      "t": "עקר",
+      "h": "83e71839"
+    },
+    "Unique Suspect IPs": {
+      "t": "כתובות IP חשודות יחידות",
+      "h": "aecf4859"
+    },
+    "Unix socket fallback (unix_socket)": {
+      "t": "מפלט שקע Unix (unix_socket)",
+      "h": "76a33eeb"
+    },
+    "Unlock": {
+      "t": "פתח נעילה",
+      "h": "9c799975"
+    },
+    "Unlock & Delete": {
+      "t": "פתח נעילה ומחה",
+      "h": "03217306"
+    },
+    "Unlock / Lock Higher Privilege Commands (Server SSH / 9-Section Menu)": {
+      "t": "פתח / נעל צוי ממשלה עליונה (SSH שרת / לוח 9 חלקים)",
+      "h": "47efa3ea"
+    },
+    "Unlock App & Runtime Full Edition (independent from Tab 02 Proxy Edition)? Images remain lazy-pulled on demand.": {
+      "t": "לפתוח מהדורת App \u0026 Runtime Full (מובדלת ממהדורת Proxy בלוח 02)? צלמים ימשכו בעת צורך.",
+      "h": "0016501b"
+    },
+    "Unlock Full": {
+      "t": "פתח Full",
+      "h": "1d7e4c4a"
+    },
+    "Unlock Proxy Full Edition": {
+      "t": "פתח מהדורת Proxy Full",
+      "h": "5457e5e0"
+    },
+    "Unlock Tier 2 (Docker Exec):": {
+      "t": "פתח מדרגה 2 (Docker Exec):",
+      "h": "d6450001"
+    },
+    "Unlock Tier 3 (Host Root):": {
+      "t": "פתח מדרגה 3 (Host Root):",
+      "h": "98f48587"
+    },
+    "Unlocked App & Runtime Full Edition": {
+      "t": "מהדורת App \u0026 Runtime Full נפתחה",
+      "h": "0c2a16f4"
+    },
+    "Unmatched Fallback (mux / raw)": {
+      "t": "מפלט תעבורה בלתי מותאמת (mux / raw)",
+      "h": "22c595f0"
+    },
+    "Unmatched Traffic": {
+      "t": "תעבורה בלתי מותאמת",
+      "h": "71bfe96b"
+    },
+    "Unreachable": {
+      "t": "אין גישה",
+      "h": "69a3b391"
+    },
+    "Update Password": {
+      "t": "חדש סוד כניסה",
+      "h": "ad705ecd"
+    },
+    "Update Remote Token": {
+      "t": "חדש אות מרוחק",
+      "h": "bb987ffb"
+    },
+    "Updated route rule and synced outer router": {
+      "t": "חוק הנתיב נתחדש והנתב החיצוני סונכרן",
+      "h": "2f9539e6"
+    },
+    "Upgrade App & Runtime to Full": {
+      "t": "הרם App \u0026 Runtime אל Full",
+      "h": "18ba6b90"
+    },
+    "Upgrade Edition to Full": {
+      "t": "שדרג מהדורה אל מלאה (Full)",
+      "h": "0da2ba13"
+    },
+    "Upgraded stack builder & on-demand kernel supplement": {
+      "t": "בונה מערכות משודרג ומשלים גרעין לפי צורך",
+      "h": "b7acd73f"
+    },
+    "Upgraded to Full Enhanced Edition": {
+      "t": "שודרג אל המהדורה המלאה המורחבת",
+      "h": "88c81e8d"
+    },
+    "Upload Custom Cert": {
+      "t": "העלה תעודה מותאמת",
+      "h": "ce2af07b"
+    },
+    "Upload Custom Domain or IP Certificate": {
+      "t": "העלה תעודת תחום או IP מותאמת",
+      "h": "6c2289d8"
+    },
+    "Upload Wallpaper": {
+      "t": "העל יריעת רקע",
+      "h": "dc5020e2"
+    },
+    "Use 5 Quick Templates": {
+      "t": "השתמש ב-5 תבניות מהירות",
+      "h": "b4a6c613"
+    },
+    "Use your web login password (not the 48-char Root API Key or subscription token)": {
+      "t": "שים מלת סתר בואך ברשת (ולא Root API Key של 48 אותיות ולא סימן מנוי)",
+      "h": "e827da41"
+    },
+    "Used exclusively for Multi-VPS and CLI automation. Stored hashed on disk (never paste into the Web login password field).": {
+      "t": "מיועד אך ורק לאוטומציית Multi-VPS ו-CLI. נשמר מגובב בדיסק (אל תדביקהו לעולם בשדה סוד הכניסה לרשת).",
+      "h": "c38a5b5e"
+    },
+    "Used when no rule above matches": {
+      "t": "נעשה כאשר אין משפט למעלה מתאים",
+      "h": "33e60cdb"
+    },
+    "Uses non-Anycast targets (avoids 223.5.5.5 edge illusion)": {
+      "t": "ישים יעדים בלא Anycast (ימנע דמיון קצה 223.5.5.5)",
+      "h": "43590941"
+    },
+    "V2RayN / Base64": {
+      "t": "V2RayN / Base64",
+      "h": "78e54845"
+    },
+    "VLESS Encryption (none or PQC string)": {
+      "t": "סתר VLESS (none או מיתר PQC)",
+      "h": "f311d938"
+    },
+    "VPS Diagnostics [80]": {
+      "t": "בחינת VPS [80]",
+      "h": "373626d0"
+    },
+    "Validate": {
+      "t": "בחן תקינות",
+      "h": "7a98446b"
+    },
+    "Validate & Apply": {
+      "t": "בחן וקיים",
+      "h": "f8ae6d81"
+    },
+    "Validate & Reload": {
+      "t": "בחן וטען מחדש",
+      "h": "02a9eae6"
+    },
+    "Validate & Save": {
+      "t": "בחן ושמור",
+      "h": "2e01b4ba"
+    },
+    "Value": {
+      "t": "ערך",
+      "h": "d147f96a"
+    },
+    "Verify & Enable 2FA": {
+      "t": "אמת והפעל 2FA",
+      "h": "b0b2ecd2"
+    },
+    "Version / Build": {
+      "t": "גרסה / בנייה",
+      "h": "449d2d92"
+    },
+    "Vertical Policy": {
+      "t": "משפט זקוף",
+      "h": "7cd1f8fb"
+    },
+    "View 443 Mind-Map": {
+      "t": "צפה במפת הקשרים של 443",
+      "h": "0181c22c"
+    },
+    "View Schema": {
+      "t": "צפה במתכונת",
+      "h": "2a6139c3"
+    },
+    "View in Tab 04": {
+      "t": "צפה בלשונית 04",
+      "h": "0bec8fb8"
+    },
+    "WS/gRPC": {
+      "t": "WS/gRPC",
+      "h": "44578ca4"
+    },
+    "Wallpaper removed": {
+      "t": "יריעת הרקע הוסרה",
+      "h": "35455e69"
+    },
+    "Wallpaper uploaded successfully": {
+      "t": "יריעת הרקע הועלתה בשלום",
+      "h": "bee93dbc"
+    },
+    "Warm": {
+      "t": "חם",
+      "h": "04a11b58"
+    },
+    "Web & Runtime": {
+      "t": "רשת וריצה",
+      "h": "d6bf7eb3"
+    },
+    "Web Ingress (Single Select)": {
+      "t": "שער כניסת רשת (בחירה אחת)",
+      "h": "2fa553a1"
+    },
+    "Web Login Password": {
+      "t": "מלת סתר בואך ברשת",
+      "h": "708f46b9"
+    },
+    "Web Stacks & Docker Containers": {
+      "t": "מערכות רשת וכלי Docker",
+      "h": "98e83170"
+    },
+    "Web UI": {
+      "t": "פני הרשת",
+      "h": "ea037271"
+    },
+    "Web UI Entry Path": {
+      "t": "נתיב כניסה אל Web UI",
+      "h": "0e53eef0"
+    },
+    "Web UI Language (ui_language)": {
+      "t": "לשון Web UI (ui_language)",
+      "h": "2021d5cd"
+    },
+    "Web stacks (Tab 03) and external/sandbox Docker apps (Tab 05) stay strictly separated": {
+      "t": "מערכות הרשת (לשונית 03) ויישומי Docker חיצוניים/עיר מקלט (לשונית 05) נשמרים בהפרדה גמורה",
+      "h": "9d2ff40e"
+    },
+    "Web2 & DB": {
+      "t": "Web2 ומסדי נתונים",
+      "h": "be067f63"
+    },
+    "WebSocket Path / gRPC ServiceName": {
+      "t": "נתיב WebSocket / שם שירות gRPC",
+      "h": "36096866"
+    },
+    "WebStack": {
+      "t": "WebStack",
+      "h": "b21e746b"
+    },
+    "What This Console Does": {
+      "t": "מה תעשה הלשכה הזאת",
+      "h": "b1255585"
+    },
+    "Working Directory (optional)": {
+      "t": "תיקיית עבודה (רשות)",
+      "h": "cb0eac86"
+    }
+  }
+}

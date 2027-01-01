@@ -1,0 +1,992 @@
+{
+  "phrases": {
+    "Composite Risk Score": {
+      "t": "درجة المخاطر المركّبة",
+      "h": "64520c4d"
+    },
+    "Configure & Build": {
+      "t": "التهيئة والبناء",
+      "h": "a6e72925"
+    },
+    "Configure & Deploy": {
+      "t": "تهيئة ونشر",
+      "h": "da7ab884"
+    },
+    "Configure 443/TCP Mux": {
+      "t": "تهيئة 443/TCP Mux",
+      "h": "a086cd38"
+    },
+    "Configure NaiveProxy": {
+      "t": "تهيئة NaiveProxy",
+      "h": "c54a4e3e"
+    },
+    "Confirm & Build Stack": {
+      "t": "تأكيد وبناء الحزمة",
+      "h": "27809b6d"
+    },
+    "Confirm Change": {
+      "t": "تأكيد التغيير",
+      "h": "6c729335"
+    },
+    "Confirm Disable": {
+      "t": "تأكيد التعطيل",
+      "h": "22b92ccb"
+    },
+    "Confirm Overwrite & Deploy": {
+      "t": "تأكيد الاستبدال والنشر",
+      "h": "1629373b"
+    },
+    "Confirm Rotation": {
+      "t": "تأكيد التدوير",
+      "h": "5696b7d7"
+    },
+    "Conflict Confirmation & Dual Overwrite": {
+      "t": "تأكيد التعارض والاستبدال المزدوج",
+      "h": "c8bf5d15"
+    },
+    "Congestion Control": {
+      "t": "التحكم في الازدحام",
+      "h": "f4c4de53"
+    },
+    "Connecting to log stream...": {
+      "t": "جارٍ الاتصال بتدفق السجلات...",
+      "h": "92b94c80"
+    },
+    "Connecting...": {
+      "t": "جارٍ الاتصال...",
+      "h": "c4d22f83"
+    },
+    "Console": {
+      "t": "وحدة التحكم",
+      "h": "5edb76ca"
+    },
+    "Console Window": {
+      "t": "نافذة الطرفية",
+      "h": "55574202"
+    },
+    "Console Window ↗": {
+      "t": "نافذة الطرفية ↗",
+      "h": "e77eda6b"
+    },
+    "Console ↗": {
+      "t": "الطرفية ↗",
+      "h": "1582d033"
+    },
+    "Consolidated Multi-VPS Node Subscription": {
+      "t": "اشتراك عقد متعدد VPS موحّد",
+      "h": "5acc6470"
+    },
+    "Contact Email (optional)": {
+      "t": "البريد الإلكتروني للتواصل (اختياري)",
+      "h": "cc11ce56"
+    },
+    "Container": {
+      "t": "حاوية",
+      "h": "b23d4718"
+    },
+    "Container Console": {
+      "t": "وحدة تحكم الحاوية",
+      "h": "f2e32511"
+    },
+    "Control Console": {
+      "t": "وحدة التحكم الرئيسية",
+      "h": "aebb6863"
+    },
+    "Control Console (Ctrl+K)": {
+      "t": "وحدة التحكم الرئيسية (Ctrl+K)",
+      "h": "0cab0c1b"
+    },
+    "Control Standard vs. Full catalog visibility and optional Docker Hub mirror prefix applied automatically during pulls and compose generation.": {
+      "t": "تحكم في عرض الفهرس القياسي مقابل الكامل وبادئة مرآة Docker Hub الاختيارية المطبقة تلقائياً أثناء السحب وتوليد compose.",
+      "h": "520ccb9f"
+    },
+    "Controller Master (master)": {
+      "t": "وحدة التحكم الرئيسية (master)",
+      "h": "f9cec57a"
+    },
+    "Convert": {
+      "t": "تحويل",
+      "h": "92e29218"
+    },
+    "Cool": {
+      "t": "بارد",
+      "h": "706a76dc"
+    },
+    "Copy": {
+      "t": "نسخ",
+      "h": "658f3664"
+    },
+    "Copy All 8 Recovery Codes": {
+      "t": "نسخ رموز الاسترداد الـ 8 كلها",
+      "h": "7180dd94"
+    },
+    "Copy CLI": {
+      "t": "نسخ CLI",
+      "h": "8531923e"
+    },
+    "Copy Cmd": {
+      "t": "نسخ الأمر",
+      "h": "bc7f5c1c"
+    },
+    "Copy Docker": {
+      "t": "نسخ Docker",
+      "h": "05468508"
+    },
+    "Copy JSON": {
+      "t": "نسخ JSON",
+      "h": "e595bc8e"
+    },
+    "Copy Manual": {
+      "t": "نسخ الدليل",
+      "h": "6cb9259a"
+    },
+    "Copy Output": {
+      "t": "نسخ المخرجات",
+      "h": "aa881981"
+    },
+    "Copy Raw JSON": {
+      "t": "نسخ JSON الخام",
+      "h": "b4914620"
+    },
+    "Copy Root API Key": {
+      "t": "نسخ Root API Key",
+      "h": "5a84ec03"
+    },
+    "Copy Secret": {
+      "t": "نسخ المفتاح السري",
+      "h": "effb6090"
+    },
+    "Copy Share URI": {
+      "t": "نسخ رابط المشاركة",
+      "h": "3fccdcfd"
+    },
+    "Copy Token Now (Shown Once):": {
+      "t": "انسخ الرمز الآن (يظهر مرة واحدة فقط):",
+      "h": "fb2f2c70"
+    },
+    "Copy and store this Root API Key now. It will never be displayed again after closing this window.": {
+      "t": "انسخ مفتاح Root API Key هذا واحفظه الآن. لن يُعرض مجدداً بعد إغلاق هذه النافذة.",
+      "h": "46f07e21"
+    },
+    "Copy for AI (Last 2 Turns)": {
+      "t": "نسخ للذكاء الاصطناعي (آخر جولتين)",
+      "h": "14abd7e8"
+    },
+    "Copy otpauth URI": {
+      "t": "نسخ رابط otpauth",
+      "h": "68339c95"
+    },
+    "Core CLI & HTTPS": {
+      "t": "Core CLI وHTTPS",
+      "h": "9117c823"
+    },
+    "Core Spec Snapshots (core/v1)": {
+      "t": "لقطات مواصفات النواة (core/v1)",
+      "h": "e1a7682c"
+    },
+    "Core Studio": {
+      "t": "Core Studio",
+      "h": "5676b808"
+    },
+    "Core Studio (Multi-Core Proxy Configurator)": {
+      "t": "Core Studio (مهيئ الوكيل متعدد النوى)",
+      "h": "a892bc77"
+    },
+    "Core Studio multi-core proxy builder + 5 single-protocol quick templates": {
+      "t": "منشئ الوكيل متعدد النوى Core Studio + 5 قوالب سريعة أحادية البروتوكول",
+      "h": "24daf811"
+    },
+    "Core Studio — Multi-Core Proxy Builder": {
+      "t": "Core Studio — منشئ الوكيل متعدد النوى",
+      "h": "5f1d805e"
+    },
+    "Create": {
+      "t": "إنشاء",
+      "h": "990de47d"
+    },
+    "Create & Sync Kernel Config": {
+      "t": "إنشاء ومزامنة إعدادات النواة",
+      "h": "5491d093"
+    },
+    "Create Advanced Slot": {
+      "t": "إنشاء خانة متقدمة",
+      "h": "6bb8f1c7"
+    },
+    "Create Blank Linux Sandbox (Zero-sshd Script Container)": {
+      "t": "إنشاء بيئة Linux معزولة فارغة (حاوية سكربتات دون sshd)",
+      "h": "905267fa"
+    },
+    "Create Blank Sandbox": {
+      "t": "إنشاء بيئة معزولة فارغة",
+      "h": "9d302ad0"
+    },
+    "Create Client Identity": {
+      "t": "إنشاء هوية عميل",
+      "h": "4b1806fa"
+    },
+    "Create External App": {
+      "t": "إنشاء تطبيق خارجي",
+      "h": "ec1968c7"
+    },
+    "Create Slot": {
+      "t": "إنشاء خانة",
+      "h": "3530ebdb"
+    },
+    "Create Snapshot": {
+      "t": "إنشاء لقطة",
+      "h": "d76cad1f"
+    },
+    "Create Standalone": {
+      "t": "إنشاء مستقل",
+      "h": "b61069c8"
+    },
+    "Created": {
+      "t": "تاريخ الإنشاء",
+      "h": "09de135b"
+    },
+    "Critical Risk (Red - Immediate Hardening Required)": {
+      "t": "خطر حرج (أحمر - يتطلب تحصيناً فورياً)",
+      "h": "a3d24f02"
+    },
+    "Curated official-image templates & deployed app cards": {
+      "t": "قوالب منتقاة بالصور الرسمية وبطاقات التطبيقات المنشورة",
+      "h": "aa8443c7"
+    },
+    "Curated zero-bloat official upstream images with automatic umbramux-net isolation, mirror support, and one-click Tab 04 443 HTTPS subdomain or high-port publishing.": {
+      "t": "صور رسمية خفيفة من المصدر مع عزل تلقائي في umbramux-net ودعم المرايا ونشر نطاق فرعي 443 HTTPS في التبويب 04 أو منفذ عالٍ بنقرة واحدة.",
+      "h": "864ee895"
+    },
+    "Current 6-Digit Code or Recovery Code": {
+      "t": "الرمز الحالي من 6 أرقام أو رمز استرداد",
+      "h": "1cd43a3e"
+    },
+    "Current Administrator Password": {
+      "t": "كلمة مرور المسؤول الحالية",
+      "h": "1c77fa04"
+    },
+    "Current Edition & Docker Cache": {
+      "t": "الإصدار الحالي وذاكرة Docker المؤقتة",
+      "h": "7936d270"
+    },
+    "Current password": {
+      "t": "كلمة المرور الحالية",
+      "h": "8eedf1f3"
+    },
+    "Currently self-signed. For public websites or VVT nodes, upgrade to an ACME CA certificate.": {
+      "t": "ذاتية التوقيع حالياً. للمواقع العامة أو عقد VVT يُنصح بالترقية إلى شهادة ACME CA.",
+      "h": "a01a1de1"
+    },
+    "Custom": {
+      "t": "مخصص",
+      "h": "9525b78e"
+    },
+    "Custom Command (optional, space-separated)": {
+      "t": "أمر مخصص (اختياري، مفصول بمسافات)",
+      "h": "a4430e80"
+    },
+    "Custom Docker Image Ref or HTTPS URL": {
+      "t": "مرجع صورة Docker مخصصة أو رابط HTTPS",
+      "h": "b1e38003"
+    },
+    "Custom Image Ref / URL": {
+      "t": "مرجع الصورة / الرابط المخصص",
+      "h": "4277c7ba"
+    },
+    "Custom Language Library [20]": {
+      "t": "مكتبة اللغات المخصصة [20]",
+      "h": "32d11dfb"
+    },
+    "Custom Language Library [Level 2]": {
+      "t": "مكتبة اللغات المخصصة [المستوى 2]",
+      "h": "2e217b55"
+    },
+    "Custom Mode B: Background Wallpaper (Mutually Exclusive w/ Gradient)": {
+      "t": "الوضع المخصص B: خلفية الشاشة (يتعارض مع التدرج اللوني)",
+      "h": "9af0a035"
+    },
+    "Custom Password / PSK (blank = auto)": {
+      "t": "كلمة مرور / PSK مخصصة (فارغ = تلقائي)",
+      "h": "c576879b"
+    },
+    "Custom Stack Composer (Upgraded Puzzle Selector)": {
+      "t": "منشئ الحزم المخصص (منتقي المكوّنات المطوّر)",
+      "h": "f61a2214"
+    },
+    "Custom UUID (blank = auto)": {
+      "t": "UUID مخصص (فارغ = تلقائي)",
+      "h": "a460b378"
+    },
+    "Custom UUID / Password (blank = auto)": {
+      "t": "UUID / كلمة مرور مخصصة (فارغ = تلقائي)",
+      "h": "e609d9c4"
+    },
+    "Customize in Mode B": {
+      "t": "تخصيص في الوضع B",
+      "h": "c9fd9a3c"
+    },
+    "DNS API Env Vars (KEY=VALUE per line, dns mode only)": {
+      "t": "متغيرات بيئة DNS API (KEY=VALUE لكل سطر، لوضع dns فقط)",
+      "h": "0b3a4afe"
+    },
+    "DNS Provider Code (dns mode only, e.g. dns_cf)": {
+      "t": "رمز مزود DNS (لوضع dns فقط، مثل dns_cf)",
+      "h": "3e298714"
+    },
+    "DRIFT": {
+      "t": "انحراف",
+      "h": "03893944"
+    },
+    "Dark": {
+      "t": "داكن",
+      "h": "45570065"
+    },
+    "Dark (Monochrome)": {
+      "t": "داكن (أحادي اللون)",
+      "h": "4caa9aab"
+    },
+    "Dark Base": {
+      "t": "قاعدة داكنة",
+      "h": "2e9141c2"
+    },
+    "Dark Text": {
+      "t": "نص داكن",
+      "h": "74df6dc8"
+    },
+    "Database CLI Clients": {
+      "t": "عملاء CLI لقواعد البيانات",
+      "h": "6b25bd4a"
+    },
+    "Databases & Addons (Internal Only)": {
+      "t": "قواعد البيانات والإضافات (داخلية فقط)",
+      "h": "c4b554ba"
+    },
+    "Days Left": {
+      "t": "الأيام المتبقية",
+      "h": "718d8b4b"
+    },
+    "Declarative Core Spec (core/v1)": {
+      "t": "مواصفات النواة التصريحية (core/v1)",
+      "h": "e4d1c7e5"
+    },
+    "Default Fallback Rule": {
+      "t": "قاعدة المسار الاحتياطي الافتراضية",
+      "h": "5fc80d46"
+    },
+    "Default Server IP (optional)": {
+      "t": "عنوان IP الافتراضي للخادم (اختياري)",
+      "h": "7cc9ccdd"
+    },
+    "Default backend passthrough (default_backend)": {
+      "t": "تمرير مباشر للخلفية الافتراضية (default_backend)",
+      "h": "ed695859"
+    },
+    "Delete": {
+      "t": "حذف",
+      "h": "5797ea6a"
+    },
+    "Delete Port": {
+      "t": "حذف المنفذ",
+      "h": "6da35019"
+    },
+    "Delete Stack": {
+      "t": "حذف الحزمة",
+      "h": "362db04e"
+    },
+    "Delete this Mid-Nginx site and release its 443 domain lock?": {
+      "t": "هل تريد حذف موقع mid-nginx هذا وتحرير قفل النطاق على المنفذ 443؟",
+      "h": "989b44f9"
+    },
+    "Delete this identity and remove it from the proxy kernel?": {
+      "t": "هل تريد حذف هذه الهوية وإزالتها من نواة الوكيل؟",
+      "h": "e7136f4d"
+    },
+    "Delete this node record?": {
+      "t": "هل تريد حذف سجل هذه العقدة؟",
+      "h": "5fede700"
+    },
+    "Delete this remote server registration?": {
+      "t": "هل تريد حذف تسجيل هذا الخادم البعيد؟",
+      "h": "ebae75d9"
+    },
+    "Demo Only": {
+      "t": "للعرض فقط",
+      "h": "d5a6e604"
+    },
+    "Deny Source CIDRs (comma-separated)": {
+      "t": "نطاقات CIDR المصدر المرفوضة (مفصولة بفاصلة)",
+      "h": "eee0677f"
+    },
+    "Deploy Scanned Compose →": {
+      "t": "نشر Compose المفحوص ←",
+      "h": "6a045960"
+    },
+    "Deploy Template": {
+      "t": "نشر القالب",
+      "h": "d780a11c"
+    },
+    "Deploy Third-Party App": {
+      "t": "نشر تطبيق الطرف الثالث",
+      "h": "061fa579"
+    },
+    "Deployment complete": {
+      "t": "اكتمل النشر",
+      "h": "e3265111"
+    },
+    "Description (optional)": {
+      "t": "الوصف (اختياري)",
+      "h": "31e71764"
+    },
+    "Detail": {
+      "t": "التفاصيل",
+      "h": "344473b4"
+    },
+    "Detailed Tests (Individual Probes)": {
+      "t": "الاختبارات التفصيلية (فحوصات منفردة)",
+      "h": "4b6d7251"
+    },
+    "Detected ASNs / Key Hops": {
+      "t": "أرقام ASN / القفزات الرئيسية المكتشفة",
+      "h": "61ba6d34"
+    },
+    "Dev Status": {
+      "t": "حالة التطوير",
+      "h": "ca1dbbbe"
+    },
+    "Diagnostics Component Error": {
+      "t": "خطأ في مكوّن التشخيص",
+      "h": "85f749d6"
+    },
+    "Dimension": {
+      "t": "البُعد",
+      "h": "4254dc83"
+    },
+    "Direct Compose URL (compose-url)": {
+      "t": "رابط Compose مباشر (compose-url)",
+      "h": "f175c6ca"
+    },
+    "Direct Host TCP Port (0 = internal only)": {
+      "t": "منفذ TCP مباشر على المضيف (0 = داخلي فقط)",
+      "h": "6aaa9645"
+    },
+    "Direct Mainland CN SSH Exposure": {
+      "t": "تعرض SSH المباشر من برّ CN الرئيسي",
+      "h": "5de44bc0"
+    },
+    "Direct Remote Compose URL (HTTPS / GitHub)": {
+      "t": "رابط Compose بعيد مباشر (HTTPS / GitHub)",
+      "h": "d6af887f"
+    },
+    "Direct TCP": {
+      "t": "TCP مباشر",
+      "h": "1ec2cacb"
+    },
+    "Direct Target Instance (Mode 1 only)": {
+      "t": "المثيل الهدف المباشر (الوضع 1 فقط)",
+      "h": "8b9f9acd"
+    },
+    "Directory": {
+      "t": "الدليل",
+      "h": "94226a28"
+    },
+    "Disable": {
+      "t": "تعطيل",
+      "h": "fe508d03"
+    },
+    "Disable 2FA": {
+      "t": "تعطيل 2FA",
+      "h": "77fea9fc"
+    },
+    "Disable QUIC Path MTU Discovery": {
+      "t": "تعطيل اكتشاف MTU لمسار QUIC",
+      "h": "ad923794"
+    },
+    "Disable automatically (disable)": {
+      "t": "تعطيل تلقائي (disable)",
+      "h": "4be08d4d"
+    },
+    "Disabled": {
+      "t": "معطل",
+      "h": "bfce9925"
+    },
+    "Disclaimer Accepted": {
+      "t": "تم قبول إخلاء المسؤولية",
+      "h": "61368bc7"
+    },
+    "Disclaimer Not Accepted": {
+      "t": "لم يُقبل إخلاء المسؤولية",
+      "h": "35f16284"
+    },
+    "Disclaimer revoked and all external sources disabled": {
+      "t": "تم إلغاء قبول إخلاء المسؤولية وتعطيل جميع المصادر الخارجية",
+      "h": "23dd0aad"
+    },
+    "Disclosure Level": {
+      "t": "مستوى الإفصاح",
+      "h": "4bef5e1e"
+    },
+    "Disclosure to Peer": {
+      "t": "الإفصاح للنظير",
+      "h": "d79215a3"
+    },
+    "Disk Usage (system df)": {
+      "t": "استخدام القرص (system df)",
+      "h": "6fb4d703"
+    },
+    "Display Name": {
+      "t": "الاسم المعروض",
+      "h": "ce42c7ac"
+    },
+    "Distribute Shared / Wildcard TLS Certificate": {
+      "t": "توزيع شهادة TLS مشتركة / Wildcard",
+      "h": "785d7f1a"
+    },
+    "Docker & Sandbox": {
+      "t": "Docker والبيئة المعزولة",
+      "h": "6d8c4bd8"
+    },
+    "Docker Disk Usage (system df)": {
+      "t": "استخدام قرص Docker (system df)",
+      "h": "4ffda789"
+    },
+    "Docker Image (image:tag)": {
+      "t": "صورة Docker (image:tag)",
+      "h": "9542a5ea"
+    },
+    "Docker Image Registry Mirror (blank = direct upstream)": {
+      "t": "مرآة سجل صور Docker (فارغ = المصدر المباشر)",
+      "h": "8450ee8c"
+    },
+    "Domain (443 SNI Lock)": {
+      "t": "النطاق (قفل SNI على 443)",
+      "h": "ba7544b0"
+    },
+    "Domain / Edition": {
+      "t": "النطاق / الإصدار",
+      "h": "2d340dde"
+    },
+    "Domain / SAN / Wildcard": {
+      "t": "النطاق / SAN / النطاق الشامل",
+      "h": "fbda50e7"
+    },
+    "Domain or Public IP": {
+      "t": "النطاق أو IP العام",
+      "h": "27870dc4"
+    },
+    "Don't Ask Again": {
+      "t": "عدم السؤال مرة أخرى",
+      "h": "01086f44"
+    },
+    "Done": {
+      "t": "تم",
+      "h": "8dd31791"
+    },
+    "Download External Pack": {
+      "t": "تنزيل حزمة اللغة الخارجية",
+      "h": "ab5adc59"
+    },
+    "Download File": {
+      "t": "تنزيل الملف",
+      "h": "42becb35"
+    },
+    "Download Full .tar.gz Backup": {
+      "t": "تنزيل نسخة احتياطية كاملة .tar.gz",
+      "h": "f8596a7c"
+    },
+    "Download en-US Reference Template": {
+      "t": "تنزيل قالب المرجع en-US",
+      "h": "433d6d04"
+    },
+    "Downloading external language pack...": {
+      "t": "جارٍ تنزيل حزمة اللغة الخارجية...",
+      "h": "c7422e09"
+    },
+    "Dry-run complete (no changes written)": {
+      "t": "اكتمل التشغيل التجريبي (لم تُكتب أي تغييرات)",
+      "h": "1f0e9fbb"
+    },
+    "Edit": {
+      "t": "تعديل",
+      "h": "c2c76cb1"
+    },
+    "Edit /srv/webroot File": {
+      "t": "تعديل ملف /srv/webroot",
+      "h": "d045b5aa"
+    },
+    "Edit Camouflage Webroot File": {
+      "t": "تعديل ملف webroot للتمويه",
+      "h": "e3d2347d"
+    },
+    "Edit Config": {
+      "t": "تعديل الإعدادات",
+      "h": "bf5eff61"
+    },
+    "Edit Rule": {
+      "t": "تعديل القاعدة",
+      "h": "794b5bdd"
+    },
+    "Edit Target": {
+      "t": "تعديل الهدف",
+      "h": "64ca2166"
+    },
+    "Edition Specification & Docker Image Mirror": {
+      "t": "مواصفات الإصدار ومرآة صور Docker",
+      "h": "ba339ea2"
+    },
+    "Edition tier, image mirror, custom core URLs & store URLs": {
+      "t": "فئة الإصدار، مرآة الصور، روابط النواة المخصصة وروابط المتجر",
+      "h": "29a0488a"
+    },
+    "Edition updated with no images requested.": {
+      "t": "تم تحديث الإصدار دون طلب سحب صور.",
+      "h": "188d478d"
+    },
+    "Egress filter injected; restart affected proxy containers to apply": {
+      "t": "تم حقن مرشح الخروج؛ أعد تشغيل حاويات الوكيل المتأثرة للتطبيق",
+      "h": "26ca21b7"
+    },
+    "Elapsed 0s": {
+      "t": "المنقضي 0 ث",
+      "h": "22bbd570"
+    },
+    "Empty": {
+      "t": "فارغ",
+      "h": "d1571f8e"
+    },
+    "Empty result (0 items).": {
+      "t": "نتيجة فارغة (0 عنصر).",
+      "h": "d764f316"
+    },
+    "Enable": {
+      "t": "تفعيل",
+      "h": "8614a9ee"
+    },
+    "Enable 0-RTT QUIC Handshake": {
+      "t": "تفعيل مصافحة 0-RTT QUIC",
+      "h": "4f0462cc"
+    },
+    "Enable 2FA": {
+      "t": "تفعيل 2FA",
+      "h": "fe751131"
+    },
+    "Enable HTTP/3 (UDP alongside direct TCP)": {
+      "t": "تفعيل HTTP/3 (UDP إلى جانب TCP المباشر)",
+      "h": "93a2e85c"
+    },
+    "Enable Padding in Client URI": {
+      "t": "تفعيل Padding في URI العميل",
+      "h": "ffa3807f"
+    },
+    "Enable Self-Signed HTTPS (-50)": {
+      "t": "تفعيل HTTPS ذاتي التوقيع (-50)",
+      "h": "14afee63"
+    },
+    "Enable Source": {
+      "t": "تفعيل المصدر",
+      "h": "4d191857"
+    },
+    "Enable TCP Fast Open (sockopt)": {
+      "t": "تفعيل TCP Fast Open (sockopt)",
+      "h": "a66f939b"
+    },
+    "Enable Traffic Sniffing": {
+      "t": "تفعيل استشعار حركة المرور",
+      "h": "e0b3efe9"
+    },
+    "Enable Traffic Sniffing (HTTP/TLS/QUIC)": {
+      "t": "تفعيل استشعار حركة المرور (HTTP/TLS/QUIC)",
+      "h": "7e2d6f29"
+    },
+    "Enabled": {
+      "t": "مفعّل",
+      "h": "9c86e43e"
+    },
+    "End Port": {
+      "t": "منفذ النهاية",
+      "h": "2b6365b9"
+    },
+    "Enter 6-Digit Code from App": {
+      "t": "أدخل الرمز من 6 أرقام من التطبيق",
+      "h": "c44fe51f"
+    },
+    "Enter a 443 HTTPS subdomain or uncheck 443 auto-bind": {
+      "t": "أدخل نطاقاً فرعياً لـ 443 HTTPS أو ألغِ تحديد الربط التلقائي على 443",
+      "h": "64b7c870"
+    },
+    "Enter a command first.": {
+      "t": "أدخل أمراً أولاً.",
+      "h": "800f46fd"
+    },
+    "Enter an HTTPS docker-compose.yml URL first": {
+      "t": "أدخل رابط HTTPS لملف docker-compose.yml أولاً",
+      "h": "76f32c11"
+    },
+    "Enter current administrator password": {
+      "t": "أدخل كلمة مرور المدير الحالية",
+      "h": "e0b899c6"
+    },
+    "Enter current password": {
+      "t": "أدخل كلمة المرور الحالية",
+      "h": "677b9851"
+    },
+    "Enter current password and a new password of at least 6 characters": {
+      "t": "أدخل كلمة المرور الحالية وكلمة مرور جديدة مكونة من 6 أحرف على الأقل",
+      "h": "ff0d37d9"
+    },
+    "Enter current password and a new username of at least 3 characters": {
+      "t": "أدخل كلمة المرور الحالية واسم مستخدم جديد مكونًا من 3 أحرف على الأقل",
+      "h": "ac4dc007"
+    },
+    "Enter current web login password": {
+      "t": "أدخل كلمة مرور تسجيل الدخول الحالية للويب",
+      "h": "6e37be00"
+    },
+    "Enter panel password": {
+      "t": "أدخل كلمة مرور اللوحة",
+      "h": "10d895c0"
+    },
+    "Enter password and current 6-digit code": {
+      "t": "أدخل كلمة المرور والرمز الحالي المكون من 6 أرقام",
+      "h": "9134d0a9"
+    },
+    "Enter password and verification code": {
+      "t": "أدخل كلمة المرور ورمز التحقق",
+      "h": "9ff40343"
+    },
+    "Enter the 6-digit code": {
+      "t": "أدخل الرمز المكون من 6 أرقام",
+      "h": "fdf4a3a5"
+    },
+    "Enter the 6-digit code from your authenticator app or a one-time recovery code.": {
+      "t": "أدخل الرمز المكون من 6 أرقام من تطبيق المصادقة أو رمز استرداد لمرة واحدة.",
+      "h": "7fad9b04"
+    },
+    "Entry Port": {
+      "t": "منفذ الدخول",
+      "h": "36bf121a"
+    },
+    "Environment Variables": {
+      "t": "متغيرات البيئة",
+      "h": "41f1822b"
+    },
+    "Environment Variables (KEY=VALUE per line)": {
+      "t": "متغيرات البيئة (KEY=VALUE لكل سطر)",
+      "h": "e4a44f5c"
+    },
+    "Environment Variables (KEY=VALUE per line, optional)": {
+      "t": "متغيرات البيئة (KEY=VALUE لكل سطر، اختياري)",
+      "h": "ec5c2d04"
+    },
+    "Error": {
+      "t": "خطأ",
+      "h": "f38d9cf1"
+    },
+    "Escape Hatch": {
+      "t": "مخرج الطوارئ",
+      "h": "d01ebd10"
+    },
+    "Execute": {
+      "t": "تنفيذ",
+      "h": "26c0a538"
+    },
+    "Executing": {
+      "t": "جارٍ التنفيذ",
+      "h": "b08f21d3"
+    },
+    "Expert Nginx Snippet (Mode 3 raw only)": {
+      "t": "مقتطف Nginx للخبراء (الوضع 3 raw فقط)",
+      "h": "93c32309"
+    },
+    "Expert gateway settings saved": {
+      "t": "تم حفظ إعدادات بوابة الخبير",
+      "h": "c1a21a37"
+    },
+    "Expires": {
+      "t": "ينتهي في",
+      "h": "c7aa0523"
+    },
+    "Expiry Date (blank keeps/clear)": {
+      "t": "تاريخ انتهاء الصلاحية (اتركه فارغًا للاحتفاظ/المسح)",
+      "h": "13bca6eb"
+    },
+    "Expiry Date (optional)": {
+      "t": "تاريخ الانتهاء (اختياري)",
+      "h": "53c1aabd"
+    },
+    "Explanation & Remediation": {
+      "t": "التوضيح والإصلاح",
+      "h": "9ccfc33f"
+    },
+    "Export": {
+      "t": "تصدير",
+      "h": "e86349d3"
+    },
+    "Export Current": {
+      "t": "تصدير الوضع الحالي",
+      "h": "39a61706"
+    },
+    "Exported core/v1 spec": {
+      "t": "تم تصدير مواصفات core/v1",
+      "h": "6712ba3e"
+    },
+    "Exposure Risk Score (Offline Baseline)": {
+      "t": "درجة مخاطر الانكشاف (خط الأساس دون اتصال)",
+      "h": "d0306426"
+    },
+    "Extended Cores (Proxy Full Edition)": {
+      "t": "النوى الموسّعة (النسخة الكاملة للوكيل)",
+      "h": "42d7cf8e"
+    },
+    "External Port": {
+      "t": "المنفذ الخارجي",
+      "h": "942f45d9"
+    },
+    "External Port (blank = default)": {
+      "t": "المنفذ الخارجي (فارغ = افتراضي)",
+      "h": "4cd599ca"
+    },
+    "External Sync ID": {
+      "t": "معرّف المزامنة الخارجي",
+      "h": "824ffeaa"
+    },
+    "External Sync ID (optional)": {
+      "t": "معرّف المزامنة الخارجي (اختياري)",
+      "h": "14bc59b9"
+    },
+    "External app entry not found": {
+      "t": "لم يتم العثور على إدخال التطبيق الخارجي",
+      "h": "52e6a178"
+    },
+    "External language pack downloaded": {
+      "t": "تم تنزيل حزمة اللغة الخارجية",
+      "h": "7f56a57a"
+    },
+    "External panel disabled (headless_cli mode); zero web attack surface": {
+      "t": "اللوحة الخارجية معطّلة (وضع headless_cli)؛ مساحة هجوم الويب صفر",
+      "h": "8c9c1546"
+    },
+    "External site fallback (external_site)": {
+      "t": "مسار احتياطي لموقع خارجي (external_site)",
+      "h": "f91bba77"
+    },
+    "External store catalog updated": {
+      "t": "تم تحديث فهرس المتجر الخارجي",
+      "h": "1aef3a9f"
+    },
+    "External store sources, disclaimer gate & Compose scanner": {
+      "t": "مصادر المتجر الخارجي وبوابة إخلاء المسؤولية وفاحص Compose",
+      "h": "2e83bc01"
+    },
+    "Extract Commands": {
+      "t": "استخراج الأوامر",
+      "h": "d6b2af68"
+    },
+    "Fallback": {
+      "t": "البديل الاحتياطي",
+      "h": "5e8479db"
+    },
+    "Fallback Destination": {
+      "t": "وجهة المسار الاحتياطي",
+      "h": "20fed0db"
+    },
+    "Fallback Target": {
+      "t": "الهدف البديل",
+      "h": "c6355d54"
+    },
+    "Fallback Target (for non-proxy probes)": {
+      "t": "الهدف البديل (لفحوصات غير الوكيل)",
+      "h": "90381a8f"
+    },
+    "Fallback Target (instance ID / host:port / sock)": {
+      "t": "هدف المسار الاحتياطي (معرّف المثيل / host:port / sock)",
+      "h": "640882f0"
+    },
+    "Fastest Region": {
+      "t": "أسرع منطقة",
+      "h": "11c95633"
+    },
+    "Fetch, Scan & Deploy": {
+      "t": "جلب وفحص ونشر",
+      "h": "e6234e6f"
+    },
+    "Fetching remote Compose via SSRF-safe client...": {
+      "t": "جارٍ جلب Compose البعيد عبر عميل محمي من SSRF...",
+      "h": "6d4524f6"
+    },
+    "Field": {
+      "t": "حقل",
+      "h": "0fb83d07"
+    },
+    "File Content": {
+      "t": "محتوى الملف",
+      "h": "09d716be"
+    },
+    "File path is required": {
+      "t": "مسار الملف مطلوب",
+      "h": "13a34197"
+    },
+    "File server / blog": {
+      "t": "خادم ملفات / مدونة",
+      "h": "cafee6e9"
+    },
+    "Files": {
+      "t": "الملفات",
+      "h": "e71d1b30"
+    },
+    "Files / Logs": {
+      "t": "الملفات / السجلات",
+      "h": "bd810e4c"
+    },
+    "Fill": {
+      "t": "تعبئة",
+      "h": "32184168"
+    },
+    "First-Boot Init Script /workspace/init.sh (optional, runs once)": {
+      "t": "سكربت التهيئة الأولية /workspace/init.sh (اختياري، يعمل مرة واحدة)",
+      "h": "d4712e37"
+    },
+    "Flag alert only (alert)": {
+      "t": "تنبيه فقط (alert)",
+      "h": "ef5c7f20"
+    },
+    "Fleet Batch core/v1 Provisioning (Auto-Rollback on Partial Failure)": {
+      "t": "توفير core/v1 المجمّع للأسطول (تراجع تلقائي عند الفشل الجزئي)",
+      "h": "4ff98d72"
+    },
+    "Fleet Dry-Run": {
+      "t": "تجربة تشغيل الأسطول",
+      "h": "b4d0f26e"
+    },
+    "Fleet Subscriptions": {
+      "t": "اشتراكات الأسطول",
+      "h": "a2452c4d"
+    },
+    "Force (-f)": {
+      "t": "إجبار (-f)",
+      "h": "71f8c032"
+    },
+    "Force Refresh": {
+      "t": "تحديث إجباري",
+      "h": "d6e98cf7"
+    },
+    "Force Remove": {
+      "t": "إزالة إجبارية",
+      "h": "05210e3c"
+    },
+    "Full": {
+      "t": "كامل",
+      "h": "7fa5ff5c"
+    },
+    "Full Custom Mode": {
+      "t": "الوضع المخصص بالكامل",
+      "h": "b00d8cea"
+    },
+    "Full Edition Active": {
+      "t": "الإصدار الكامل نشط",
+      "h": "26a61304"
+    },
+    "Full Enhanced Edition": {
+      "t": "الإصدار الكامل المحسّن",
+      "h": "f17040a0"
+    }
+  }
+}

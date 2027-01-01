@@ -1,0 +1,848 @@
+{
+  "prefixes": [
+    [
+      "Port Topology (",
+      "แผนผังพอร์ต ("
+    ],
+    [
+      "TLS Cert Manager (",
+      "จัดการใบรับรอง TLS ("
+    ],
+    [
+      "Mid-Nginx Sites (",
+      "เว็บไซต์ Mid-Nginx ("
+    ],
+    [
+      "NAT Hopping (",
+      "กระโดดพอร์ต NAT ("
+    ],
+    [
+      "Active Probes (",
+      "การโพรบเชิงรุก ("
+    ],
+    [
+      "Expert (",
+      "ผู้เชี่ยวชาญ ("
+    ],
+    [
+      "Identities & Quota (",
+      "ตัวตนและโควตา ("
+    ],
+    [
+      "03 Web & Runtime (",
+      "03 เว็บและรันไทม์ ("
+    ],
+    [
+      "03 App & Runtime (",
+      "03 แอปและรันไทม์ ("
+    ],
+    [
+      "05 Docker & Sandbox (",
+      "05 Docker และแซนด์บ็อกซ์ ("
+    ],
+    [
+      "Deployed Proxy Kernels (",
+      "เคอร์เนลพร็อกซีที่ปรับใช้แล้ว ("
+    ],
+    [
+      "Exported Nodes & Multi-Client Subscriptions (",
+      "โหนดที่ส่งออกและการสมัครรับข้อมูลหลายไคลเอนต์ ("
+    ],
+    [
+      "Deployed App & Web Stacks (",
+      "แอปและสแต็กเว็บที่ปรับใช้แล้ว ("
+    ],
+    [
+      "Standalone Web & Runtime Containers (",
+      "คอนเทนเนอร์เว็บและรันไทม์แบบเดี่ยว ("
+    ],
+    [
+      "Built-In Minimal Official Templates (",
+      "เทมเพลตทางการขนาดเล็กในตัว ("
+    ],
+    [
+      "Deployed Template Apps (",
+      "แอปเทมเพลตที่ปรับใช้แล้ว ("
+    ],
+    [
+      "Deployed Third-Party Apps (",
+      "แอปบุคคลที่สามที่ปรับใช้แล้ว ("
+    ],
+    [
+      "External Community Store Catalog (",
+      "แคตตาล็อกคลังชุมชนภายนอก ("
+    ],
+    [
+      "Auto-Detected Environment Variables (",
+      "ตัวแปรสภาพแวดล้อมที่ตรวจพบอัตโนมัติ ("
+    ],
+    [
+      "Active Third-Party Download Sources (",
+      "แหล่งดาวน์โหลดบุคคลที่สามที่เปิดใช้งาน ("
+    ],
+    [
+      "Single-Module Standalone Catalog (",
+      "แคตตาล็อกโมดูลเดี่ยวแบบแยก ("
+    ],
+    [
+      "Standard Baseline (",
+      "ชุดพื้นฐาน Standard ("
+    ],
+    [
+      "Full Extensions (",
+      "ส่วนขยาย Full ("
+    ],
+    [
+      "Pull Selected (",
+      "ดึงรายการที่เลือก ("
+    ],
+    [
+      "All Host Docker Containers (",
+      "คอนเทนเนอร์ Docker ทั้งหมดบนโฮสต์ ("
+    ],
+    [
+      "Local Docker Images (",
+      "อิมเมจ Docker ในเครื่อง ("
+    ],
+    [
+      "External Imports, App Store & Blank Linux Sandboxes (",
+      "นำเข้าภายนอก คลังแอป และ Linux Sandbox เปล่า ("
+    ],
+    [
+      "External Imports & Blank Linux Sandboxes (",
+      "นำเข้าภายนอกและ Linux Sandbox เปล่า ("
+    ],
+    [
+      "All (",
+      "ทั้งหมด ("
+    ],
+    [
+      "Clear (",
+      "ล้าง ("
+    ],
+    [
+      "Loading (",
+      "กำลังโหลด ("
+    ],
+    [
+      "Syntax Check: ",
+      "ตรวจไวยากรณ์: "
+    ],
+    [
+      "Deploy Template: ",
+      "ปรับใช้เทมเพลต: "
+    ],
+    [
+      "Template Deployed: ",
+      "ปรับใช้เทมเพลตแล้ว: "
+    ],
+    [
+      "Deploy Third-Party App: ",
+      "ปรับใช้แอปบุคคลที่สาม: "
+    ],
+    [
+      "Third-Party App Deployed: ",
+      "ปรับใช้แอปบุคคลที่สามแล้ว: "
+    ],
+    [
+      "Stack Preview: ",
+      "ตัวอย่างสแต็ก: "
+    ],
+    [
+      "Stack Built: ",
+      "สร้างสแต็กแล้ว: "
+    ],
+    [
+      "Build Complete: ",
+      "สร้างเสร็จสมบูรณ์: "
+    ],
+    [
+      "Create Instance: ",
+      "สร้างอินสแตนซ์: "
+    ],
+    [
+      "Runtime Build Result: ",
+      "ผลลัพธ์การสร้างรันไทม์: "
+    ],
+    [
+      "Node Export: ",
+      "ส่งออกโหนด: "
+    ],
+    [
+      "Unable to reach target server (",
+      "ไม่สามารถเชื่อมต่อเซิร์ฟเวอร์ปลายทาง ("
+    ],
+    [
+      "Quick Add Hop Range to ",
+      "เพิ่มช่วงกระโดดพอร์ตด่วนไปยัง "
+    ],
+    [
+      "Deployed template: ",
+      "ปรับใช้เทมเพลตแล้ว: "
+    ],
+    [
+      "Deployed third-party app: ",
+      "ปรับใช้แอปบุคคลที่สามแล้ว: "
+    ],
+    [
+      "Template deploy failed: ",
+      "ปรับใช้เทมเพลตล้มเหลว: "
+    ],
+    [
+      "Third-party deploy failed: ",
+      "ปรับใช้แอปบุคคลที่สามล้มเหลว: "
+    ],
+    [
+      "Scan failed: ",
+      "สแกนล้มเหลว: "
+    ],
+    [
+      "Build failed: ",
+      "สร้างล้มเหลว: "
+    ],
+    [
+      "Deploy failed: ",
+      "ปรับใช้ล้มเหลว: "
+    ],
+    [
+      "Delete failed: ",
+      "ลบล้มเหลว: "
+    ],
+    [
+      "Save failed: ",
+      "บันทึกล้มเหลว: "
+    ],
+    [
+      "Create failed: ",
+      "สร้างล้มเหลว: "
+    ],
+    [
+      "Restart failed: ",
+      "รีสตาร์ตล้มเหลว: "
+    ],
+    [
+      "Pull failed: ",
+      "ดึงข้อมูลล้มเหลว: "
+    ],
+    [
+      "Supplement pull failed: ",
+      "ดึงส่วนเสริมล้มเหลว: "
+    ],
+    [
+      "Remote fetch failed: ",
+      "ดึงจากระยะไกลล้มเหลว: "
+    ],
+    [
+      "Fetch & scan failed: ",
+      "ดึงและสแกนล้มเหลว: "
+    ],
+    [
+      "Catalog sync failed: ",
+      "ซิงก์แคตตาล็อกล้มเหลว: "
+    ],
+    [
+      "Update source failed: ",
+      "อัปเดตแหล่งที่มาล้มเหลว: "
+    ],
+    [
+      "Removed instance: ",
+      "ลบอินสแตนซ์แล้ว: "
+    ],
+    [
+      "Removed web stack: ",
+      "ลบสแต็กเว็บแล้ว: "
+    ],
+    [
+      "Removed store source: ",
+      "ลบแหล่งคลังแล้ว: "
+    ],
+    [
+      "Added custom store source: ",
+      "เพิ่มแหล่งคลังกำหนดเองแล้ว: "
+    ],
+    [
+      "Switched active server to: ",
+      "สลับเซิร์ฟเวอร์ที่ใช้งานไปยัง: "
+    ],
+    [
+      "Applied stack preset: ",
+      "ปรับใช้ชุดสแต็กสำเร็จรูปแล้ว: "
+    ],
+    [
+      "Created and started instance: ",
+      "สร้างและเริ่มอินสแตนซ์แล้ว: "
+    ],
+    [
+      "Created instance: ",
+      "สร้างอินสแตนซ์แล้ว: "
+    ],
+    [
+      "Image pulled: ",
+      "ดึงอิมเมจแล้ว: "
+    ],
+    [
+      "Image removed: ",
+      "ลบอิมเมจแล้ว: "
+    ],
+    [
+      "Services (",
+      "บริการ ("
+    ],
+    [
+      "Images (",
+      "อิมเมจ ("
+    ],
+    [
+      "Detected ENV Vars (",
+      "ตัวแปร ENV ที่ตรวจพบ ("
+    ],
+    [
+      "Enabled source: ",
+      "เปิดใช้แหล่งที่มาแล้ว: "
+    ],
+    [
+      "Disabled source: ",
+      "ปิดใช้แหล่งที่มาแล้ว: "
+    ],
+    [
+      "Show Advanced Settings (",
+      "แสดงการตั้งค่าขั้นสูง ("
+    ],
+    [
+      "Select Proxy Kernel (",
+      "เลือกเคอร์เนลพร็อกซี ("
+    ],
+    [
+      "Select Protocol & Endpoint (",
+      "เลือกโปรโตคอลและเอนด์พอยต์ ("
+    ],
+    [
+      "Proxy Full & Legacy (",
+      "พร็อกซีฉบับเต็มและรุ่นเก่า ("
+    ],
+    [
+      "Proxy Cache ",
+      "แคชพร็อกซี "
+    ],
+    [
+      "App Cache ",
+      "แคชแอป "
+    ],
+    [
+      "App Standard (",
+      "แอปมาตรฐาน ("
+    ],
+    [
+      "App Full Extensions (",
+      "ส่วนขยายแอปฉบับเต็ม ("
+    ],
+    [
+      "Live Config Preview: ",
+      "ตัวอย่างการกำหนดค่าแบบสด: "
+    ],
+    [
+      "Exposure risk scorer error: ",
+      "ข้อผิดพลาดของตัวคำนวณความเสี่ยงจากการเปิดเผย: "
+    ],
+    [
+      "Active Instances & Nodes (",
+      "อินสแตนซ์และโหนดที่ทำงานอยู่ ("
+    ],
+    [
+      "Active Proxy Instances (",
+      "อินสแตนซ์พร็อกซีที่ทำงานอยู่ ("
+    ],
+    [
+      "Kernel Manager (",
+      "ตัวจัดการเคอร์เนล ("
+    ],
+    [
+      "More & Legacy Kernels (",
+      "เคอร์เนลเพิ่มเติมและรุ่นเก่า ("
+    ],
+    [
+      "▸ Show More & Legacy Kernels (",
+      "▸ แสดงเคอร์เนลเพิ่มเติมและรุ่นเก่า ("
+    ],
+    [
+      "Active Proxy TLS & Fallback Bindings (",
+      "การผูก TLS พร็อกซีและตัวสำรองที่ทำงานอยู่ ("
+    ],
+    [
+      "Proxy Kernels (",
+      "เคอร์เนลพร็อกซี ("
+    ],
+    [
+      "App & Runtime (",
+      "แอปและรันไทม์ ("
+    ],
+    [
+      "Cached Only (",
+      "เฉพาะที่แคชไว้ ("
+    ],
+    [
+      "Unified Docker Cache & Kernel Overview (",
+      "ภาพรวมแคช Docker และเคอร์เนลแบบรวมศูนย์ ("
+    ],
+    [
+      "Uninstalling module ",
+      "กำลังถอนการติดตั้งโมดูล "
+    ],
+    [
+      "Removed cached image for ",
+      "ลบอิมเมจที่แคชไว้สำหรับ "
+    ],
+    [
+      "One-Step Proxy TLS & Fallback Bindings (",
+      "การผูก TLS พร็อกซีและตัวสำรองในขั้นตอนเดียว ("
+    ],
+    [
+      "Shared Camouflage Webroot Files (",
+      "ไฟล์ Webroot พรางตัวที่ใช้ร่วมกัน ("
+    ],
+    [
+      "Bind TLS & Fallback: ",
+      "ผูก TLS และตัวสำรอง: "
+    ],
+    [
+      "Users & Identities (",
+      "ผู้ใช้และตัวตน ("
+    ],
+    [
+      "Edit Identity: ",
+      "แก้ไขตัวตน: "
+    ],
+    [
+      "ACME issuance failed: ",
+      "การออกใบรับรอง ACME ล้มเหลว: "
+    ],
+    [
+      "AI bundle export failed: ",
+      "การส่งออกชุดข้อมูล AI ล้มเหลว: "
+    ],
+    [
+      "Action failed: ",
+      "ดำเนินการไม่สำเร็จ: "
+    ],
+    [
+      "Adapter not found for kernel: ",
+      "ไม่พบอะแดปเตอร์สำหรับเคอร์เนล: "
+    ],
+    [
+      "Add failed: ",
+      "เพิ่มไม่สำเร็จ: "
+    ],
+    [
+      "Add rule failed: ",
+      "เพิ่มกฎไม่สำเร็จ: "
+    ],
+    [
+      "Applied custom language: ",
+      "ใช้ภาษาที่กำหนดเองแล้ว: "
+    ],
+    [
+      "Applied static camouflage template: ",
+      "ใช้เทมเพลตพรางตัวแบบคงที่แล้ว: "
+    ],
+    [
+      "Apply failed: ",
+      "นำไปใช้ไม่สำเร็จ: "
+    ],
+    [
+      "Auto-fix failed: ",
+      "แก้ไขอัตโนมัติไม่สำเร็จ: "
+    ],
+    [
+      "Batch action failed: ",
+      "ดำเนินการแบบกลุ่มไม่สำเร็จ: "
+    ],
+    [
+      "Cannot enable identity: ",
+      "ไม่สามารถเปิดใช้งานตัวตนได้: "
+    ],
+    [
+      "Cert distribution failed: ",
+      "การแจกจ่ายใบรับรองล้มเหลว: "
+    ],
+    [
+      "Check failed: ",
+      "ตรวจสอบไม่สำเร็จ: "
+    ],
+    [
+      "Config update failed: ",
+      "อัปเดตการกำหนดค่าไม่สำเร็จ: "
+    ],
+    [
+      "Container action failed: ",
+      "ดำเนินการกับคอนเทนเนอร์ไม่สำเร็จ: "
+    ],
+    [
+      "Convert failed: ",
+      "แปลงไม่สำเร็จ: "
+    ],
+    [
+      "Create sandbox failed: ",
+      "สร้างแซนด์บ็อกซ์ไม่สำเร็จ: "
+    ],
+    [
+      "Diff failed: ",
+      "เปรียบเทียบความแตกต่างไม่สำเร็จ: "
+    ],
+    [
+      "Disable failed: ",
+      "ปิดใช้งานไม่สำเร็จ: "
+    ],
+    [
+      "Download failed: ",
+      "ดาวน์โหลดไม่สำเร็จ: "
+    ],
+    [
+      "Editing Managed Instance: ",
+      "กำลังแก้ไขอินสแตนซ์ที่จัดการ: "
+    ],
+    [
+      "Enable BBR failed: ",
+      "เปิดใช้งาน BBR ไม่สำเร็จ: "
+    ],
+    [
+      "Execution failed: ",
+      "การเรียกใช้งานล้มเหลว: "
+    ],
+    [
+      "Export failed: ",
+      "ส่งออกไม่สำเร็จ: "
+    ],
+    [
+      "External probe failed: ",
+      "การทดสอบจากภายนอกล้มเหลว: "
+    ],
+    [
+      "Failed to add hopping rule: ",
+      "เพิ่มกฎการสลับพอร์ตไม่สำเร็จ: "
+    ],
+    [
+      "Failed to add source: ",
+      "เพิ่มแหล่งที่มาไม่สำเร็จ: "
+    ],
+    [
+      "Failed to apply custom language: ",
+      "ใช้ภาษาที่กำหนดเองไม่สำเร็จ: "
+    ],
+    [
+      "Failed to generate QR: ",
+      "สร้าง QR ไม่สำเร็จ: "
+    ],
+    [
+      "Failed to generate share link: ",
+      "สร้างลิงก์แชร์ไม่สำเร็จ: "
+    ],
+    [
+      "Failed to load AI Guide: ",
+      "โหลดคู่มือ AI ไม่สำเร็จ: "
+    ],
+    [
+      "Failed to load custom language library: ",
+      "โหลดคลังภาษาที่กำหนดเองไม่สำเร็จ: "
+    ],
+    [
+      "Failed to load file content: ",
+      "โหลดเนื้อหาไฟล์ไม่สำเร็จ: "
+    ],
+    [
+      "Failed to load file: ",
+      "โหลดไฟล์ไม่สำเร็จ: "
+    ],
+    [
+      "Failed to load identities: ",
+      "โหลดตัวตนไม่สำเร็จ: "
+    ],
+    [
+      "Failed to load instance config: ",
+      "โหลดการกำหนดค่าอินสแตนซ์ไม่สำเร็จ: "
+    ],
+    [
+      "Failed to load proxy kernel catalog: ",
+      "โหลดแคตตาล็อกเคอร์เนลพร็อกซีไม่สำเร็จ: "
+    ],
+    [
+      "Failed to load quick templates: ",
+      "โหลดเทมเพลตด่วนไม่สำเร็จ: "
+    ],
+    [
+      "Failed to load sandbox catalog: ",
+      "โหลดแคตตาล็อกแซนด์บ็อกซ์ไม่สำเร็จ: "
+    ],
+    [
+      "Failed to load scoped tokens: ",
+      "โหลดโทเค็นแบบจำกัดขอบเขตไม่สำเร็จ: "
+    ],
+    [
+      "Failed to load snapshots: ",
+      "โหลดสแนปช็อตไม่สำเร็จ: "
+    ],
+    [
+      "Failed to load unified cache overview: ",
+      "โหลดภาพรวมแคชแบบรวมศูนย์ไม่สำเร็จ: "
+    ],
+    [
+      "Failed to open Escape Hatch: ",
+      "เปิด Escape Hatch ไม่สำเร็จ: "
+    ],
+    [
+      "Failed to prepare Compose deploy wizard: ",
+      "เตรียมตัวช่วยปรับใช้ Compose ไม่สำเร็จ: "
+    ],
+    [
+      "Failed to remove source: ",
+      "ลบแหล่งที่มาไม่สำเร็จ: "
+    ],
+    [
+      "Failed to update disclaimer state: ",
+      "อัปเดตสถานะข้อจำกัดความรับผิดชอบไม่สำเร็จ: "
+    ],
+    [
+      "Failed to update strict scan mode: ",
+      "อัปเดตโหมดสแกนแบบเข้มงวดไม่สำเร็จ: "
+    ],
+    [
+      "Fleet apply halted: ",
+      "การนำไปใช้กับทั้งคลัสเตอร์หยุดชะงัก: "
+    ],
+    [
+      "Hardening applied: ",
+      "ใช้การเสริมความแข็งแกร่งแล้ว: "
+    ],
+    [
+      "Hardening failed: ",
+      "การเสริมความแข็งแกร่งล้มเหลว: "
+    ],
+    [
+      "Import failed: ",
+      "นำเข้าไม่สำเร็จ: "
+    ],
+    [
+      "Imported Compose stack: ",
+      "นำเข้าสแต็ก Compose แล้ว: "
+    ],
+    [
+      "Imported and started Compose stack: ",
+      "นำเข้าและเริ่มสแต็ก Compose แล้ว: "
+    ],
+    [
+      "Imported and started external app: ",
+      "นำเข้าและเริ่มแอปภายนอกแล้ว: "
+    ],
+    [
+      "Imported external app: ",
+      "นำเข้าแอปภายนอกแล้ว: "
+    ],
+    [
+      "Invalid JSON payload: ",
+      "เพย์โหลด JSON ไม่ถูกต้อง: "
+    ],
+    [
+      "Invalid JSON: ",
+      "JSON ไม่ถูกต้อง: "
+    ],
+    [
+      "Kickoff prompt failed: ",
+      "สร้างพรอมต์เริ่มต้นไม่สำเร็จ: "
+    ],
+    [
+      "Mode switch failed: ",
+      "สลับโหมดไม่สำเร็จ: "
+    ],
+    [
+      "Overview diagnostic failed: ",
+      "การวินิจฉัยภาพรวมล้มเหลว: "
+    ],
+    [
+      "Password update failed: ",
+      "อัปเดตรหัสผ่านไม่สำเร็จ: "
+    ],
+    [
+      "Ping failed: ",
+      "Ping ล้มเหลว: "
+    ],
+    [
+      "Policy update failed: ",
+      "อัปเดตนโยบายไม่สำเร็จ: "
+    ],
+    [
+      "Poll failed: ",
+      "การดึงสถานะล้มเหลว: "
+    ],
+    [
+      "Preview failed: ",
+      "แสดงตัวอย่างไม่สำเร็จ: "
+    ],
+    [
+      "Probe failed: ",
+      "การทดสอบล้มเหลว: "
+    ],
+    [
+      "Promote failed: ",
+      "เลื่อนระดับไม่สำเร็จ: "
+    ],
+    [
+      "Proxy edition update failed: ",
+      "อัปเดตเวอร์ชันพร็อกซีไม่สำเร็จ: "
+    ],
+    [
+      "Prune failed: ",
+      "ล้างข้อมูลที่ไม่ได้ใช้ไม่สำเร็จ: "
+    ],
+    [
+      "Query failed: ",
+      "คิวรีล้มเหลว: "
+    ],
+    [
+      "Regeneration failed: ",
+      "สร้างใหม่ไม่สำเร็จ: "
+    ],
+    [
+      "Remove custom source failed: ",
+      "ลบแหล่งที่มาที่กำหนดเองไม่สำเร็จ: "
+    ],
+    [
+      "Remove failed: ",
+      "ลบไม่สำเร็จ: "
+    ],
+    [
+      "Removed container: ",
+      "ลบคอนเทนเนอร์แล้ว: "
+    ],
+    [
+      "Renewal failed: ",
+      "ต่ออายุไม่สำเร็จ: "
+    ],
+    [
+      "Reorder failed: ",
+      "จัดเรียงลำดับใหม่ไม่สำเร็จ: "
+    ],
+    [
+      "Reset failed: ",
+      "รีเซ็ตไม่สำเร็จ: "
+    ],
+    [
+      "Resolve failed: ",
+      "แปลงค่าไม่สำเร็จ: "
+    ],
+    [
+      "Restore failed: ",
+      "กู้คืนไม่สำเร็จ: "
+    ],
+    [
+      "Revoke failed: ",
+      "เพิกถอนไม่สำเร็จ: "
+    ],
+    [
+      "Rollback failed: ",
+      "ย้อนกลับไม่สำเร็จ: "
+    ],
+    [
+      "Rotation failed: ",
+      "หมุนเวียนไม่สำเร็จ: "
+    ],
+    [
+      "SQLite import failed: ",
+      "นำเข้า SQLite ไม่สำเร็จ: "
+    ],
+    [
+      "Save custom source failed: ",
+      "บันทึกแหล่งที่มาที่กำหนดเองไม่สำเร็จ: "
+    ],
+    [
+      "Save theme failed: ",
+      "บันทึกธีมไม่สำเร็จ: "
+    ],
+    [
+      "Schema load failed: ",
+      "โหลดสคีมาไม่สำเร็จ: "
+    ],
+    [
+      "Snapshot failed: ",
+      "สร้างสแนปช็อตไม่สำเร็จ: "
+    ],
+    [
+      "Spec export failed: ",
+      "ส่งออกข้อกำหนดไม่สำเร็จ: "
+    ],
+    [
+      "Speedtest failed: ",
+      "ทดสอบความเร็วไม่สำเร็จ: "
+    ],
+    [
+      "Subscription aggregation failed: ",
+      "รวมการสมัครรับข้อมูลไม่สำเร็จ: "
+    ],
+    [
+      "Switch failed: ",
+      "สลับไม่สำเร็จ: "
+    ],
+    [
+      "TLS bind failed: ",
+      "ผูก TLS ไม่สำเร็จ: "
+    ],
+    [
+      "Template not found: ",
+      "ไม่พบเทมเพลต: "
+    ],
+    [
+      "Template reset failed: ",
+      "รีเซ็ตเทมเพลตไม่สำเร็จ: "
+    ],
+    [
+      "Token creation failed: ",
+      "สร้างโทเค็นไม่สำเร็จ: "
+    ],
+    [
+      "Trace failed: ",
+      "ติดตามเส้นทางไม่สำเร็จ: "
+    ],
+    [
+      "Uninstall failed: ",
+      "ถอนการติดตั้งไม่สำเร็จ: "
+    ],
+    [
+      "Unlock check failed: ",
+      "ตรวจสอบการปลดล็อกไม่สำเร็จ: "
+    ],
+    [
+      "Unlock failed: ",
+      "ปลดล็อกไม่สำเร็จ: "
+    ],
+    [
+      "Update failed: ",
+      "อัปเดตไม่สำเร็จ: "
+    ],
+    [
+      "Update rule failed: ",
+      "อัปเดตกฎไม่สำเร็จ: "
+    ],
+    [
+      "Upgrade failed: ",
+      "อัปเกรดไม่สำเร็จ: "
+    ],
+    [
+      "Username update failed: ",
+      "อัปเดตชื่อผู้ใช้ไม่สำเร็จ: "
+    ],
+    [
+      "Username updated to: ",
+      "อัปเดตชื่อผู้ใช้เป็น: "
+    ],
+    [
+      "Validation failed: ",
+      "การตรวจสอบความถูกต้องล้มเหลว: "
+    ],
+    [
+      "Verification failed: ",
+      "การยืนยันล้มเหลว: "
+    ],
+    [
+      "Wallpaper upload failed: ",
+      "อัปโหลดวอลเปเปอร์ไม่สำเร็จ: "
+    ]
+  ]
+}
